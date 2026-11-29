@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-11-28T21:27:59.822Z",
+ "generatedAt": "2026-11-29T00:22:31.696Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Runnin' Rebels Remain Unbeaten At Home With 99-76 Victory Over UTRGV",
+   "slug": "mens-basketball-runnin-rebels-remain-unbeaten-at-home-with-99-76-victory-over-utrgv",
+   "url": "https://unlvrebels.com/news/2026/11/28/mens-basketball-runnin-rebels-remain-unbeaten-at-home-with-99-76-victory-over-utrgv",
+   "publishedAt": "2026-11-28T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Lady Rebels Suffer 72-54 Loss Against Butler",
    "slug": "womens-basketball-lady-rebels-suffer-72-54-loss-against-butler",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Four Rebels Named To CSC Academic All-District Team",
+   "title": "Four Rebels Named To CSC Academic All-District Team, published November 25, 2026",
    "slug": "womens-soccer-four-rebels-named-to-csc-academic-all-district-team",
    "url": "https://unlvrebels.com/news/2026/11/25/womens-soccer-four-rebels-named-to-csc-academic-all-district-team",
    "publishedAt": "2026-11-25T20:00:00.000Z",
