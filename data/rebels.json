@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-11-29T06:52:03.800Z",
+ "generatedAt": "2026-11-29T08:07:05.877Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Keeping The Cannon: Jet Reigns As TD King As Rebs Win Fifth Straight Over UNR",
+   "slug": "football-keeping-the-cannon-jet-reigns-as-td-king-as-rebs-win-fifth-straight-over-unr",
+   "url": "https://unlvrebels.com/news/2026/11/28/football-keeping-the-cannon-jet-reigns-as-td-king-as-rebs-win-fifth-straight-over-unr",
+   "publishedAt": "2026-11-28T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Runnin' Rebels Remain Unbeaten At Home With 99-76 Victory Over UTRGV",
    "slug": "mens-basketball-runnin-rebels-remain-unbeaten-at-home-with-99-76-victory-over-utrgv",
@@ -26,13 +33,6 @@
    "precise": false
   },
   {
-   "title": "Lady Rebels Secure 75-67 Victory Over LMU",
-   "slug": "womens-basketball-lady-rebels-secure-75-67-victory-over-lmu",
-   "url": "https://unlvrebels.com/news/2026/11/25/womens-basketball-lady-rebels-secure-75-67-victory-over-lmu",
-   "publishedAt": "2026-11-25T20:00:00.000Z",
-   "precise": false
-  },
-  {
    "title": "Four Rebels Named To CSC Academic All-District Team, published November 25, 2026",
    "slug": "womens-soccer-four-rebels-named-to-csc-academic-all-district-team",
    "url": "https://unlvrebels.com/news/2026/11/25/womens-soccer-four-rebels-named-to-csc-academic-all-district-team",
@@ -43,6 +43,13 @@
    "title": "Five Rebels Earn CSC Academic All-District Honors, published November 25, 2026",
    "slug": "mens-soccer-five-rebels-earn-csc-academic-all-district-honors",
    "url": "https://unlvrebels.com/news/2026/11/25/mens-soccer-five-rebels-earn-csc-academic-all-district-honors",
+   "publishedAt": "2026-11-25T20:00:00.000Z",
+   "precise": false
+  },
+  {
+   "title": "Lady Rebels Secure 75-67 Victory Over LMU, published November 25, 2026",
+   "slug": "womens-basketball-lady-rebels-secure-75-67-victory-over-lmu",
+   "url": "https://unlvrebels.com/news/2026/11/25/womens-basketball-lady-rebels-secure-75-67-victory-over-lmu",
    "publishedAt": "2026-11-25T20:00:00.000Z",
    "precise": false
   },
@@ -72,34 +79,6 @@
    "slug": "womens-volleyball-four-rebels-earn-all-mw-volleyball-honors",
    "url": "https://unlvrebels.com/news/2026/11/24/womens-volleyball-four-rebels-earn-all-mw-volleyball-honors",
    "publishedAt": "2026-11-24T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "Runnin' Rebels Bounce Back With 82-61 Victory Over Eastern Washington, published November 23, 2026",
-   "slug": "mens-basketball-runnin-rebels-bounce-back-with-82-61-victory-over-eastern-washington",
-   "url": "https://unlvrebels.com/news/2026/11/23/mens-basketball-runnin-rebels-bounce-back-with-82-61-victory-over-eastern-washington",
-   "publishedAt": "2026-11-23T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "GAME 12: Cannon On The Line Saturday At Allegiant, published November 23, 2026",
-   "slug": "football-game-12-cannon-on-the-line-saturday-at-allegiant",
-   "url": "https://unlvrebels.com/news/2026/11/23/football-game-12-cannon-on-the-line-saturday-at-allegiant",
-   "publishedAt": "2026-11-23T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "Game Promotions Announced for Football vs. UNR, published November 23, 2026",
-   "slug": "game-promotions-announced-for-football-vs-unr",
-   "url": "https://unlvrebels.com/news/2026/11/23/game-promotions-announced-for-football-vs-unr",
-   "publishedAt": "2026-11-23T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "Harris Named Mountain West Offensive Player Of The Week, published November 23, 2026",
-   "slug": "womens-volleyball-harris-named-mountain-west-offensive-player-of-the-week",
-   "url": "https://unlvrebels.com/news/2026/11/23/womens-volleyball-harris-named-mountain-west-offensive-player-of-the-week",
-   "publishedAt": "2026-11-23T20:00:00.000Z",
    "precise": false
   }
  ]
