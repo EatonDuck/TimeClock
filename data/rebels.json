@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-01T20:50:46.767Z",
+ "generatedAt": "2026-12-01T22:31:40.981Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Lady Rebels Head To East Coast For First Trip Of The Season",
+   "slug": "womens-basketball-lady-rebels-head-to-east-coast-for-first-trip-of-season",
+   "url": "https://unlvrebels.com/news/2026/12/1/womens-basketball-lady-rebels-head-to-east-coast-for-first-trip-of-season",
+   "publishedAt": "2026-12-01T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Runnin' Rebels Travel To San Francisco Wednesday For First Road Game Of Season",
    "slug": "mens-basketball-runnin-rebels-travel-to-san-francisco-wednesday-for-first-road-game-of-season",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "It's Arnold Again",
+   "title": "It's Arnold Again, published November 29, 2026",
    "slug": "football-its-arnold-again",
    "url": "https://unlvrebels.com/news/2026/11/29/football-its-arnold-again",
    "publishedAt": "2026-11-29T20:00:00.000Z",
