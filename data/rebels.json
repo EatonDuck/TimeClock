@@ -1,9 +1,23 @@
 {
- "generatedAt": "2026-12-01T18:41:00.430Z",
+ "generatedAt": "2026-12-01T20:50:46.767Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Runnin' Rebels Travel To San Francisco Wednesday For First Road Game Of Season",
+   "slug": "mens-basketball-runnin-rebels-travel-to-san-francisco-wednesday-for-first-road-game-of-season",
+   "url": "https://unlvrebels.com/news/2026/12/1/mens-basketball-runnin-rebels-travel-to-san-francisco-wednesday-for-first-road-game-of-season",
+   "publishedAt": "2026-12-01T20:00:00.000Z",
+   "precise": false
+  },
+  {
+   "title": "Player Of The Year Arnold Leads Rebel All-MW Contingent",
+   "slug": "football-player-of-the-year-arnold-leads-rebel-all-mw-contingent",
+   "url": "https://unlvrebels.com/news/2026/12/1/football-player-of-the-year-arnold-leads-rebel-all-mw-contingent",
+   "publishedAt": "2026-12-01T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "The Jackson Four: Arnold Honored Again By Campbell Award",
    "slug": "football-the-jackson-four-arnold-honored-again-by-campbell-award",
@@ -19,14 +33,14 @@
    "precise": false
   },
   {
-   "title": "Keeping The Cannon: Jet Reigns As TD King As Rebs Win Fifth Straight Over UNR",
+   "title": "Keeping The Cannon: Jet Reigns As TD King As Rebs Win Fifth Straight Over UNR, published November 28, 2026",
    "slug": "football-keeping-the-cannon-jet-reigns-as-td-king-as-rebs-win-fifth-straight-over-unr",
    "url": "https://unlvrebels.com/news/2026/11/28/football-keeping-the-cannon-jet-reigns-as-td-king-as-rebs-win-fifth-straight-over-unr",
    "publishedAt": "2026-11-28T20:00:00.000Z",
    "precise": false
   },
   {
-   "title": "Runnin' Rebels Remain Unbeaten At Home With 99-76 Victory Over UTRGV",
+   "title": "Runnin' Rebels Remain Unbeaten At Home With 99-76 Victory Over UTRGV, published November 28, 2026",
    "slug": "mens-basketball-runnin-rebels-remain-unbeaten-at-home-with-99-76-victory-over-utrgv",
    "url": "https://unlvrebels.com/news/2026/11/28/mens-basketball-runnin-rebels-remain-unbeaten-at-home-with-99-76-victory-over-utrgv",
    "publishedAt": "2026-11-28T20:00:00.000Z",
