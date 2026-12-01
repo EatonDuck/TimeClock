@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-01T16:45:13.005Z",
+ "generatedAt": "2026-12-01T18:41:00.430Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "The Jackson Four: Arnold Honored Again By Campbell Award",
+   "slug": "football-the-jackson-four-arnold-honored-again-by-campbell-award",
+   "url": "https://unlvrebels.com/news/2026/11/30/football-the-jackson-four-arnold-honored-again-by-campbell-award",
+   "publishedAt": "2026-11-30T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "It's Arnold Again",
    "slug": "football-its-arnold-again",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Lady Rebels Suffer 72-54 Loss Against Butler",
+   "title": "Lady Rebels Suffer 72-54 Loss Against Butler, published November 27, 2026",
    "slug": "womens-basketball-lady-rebels-suffer-72-54-loss-against-butler",
    "url": "https://unlvrebels.com/news/2026/11/27/womens-basketball-lady-rebels-suffer-72-54-loss-against-butler",
    "publishedAt": "2026-11-27T20:00:00.000Z",
