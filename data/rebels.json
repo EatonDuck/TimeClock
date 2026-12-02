@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-01T22:31:40.981Z",
+ "generatedAt": "2026-12-02T02:50:24.540Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Garritano Sings 11 In First Recruiting Class",
+   "slug": "baseball-garritano-sings-11-in-first-recruiting-class",
+   "url": "https://unlvrebels.com/news/2026/12/1/baseball-garritano-sings-11-in-first-recruiting-class",
+   "publishedAt": "2026-12-01T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Lady Rebels Head To East Coast For First Trip Of The Season",
    "slug": "womens-basketball-lady-rebels-head-to-east-coast-for-first-trip-of-season",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "The Jackson Four: Arnold Honored Again By Campbell Award",
+   "title": "The Jackson Four: Arnold Honored Again By Campbell Award, published November 30, 2026",
    "slug": "football-the-jackson-four-arnold-honored-again-by-campbell-award",
    "url": "https://unlvrebels.com/news/2026/11/30/football-the-jackson-four-arnold-honored-again-by-campbell-award",
    "publishedAt": "2026-11-30T20:00:00.000Z",
