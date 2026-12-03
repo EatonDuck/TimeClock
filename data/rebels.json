@@ -1,9 +1,23 @@
 {
- "generatedAt": "2026-12-03T04:26:24.048Z",
+ "generatedAt": "2026-12-03T06:56:41.977Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Pastner Earns 300th Career Win As Runnin' Rebels Defeat San Francisco 75-58",
+   "slug": "mens-basketball-pastner-earns-300th-career-win-as-runnin-rebels-defeat-san-francisco-75-58",
+   "url": "https://unlvrebels.com/news/2026/12/2/mens-basketball-pastner-earns-300th-career-win-as-runnin-rebels-defeat-san-francisco-75-58",
+   "publishedAt": "2026-12-02T20:00:00.000Z",
+   "precise": false
+  },
+  {
+   "title": "Lady Rebels Fall On The Road Against No. 6 UConn",
+   "slug": "womens-basketball-lady-rebels-fall-on-the-road-against-no-6-uconn",
+   "url": "https://unlvrebels.com/news/2026/12/2/womens-basketball-lady-rebels-fall-on-the-road-against-no-6-uconn",
+   "publishedAt": "2026-12-02T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "UNLV Football Signs League's Top-Rated Class",
    "slug": "unlv-football-signs-leagues-top-rated-class",
@@ -19,14 +33,14 @@
    "precise": false
   },
   {
-   "title": "Lady Rebels Head To East Coast For First Trip Of The Season",
+   "title": "Lady Rebels Head To East Coast For First Trip Of The Season, published December 01, 2026",
    "slug": "womens-basketball-lady-rebels-head-to-east-coast-for-first-trip-of-season",
    "url": "https://unlvrebels.com/news/2026/12/1/womens-basketball-lady-rebels-head-to-east-coast-for-first-trip-of-season",
    "publishedAt": "2026-12-01T20:00:00.000Z",
    "precise": false
   },
   {
-   "title": "Runnin' Rebels Travel To San Francisco Wednesday For First Road Game Of Season",
+   "title": "Runnin' Rebels Travel To San Francisco Wednesday For First Road Game Of Season, published December 01, 2026",
    "slug": "mens-basketball-runnin-rebels-travel-to-san-francisco-wednesday-for-first-road-game-of-season",
    "url": "https://unlvrebels.com/news/2026/12/1/mens-basketball-runnin-rebels-travel-to-san-francisco-wednesday-for-first-road-game-of-season",
    "publishedAt": "2026-12-01T20:00:00.000Z",
