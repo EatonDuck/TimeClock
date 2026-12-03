@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-03T01:54:55.993Z",
+ "generatedAt": "2026-12-03T04:26:24.048Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "UNLV Football Signs League's Top-Rated Class",
+   "slug": "unlv-football-signs-leagues-top-rated-class",
+   "url": "https://unlvrebels.com/news/2026/12/2/unlv-football-signs-leagues-top-rated-class",
+   "publishedAt": "2026-12-02T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Garritano Signs 11 In First Recruiting Class",
    "slug": "baseball-garritano-sings-11-in-first-recruiting-class",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Player Of The Year Arnold Leads Rebel All-MW Contingent",
+   "title": "Player Of The Year Arnold Leads Rebel All-MW Contingent, published December 01, 2026",
    "slug": "football-player-of-the-year-arnold-leads-rebel-all-mw-contingent",
    "url": "https://unlvrebels.com/news/2026/12/1/football-player-of-the-year-arnold-leads-rebel-all-mw-contingent",
    "publishedAt": "2026-12-01T20:00:00.000Z",
