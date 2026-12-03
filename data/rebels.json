@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-03T16:35:20.920Z",
+ "generatedAt": "2026-12-03T20:45:00.777Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Football Accepts Invite To Sheraton Hawai'i Bowl",
+   "slug": "football-accepts-invite-to-sheraton-hawai-i-bowl",
+   "url": "https://unlvrebels.com/news/2026/12/3/football-accepts-invite-to-sheraton-hawai-i-bowl",
+   "publishedAt": "2026-12-03T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Pastner Earns 300th Career Win As Runnin' Rebels Defeat San Francisco 75-58",
    "slug": "mens-basketball-pastner-earns-300th-career-win-as-runnin-rebels-defeat-san-francisco-75-58",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Garritano Signs 11 In First Recruiting Class",
+   "title": "Garritano Signs 11 In First Recruiting Class, published December 01, 2026",
    "slug": "baseball-garritano-sings-11-in-first-recruiting-class",
    "url": "https://unlvrebels.com/news/2026/12/1/baseball-garritano-sings-11-in-first-recruiting-class",
    "publishedAt": "2026-12-01T20:00:00.000Z",
