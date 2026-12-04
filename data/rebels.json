@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-04T15:34:46.310Z",
+ "generatedAt": "2026-12-04T18:37:57.015Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Runnin' Rebels Take Three-Game Winning Streak To San Diego State Saturday",
+   "slug": "mens-basketball-runnin-rebels-take-three-game-winning-streak-to-san-diego-state-saturday",
+   "url": "https://unlvrebels.com/news/2026/12/4/mens-basketball-runnin-rebels-take-three-game-winning-streak-to-san-diego-state-saturday",
+   "publishedAt": "2026-12-04T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Thomas Named Raising Cane's Outstanding Rebel Of The Week",
    "slug": "general-thomas-named-raising-canes-outstanding-rebel-of-the-week",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Lady Rebels Fall On The Road Against No. 6 UConn",
+   "title": "Lady Rebels Fall On The Road Against No. 6 UConn, published December 02, 2026",
    "slug": "womens-basketball-lady-rebels-fall-on-the-road-against-no-6-uconn",
    "url": "https://unlvrebels.com/news/2026/12/2/womens-basketball-lady-rebels-fall-on-the-road-against-no-6-uconn",
    "publishedAt": "2026-12-02T20:00:00.000Z",
