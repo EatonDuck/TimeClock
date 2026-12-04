@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-03T20:45:00.777Z",
+ "generatedAt": "2026-12-04T02:32:13.654Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Thomas Named Raising Cane's Outstanding Rebel Of The Week",
+   "slug": "general-thomas-named-raising-canes-outstanding-rebel-of-the-week",
+   "url": "https://unlvrebels.com/news/2026/12/3/general-thomas-named-raising-canes-outstanding-rebel-of-the-week",
+   "publishedAt": "2026-12-03T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Football Accepts Invite To Sheraton Hawai'i Bowl",
    "slug": "football-accepts-invite-to-sheraton-hawai-i-bowl",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "UNLV Football Signs League's Top-Rated Class",
+   "title": "UNLV Football Signs League's Top-Rated Class, published December 02, 2026",
    "slug": "unlv-football-signs-leagues-top-rated-class",
    "url": "https://unlvrebels.com/news/2026/12/2/unlv-football-signs-leagues-top-rated-class",
    "publishedAt": "2026-12-02T20:00:00.000Z",
