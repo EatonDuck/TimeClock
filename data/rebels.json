@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-06T20:56:42.816Z",
+ "generatedAt": "2026-12-06T23:14:37.573Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Rivalry Renewed: Rebels To Face San Diego State In Sheraton Hawai'i Bowl",
+   "slug": "football-rivalry-renewed-rebels-to-face-san-diego-state-in-sheraton-hawai-i-bowl",
+   "url": "https://unlvrebels.com/news/2026/12/6/football-rivalry-renewed-rebels-to-face-san-diego-state-in-sheraton-hawai-i-bowl",
+   "publishedAt": "2026-12-06T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Runnin' Rebels Fall At San Diego State 87-62",
    "slug": "mens-basketball-runnin-rebels-fall-at-san-diego-state-87-62",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Lady Rebels Close Out East Coast Road Trip Against Boston University On Saturday",
+   "title": "Lady Rebels Close Out East Coast Road Trip Against Boston University On Saturday, published December 04, 2026",
    "slug": "womens-basketball-lady-rebels-close-out-east-coast-road-trip-against-boston-university-on-saturday",
    "url": "https://unlvrebels.com/news/2026/12/4/womens-basketball-lady-rebels-close-out-east-coast-road-trip-against-boston-university-on-saturday",
    "publishedAt": "2026-12-04T20:00:00.000Z",
