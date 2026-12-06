@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-06T00:44:33.041Z",
+ "generatedAt": "2026-12-06T01:58:28.790Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Runnin' Rebels Fall At San Diego State 87-62",
+   "slug": "mens-basketball-runnin-rebels-fall-at-san-diego-state-87-62",
+   "url": "https://unlvrebels.com/news/2026/12/5/mens-basketball-runnin-rebels-fall-at-san-diego-state-87-62",
+   "publishedAt": "2026-12-05T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Lady Rebels Rout Boston University, 90-53, On The Road",
    "slug": "womens-basketball-lady-rebels-rout-boston-university-90-53-on-the-road",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Runnin' Rebels Take Three-Game Winning Streak To San Diego State Saturday",
+   "title": "Runnin' Rebels Take Three-Game Winning Streak To San Diego State Saturday, published December 04, 2026",
    "slug": "mens-basketball-runnin-rebels-take-three-game-winning-streak-to-san-diego-state-saturday",
    "url": "https://unlvrebels.com/news/2026/12/4/mens-basketball-runnin-rebels-take-three-game-winning-streak-to-san-diego-state-saturday",
    "publishedAt": "2026-12-04T20:00:00.000Z",
