@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-05T20:40:24.633Z",
+ "generatedAt": "2026-12-06T00:44:33.041Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Lady Rebels Rout Boston University, 90-53, On The Road",
+   "slug": "womens-basketball-lady-rebels-rout-boston-university-90-53-on-the-road",
+   "url": "https://unlvrebels.com/news/2026/12/5/womens-basketball-lady-rebels-rout-boston-university-90-53-on-the-road",
+   "publishedAt": "2026-12-05T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Bush-Herzer Receives Southwest Section PGA Player Development Award",
    "slug": "womens-golf-bush-herzer-receives-southwest-section-pga-player-development-award",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Thomas Named Raising Cane's Outstanding Rebel Of The Week",
+   "title": "Thomas Named Raising Cane's Outstanding Rebel Of The Week, published December 03, 2026",
    "slug": "general-thomas-named-raising-canes-outstanding-rebel-of-the-week",
    "url": "https://unlvrebels.com/news/2026/12/3/general-thomas-named-raising-canes-outstanding-rebel-of-the-week",
    "publishedAt": "2026-12-03T20:00:00.000Z",
