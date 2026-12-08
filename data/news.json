@@ -1,5 +1,605 @@
 {
- "generatedAt": null,
- "feeds": [],
- "sports": []
+ "generatedAt": "2026-12-08T23:44:45.185Z",
+ "feeds": [
+  {
+   "source": "ABC",
+   "label": "ABC Top Stories",
+   "ok": true,
+   "via": "direct",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://abcnews.go.com/abcnews/topstories",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
+     "summary": "Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.",
+     "pubDate": "2026-12-08T21:18:21.000Z",
+     "link": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
+    },
+    {
+     "title": "LIVE: ABC News Live",
+     "summary": "24/7 coverage of breaking news and live events",
+     "pubDate": "2026-12-03T18:52:18.000Z",
+     "link": "https://abcnews.com/video/41463246/"
+    },
+    {
+     "title": "2 girls dead after woman opens fire during fight near school: Police",
+     "summary": "The shooting occurred near Weinland Park Elementary School, off school property, according to Columbus Division of Police Sgt. James Fuqua.",
+     "pubDate": "2026-12-08T23:26:53.000Z",
+     "link": "https://abcnews.com/US/2-girls-dead-after-woman-opens-fire-fight/story?id=138767651"
+    },
+    {
+     "title": "Hunter injured in Montana's 2nd grizzly bear attack in a week: Wildlife officials",
+     "summary": "The latest incident occurred Saturday near McWenneger Slough, east of Kalispell in northwestern Montana, according to Montana Fish, Wildlife & Parks.",
+     "pubDate": "2026-12-08T19:46:29.000Z",
+     "link": "https://abcnews.com/US/hunter-injured-montanas-2nd-grizzly-bear-attack-week/story?id=138757143"
+    },
+    {
+     "title": "WATCH: Nationwide hemp ban to take effect Friday",
+     "summary": "Jim Higdon, co-founder of Cornbread Hemp, a family-owned hemp company, shares how significant the change is for his industry and ABC's Dr. Darien Sutton has more on the health impacts.",
+     "pubDate": "2026-12-08T19:17:13.000Z",
+     "link": "https://abcnews.com/video/138761514/"
+    },
+    {
+     "title": "WATCH: Golden Globes nomination season: What to watch",
+     "summary": "Lara Spencer previews the top nominees to watch in the upcoming Golden Globes, and what it means for awards season ahead.",
+     "pubDate": "2026-12-08T14:58:36.000Z",
+     "link": "https://abcnews.com/video/138749163/"
+    }
+   ]
+  },
+  {
+   "source": "ABC",
+   "label": "ABC U.S. Headlines",
+   "ok": true,
+   "via": "direct",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://feeds.abcnews.com/abcnews/usheadlines",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+     "summary": "Wall Street followed global markets higher early following a two-day sell-off of Nvidia and other artificial intelligence stocks that dragged Wall Street benchmarks lower",
+     "pubDate": "2026-12-08T13:48:21.000Z",
+     "link": "https://abcnews.com/US/wireStory/wall-street-global-markets-higher-early-tuesday-after-138746065"
+    },
+    {
+     "title": "DOJ finds no ongoing civil rights violations by sheriff's department after torture of Black men",
+     "summary": "The Department of Justice says it has found no ongoing civil rights violations by a Mississippi sheriff’s department whose deputies tortured two Black men in a racist attack that included beatings and assaults",
+     "pubDate": "2026-12-07T20:47:38.000Z",
+     "link": "https://abcnews.com/US/wireStory/doj-finds-ongoing-civil-rights-violations-sheriffs-department-138734003"
+    },
+    {
+     "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+     "summary": "Treasury Secretary Scott Bessent has announced that a global network of so-called illicit shipping facilitators is the latest target of the Trump administration’s monthslong economic campaign against Iran",
+     "pubDate": "2026-12-08T16:48:01.000Z",
+     "link": "https://abcnews.com/US/wireStory/us-sanctions-global-network-helped-transport-iranian-oil-138754461"
+    },
+    {
+     "title": "NYPD has added 100 officers per day to subways since attack on Chinese chef. National Guard adds patrols in 35 stations",
+     "summary": "NYPD has added 100 officers per day to subways since attack on Chinese chef. National Guard adds patrols in 35 stations",
+     "pubDate": "2026-12-08T18:20:35.000Z",
+     "link": "https://abcnews.com/US/wireStory/nypd-added-100-officers-day-subways-attack-chinese-138760104"
+    },
+    {
+     "title": "Mike Waltz went from Congress to the Situation Room to the UN. Now he takes on Trump’s briefing room",
+     "summary": "Mike Waltz has been a congressman, the White House national security adviser, and the ambassador to the United Nations",
+     "pubDate": "2026-12-07T08:26:21.000Z",
+     "link": "https://abcnews.com/US/wireStory/mike-waltz-congress-situation-room-now-takes-trumps-138715179"
+    },
+    {
+     "title": "Arkansas will suspend attorneys whose bar exam scores were manipulated in scandal",
+     "summary": "Dozens of attorneys whose Arkansas bar exams were manipulated to give them a passing grade will be suspended from practicing in the state",
+     "pubDate": "2026-12-08T04:18:21.000Z",
+     "link": "https://abcnews.com/US/wireStory/arkansas-suspend-attorneys-bar-exam-scores-manipulated-grade-138732636"
+    }
+   ]
+  },
+  {
+   "source": "CBS",
+   "label": "CBS News Main",
+   "ok": true,
+   "via": "direct",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://www.cbsnews.com/latest/rss/main",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Details on Supreme Court case over Arizona laws aimed at addressing noncitizen voting",
+     "summary": "The Supreme Court on Tuesday heard arguments over two Arizona voter registration laws. CBS News election law contributor David Becker has more.",
+     "pubDate": "2026-12-08T22:59:53.000Z",
+     "link": "https://www.cbsnews.com/video/details-on-supreme-court-case-over/"
+    },
+    {
+     "title": "What to know as Rep. Alexandria Ocasio-Cortez announces run for Senate",
+     "summary": "Rep. Alexandria Ocasio-Cortez announced Tuesday morning that she'll run for Senate in a bid to replace retiring Sen. Chuck Schumer. CBS News' Major Garrett anchors as \"The Takeout\" delves into Ocasio-Cortez's decision.",
+     "pubDate": "2026-12-08T22:43:14.000Z",
+     "link": "https://www.cbsnews.com/video/what-to-know-as-rep-alexandria-ocasio-cortez-announces-run-for-senate/"
+    },
+    {
+     "title": "Navy tallies suicides in carrier strike groups since Iran war began",
+     "summary": "Acting Navy Secretary Hung Cao provided the suicide data figures at the request of Democratic Sen. Tammy Duckworth of Illinois.",
+     "pubDate": "2026-12-08T22:31:19.000Z",
+     "link": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/"
+    },
+    {
+     "title": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
+     "summary": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
+     "pubDate": "2026-12-08T22:25:40.000Z",
+     "link": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/"
+    },
+    {
+     "title": "Only half of U.S. workers can cover their basic needs, study finds",
+     "summary": "The share of U.S. workers who earn enough to afford basics like food and housing has fallen sharply in recent years, according to a recent analysis.",
+     "pubDate": "2026-12-08T21:42:00.000Z",
+     "link": "https://www.cbsnews.com/news/living-wage-study-full-time-workers-basic-expenses/"
+    },
+    {
+     "title": "Steven Cheung, Trump communications director, to depart White House",
+     "summary": "Steven Cheung was hired during President Trump's 2016 campaign and has worked for him since then.",
+     "pubDate": "2026-12-08T20:50:52.000Z",
+     "link": "https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/"
+    }
+   ]
+  },
+  {
+   "source": "ESPN",
+   "label": "ESPN Top Headlines",
+   "ok": true,
+   "via": "google-news",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://www.espn.com/espn/rss/news",
+     "ok": false,
+     "error": "no stories found in response"
+    },
+    {
+     "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Sources -- Michigan has initial conversation with Wake's Dickert",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T22:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVEdVaXlsSkFuX0I4WVRVS2h2ZjdMQnFpb0hCMFdncnRjY2RMZnp6TnNVaDZCcDUwaG5uTGdnUW5zOU0yLTZTYzFwYU1Ub0lGd3FsbFhfSUFaUG9IRy1MY2RSQVM5ODVvQ0NBMTRGbTNKUjU2aUJWd1hQS0Rqd1FITnB2eEx2S0JSVzY4bWp1SU9kRDZ2MkltWUFYRzh1aVVnMzBVM2lueEFMbk5I?oc=5"
+    },
+    {
+     "title": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T21:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2ZVTE1OWHRTUkVLelhLQWtfdnRMdUxHUzViR21NS3g0U21HLXBqd1hEak1UZlVENWpkb3AwT3ZHeEtiZ3diUHZKX3IzMmd6YmNHazBtT0RZc2MteVdobGwwSFJPVVYwU196T2RDOVhlQzVxSkdMT3ZQNm5iNVQ1MlJoQmJWWkJZYmJjUW9fNlBzOEd6N1p1eFBVWU1VRFU2Z19MLXBn?oc=5"
+    },
+    {
+     "title": "UFC's White says he apologized to the Obamas for Hokit insult",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T18:59:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYTRsemVVazI4ZHo5VXNMV0ZMOU84YzhqdzBZQldHNE5Bc25udGtQV0VqZkx1Y3dlSkN0NmNBRnVxQm1scDg5YmxhRkxVUjlsS1g4bEZfdERLNkZFZEswZjQ4ZG5RMDE4eXZnV2JvcDBneWxQOXlreDhXb29oQXdTQzN5QnZwVE1SQlNza2o2VzhYVEhh?oc=5"
+    },
+    {
+     "title": "Fever hiring Magic executive Becky Bonner as GM",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T19:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbkhxb3l2OUpXSHE2cnZ6ejYyUzF2Y3hwck9qTWt0TXAtX2RPMzFZOU1QRHJjbXE0RTlIQi1Td2hCUlNGYW1YejRYWnlCTnRtYmdUb01pNGlSNHRiQkpnSFRqOUNrZDBpWjZEWjJCZFRCbjN3WW12d1Y4VXBWbWhRVnNLVG1qb1FkYXNOZ0pUREVXc21YQkc2RkxfSGVMdE5aclA3Qg?oc=5"
+    },
+    {
+     "title": "Mora allegedly abused staff, meddled in player medical care at Colorado State",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T21:50:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdEk2X3BNZnhqekdsZmRiM05VSWJYNFV5VndBUzBYVUZHMV9vSTRNLTlWRTNpMHRqanBmU25IQzJTb2tFdWVTQXVOTTVQM0dfaEl5alJLOHZzU3U1Ui0zM0JyeHpTR09sRldGX2pBd2lSUTVHcU5oUXpkTVpFeHRteWpCLUJIS1h4MGFrSkhPcDh0YWRxR1dnb0tET1JYOVE?oc=5"
+    },
+    {
+     "title": "A.J. Williams, No. 5 recruit in '27 class, commits to Georgia",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T19:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEUzbzNYTF9aR1c0b3JTUTVXOGJRN2JMclFaZmJvVWNqdmQ1anhnWEU5VERZd3FvOUNvUHFCTXpDb2RSTzd3ZHdJZFMwZTFIR0dBRG1sM1BGZEN2cGg4RlZaSjNJTUY1LWdIYWItSzcyM25TbTUzVXBsMl8tZHc5MGxJYTFPRkFFcVM1Rkx2Y2RZUHdhb3NwZmIxU2c1VjZhSW5za3lybFl1N3lqWmVYOGRaR1NLaXVSTWFj?oc=5"
+    }
+   ]
+  },
+  {
+   "source": "FOX",
+   "label": "Fox Latest Headlines",
+   "ok": true,
+   "via": "direct",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://moxie.foxnews.com/google-publisher/latest.xml",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Charles Barkley has no interest in spending time with the 'bitter women' on 'The View'",
+     "summary": "Charles Barkley says he has no time for \"The View,\" calling its panel a group of \"bitter women\" in a candid exchange about the ABC daytime talk show.",
+     "pubDate": "2026-12-08T23:31:21.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/charles-barkley-no-interest-spending-time-bitter-women-view"
+    },
+    {
+     "title": "WWE star Bronson Reed's cause of death reportedly determined",
+     "summary": "WWE star Bronson Reed, born Jermaine Haley, reportedly died from complications of blunt impact injury to his torso after a table spot at Crown Jewel.",
+     "pubDate": "2026-12-08T23:29:44.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/wwe-star-bronson-reed-cause-death-reportedly-determined"
+    },
+    {
+     "title": "Biden-appointed judge orders DHS to let transgender TSA officer pat down women at Dulles",
+     "summary": "A federal judge found the TSA's pat-down ban at Washington Dulles International Airport violated Title VII by discriminating against a transgender officer.",
+     "pubDate": "2026-12-08T23:18:40.000Z",
+     "link": "https://www.foxnews.com/politics/biden-appointed-judge-orders-dhs-let-transgender-tsa-officer-pat-down-women-dulles"
+    },
+    {
+     "title": "Die-hard Cowboys fan calls the defense 'straight booty cheeks' after embarrassing loss in viral interview",
+     "summary": "A die-hard Dallas Cowboys fan with a team tattoo ripped the defense as \"straight booty cheeks\" after the 36-10 loss to the Seattle Seahawks at Lumen Field.",
+     "pubDate": "2026-12-08T23:04:12.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/die-hard-cowboys-fan-calls-defense-straight-booty-cheeks-embarrassing-loss-viral-interview"
+    },
+    {
+     "title": "Country star Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
+     "summary": "Ella Langley opens up about being still single and wanting a family, months after romance rumors with Tucker Wetmore at the Nashville Songwriter Awards.",
+     "pubDate": "2026-12-08T23:00:51.000Z",
+     "link": "https://www.foxnews.com/entertainment/country-star-ella-langley-gives-relationship-update-months-after-fueling-romance-rumors-tucker-wetmore"
+    },
+    {
+     "title": "Former USC president calls for rule enforcement to pull American higher education out of ‘sudden collapse’",
+     "summary": "University of Southern California President Emeritus C.L. Max Nikias says higher education is in \"sudden collapse\" after straying into politics.",
+     "pubDate": "2026-12-08T23:00:20.000Z",
+     "link": "https://www.foxnews.com/media/former-usc-president-calls-rule-enforcement-pull-american-higher-education-sudden-collapse"
+    }
+   ]
+  },
+  {
+   "source": "FOX",
+   "label": "Fox U.S. Feed",
+   "ok": true,
+   "via": "direct",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://moxie.foxnews.com/google-publisher/us.xml",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Tren de Aragua-linked men allegedly beat family, pistol-whip boy defending mom in $20K extortion plot: feds",
+     "summary": "Two men face kidnapping charges after a Tren de Aragua-linked group allegedly held a Chicago family hostage, pistol-whipping a teen and demanding $20,000.",
+     "pubDate": "2026-12-08T19:46:47.000Z",
+     "link": "https://www.foxnews.com/us/tren-aragua-linked-men-allegedly-beat-family-pistol-whip-boy-defending-mom-20k-extortion-plot-feds"
+    },
+    {
+     "title": "MICHAEL RUIZ: TPUSA chapter president gets teeth broken in latest violence against conservative youth group",
+     "summary": "The Turning Point USA chapter at Utah Tech University held a movie night hours before its president was allegedly assaulted in a dorm, records say.",
+     "pubDate": "2026-12-08T18:44:46.000Z",
+     "link": "https://www.foxnews.com/us/michael-ruiz-tpusa-chapter-president-gets-teeth-broken-latest-violence-conservative-youth-group"
+    },
+    {
+     "title": "Socialite vanishes after ritzy holiday gala as deputies search nearby lake with sonar, drones and helicopter",
+     "summary": "Linda Beall, 70, vanished Dec. 3 after the \"Ice on Ice\" gala at Oaklawn Racing Casino Resort, as deputies deploy sonar, drones and a helicopter.",
+     "pubDate": "2026-12-08T16:53:47.000Z",
+     "link": "https://www.foxnews.com/us/socialite-vanishes-ritzy-holiday-gala-deputies-search-nearby-lake-sonar-drones-helicopter"
+    },
+    {
+     "title": "Death row killer Christa Pike, who carved up teen, demands inmate access after prison alters deal",
+     "summary": "Christa Pike's attorneys claim Tennessee prison officials violated a 2024 settlement by keeping the death row inmate from face-to-face contact with others.",
+     "pubDate": "2026-12-08T16:32:34.000Z",
+     "link": "https://www.foxnews.com/us/death-row-killer-christa-pike-carved-teen-demands-inmate-access-prison-alters-deal"
+    },
+    {
+     "title": "Pilot who dropped pro-democracy leaflets on Cuba survives crash landing in Florida Everglades",
+     "summary": "Pilot Steven Mylrea is missing in the Florida Everglades after a second crash, days after flying over Havana with his dog to drop pro-democracy flyers.",
+     "pubDate": "2026-12-08T14:27:31.000Z",
+     "link": "https://www.foxnews.com/us/pilot-dropped-pro-democracy-leaflets-cuba-survives-crash-landing-florida-everglades"
+    },
+    {
+     "title": "Judge sentences cocaine-carrying American Airlines pilot who showed up to busy airport drunk",
+     "summary": "An American Airlines pilot who was found to be drunk and carrying cocaine before trying to fly an aircraft from the United Kingdom the U.S. was sentenced.",
+     "pubDate": "2026-12-08T12:40:11.000Z",
+     "link": "https://www.foxnews.com/us/judge-sentences-cocaine-carrying-american-airlines-pilot-who-showed-up-busy-airport-drunk"
+    }
+   ]
+  },
+  {
+   "source": "NBC",
+   "label": "NBC Top Stories",
+   "ok": true,
+   "via": "direct",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://feeds.nbcnews.com/feeds/topstories",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "House releases short-term bill to avert a holiday shutdown",
+     "summary": "House Republicans released legislation to keep the federal government funded until March 19 and prevent a shutdown this weekend when money runs out.",
+     "pubDate": "2026-12-08T18:31:23.000Z",
+     "link": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
+    },
+    {
+     "title": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
+     "summary": "In a video announcement Rep. Alexandria Ocasio-Cortez, D-N.Y., said that she will run for Senate in 2028, forgoing a bid for the White House. NBC News’ Ryan Nobles details the announcement and explains what it means for the presidential field.",
+     "pubDate": "2026-12-08T15:28:21.000Z",
+     "link": "https://www.nbcnews.com/video/how-rep-alexandria-ocasio-cortez-s-senate-run-will-affect-the-presidential-field-274864709528"
+    },
+    {
+     "title": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
+     "summary": "Frank Miller, the mind behind some of the most influential comic books in pop culture history, has died, his family announced Tuesday.",
+     "pubDate": "2026-12-08T16:45:34.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522"
+    },
+    {
+     "title": "Justice Department accuses three people of conspiring to smuggle AI chips to China",
+     "summary": "The Department of Justice has accused three individuals of violating export control laws by allegedly conspiring to smuggle Nvidia chips to China on behalf of Megaspeed.",
+     "pubDate": "2026-12-08T17:18:51.000Z",
+     "link": "https://www.nbcnews.com/now/video/justice-department-accuses-three-people-of-conspiring-to-smuggle-ai-chips-to-china-274872901640"
+    },
+    {
+     "title": "2 Teens Face Upgraded Murder Charges for Deadly Subway Attack",
+     "summary": "Two teens involved in the beating death of New York City chef and Chinese immigrant “Jacky” Jie Cai Liang on a subway, are facing second-degree murder charges. If convicted, the 13-year-old suspect may only face a maximum sentence of 18 months because he didn’t turn 13 until a few days after the incident. A third teen is facing misdemeanor charges. TODAY’s Emilie Ikeda reports for TODAY.",
+     "pubDate": "2026-12-08T12:27:40.000Z",
+     "link": "https://www.today.com/video/2-teens-face-upgraded-murder-charges-for-deadly-subway-attack-274848325917"
+    },
+    {
+     "title": "Forget Spotify: AMC A-Listers get their own Wrapped",
+     "summary": "AMC wants its A-Listers to reflect on just how obsessed with cinema they are with “That’s a Wrap,” which tallies stats about their moviegoing.",
+     "pubDate": "2026-12-08T22:03:45.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/amc-a-listers-wrapped-year-in-movies-rcna613573"
+    }
+   ]
+  },
+  {
+   "source": "NBC",
+   "label": "NBC U.S. News",
+   "ok": true,
+   "via": "direct",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://feeds.nbcnews.com/feeds/usnews",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Charges against 17-year-old in subway attack on NYC chef upgraded to murder",
+     "summary": "Charges were upgraded Monday against a 17-year-old accused in the fatal subway beating of a New York City chef, and it was revealed in court that a 13-year-old also accused has another open case of attempted murder for a different assault.",
+     "pubDate": "2026-12-07T19:43:23.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+    },
+    {
+     "title": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
+     "summary": "Frank Miller, the mind behind some of the most influential comic books in pop culture history, has died, his family announced Tuesday.",
+     "pubDate": "2026-12-08T16:45:34.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522"
+    },
+    {
+     "title": "Virgin Islands residents demand state of emergency as rolling power outages continue",
+     "summary": "For more than a month, rolling blackouts have plagued the U.S. Virgin Islands leaving tens of thousands without power. NBC News’ Andres Gutierrez spoke to locals who say their patience has run out.",
+     "pubDate": "2026-12-08T18:23:13.000Z",
+     "link": "https://www.nbcnews.com/now/video/virgin-islands-residents-demand-state-of-emergency-over-power-outages-274878021868"
+    },
+    {
+     "title": "Mayor Mamdani unveils 'tax the rich' proposal to fund childcare and free buses",
+     "summary": "New York Mayor Zohran Mamdani announced his \"tax the rich\" plan that would increase taxes on the wealthy and plan to fund childcare and fare-free buses. NBC News' Allan Smith has details on the plan and its potential impact on New Yorkers.",
+     "pubDate": "2026-12-08T17:53:31.000Z",
+     "link": "https://www.nbcnews.com/now/video/mayor-mamdani-unveils-tax-the-rich-proposal-to-fund-childcare-and-free-buses-274874949758"
+    },
+    {
+     "title": "Charges against teens accused in subway attack of NYC chef upgraded to murder",
+     "summary": "Charges were upgraded against a 17-year-old and a 13-year-old accused in the fatal subway beating of Liang Jie Cai. The 17-year-old is facing first-degree manslaughter, second-degree attempted murder, first-degree assault and related charges, while the 13-year-old with two counts of second-degree murder, first-degree manslaughter and other related charges. NBC News’ Marquise Francis reports.",
+     "pubDate": "2026-12-08T04:33:33.000Z",
+     "link": "https://www.nbcnews.com/now/video/charges-against-teens-accused-in-subway-attack-of-nyc-chef-upgraded-to-murder-274829381585"
+    },
+    {
+     "title": "Trump defends administration plans to finance D.C. projects with TikTok settlement funds",
+     "summary": "President Trump defended his administration’s plan to use the $300 million TikTok settlement to D.C. projects, including the arch. Trump told the press during the Kennedy Center Honors red carpet, “I'm entitled to use it for the enhancement of Washington.”",
+     "pubDate": "2026-12-08T02:38:34.000Z",
+     "link": "https://www.nbcnews.com/video/trump-defends-plans-to-finance-d-c-projects-with-tiktok-settlement-funds-274826309621"
+    }
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "source": "ESPN",
+   "label": "ESPN Top Headlines",
+   "ok": true,
+   "via": "google-news",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://www.espn.com/espn/rss/news",
+     "ok": false,
+     "error": "no stories found in response"
+    },
+    {
+     "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Sources -- Michigan has initial conversation with Wake's Dickert",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T22:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVEdVaXlsSkFuX0I4WVRVS2h2ZjdMQnFpb0hCMFdncnRjY2RMZnp6TnNVaDZCcDUwaG5uTGdnUW5zOU0yLTZTYzFwYU1Ub0lGd3FsbFhfSUFaUG9IRy1MY2RSQVM5ODVvQ0NBMTRGbTNKUjU2aUJWd1hQS0Rqd1FITnB2eEx2S0JSVzY4bWp1SU9kRDZ2MkltWUFYRzh1aVVnMzBVM2lueEFMbk5I?oc=5"
+    },
+    {
+     "title": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T21:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2ZVTE1OWHRTUkVLelhLQWtfdnRMdUxHUzViR21NS3g0U21HLXBqd1hEak1UZlVENWpkb3AwT3ZHeEtiZ3diUHZKX3IzMmd6YmNHazBtT0RZc2MteVdobGwwSFJPVVYwU196T2RDOVhlQzVxSkdMT3ZQNm5iNVQ1MlJoQmJWWkJZYmJjUW9fNlBzOEd6N1p1eFBVWU1VRFU2Z19MLXBn?oc=5"
+    },
+    {
+     "title": "UFC's White says he apologized to the Obamas for Hokit insult",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T18:59:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYTRsemVVazI4ZHo5VXNMV0ZMOU84YzhqdzBZQldHNE5Bc25udGtQV0VqZkx1Y3dlSkN0NmNBRnVxQm1scDg5YmxhRkxVUjlsS1g4bEZfdERLNkZFZEswZjQ4ZG5RMDE4eXZnV2JvcDBneWxQOXlreDhXb29oQXdTQzN5QnZwVE1SQlNza2o2VzhYVEhh?oc=5"
+    },
+    {
+     "title": "Fever hiring Magic executive Becky Bonner as GM",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T19:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbkhxb3l2OUpXSHE2cnZ6ejYyUzF2Y3hwck9qTWt0TXAtX2RPMzFZOU1QRHJjbXE0RTlIQi1Td2hCUlNGYW1YejRYWnlCTnRtYmdUb01pNGlSNHRiQkpnSFRqOUNrZDBpWjZEWjJCZFRCbjN3WW12d1Y4VXBWbWhRVnNLVG1qb1FkYXNOZ0pUREVXc21YQkc2RkxfSGVMdE5aclA3Qg?oc=5"
+    },
+    {
+     "title": "Mora allegedly abused staff, meddled in player medical care at Colorado State",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T21:50:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdEk2X3BNZnhqekdsZmRiM05VSWJYNFV5VndBUzBYVUZHMV9vSTRNLTlWRTNpMHRqanBmU25IQzJTb2tFdWVTQXVOTTVQM0dfaEl5alJLOHZzU3U1Ui0zM0JyeHpTR09sRldGX2pBd2lSUTVHcU5oUXpkTVpFeHRteWpCLUJIS1h4MGFrSkhPcDh0YWRxR1dnb0tET1JYOVE?oc=5"
+    },
+    {
+     "title": "A.J. Williams, No. 5 recruit in '27 class, commits to Georgia",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-08T19:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEUzbzNYTF9aR1c0b3JTUTVXOGJRN2JMclFaZmJvVWNqdmQ1anhnWEU5VERZd3FvOUNvUHFCTXpDb2RSTzd3ZHdJZFMwZTFIR0dBRG1sM1BGZEN2cGg4RlZaSjNJTUY1LWdIYWItSzcyM25TbTUzVXBsMl8tZHc5MGxJYTFPRkFFcVM1Rkx2Y2RZUHdhb3NwZmIxU2c1VjZhSW5za3lybFl1N3lqWmVYOGRaR1NLaXVSTWFj?oc=5"
+    }
+   ]
+  },
+  {
+   "source": "NBC SPORTS",
+   "label": "NBC Sports",
+   "ok": true,
+   "via": "direct",
+   "count": 4,
+   "tried": [
+    {
+     "url": "https://www.nbcsports.com/index.atom",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Colts claim OT Easton Kilty, waive WR Nick Westbrook-Ikhine",
+     "summary": "The Colts announced a couple of roster moves on Tuesday afternoon.",
+     "pubDate": "2026-12-08T22:33:43.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-claim-ot-easton-kilty-waive-wr-nick-westbrook-ikhine"
+    },
+    {
+     "title": "Chiefs designate cornerback L’Jarius Sneed to return from injured reserve",
+     "summary": "Chiefs cornerback L’Jarius Sneed is getting closer to a return to the field.",
+     "pubDate": "2026-12-08T22:22:07.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-designate-cornerback-ljarius-sneed-to-return-from-injured-reserve"
+    },
+    {
+     "title": "Matthew Stafford says he had a \"dead-arm feel\" after hit in loss to Chiefs but fine now",
+     "summary": "Matthew Stafford injured his right arm on a hard hit from George Karlaftis with 2:41 remaining in the first half of last Thursday night's loss to the Chiefs.",
+     "pubDate": "2026-12-08T22:17:17.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-says-he-had-a-dead-arm-feel-after-hit-in-loss-to-chiefs-but-fine-now"
+    },
+    {
+     "title": "Window led by Bills-Patriots averaged 25.695 million viewers for CBS",
+     "summary": "Late-afternoon Sunday continues to be the biggest window of the NFL week.",
+     "pubDate": "2026-12-08T22:02:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/window-led-by-bills-patriots-averaged-25-695-million-viewers-for-cbs"
+    }
+   ]
+  },
+  {
+   "source": "NBC SPORTS",
+   "label": "NBC Sports NFL",
+   "ok": true,
+   "via": "direct",
+   "count": 4,
+   "tried": [
+    {
+     "url": "https://www.nbcsports.com/nfl.atom",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "Colts claim OT Easton Kilty, waive WR Nick Westbrook-Ikhine",
+     "summary": "The Colts announced a couple of roster moves on Tuesday afternoon.",
+     "pubDate": "2026-12-08T22:33:43.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-claim-ot-easton-kilty-waive-wr-nick-westbrook-ikhine"
+    },
+    {
+     "title": "Chiefs designate cornerback L’Jarius Sneed to return from injured reserve",
+     "summary": "Chiefs cornerback L’Jarius Sneed is getting closer to a return to the field.",
+     "pubDate": "2026-12-08T22:22:07.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-designate-cornerback-ljarius-sneed-to-return-from-injured-reserve"
+    },
+    {
+     "title": "Matthew Stafford says he had a \"dead-arm feel\" after hit in loss to Chiefs but fine now",
+     "summary": "Matthew Stafford injured his right arm on a hard hit from George Karlaftis with 2:41 remaining in the first half of last Thursday night's loss to the Chiefs.",
+     "pubDate": "2026-12-08T22:17:17.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-says-he-had-a-dead-arm-feel-after-hit-in-loss-to-chiefs-but-fine-now"
+    },
+    {
+     "title": "Window led by Bills-Patriots averaged 25.695 million viewers for CBS",
+     "summary": "Late-afternoon Sunday continues to be the biggest window of the NFL week.",
+     "pubDate": "2026-12-08T22:02:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/window-led-by-bills-patriots-averaged-25-695-million-viewers-for-cbs"
+    }
+   ]
+  },
+  {
+   "source": "YAHOO SPORTS",
+   "label": "Yahoo Sports",
+   "ok": true,
+   "via": "direct",
+   "count": 6,
+   "tried": [
+    {
+     "url": "https://sports.yahoo.com/rss/",
+     "ok": true
+    }
+   ],
+   "items": [
+    {
+     "title": "‘It Gets a Little Dicey’ — NFL Analyst Raises Concerns Over How Jayden Daniels’ Injury Issues May Impact Contract Talks With Commanders",
+     "summary": "The Washington Commanders saw their three-game winning streak end in Week 13 against the Tennessee Titans. What may sting worse is that the loss on the scoreboard was the loss of quarterback Jayden Daniels.",
+     "pubDate": "2026-12-08T23:31:18.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/gets-little-dicey-nfl-analyst-233118551.html"
+    },
+    {
+     "title": "4 things the Pittsburgh Steelers should be worried about vs. the Jacksonville Jaguars in Week 14",
+     "summary": "The 8-4 Pittsburgh Steelers visit the 8-4 Jacksonville Jaguars on Monday Night Football in Week 14. Here are the four biggest concerns for Pittsburgh.",
+     "pubDate": "2026-12-08T23:31:15.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/4-things-pittsburgh-steelers-worried-233115397.html"
+    },
+    {
+     "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
+     "summary": "Lewis Hamilton says he will continue to speak up about wealth inequality and injustice after Elon Musk brands him a 'hypocrite'.",
+     "pubDate": "2026-12-08T23:31:14.000Z",
+     "link": "https://sports.yahoo.com/f1/articles/hamilton-keep-speaking-despite-musks-233114400.html"
+    },
+    {
+     "title": "How Shedeur Sanders, KC Concepcion, and the rest of the Browns offense graded vs. the Bengals",
+     "summary": "How the Browns offense graded according to Pro Football Focus.",
+     "pubDate": "2026-12-08T23:31:10.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-kc-concepcion-rest-165651547.html"
+    },
+    {
+     "title": "3 throws that reveal Sanders' promising development: 10 Tuesday Takes",
+     "summary": "Shedeur Sanders showed significant growth in decision-making during the Browns' win over the Bengals, demonstrating the ability to manage pressure and avoid costly mistakes in high-leverage situations.",
+     "pubDate": "2026-12-08T23:31:09.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/3-throws-reveal-sanders-promising-100201204.html"
+    },
+    {
+     "title": "Can Jeremiah Smith end Ohio State's Heisman drought?",
+     "summary": "Ryan Day has added another Heisman finalist to his Ohio State resume. Can this one finally break through as a winner?",
+     "pubDate": "2026-12-08T23:31:08.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-end-ohio-states-011332522.html"
+    }
+   ]
+  }
+ ]
 }
