@@ -1,23 +1,25 @@
-name: Update Rebel data
+name: Update signage data
 
-# Reads unlvrebels.com on GitHub's servers (where browser CORS limits don't apply)
-# and commits data/rebels.json, which the signage page loads from its own origin.
+# Runs on GitHub's servers (where browser CORS limits and site "bot" blocks on proxy services don't apply) and
+# commits two small files that the signage pages load from their own origin:
+#   data/rebels.json  Rebel Athletics calendar + news      (scripts/update-data.mjs)
+#   data/news.json    national news + sports headlines     (scripts/update-news.mjs)
 on:
   schedule:
     - cron: '*/15 * * * *'      # every 15 min (GitHub may delay scheduled runs by several minutes)
   workflow_dispatch:            # lets you press "Run workflow" by hand in the Actions tab
 
 permissions:
-  contents: write               # needed so the job can commit data/rebels.json
+  contents: write               # needed so the job can commit the data files
 
 concurrency:
-  group: update-rebel-data
+  group: update-signage-data
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
 
@@ -28,19 +30,33 @@ jobs:
       - name: Install parser
         run: npm install --no-save --no-package-lock cheerio@1.0.0
 
-      # Exits with an error (red run, GitHub emails you) if nothing could be read from the site.
-      - name: Collect calendar + news
+      # The two collectors are independent: one failing must not stop the other from saving its data.
+      - name: Collect Rebel Athletics calendar + news
+        id: rebels
+        continue-on-error: true
         run: node scripts/update-data.mjs
+
+      - name: Collect national news + sports feeds
+        id: news
+        continue-on-error: true
+        run: node scripts/update-news.mjs
 
       - name: Commit if changed
         run: |
-          if [[ -n "$(git status --porcelain data/rebels.json)" ]]; then
+          if [[ -n "$(git status --porcelain data/)" ]]; then
             git config user.name  "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/rebels.json
-            git commit -m "Update Rebel data"
+            git add data/rebels.json data/news.json
+            git commit -m "Update signage data"
             git pull --rebase origin "${{ github.ref_name }}"
             git push
           else
             echo "No data changes."
           fi
+
+      # Turn the run red (GitHub emails you) if either collector found nothing at all.
+      - name: Report collector failures
+        if: steps.rebels.outcome == 'failure' || steps.news.outcome == 'failure'
+        run: |
+          echo "rebels collector: ${{ steps.rebels.outcome }}   news collector: ${{ steps.news.outcome }}"
+          exit 1
