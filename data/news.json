@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T08:46:38.398Z",
+ "generatedAt": "2026-12-09T10:35:52.359Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "'Take the bullet out of the gun': Johnson backs bipartisan effort to avert shutdown",
-     "summary": "Johnson is rallying behind the House's bipartisan plan to avert a shutdown.",
-     "pubDate": "2026-12-08T22:08:36.000Z",
-     "link": "https://abcnews.com/Politics/republicans-remain-odds-fund-government-house-plows-ahead/story?id=138762127"
+     "title": "Supreme Court to hear arguments over Trump administration’s 3rd-country deportations",
+     "summary": "The Supreme Court on Wednesday will hear arguments over a challenge brought by immigrant advocacy groups over the Trump administration's third-country deportations.",
+     "pubDate": "2026-12-09T10:11:57.000Z",
+     "link": "https://abcnews.com/Politics/supreme-court-hear-arguments-trump-administrations-3rd-country/story?id=138726855"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,28 +27,28 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Pilot pleads guilty to attempting to fly while drunk, possessing cocaine",
-     "summary": "Wayne Sigler, 64, of Louisiana, was arrested at security at Heathrow Airport in early November, according to the Metropolitan Police.",
-     "pubDate": "2026-12-09T03:59:28.000Z",
-     "link": "https://abcnews.com/International/american-airlines-pilot-pleads-guilty-uk-attempting-fly/story?id=138764783"
+     "title": "Iran live updates: 13 injured after Riyadh tower hit by Houthis, Saudis say",
+     "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
+     "pubDate": "2026-12-09T08:37:28.000Z",
+     "link": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
     },
     {
-     "title": "Miami’s diplomatic star rises under Trump as city prepares to host G20",
-     "summary": "Miami has become a gathering place for the world’s power brokers under President Donald Trump, whose nearby golf resort will host leaders of the largest economies at next week’s Group of 20 summit",
-     "pubDate": "2026-12-09T07:30:29.000Z",
-     "link": "https://abcnews.com/Politics/wireStory/miamis-diplomatic-star-rises-trump-city-prepares-host-138776790"
+     "title": "British-Iranian charged with carrying out surveillance on UK Foreign Office staff",
+     "summary": "British prosecutors say a British-Iranian dual national is set t oappear in a London court",
+     "pubDate": "2026-12-09T09:03:55.000Z",
+     "link": "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320"
+    },
+    {
+     "title": "WATCH: Ceiling collapses on firefighters inside burning home, and still rescue animals",
+     "summary": "Firefighters saved three people, six dogs and four cats from the Fresno, California, home.",
+     "pubDate": "2026-12-09T01:32:05.000Z",
+     "link": "https://abcnews.com/video/138770484/"
     },
     {
      "title": "WATCH: LA musician and barber gives free makeovers to those in need",
      "summary": "Los Angeles musician and barber Neat Martinez, also known as Young Neat, discusses his mission to provide free haircuts, food and clean clothes to people experiencing homelessness across the U.S.",
      "pubDate": "2026-12-09T01:02:17.000Z",
      "link": "https://abcnews.com/video/138737318/"
-    },
-    {
-     "title": "WATCH: Los Angeles opens world's largest wildlife crossing",
-     "summary": "ABC News' Alex Stone shares how California made this crossing happen and Beth Pratt, president CEO of the Wildlife Crossing Fund, discusses more on why this was a priority for Californians.",
-     "pubDate": "2026-12-08T23:25:56.000Z",
-     "link": "https://abcnews.com/video/138765881/"
     }
    ]
   },
@@ -66,16 +66,28 @@
    ],
    "items": [
     {
-     "title": "Supreme Court to weigh Trump administration deportations to countries where immigrants have no ties",
-     "summary": "The Supreme Court is set to review the Trump administration's practice of deporting immigrants to countries where they have no ties",
-     "pubDate": "2026-12-09T06:58:26.000Z",
-     "link": "https://abcnews.com/US/wireStory/supreme-court-weigh-trump-administration-deportations-countries-immigrants-138777069"
+     "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+     "summary": "Wall Street followed global markets higher early following a two-day sell-off of Nvidia and other artificial intelligence stocks that dragged Wall Street benchmarks lower",
+     "pubDate": "2026-12-08T13:48:21.000Z",
+     "link": "https://abcnews.com/US/wireStory/wall-street-global-markets-higher-early-tuesday-after-138746065"
     },
     {
-     "title": "Miami’s diplomatic star rises under Trump as city prepares to host G20",
-     "summary": "Miami has become a gathering place for the world’s power brokers under President Donald Trump, whose nearby golf resort will host leaders of the largest economies at next week’s Group of 20 summit",
-     "pubDate": "2026-12-09T07:27:29.000Z",
-     "link": "https://abcnews.com/US/wireStory/miamis-diplomatic-star-rises-trump-city-prepares-host-138776789"
+     "title": "Comic book icon Frank Miller, creator of 'Sin City' and '300,' dies at 69",
+     "summary": "Frank Miller, the legendary comic book artist and filmmaker known for works like “300,” “Sin City,” and “Batman: The Dark Knight Returns,” has died at 69",
+     "pubDate": "2026-12-09T06:38:19.000Z",
+     "link": "https://abcnews.com/US/wireStory/comic-book-icon-frank-miller-creator-sin-city-138760276"
+    },
+    {
+     "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+     "summary": "Treasury Secretary Scott Bessent has announced that a global network of so-called illicit shipping facilitators is the latest target of the Trump administration’s monthslong economic campaign against Iran",
+     "pubDate": "2026-12-08T16:48:01.000Z",
+     "link": "https://abcnews.com/US/wireStory/us-sanctions-global-network-helped-transport-iranian-oil-138754461"
+    },
+    {
+     "title": "NYPD has added 100 officers per day to subways since attack on Chinese chef. National Guard adds patrols in 35 stations",
+     "summary": "NYPD has added 100 officers per day to subways since attack on Chinese chef. National Guard adds patrols in 35 stations",
+     "pubDate": "2026-12-08T18:20:35.000Z",
+     "link": "https://abcnews.com/US/wireStory/nypd-added-100-officers-day-subways-attack-chinese-138760104"
     },
     {
      "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
@@ -84,22 +96,10 @@
      "link": "https://abcnews.com/US/wireStory/women-ocasio-cortez-pass-running-president-2028-field-138776787"
     },
     {
-     "title": "Why only 1 youth charged in NYC beating death is being prosecuted as an adult",
-     "summary": "The often-complicated laws over prosecuting children mean that not all the defendants in the beating death of a Chinese chef in a New York City subway station will be tried as adults",
-     "pubDate": "2026-12-09T07:38:13.000Z",
-     "link": "https://abcnews.com/US/wireStory/1-youth-charged-nyc-beating-death-chinese-chef-138776250"
-    },
-    {
-     "title": "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
-     "summary": "The wrongful death case that Gabby Petito’s family filed against Moab police is in the Utah Supreme Court",
-     "pubDate": "2026-12-09T07:34:26.000Z",
-     "link": "https://abcnews.com/US/wireStory/gabby-petitos-parents-bring-wrongful-death-lawsuit-utah-138776538"
-    },
-    {
-     "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before crash",
-     "summary": "Federal investigators confirm a Learjet owned by Mötley Crue’s frontman crashed in 2025 due to landing gear failure",
-     "pubDate": "2026-12-09T00:46:25.000Z",
-     "link": "https://abcnews.com/US/wireStory/unsecure-landing-gear-mtley-cre-singers-jet-undetected-138769784"
+     "title": "Supreme Court to weigh Trump administration deportations to countries where immigrants have no ties",
+     "summary": "The Supreme Court is set to review the Trump administration's practice of deporting immigrants to countries where they have no ties",
+     "pubDate": "2026-12-09T06:58:26.000Z",
+     "link": "https://abcnews.com/US/wireStory/supreme-court-weigh-trump-administration-deportations-countries-immigrants-138777069"
     }
    ]
   },
@@ -116,6 +116,12 @@
     }
    ],
    "items": [
+    {
+     "title": "National Film Registry adds \"The Avengers,\" \"9 to 5\" and more",
+     "summary": "Among the 25 films selected by the Library of Congress to be preserved for future generations are \"Stand by Me,\" \"There Will Be Blood,\" \"Aladdin,\" \"Rain Man,\" and \"The Blair Witch Project.\"",
+     "pubDate": "2026-12-09T10:00:02.000Z",
+     "link": "https://www.cbsnews.com/news/national-film-registry-2026-movies-list/"
+    },
     {
      "title": "Vietnam unveils plans for Trump Tower after new tariffs announced",
      "summary": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports.",
@@ -145,12 +151,6 @@
      "summary": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
      "pubDate": "2026-12-09T01:55:35.000Z",
      "link": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/"
-    },
-    {
-     "title": "Former White House Situation Room director on Jensen Huang's security clearance",
-     "summary": "Nvidia CEO Jensen Huang held a U.S. security clearance granted by the Energy Department, which was revoked when he resigned from his role and has not been restored, sources tell CBS News. Larry Pfeiffer, former senior director of the White House Situation Room, joins CBS News to discuss.",
-     "pubDate": "2026-12-09T01:48:52.000Z",
-     "link": "https://www.cbsnews.com/video/larry-pfeiffer-on-jensen-huangs-security-clearance/"
     }
    ]
   },
@@ -173,6 +173,18 @@
    ],
    "items": [
     {
+     "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T08:31:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYU9oUnZWc1FiNzZxcFdPRXpxT1Z3TXRaZW5OSGFDNkdGOU5qZjVjOGl5SlZ5S1pkX3FqZVR2bjdTMllWeGgyLVRMUVlXWS1EeVRzY09VaXZZcjJBbmFyTHNsaWoyNFpjWDJzR3hLdnRVdnNxLWJRci01ekJuRFVwbWNta25zTnRMRV9JODh0aHJLRWRDRC0wcS1ma01ndExqeDFacg?oc=5"
+    },
+    {
+     "title": "Spurs 109-91 Grizzlies (Dec 8, 2026) Game Recap",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T05:46:16.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NR2NGVWlDaWxjSEtlU09BUldCMTgyaEd1VFZqQUpvOXBTWXNpVkJWYldNY3hJOWxTVm15blZSNW9KaG50WlQ5UERZNk4xMzJ0M3NIdzRRanRId0U?oc=5"
+    },
+    {
      "title": "Spurs' Dylan Harper, Keldon Johnson exit NBA Cup semifinal win with injuries",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T03:57:00.000Z",
@@ -185,28 +197,16 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ2V1hKU2toOVJJQ3RNaDNBZ2pKY1RRM3M1ckd2eG5ZNlBuN2xtaTFjLXFhZFUxM3dDNDRFWURYa0txZVFFUVJvUEdjNV9UbkdBbDhCdjdPYU5nYWhrQU1vclpIYUx3QThlMHlpbEprSnJJWDhWSFNxaGRxeDZHUkQySEdjZjlUTkV3aTVUZmNHRE4wWVg4Vk1qSDBIUDdkMFE?oc=5"
     },
     {
+     "title": "Victor Wembanyama drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T05:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNXNmSzVYaGQyMlZLZ2JBa2xCUktDN3VJSUNLSG1LUXJBaU9Mb2w4VmZuV0lVVGw3X1pOYU9lVE10eFhhWkswekZObkV3WDRncXh1MGtRS2FjS0J4VjJzSjJKLTVkUGt2QWEyLUUzUzZGMlFaSWVCVnlBMVNtOEc1Rnc3NmYzaHpRYm5OOVZvSVdvOGZLMDhhSnhCTUI2Mi1Vd0lhaURCSGozN1JG?oc=5"
+    },
+    {
      "title": "No. 1 Houston fends off Alabama behind Dedan Thomas' 26 second-half points",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T02:24:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFdKejVKWDBpWnRlelo1Rno0LXh2SXRMOWVyelFlU2Y1anUxc3VLLTlmcEcyd2RZbGY0WkxjRzZxeHRtUjA0M3ptSnVLMkgtNU9nbElxaS1lYlhoNHRYdGtmMlEyOXQ1TExHWEVJUU9mVEF6QWpzTy1VOXhQWkJuZnl3SUM2TUtHWE5Eb1ZYZnZGaUJRTThFZEI0cjVPcERWNzJZR2xwcm1HRzB4WThCSG1mVDY?oc=5"
-    },
-    {
-     "title": "Scheyer lauds Boumtje Boumtje, Blue Devils after win at Jimmy V Classic",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T05:28:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM2ZRVGt0NnpoLWVvMDBGNHJDZ2xhSFNyWl9MOGtUTng2dVpvOHJDV25IMkpjUXpRQjJ3YVBUTTFLOVJtNXZQSkdUZlZEZ0VKblRsbnRzdHV0VkxCZmVaZk56a2oyZk1waF81SS1Nek9OOTgxc0VlUUNRMWRwNW1lVmVYM04tbDRyWXU5cGd6VGxWTnA0eHlFUDlOQjNyX2RtNlBJUGExU3YxMUVwTlRUcjhNNlFfUQ?oc=5"
-    },
-    {
-     "title": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-08T23:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjBYUlVYcDZ0SWtiRTJzZDZsdzNxQ0xBQkhwNDVEVW5mcERqSHVNckRhNFdiMDdZSkxfWmdQOV82ZlI0MG5KSDBLdVVabTdWV1lnV3BwaXFBQmhIcVhac1VwOHBubDJpdzA0OWVhZ0VYcXFramZyR0tGYTFza3BreEU1WEZpbXdWNFQyTUhHazVUVHRSNTFXU3FKSTdWUjN0OW1BQWNn?oc=5"
-    },
-    {
-     "title": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T02:58:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2lfaXFLN2cyUll3M2kwLW5EcFhReERNSzJSbUZCLV81VmZVYWNORVhjYmI1SFhCYWloN3QzSEFmcUM5Ul9UZUpzU0pwRGdnWThBRWFsRWRQbml4M3FEa3hiTHBGaFJYel8wM01sZF9JaElmUXgtWWE1eFBNS1ZLcXFya01oOGoybW9uSVo2TnlSbzdLQk1rTjl0cm00djA?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
+     "title": "ICE video counters claim that agents assaulted immigration lawyer during client visit: 'Unrepentant liar'",
+     "summary": "ICE video appears to contradict Oklahoma City lawyer Yovana Lopez Medina's claim that agents violently shoved her during a routine check-in in March.",
+     "pubDate": "2026-12-09T10:00:55.000Z",
+     "link": "https://www.foxnews.com/politics/ice-video-counters-claim-agents-assaulted-immigration-lawyer-during-client-visit-unrepentant-liar"
+    },
+    {
+     "title": "I’m pro-life. I opened my home to eight foster children because they deserve love, too",
+     "summary": "A pro-life foster mom shares how caring for eight additional children in two years shaped her belief that vulnerable children deserve love, not convenience.",
+     "pubDate": "2026-12-09T10:00:33.000Z",
+     "link": "https://www.foxnews.com/opinion/pro-life-opened-home-eight-foster-children-deserve-love"
+    },
+    {
+     "title": "GOV BRAD LITTLE: Idaho fixed Food Stamps. Congress must make other states clean up, too",
+     "summary": "Idaho's governor says the state cut its SNAP error rate to 3.85%, the second-lowest in America, and urges Congress to preserve food stamp reforms.",
+     "pubDate": "2026-12-09T09:50:41.000Z",
+     "link": "https://www.foxnews.com/opinion/gov-brad-little-idaho-fixed-food-stamps-congress-must-make-other-states-clean-up"
+    },
+    {
+     "title": "China parked a weapon in orbit, and America's satellites are the target",
+     "summary": "China tested an orbiting space weapon that could strike satellites, as the Pentagon warns of counterspace threats to U.S. military satellites and security.",
+     "pubDate": "2026-12-09T09:50:15.000Z",
+     "link": "https://www.foxnews.com/opinion/china-parked-weapon-orbit-americas-satellites-target"
+    },
+    {
+     "title": "NATO chief downplays Trump's warning of troop withdrawals if government shuts down",
+     "summary": "NATO Secretary-General Mark Rutte says he has \"every trust\" in the Trump administration despite Trump's Truth Social threat to pull troops in a shutdown.",
+     "pubDate": "2026-12-09T09:09:50.000Z",
+     "link": "https://www.foxnews.com/politics/nato-chief-downplays-trump-warning-us-troop-withdrawals-government-shutdown"
+    },
+    {
      "title": "DC pipe bomb suspect fights to toss confession as prosecutors play FBI interview",
      "summary": "Brian Cole Jr.'s defense claims FBI agents coerced his confession in the Jan. 6 pipe bomb case, as prosecutors play his video confession in court.",
      "pubDate": "2026-12-09T08:11:51.000Z",
      "link": "https://www.foxnews.com/us/dc-pipe-bomb-suspect-fights-toss-confession-prosecutors-play-fbi-interview"
-    },
-    {
-     "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
-     "summary": "Nvidia's top lawyer said he was \"maybe a little\" surprised CEO Jensen Huang brought his personal phone to China despite \"loaner\" device trainings.",
-     "pubDate": "2026-12-09T07:49:02.000Z",
-     "link": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china"
-    },
-    {
-     "title": "Lesbian bar faces backlash for asking patrons to buy drinks and not just hang out for free amid financial woes",
-     "summary": "Ginger's Bar in Park Slope, Brooklyn's oldest lesbian and queer bar, asked patrons to buy drinks on arrival, sparking fierce online backlash.",
-     "pubDate": "2026-12-09T06:48:54.000Z",
-     "link": "https://www.foxnews.com/us/lesbian-bar-faces-backlash-asking-patrons-buy-drinks-not-hang-out-free-amid-financial-woes"
-    },
-    {
-     "title": "FBI seizes nearly $17B in historic crackdown on global scam networks targeting Americans",
-     "summary": "The FBI says Operation Blackout seized nearly $17 billion and rescued more than 2,200 trafficking victims, per exclusive figures provided to Fox News Digital.",
-     "pubDate": "2026-12-09T06:48:34.000Z",
-     "link": "https://www.foxnews.com/us/fbi-seizes-17b-historic-crackdown-global-scam-networks-targeting-americans"
-    },
-    {
-     "title": "'I am proud of my wounds': Pelosi bids farewell to Congress after nearly 40 years",
-     "summary": "Nancy Pelosi's farewell speech urged Democrats to keep fighting as she exits after nearly four decades, passing the torch to Hakeem Jeffries and her legacy.",
-     "pubDate": "2026-12-09T04:57:48.000Z",
-     "link": "https://www.foxnews.com/politics/i-am-proud-of-my-wounds-pelosi-bids-farewell-congress-nearly-40-years"
-    },
-    {
-     "title": "Ana Navarro warns Marco Rubio that Latino voters will 'strike back hard' if he runs in 2028",
-     "summary": "Ana Navarro warned Secretary of State Marco Rubio that Latino voters will \"strike back hard\" if he runs in the 2028 presidential race over his silence on deportations.",
-     "pubDate": "2026-12-09T03:30:31.000Z",
-     "link": "https://www.foxnews.com/media/ana-navarro-warns-marco-rubio-latino-voters-strike-back-hard-he-runs-2028"
     }
    ]
   },
@@ -326,6 +326,12 @@
    ],
    "items": [
     {
+     "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+     "summary": "The Supreme Court on Wednesday considers the lawfulness of a Trump administration policy that has sent almost 30,000 immigrants to “third countries” they have little or no connection to.",
+     "pubDate": "2026-12-09T10:00:00.000Z",
+     "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
+    },
+    {
      "title": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
      "summary": "The New York City police department said it would deploy 100 more officers into the subway after the deadly beating of Brooklyn chef Jacky Liang, who was attacked the day before Thanksgiving and ultimately died from his extensive injuries.",
      "pubDate": "2026-12-09T01:15:17.000Z",
@@ -344,22 +350,16 @@
      "link": "https://www.nbcnews.com/nightly-news/video/deadly-shooting-outside-ohio-elementary-school-274916933658"
     },
     {
+     "title": "The Federal Reserve is poised to hike interest rates for the second time this year",
+     "summary": "President Donald Trump wants a “giant” interest rate cut from the Federal Reserve.",
+     "pubDate": "2026-12-09T00:00:40.000Z",
+     "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
+    },
+    {
      "title": "Chinese CEO charged with smuggling Nvidia chips",
      "summary": "The DOJ announced on Tuesday new charges against a Chinese CEO, accusing him of smuggling Nvidia chips into China. In the indictment, authorities linked the plot to the company once run by Alice Huang, the woman Jensen Huang admitted to having an affair with. NBC News’ Hallie Jackson has the story.",
      "pubDate": "2026-12-08T23:57:27.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/chinese-ceo-charged-with-smuggling-nvidia-chips-274907205741"
-    },
-    {
-     "title": "Forget Spotify: AMC A-Listers get their own Wrapped",
-     "summary": "AMC wants its A-Listers to reflect on just how obsessed with cinema they are with “That’s a Wrap,” which tallies stats about their moviegoing.",
-     "pubDate": "2026-12-08T22:03:45.000Z",
-     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/amc-a-listers-wrapped-year-in-movies-rcna613573"
-    },
-    {
-     "title": "See the long-awaited first images from NASA’s Nancy Grace Roman Space Telescope",
-     "summary": "NASA is going wide-screen.",
-     "pubDate": "2026-12-07T20:55:38.000Z",
-     "link": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088"
     }
    ]
   },
@@ -378,7 +378,7 @@
    "items": [
     {
      "title": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
-     "summary": "Two of three young girls engaged in a fistfight in Columbus, Ohio, were fatally shot Tuesday afternoon by a woman with a “familial connection” to one of the three, police and the city’s mayor said.",
+     "summary": "Two of three young girls engaged in a fistfight in Columbus, Ohio, were shot dead on Tuesday afternoon by a woman with a “familial connection” to one of the three, police and the city’s mayor said.",
      "pubDate": "2026-12-09T01:03:31.000Z",
      "link": "https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605"
     },
@@ -435,6 +435,18 @@
    ],
    "items": [
     {
+     "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T08:31:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYU9oUnZWc1FiNzZxcFdPRXpxT1Z3TXRaZW5OSGFDNkdGOU5qZjVjOGl5SlZ5S1pkX3FqZVR2bjdTMllWeGgyLVRMUVlXWS1EeVRzY09VaXZZcjJBbmFyTHNsaWoyNFpjWDJzR3hLdnRVdnNxLWJRci01ekJuRFVwbWNta25zTnRMRV9JODh0aHJLRWRDRC0wcS1ma01ndExqeDFacg?oc=5"
+    },
+    {
+     "title": "Spurs 109-91 Grizzlies (Dec 8, 2026) Game Recap",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T05:46:16.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NR2NGVWlDaWxjSEtlU09BUldCMTgyaEd1VFZqQUpvOXBTWXNpVkJWYldNY3hJOWxTVm15blZSNW9KaG50WlQ5UERZNk4xMzJ0M3NIdzRRanRId0U?oc=5"
+    },
+    {
      "title": "Spurs' Dylan Harper, Keldon Johnson exit NBA Cup semifinal win with injuries",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T03:57:00.000Z",
@@ -447,28 +459,16 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ2V1hKU2toOVJJQ3RNaDNBZ2pKY1RRM3M1ckd2eG5ZNlBuN2xtaTFjLXFhZFUxM3dDNDRFWURYa0txZVFFUVJvUEdjNV9UbkdBbDhCdjdPYU5nYWhrQU1vclpIYUx3QThlMHlpbEprSnJJWDhWSFNxaGRxeDZHUkQySEdjZjlUTkV3aTVUZmNHRE4wWVg4Vk1qSDBIUDdkMFE?oc=5"
     },
     {
+     "title": "Victor Wembanyama drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T05:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNXNmSzVYaGQyMlZLZ2JBa2xCUktDN3VJSUNLSG1LUXJBaU9Mb2w4VmZuV0lVVGw3X1pOYU9lVE10eFhhWkswekZObkV3WDRncXh1MGtRS2FjS0J4VjJzSjJKLTVkUGt2QWEyLUUzUzZGMlFaSWVCVnlBMVNtOEc1Rnc3NmYzaHpRYm5OOVZvSVdvOGZLMDhhSnhCTUI2Mi1Vd0lhaURCSGozN1JG?oc=5"
+    },
+    {
      "title": "No. 1 Houston fends off Alabama behind Dedan Thomas' 26 second-half points",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T02:24:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFdKejVKWDBpWnRlelo1Rno0LXh2SXRMOWVyelFlU2Y1anUxc3VLLTlmcEcyd2RZbGY0WkxjRzZxeHRtUjA0M3ptSnVLMkgtNU9nbElxaS1lYlhoNHRYdGtmMlEyOXQ1TExHWEVJUU9mVEF6QWpzTy1VOXhQWkJuZnl3SUM2TUtHWE5Eb1ZYZnZGaUJRTThFZEI0cjVPcERWNzJZR2xwcm1HRzB4WThCSG1mVDY?oc=5"
-    },
-    {
-     "title": "Scheyer lauds Boumtje Boumtje, Blue Devils after win at Jimmy V Classic",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T05:28:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM2ZRVGt0NnpoLWVvMDBGNHJDZ2xhSFNyWl9MOGtUTng2dVpvOHJDV25IMkpjUXpRQjJ3YVBUTTFLOVJtNXZQSkdUZlZEZ0VKblRsbnRzdHV0VkxCZmVaZk56a2oyZk1waF81SS1Nek9OOTgxc0VlUUNRMWRwNW1lVmVYM04tbDRyWXU5cGd6VGxWTnA0eHlFUDlOQjNyX2RtNlBJUGExU3YxMUVwTlRUcjhNNlFfUQ?oc=5"
-    },
-    {
-     "title": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-08T23:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjBYUlVYcDZ0SWtiRTJzZDZsdzNxQ0xBQkhwNDVEVW5mcERqSHVNckRhNFdiMDdZSkxfWmdQOV82ZlI0MG5KSDBLdVVabTdWV1lnV3BwaXFBQmhIcVhac1VwOHBubDJpdzA0OWVhZ0VYcXFramZyR0tGYTFza3BreEU1WEZpbXdWNFQyTUhHazVUVHRSNTFXU3FKSTdWUjN0OW1BQWNn?oc=5"
-    },
-    {
-     "title": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T02:58:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2lfaXFLN2cyUll3M2kwLW5EcFhReERNSzJSbUZCLV81VmZVYWNORVhjYmI1SFhCYWloN3QzSEFmcUM5Ul9UZUpzU0pwRGdnWThBRWFsRWRQbml4M3FEa3hiTHBGaFJYel8wM01sZF9JaElmUXgtWWE1eFBNS1ZLcXFya01oOGoybW9uSVo2TnlSbzdLQk1rTjl0cm00djA?oc=5"
     }
    ]
   },
@@ -486,6 +486,18 @@
    ],
    "items": [
     {
+     "title": "Haloti Ngata's son, Sam, pledges his Oregon NIL money to help children who lost a parent",
+     "summary": "\"The first thing I learned from my father was humility,\" Sam Ngata said at Haloti Ngata's memorial service.",
+     "pubDate": "2026-12-09T10:15:12.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/haloti-ngatas-son-sam-pledges-his-oregon-nil-money-to-help-children-who-lost-a-parent"
+    },
+    {
+     "title": "Bobby Wagner could make his Lions debut on Sunday",
+     "summary": "Lions head coach Dan Campbell said the veteran linebacker might be ready to go as soon as this week.",
+     "pubDate": "2026-12-09T09:08:11.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-could-make-his-lions-debut-on-sunday"
+    },
+    {
      "title": "Burke Magnus: ESPN is looking at \"more than a few names\" to replace Troy Aikman",
      "summary": "ESPN president Jimmy Pitaro said two weeks ago that he finds the media coverage of the relationship between Troy Aikman and Joe Buck \"disappointing.\"",
      "pubDate": "2026-12-09T04:19:17.000Z",
@@ -496,18 +508,6 @@
      "summary": "Carolyn sat at her desk, smoking a cigarette.",
      "pubDate": "2026-12-09T02:21:34.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-fifty"
-    },
-    {
-     "title": "Deshaun Watson's knee injury puts him in line for his full salary from the Browns in 2027",
-     "summary": "The season-ending injury suffered nine days ago by Browns quarterback Deshaun Watson seemingly leaves him without NFL pay in 2027, given that the Browns will surely terminate his contract before a $200 million poison-pill guarantee for 2027 vests on the third day of the league year in March.",
-     "pubDate": "2026-12-09T01:48:52.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deshaun-watsons-knee-injury-puts-him-in-line-for-his-full-salary-from-the-browns-in-2027"
-    },
-    {
-     "title": "Patriots add QB Tommy DeVito to injury report as full participant",
-     "summary": "The Patriots added quarterback Tommy DeVito to the injury report Tuesday.",
-     "pubDate": "2026-12-09T01:32:24.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant"
     }
    ]
   },
@@ -525,6 +525,18 @@
    ],
    "items": [
     {
+     "title": "Haloti Ngata's son, Sam, pledges his Oregon NIL money to help children who lost a parent",
+     "summary": "\"The first thing I learned from my father was humility,\" Sam Ngata said at Haloti Ngata's memorial service.",
+     "pubDate": "2026-12-09T10:15:12.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/haloti-ngatas-son-sam-pledges-his-oregon-nil-money-to-help-children-who-lost-a-parent"
+    },
+    {
+     "title": "Bobby Wagner could make his Lions debut on Sunday",
+     "summary": "Lions head coach Dan Campbell said the veteran linebacker might be ready to go as soon as this week.",
+     "pubDate": "2026-12-09T09:08:11.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-could-make-his-lions-debut-on-sunday"
+    },
+    {
      "title": "Burke Magnus: ESPN is looking at \"more than a few names\" to replace Troy Aikman",
      "summary": "ESPN president Jimmy Pitaro said two weeks ago that he finds the media coverage of the relationship between Troy Aikman and Joe Buck \"disappointing.\"",
      "pubDate": "2026-12-09T04:19:17.000Z",
@@ -535,18 +547,6 @@
      "summary": "Carolyn sat at her desk, smoking a cigarette.",
      "pubDate": "2026-12-09T02:21:34.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-fifty"
-    },
-    {
-     "title": "Deshaun Watson's knee injury puts him in line for his full salary from the Browns in 2027",
-     "summary": "The season-ending injury suffered nine days ago by Browns quarterback Deshaun Watson seemingly leaves him without NFL pay in 2027, given that the Browns will surely terminate his contract before a $200 million poison-pill guarantee for 2027 vests on the third day of the league year in March.",
-     "pubDate": "2026-12-09T01:48:52.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deshaun-watsons-knee-injury-puts-him-in-line-for-his-full-salary-from-the-browns-in-2027"
-    },
-    {
-     "title": "Patriots add QB Tommy DeVito to injury report as full participant",
-     "summary": "The Patriots added quarterback Tommy DeVito to the injury report Tuesday.",
-     "pubDate": "2026-12-09T01:32:24.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Isaiah Stewart outlines how Grizzlies could spend $600,000 NBA Cup championship bonus",
-     "summary": "Isaiah Stewart has revealed that the Memphis Grizzlies could share some of their potential $600,000 NBA Cup championship bonus with staff members across the organisation. The Grizzlies are one win away from reaching the final after an impressive start to the 2026-27 season.",
-     "pubDate": "2026-12-09T08:36:55.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/isaiah-stewart-outlines-grizzlies-could-083655260.html"
+     "title": "Raphinha drops huge Erling Haaland transfer hint as Barcelona captain teases Man City superstar over dream Blaugrana link-up",
+     "summary": "Barcelona captain Raphinha has publicly invited Erling Haaland to consider a future at the Camp Nou, admitting it would be a dream to play alongside the Manchester City talisman. The Brazilian winger, who has flourished in a more central role this season, spoke glowingly of the Norwegian striker following a high-stakes European encounter between the two giants.",
+     "pubDate": "2026-12-09T10:27:47.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/raphinha-drops-huge-erling-haaland-102747144.html"
     },
     {
-     "title": "3 takeaways as Wembanyama's 35 points leads Spurs to NBA Cup title game",
-     "summary": "The defending Western Conference champions will play the Boston Celtics on Friday in Indianapolis after finishing last year's in-season tournament as the runner-up.",
-     "pubDate": "2026-12-09T08:32:11.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/3-takeaways-wembanyamas-35-points-083211590.html"
+     "title": "NBA Cup 2026 bracket, schedule, channels, live streams, scores for in-season tournament knockout rounds",
+     "summary": "Here's all you need to know to watch as the league's in-season tournament reaches its climax.",
+     "pubDate": "2026-12-09T10:27:01.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/nba-cup-2026-bracket-schedule-053001485.html"
     },
     {
-     "title": "Can Jeremiah Smith end Ohio State's Heisman drought?",
-     "summary": "Ryan Day has added another Heisman finalist to his Ohio State resume. Can this one finally break through as a winner?",
-     "pubDate": "2026-12-09T08:31:20.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-end-ohio-states-011332522.html"
+     "title": "Boos for Australia captain Cummins on Test return",
+     "summary": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
+     "pubDate": "2026-12-09T10:25:21.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/boos-australia-captain-cummins-test-102521547.html"
     },
     {
-     "title": "Would the Browns be better than 7-5 had Shedeur Sanders started over Deshaun Watson from Week 1? Mary Kay Cabot",
-     "summary": "After Sunday’s victory, the Browns are 7-5 and the No. 8 seed in the AFC, just one notch below the final playoff spot.",
-     "pubDate": "2026-12-09T08:31:19.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/browns-better-7-5-had-230218124.html"
+     "title": "3 Texas A&M stars make Dave Campbell's All-Texas CFB Teams",
+     "summary": "Three Texas A&M players made the Dave Campbell's All-Texas College Football Teams, including transfer linebacker Ray Coney.",
+     "pubDate": "2026-12-09T10:25:08.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/3-texas-m-stars-dave-102508526.html"
     },
     {
-     "title": "‘Already lost too much’: Cavs stressing urgency, accountability as spiral continues",
-     "summary": "The Cavs dropped to 10-13 after a loss to Orlando, their fifth defeat in six games, with players calling for greater accountability and urgency to reverse a troubling spiral.",
-     "pubDate": "2026-12-09T08:31:19.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/already-lost-too-much-cavs-160547630.html"
+     "title": "BMW confirms Marco Wittmann for IMSA: Is a DTM exit inevitable?",
+     "summary": "With Marco Wittmann’s IMSA confirmation, the looming DTM exit is becoming ever more real: what BMW says about it and what options remain despite the date clashes",
+     "pubDate": "2026-12-09T10:24:11.000Z",
+     "link": "https://sports.yahoo.com/f1/articles/bmw-confirms-marco-wittmann-imsa-102411238.html"
     },
     {
-     "title": "How Shedeur Sanders, KC Concepcion, and the rest of the Browns offense graded vs. the Bengals",
-     "summary": "How the Browns offense graded according to Pro Football Focus.",
-     "pubDate": "2026-12-09T08:31:17.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-kc-concepcion-rest-165651547.html"
+     "title": "Arsenal equaliser v Man City among VAR errors - panel",
+     "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+     "pubDate": "2026-12-09T10:22:58.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/arsenal-equaliser-v-man-city-102258794.html"
     }
    ]
   }
