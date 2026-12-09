@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:24:57.056Z",
+ "generatedAt": "2026-12-09T04:59:41.759Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "2 girls dead after woman opens fire during fight near school: Police",
-     "summary": "The shooting occurred near Weinland Park Elementary School, off school property, according to Columbus Division of Police Sgt. James Fuqua.",
-     "pubDate": "2026-12-09T02:04:43.000Z",
-     "link": "https://abcnews.com/US/2-girls-dead-after-woman-opens-fire-fight/story?id=138767651"
+     "title": "Pilot pleads guilty to attempting to fly while drunk, possessing cocaine",
+     "summary": "Wayne Sigler, 64, of Louisiana, was arrested at security at Heathrow Airport in early November, according to the Metropolitan Police.",
+     "pubDate": "2026-12-09T03:59:28.000Z",
+     "link": "https://abcnews.com/International/american-airlines-pilot-pleads-guilty-uk-attempting-fly/story?id=138764783"
     },
     {
      "title": "Fleet of Waymos line up on South Florida street overnight",
@@ -84,22 +84,22 @@
      "link": "https://abcnews.com/US/wireStory/nypd-added-100-officers-day-subways-attack-chinese-138760104"
     },
     {
+     "title": "Melania Trump shares fashion moment with toddler during holiday visit at hospital",
+     "summary": "First lady Melania Trump went to a children's hospital to spread holiday cheer and ended up sharing a fashion moment with a toddler",
+     "pubDate": "2026-12-09T00:07:05.000Z",
+     "link": "https://abcnews.com/US/wireStory/melania-trump-shares-fashion-moment-toddler-holiday-visit-138767541"
+    },
+    {
+     "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before crash",
+     "summary": "Federal investigators confirm a Learjet owned by Mötley Crue’s frontman crashed in 2025 due to landing gear failure",
+     "pubDate": "2026-12-09T00:46:25.000Z",
+     "link": "https://abcnews.com/US/wireStory/unsecure-landing-gear-mtley-cre-singers-jet-undetected-138769784"
+    },
+    {
      "title": "Rubio plans year-end news conference as the Trump administration juggles crises",
      "summary": "Secretary of State Marco Rubio will face reporters at a year-end news conference this week as questions about his political future swirl, and as the Trump administration juggles multiple international crises from the Mideast to Europe and Asia",
      "pubDate": "2026-12-08T19:11:12.000Z",
      "link": "https://abcnews.com/US/wireStory/rubio-plans-year-end-news-conference-trump-administration-138761160"
-    },
-    {
-     "title": "Fort Hood shooter Nidal Hasan’s remains sent to family after execution by firing squad",
-     "summary": "The remains of Fort Hood shooter Nidal Hasan have been given to his family for burial following his military execution by firing squad over the weekend for killing 13 people in 2009",
-     "pubDate": "2026-12-08T20:46:33.000Z",
-     "link": "https://abcnews.com/US/wireStory/fort-hood-shooter-nidal-hasans-remains-family-after-138761340"
-    },
-    {
-     "title": "Utah judge throws out murder case against man who spent decades on death row",
-     "summary": "A judge has dismissed a murder charge against a 71-year-old man who spent decades on death row for a 1985 killing",
-     "pubDate": "2026-12-08T20:55:09.000Z",
-     "link": "https://abcnews.com/US/wireStory/utah-judge-throws-murder-case-man-spent-decades-138756033"
     }
    ]
   },
@@ -116,6 +116,12 @@
     }
    ],
    "items": [
+    {
+     "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
+     "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
+     "pubDate": "2026-12-09T04:55:34.000Z",
+     "link": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/"
+    },
     {
      "title": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
      "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post.",
@@ -145,12 +151,6 @@
      "summary": "House Speaker emerita Nancy Pelosi gave her final House floor speech on Tuesday, as she prepares to retire from nearly 40 years in Congress. She is the first and only woman to serve as House speaker. CBS News congressional reporter Taurean Small breaks down the address.",
      "pubDate": "2026-12-09T01:48:34.000Z",
      "link": "https://www.cbsnews.com/video/nancy-pelosi-delivers-farewell-address-house-floor/"
-    },
-    {
-     "title": "Navy discloses 14 suicides by service members since start of Iran war",
-     "summary": "14 U.S. service members have died by suicide across carrier strike groups since the start of the Iran war, the U.S. Navy disclosed. CBS News' Charlie D'Agata reports.",
-     "pubDate": "2026-12-09T01:43:32.000Z",
-     "link": "https://www.cbsnews.com/video/navy-discloses-14-suicides-by-service-members-since-start-of-iran-war/"
     }
    ]
   },
@@ -173,6 +173,24 @@
    ],
    "items": [
     {
+     "title": "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T03:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFhMR3RuVXkyaWE3bV9IWmNsYmZTZnRjN2lzeUlxTzFaNW1fbjRaUDFPQjExX2owMjNEYlpnX2UxX0VfYmpfNlJIR01sTGg4R0kxLW9ibHRoMDNLZzg0b21obG0ydVRSbnAyTDdyY2hJVnN0VDEwY1F2eTVLWEFUXzNpeEZBc3haWktlbi1PZW11dHpSd05yaFoxQ3V2SU05dEVocmxIdDJWajFObkJEbjJGcw?oc=5"
+    },
+    {
+     "title": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T03:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ2V1hKU2toOVJJQ3RNaDNBZ2pKY1RRM3M1ckd2eG5ZNlBuN2xtaTFjLXFhZFUxM3dDNDRFWURYa0txZVFFUVJvUEdjNV9UbkdBbDhCdjdPYU5nYWhrQU1vclpIYUx3QThlMHlpbEprSnJJWDhWSFNxaGRxeDZHUkQySEdjZjlUTkV3aTVUZmNHRE4wWVg4Vk1qSDBIUDdkMFE?oc=5"
+    },
+    {
+     "title": "Celtics beat Hawks to reach NBA Cup final for first time",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T02:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2lfaXFLN2cyUll3M2kwLW5EcFhReERNSzJSbUZCLV81VmZVYWNORVhjYmI1SFhCYWloN3QzSEFmcUM5Ul9UZUpzU0pwRGdnWThBRWFsRWRQbml4M3FEa3hiTHBGaFJYel8wM01sZF9JaElmUXgtWWE1eFBNS1ZLcXFya01oOGoybW9uSVo2TnlSbzdLQk1rTjl0cm00djA?oc=5"
+    },
+    {
      "title": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T01:31:00.000Z",
@@ -185,28 +203,10 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYUUtWEJEMFc1WVFCLUZBRmo5VV9CZGFJVDg4MlBPeXM0NG1KZHhOZFlIRlp5ZWluRWZieGJOTjhRam9ZVkV6dUJ0NzFtZTJWWWNpUUo4S3ZNbHRXVVhJU0xERVNKRGV6SWJfaHc5YWZ6ckJORHRBQy12V0pSLU4tUEZ1bVVkaTQ?oc=5"
     },
     {
-     "title": "Avalanche vs. Blues (Dec 8, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T01:05:58.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nQjFFZTBCeFAwZ1J6UjR6QUhVWmVqTFhxLV8tYm5rakdQZms3VzdZVWZJbGNxZzZFYW51SGtLczhOWE5temlwLTc0dmlXVzNRY1ZvYVFxTWhSNFk3?oc=5"
-    },
-    {
      "title": "Man Utd 1-1 RB Leipzig (Dec 8, 2026) Game Analysis",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-08T22:28:48.000Z",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VNk4wLXNCTzdnWkRGT3dqS201S2JMOWM3V1NDSEJyUlVkYnkzbFVYWl80NkVNN0tUcEo1U05ieU9TdFBsREF3UEFlWFNwdXpDUkV6QUZzSGJrbHJlUDY5cnktZw?oc=5"
-    },
-    {
-     "title": "Barcelona 2-1 Man City (Dec 8, 2026) Game Analysis",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-08T22:23:10.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PWWlmNDlSQ3B6TUZCUHlVX29VV3Rkbm42QkZoOUhMeVVnYWFFUWpyRG9jeVpacm1MQ1JWdmJoVG9GNmZJaGVDdkVLZWZaa01lWEFxemVHYWR3bEFNWDRIUTlLWQ?oc=5"
-    },
-    {
-     "title": "Sources: Virginia Tech expected to fire DC Brent Pry again",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-08T21:32:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjBTamM4VjFHd0J6SEZ3cFNlSWRWeFN5VWwtWUUyX0RDQ1lzdnM5MjVNR2w5aE1OR1BOc3JFcHpBSXdOejlMcGRjQ1JJdnF3RVBJSEt1VEQtTFhTam1PUHVGZXBsSGpuQjQ3YWdyUWxtLWgxSndhdHFUR1lrM2dXS05Ybi1XZzgwN0l0NDFwcjB4eDhuMjNyZ1V6dXRVTGpHeW41N080X1lRQ0VjSHAw?oc=5"
     }
    ]
   },
@@ -223,6 +223,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Ana Navarro warns Marco Rubio that Latino voters will 'strike back hard' if he runs in 2028",
+     "summary": "Ana Navarro warned Secretary of State Marco Rubio that Latino voters will \"strike back hard\" if he runs in the 2028 presidential race over his silence on deportations.",
+     "pubDate": "2026-12-09T03:30:31.000Z",
+     "link": "https://www.foxnews.com/media/ana-navarro-warns-marco-rubio-latino-voters-strike-back-hard-he-runs-2028"
+    },
     {
      "title": "Mamdani skips mention of deadly Brooklyn subway attack on chef Jacky Liang at 'Tax the Rich' rally",
      "summary": "During a 25-minute \"Tax the Rich\" rally speech in Brooklyn, NYC Mayor Zohran Mamdani made no mention of the deadly subway beating of chef Jie Cai \"Jacky\" Liang.",
@@ -252,12 +258,6 @@
      "summary": "Kingdom Tower in Riyadh was struck Tuesday, per AFP, as smoke rose from the landmark skyscraper amid a fresh wave of attacks by Yemen's Houthi rebels.",
      "pubDate": "2026-12-09T02:22:21.000Z",
      "link": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation"
-    },
-    {
-     "title": "Bessent warns Iranian govt is collapsing after US intensifies economic strangulation campaign",
-     "summary": "Treasury Secretary Scott Bessent says Iran's GDP may drop 25% as Trump's sanctions campaign marks its 100th day, pushing Tehran into a depression.",
-     "pubDate": "2026-12-09T02:15:02.000Z",
-     "link": "https://www.foxnews.com/media/bessent-warns-iranian-govt-collapsing-us-intensifies-economic-strangulation-campaign"
     }
    ]
   },
@@ -377,16 +377,10 @@
    ],
    "items": [
     {
-     "title": "Charges against 17-year-old in subway attack on NYC chef upgraded to murder",
-     "summary": "Charges were upgraded Monday against a 17-year-old accused in the fatal subway beating of a New York City chef, and it was revealed in court that a 13-year-old also accused has another open case of attempted murder for a different assault.",
-     "pubDate": "2026-12-07T19:43:23.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-    },
-    {
-     "title": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
-     "summary": "Frank Miller, the mind behind some of the most influential comic books in pop culture history, has died, his family announced Tuesday.",
-     "pubDate": "2026-12-08T16:45:34.000Z",
-     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522"
+     "title": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
+     "summary": "Two of three young girls engaged in a fistfight in Columbus, Ohio, were fatally shot Tuesday afternoon by a woman with a “familial connection” to one of the three, police and the city’s mayor said.",
+     "pubDate": "2026-12-09T01:03:31.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605"
     },
     {
      "title": "Swarm of Waymo robotaxis fills Miami-area street, blocking driveways",
@@ -411,6 +405,12 @@
      "summary": "ICE bulk purchased a controversial tool called the G.L.O.V.E., which delivers painful electric shocks, and plans to deploy them for immigration enforcement next year. Critics say using them outside of a controlled environment is a risk to the public. NBC News’ Julia Ainsley visited one Virginia jail already using them for an up-close look at how they work.",
      "pubDate": "2026-12-09T00:48:24.000Z",
      "link": "https://www.nbcnews.com/video/up-close-look-at-electrified-zap-gloves-ice-plans-to-deploy-next-year-274912325883"
+    },
+    {
+     "title": "The best beauty gifts at Sephora, according to a beauty writer",
+     "summary": "Sephora is a beauty lover’s dream — this year, shop gifts across skin care, makeup, hair care, gift sets and more from brands like Rhode, Laniege, YSL and more.",
+     "pubDate": "2026-11-13T21:00:04.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/best-sephora-gifts-rcna609214"
     }
    ]
   }
@@ -435,6 +435,24 @@
    ],
    "items": [
     {
+     "title": "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T03:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFhMR3RuVXkyaWE3bV9IWmNsYmZTZnRjN2lzeUlxTzFaNW1fbjRaUDFPQjExX2owMjNEYlpnX2UxX0VfYmpfNlJIR01sTGg4R0kxLW9ibHRoMDNLZzg0b21obG0ydVRSbnAyTDdyY2hJVnN0VDEwY1F2eTVLWEFUXzNpeEZBc3haWktlbi1PZW11dHpSd05yaFoxQ3V2SU05dEVocmxIdDJWajFObkJEbjJGcw?oc=5"
+    },
+    {
+     "title": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T03:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ2V1hKU2toOVJJQ3RNaDNBZ2pKY1RRM3M1ckd2eG5ZNlBuN2xtaTFjLXFhZFUxM3dDNDRFWURYa0txZVFFUVJvUEdjNV9UbkdBbDhCdjdPYU5nYWhrQU1vclpIYUx3QThlMHlpbEprSnJJWDhWSFNxaGRxeDZHUkQySEdjZjlUTkV3aTVUZmNHRE4wWVg4Vk1qSDBIUDdkMFE?oc=5"
+    },
+    {
+     "title": "Celtics beat Hawks to reach NBA Cup final for first time",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T02:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2lfaXFLN2cyUll3M2kwLW5EcFhReERNSzJSbUZCLV81VmZVYWNORVhjYmI1SFhCYWloN3QzSEFmcUM5Ul9UZUpzU0pwRGdnWThBRWFsRWRQbml4M3FEa3hiTHBGaFJYel8wM01sZF9JaElmUXgtWWE1eFBNS1ZLcXFya01oOGoybW9uSVo2TnlSbzdLQk1rTjl0cm00djA?oc=5"
+    },
+    {
      "title": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T01:31:00.000Z",
@@ -447,28 +465,10 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYUUtWEJEMFc1WVFCLUZBRmo5VV9CZGFJVDg4MlBPeXM0NG1KZHhOZFlIRlp5ZWluRWZieGJOTjhRam9ZVkV6dUJ0NzFtZTJWWWNpUUo4S3ZNbHRXVVhJU0xERVNKRGV6SWJfaHc5YWZ6ckJORHRBQy12V0pSLU4tUEZ1bVVkaTQ?oc=5"
     },
     {
-     "title": "Avalanche vs. Blues (Dec 8, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T01:05:58.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nQjFFZTBCeFAwZ1J6UjR6QUhVWmVqTFhxLV8tYm5rakdQZms3VzdZVWZJbGNxZzZFYW51SGtLczhOWE5temlwLTc0dmlXVzNRY1ZvYVFxTWhSNFk3?oc=5"
-    },
-    {
      "title": "Man Utd 1-1 RB Leipzig (Dec 8, 2026) Game Analysis",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-08T22:28:48.000Z",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VNk4wLXNCTzdnWkRGT3dqS201S2JMOWM3V1NDSEJyUlVkYnkzbFVYWl80NkVNN0tUcEo1U05ieU9TdFBsREF3UEFlWFNwdXpDUkV6QUZzSGJrbHJlUDY5cnktZw?oc=5"
-    },
-    {
-     "title": "Barcelona 2-1 Man City (Dec 8, 2026) Game Analysis",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-08T22:23:10.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PWWlmNDlSQ3B6TUZCUHlVX29VV3Rkbm42QkZoOUhMeVVnYWFFUWpyRG9jeVpacm1MQ1JWdmJoVG9GNmZJaGVDdkVLZWZaa01lWEFxemVHYWR3bEFNWDRIUTlLWQ?oc=5"
-    },
-    {
-     "title": "Sources: Virginia Tech expected to fire DC Brent Pry again",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-08T21:32:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjBTamM4VjFHd0J6SEZ3cFNlSWRWeFN5VWwtWUUyX0RDQ1lzdnM5MjVNR2w5aE1OR1BOc3JFcHpBSXdOejlMcGRjQ1JJdnF3RVBJSEt1VEQtTFhTam1PUHVGZXBsSGpuQjQ3YWdyUWxtLWgxSndhdHFUR1lrM2dXS05Ybi1XZzgwN0l0NDFwcjB4eDhuMjNyZ1V6dXRVTGpHeW41N080X1lRQ0VjSHAw?oc=5"
     }
    ]
   },
@@ -486,6 +486,12 @@
    ],
    "items": [
     {
+     "title": "Burke Magnus: ESPN is looking at \"more than a few names\" to replace Troy Aikman",
+     "summary": "ESPN president Jimmy Pitaro said two weeks ago that he finds the media coverage of the relationship between Troy Aikman and Joe Buck \"disappointing.\"",
+     "pubDate": "2026-12-09T04:19:17.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/burke-magnus-espn-is-looking-at-more-than-a-few-names-to-replace-troy-aikman"
+    },
+    {
      "title": "Chapter Fifty",
      "summary": "Carolyn sat at her desk, smoking a cigarette.",
      "pubDate": "2026-12-09T02:21:34.000Z",
@@ -502,12 +508,6 @@
      "summary": "The Patriots added quarterback Tommy DeVito to the injury report Tuesday.",
      "pubDate": "2026-12-09T01:32:24.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant"
-    },
-    {
-     "title": "Joe Mixon joins Seahawks' practice squad",
-     "summary": "More than two months after veteran running back Joe Mixon nearly joined the Seahawks, it has finally happened.",
-     "pubDate": "2026-12-09T01:12:57.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-mixon-joins-seahawks-practice-squad"
     }
    ]
   },
@@ -525,6 +525,12 @@
    ],
    "items": [
     {
+     "title": "Burke Magnus: ESPN is looking at \"more than a few names\" to replace Troy Aikman",
+     "summary": "ESPN president Jimmy Pitaro said two weeks ago that he finds the media coverage of the relationship between Troy Aikman and Joe Buck \"disappointing.\"",
+     "pubDate": "2026-12-09T04:19:17.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/burke-magnus-espn-is-looking-at-more-than-a-few-names-to-replace-troy-aikman"
+    },
+    {
      "title": "Chapter Fifty",
      "summary": "Carolyn sat at her desk, smoking a cigarette.",
      "pubDate": "2026-12-09T02:21:34.000Z",
@@ -541,12 +547,6 @@
      "summary": "The Patriots added quarterback Tommy DeVito to the injury report Tuesday.",
      "pubDate": "2026-12-09T01:32:24.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant"
-    },
-    {
-     "title": "Joe Mixon joins Seahawks' practice squad",
-     "summary": "More than two months after veteran running back Joe Mixon nearly joined the Seahawks, it has finally happened.",
-     "pubDate": "2026-12-09T01:12:57.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-mixon-joins-seahawks-practice-squad"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Fourth line saves Penguins from third-period meltdown",
-     "summary": "PITTSBURGH – The Penguins built an early 3-0 lead, then let the Blackhawks score three goals in less than 10 […]",
-     "pubDate": "2026-12-09T03:15:03.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/fourth-line-saves-penguins-third-031503858.html"
+     "title": "Apollo's Sells and Terfehr combine for 53 against Sauk Rapids; 'You can't stop both of us'",
+     "summary": "Sauk Rapids threw the first punch of the game against Apollo, but the Eagles had a comfortable double-digit lead at halftime. The Storm just would no go away.",
+     "pubDate": "2026-12-09T04:54:08.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/apollos-sells-terfehr-combine-53-045408758.html"
     },
     {
-     "title": "Scheifele and Koepke help the Jets snap a 5-game skid with a 4-3 win over the skidding Flyers",
-     "summary": "WINNIPEG, Manitoba (AP) — Mark Scheifele and Cole Koepke each had a goal and assist as the Winnipeg Jets snapped a five-game skid with a 4-3 victory over the Philadelphia Flyers on Tuesday night.The Flyers have lost five straight, all by one goal.",
-     "pubDate": "2026-12-09T03:14:27.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/scheifele-koepke-help-jets-snap-031427788.html"
+     "title": "Pierre-Justin scores 19 as DePaul downs Maine 74-52",
+     "summary": "CHICAGO (AP) — Theo Pierre-Justin scored 19 points off the bench to lead DePaul past Maine 74-52 on Tuesday.Pierre-Justin went 7 of 11 from the field (3 for 6 from 3-point range) for the Blue Demons (8-2).",
+     "pubDate": "2026-12-09T04:53:06.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/pierre-justin-scores-19-depaul-045306634.html"
     },
     {
-     "title": "Eagles brings back preseason hero after injury settlement",
-     "summary": "With just two running backs on their active roster and Saquon Barkley dealing with a seemingly ever-present series of minor injuries , the Philadelphia Eagles have added another running back to their practice squad before turning their attention to the Indianapolis Colts in Week 14. And the best part? He’s already a familiar face and fan favorite: […] The post Eagles brings back preseason hero af…",
-     "pubDate": "2026-12-09T03:12:06.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/eagles-brings-back-preseason-hero-031206714.html"
+     "title": "Jorgensen scores 23 points to lead Colorado State over Queens University 88-85",
+     "summary": "(AP) — Kyle Jorgensen scored 23 points as Colorado State beat Queens University 88-85 on Tuesday.Jorgensen also contributed nine rebounds for the Rams (7-4).",
+     "pubDate": "2026-12-09T04:50:15.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/jorgensen-scores-23-points-lead-045015500.html"
     },
     {
-     "title": "Evansville defeats Ball State 76-67",
-     "summary": "(AP) — Bryce Quinet’s 26 points helped Evansville defeat Ball State 76-67 on Tuesday.Quinet had six rebounds and seven assists for the Purple Aces (6-4).",
-     "pubDate": "2026-12-09T03:11:27.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/evansville-defeats-ball-state-76-031127611.html"
+     "title": "Ankle injury forces Spurs' Dylan Harper to leave NBA Cup semifinal in Memphis",
+     "summary": "The dynamic guard limped off the court late in the first period against the Grizzlies.",
+     "pubDate": "2026-12-09T04:47:37.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/ankle-injury-forces-spurs-dylan-044737383.html"
     },
     {
-     "title": "Browns defense leaves its mark on Joe Burrow's jersey",
-     "summary": "The Browns defense sacked Joe Burrow five times and hit him 18 times, forcing two turnovers in a dominant 27-10 divisional victory over the first-place Bengals.",
-     "pubDate": "2026-12-09T03:10:52.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/browns-defense-leaves-mark-joe-100157904.html"
+     "title": "Brock Purdy could make MVP history as Adam Schefter praises his performances for the 49ers",
+     "summary": "Adam Schefter has made a huge statement about Brock Purdy’s MVP credentials after the San Francisco 49ers quarterback continued his impressive season with another outstanding performance against the New York Giants. Purdy threw four touchdown passes in the 49ers’ 33-23 victory, completing 25 of 34 attempts for 308 yards as San Francisco improved to 11-1.",
+     "pubDate": "2026-12-09T04:44:44.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/brock-purdy-could-mvp-history-044444993.html"
     },
     {
-     "title": "Would the Browns be better than 7-5 had Shedeur Sanders started over Deshaun Watson from Week 1? Mary Kay Cabot",
-     "summary": "After Sunday’s victory, the Browns are 7-5 and the No. 8 seed in the AFC, just one notch below the final playoff spot.",
-     "pubDate": "2026-12-09T03:10:50.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/browns-better-7-5-had-230218124.html"
+     "title": "The Connecticut Catharsis",
+     "summary": "Illinois basketball just cleared its most significant psychological hurdle.",
+     "pubDate": "2026-12-09T04:43:06.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/connecticut-catharsis-044306603.html"
     }
    ]
   }
