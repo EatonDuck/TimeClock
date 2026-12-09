@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T12:14:49.473Z",
+ "generatedAt": "2026-12-09T13:59:50.649Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "ABC News investigation shows potential dangers of wellness peptides",
      "summary": "ABC News' Investigative and Medical units purchased and tested several unapproved wellness peptides, and found that many did not meet safety, purity or dosing standards.",
-     "pubDate": "2026-12-09T10:31:58.000Z",
+     "pubDate": "2026-12-09T13:46:49.000Z",
      "link": "https://abcnews.com/US/unknown-abc-news-investigation-shows-potential-dangers-wellness/story?id=138761762"
     },
     {
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Supreme Court to hear arguments over Trump administration’s 3rd-country deportations",
-     "summary": "The Supreme Court on Wednesday will hear arguments over a challenge brought by immigrant advocacy groups over the Trump administration's third-country deportations.",
-     "pubDate": "2026-12-09T10:11:57.000Z",
-     "link": "https://abcnews.com/Politics/supreme-court-hear-arguments-trump-administrations-3rd-country/story?id=138726855"
+     "title": "What to know about potential government shutdown as funding deadline approaches",
+     "summary": "Republican leaders in the House and Senate see different paths forward.",
+     "pubDate": "2026-12-09T13:54:26.000Z",
+     "link": "https://abcnews.com/Politics/potential-government-shutdown-funding-deadline-approaches/story?id=138774556"
     },
     {
-     "title": "British-Iranian charged with carrying out surveillance on UK Foreign Office staff",
-     "summary": "Tensions between the U.K. and Iran deepened Wednesday after a British-Iranian dual national was arrested on allegations of conducting surveillance on workers at Britain’s Foreign Office",
-     "pubDate": "2026-12-09T10:42:18.000Z",
-     "link": "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320"
+     "title": "Miami’s diplomatic star rises under Trump as city prepares to host G20",
+     "summary": "Miami has become a gathering place for the world’s power brokers under President Donald Trump, whose nearby golf resort will host leaders of the largest economies at next week’s Group of 20 summit",
+     "pubDate": "2026-12-09T07:30:29.000Z",
+     "link": "https://abcnews.com/Politics/wireStory/miamis-diplomatic-star-rises-trump-city-prepares-host-138776790"
     },
     {
      "title": "WATCH: 91-year-old soccer coach wins state championship",
@@ -78,6 +78,12 @@
      "link": "https://abcnews.com/US/wireStory/comic-book-icon-frank-miller-creator-sin-city-138760276"
     },
     {
+     "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
+     "summary": "New York Rep. Alexandria Ocasio-Cortez’s decision to forgo a presidential campaign and instead run for Senate not only leaves the Democratic Party’s nominating contest with a wide-open progressive lane",
+     "pubDate": "2026-12-09T07:28:56.000Z",
+     "link": "https://abcnews.com/US/wireStory/women-ocasio-cortez-pass-running-president-2028-field-138776787"
+    },
+    {
      "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
      "summary": "Treasury Secretary Scott Bessent has announced that a global network of so-called illicit shipping facilitators is the latest target of the Trump administration’s monthslong economic campaign against Iran",
      "pubDate": "2026-12-08T16:48:01.000Z",
@@ -88,12 +94,6 @@
      "summary": "NYPD has added 100 officers per day to subways since attack on Chinese chef. National Guard adds patrols in 35 stations",
      "pubDate": "2026-12-08T18:20:35.000Z",
      "link": "https://abcnews.com/US/wireStory/nypd-added-100-officers-day-subways-attack-chinese-138760104"
-    },
-    {
-     "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
-     "summary": "New York Rep. Alexandria Ocasio-Cortez’s decision to forgo a presidential campaign and instead run for Senate not only leaves the Democratic Party’s nominating contest with a wide-open progressive lane",
-     "pubDate": "2026-12-09T07:28:56.000Z",
-     "link": "https://abcnews.com/US/wireStory/women-ocasio-cortez-pass-running-president-2028-field-138776787"
     },
     {
      "title": "Supreme Court to weigh Trump administration deportations to countries where immigrants have no ties",
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "You're Not Crazy, You're Perimenopausal",
-     "summary": "Menopause doesn't start at 50, and it isn't all in your head. Norah O'Donnell, Dr. Elizabeth Poynor and Oprah Daily's Pilar Guzman cover the hidden symptoms, the truth about HRT, and the two red flags to watch for in a doctor.",
-     "pubDate": "2026-12-09T12:00:00.000Z",
-     "link": "https://www.cbsnews.com/video/120926-healthful-with-norah-o-donnell-episode-22/"
+     "title": "North Korea test-fires ballistic missiles ahead of Trump-Xi summit",
+     "summary": "North Korea's latest missile test comes days after Kim Jong Un met with China's Xi Jinping in Beijing, and before Xi meets Trump in Florida.",
+     "pubDate": "2026-12-09T13:52:40.000Z",
+     "link": "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/"
     },
     {
-     "title": "Supreme Court weighing Trump's \"third-country\" deportation policy",
-     "summary": "The Supreme Court is hearing arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
-     "pubDate": "2026-12-09T11:23:41.000Z",
-     "link": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+     "title": "Iran orders nationwide shutdown to save energy amid fuel shortages",
+     "summary": "Iran has implemented a nationwide shutdown comes amid repeated calls from Iranian authorities to conserve gas ahead of winter.",
+     "pubDate": "2026-12-09T13:44:09.000Z",
+     "link": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/"
     },
     {
-     "title": "Man accused in death of woman found hanging from tree is released",
-     "summary": "Eric Clark was one of three men charged in the death of 29-year-old Tasia Fortune, whose body was found Aug. 3 in the tree behind a vacant house.",
-     "pubDate": "2026-12-09T11:18:57.000Z",
-     "link": "https://www.cbsnews.com/news/tasia-fortune-death-judge-orders-release-man-accused-woman-hanging-tree/"
+     "title": "Man charged with spying on U.K. government staff for Iran",
+     "summary": "A 45-year-old British-Iranian man has been charged with spying on U.K. Foreign Office staff for Iran, prompting British authorities to summon Tehran's ambassador in London.",
+     "pubDate": "2026-12-09T13:42:19.000Z",
+     "link": "https://www.cbsnews.com/news/uk-iran-war-spying-man-charged-foreign-office/"
     },
     {
-     "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-     "summary": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\"",
-     "pubDate": "2026-12-09T10:48:28.000Z",
-     "link": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/"
+     "title": "How does debt relief work?",
+     "summary": "Could a debt relief program help you get out of debt? Find out how they work and what to consider before enrolling.",
+     "pubDate": "2026-12-09T13:32:14.000Z",
+     "link": "https://www.cbsnews.com/news/how-debt-relief-works/"
     },
     {
-     "title": "National Film Registry adds \"The Avengers,\" \"9 to 5\" and more",
-     "summary": "Among the 25 films selected by the Library of Congress to be preserved for future generations are \"Stand by Me,\" \"There Will Be Blood,\" \"Aladdin,\" \"Rain Man,\" and \"The Blair Witch Project.\"",
-     "pubDate": "2026-12-09T10:00:02.000Z",
-     "link": "https://www.cbsnews.com/news/national-film-registry-2026-movies-list/"
+     "title": "Berry crunch cereals sold nationwide recalled due to choking risk",
+     "summary": "Post Consumer Brands is recalling a dozen cereal products after receiving several consumer reports of choking and dental injuries.",
+     "pubDate": "2026-12-09T13:27:41.000Z",
+     "link": "https://www.cbsnews.com/news/post-berry-crunch-cereal-recall-choking-hazard/"
     },
     {
-     "title": "Vietnam unveils plans for Trump Tower after new tariffs announced",
-     "summary": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports.",
-     "pubDate": "2026-12-09T06:52:16.000Z",
-     "link": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/"
+     "title": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
+     "summary": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
+     "pubDate": "2026-12-09T13:23:08.000Z",
+     "link": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
+     "title": "Christian Eriksen retires from football, aged 34",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T08:31:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYU9oUnZWc1FiNzZxcFdPRXpxT1Z3TXRaZW5OSGFDNkdGOU5qZjVjOGl5SlZ5S1pkX3FqZVR2bjdTMllWeGgyLVRMUVlXWS1EeVRzY09VaXZZcjJBbmFyTHNsaWoyNFpjWDJzR3hLdnRVdnNxLWJRci01ekJuRFVwbWNta25zTnRMRV9JODh0aHJLRWRDRC0wcS1ma01ndExqeDFacg?oc=5"
+     "pubDate": "2026-12-09T12:22:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaG1hTloyLWRLS0NzNzJGQW13UHMwaGpCSTdxcS16WVRGdVgzazNyVWRQSmgwR0JUTTdCNWgyVW9zUmg3Qkp5a2R1cjBrZC11MUVBZVFNcVJhWHFqdnc1V19JM3A2Z2J4ZHdVSGFaNnN4aTFEZk91RVdrb0o2YkZFbkFFZTc4S0RvdENMLUM0LTlvZ3l0MEZLM3BB?oc=5"
     },
     {
-     "title": "Spurs 109-91 Grizzlies (Dec 8, 2026) Game Recap",
+     "title": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T05:37:30.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NR2NGVWlDaWxjSEtlU09BUldCMTgyaEd1VFZqQUpvOXBTWXNpVkJWYldNY3hJOWxTVm15blZSNW9KaG50WlQ5UERZNk4xMzJ0M3NIdzRRanRId0U?oc=5"
+     "pubDate": "2026-12-09T11:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTN0cWN2TGdyLWJxUEZOVVhISWRwdEFLaWhuMDZvSDJhSE80c1IwZG9kSTBkZmgzbzYtckhfbGhVSDN0elVuRV9nazZObmpGalZxUXdEeWdHX2ZqNWU3WmRydkZ5LU9CV2R0Tl8tcnJvWjdCazM0WHpGX0JEQ3dVOWgzN1VGbmxrZkVSeGM3d2UyOWtIbi1BV2xXOWhuekk?oc=5"
     },
     {
-     "title": "Spurs' Dylan Harper, Keldon Johnson exit NBA Cup semifinal win with injuries",
+     "title": "Ranking nine potential NFL head coach openings: What are the best, worst jobs?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T03:57:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFhMR3RuVXkyaWE3bV9IWmNsYmZTZnRjN2lzeUlxTzFaNW1fbjRaUDFPQjExX2owMjNEYlpnX2UxX0VfYmpfNlJIR01sTGg4R0kxLW9ibHRoMDNLZzg0b21obG0ydVRSbnAyTDdyY2hJVnN0VDEwY1F2eTVLWEFUXzNpeEZBc3haWktlbi1PZW11dHpSd05yaFoxQ3V2SU05dEVocmxIdDJWajFObkJEbjJGcw?oc=5"
+     "pubDate": "2026-12-09T11:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHFJd19sYWZtMWlha1JxQWdVeHU1aFNqTU0xelpueFh2VWl6T1NXWER5SVJNTE5SeTNVTmI0YlBVNFFxSVplcHZnRE1TZXRKUEtfRjJybS1veTY4Z09VaFhkTEYzcnFZdHhZc1BjUXJGM1paMm9VVG5fT18tczdsNG9sa2FTSmlGR1hQblR2WVVHV2ozRnpUd0lSazlIYkt3Q0VSdQ?oc=5"
     },
     {
-     "title": "Victor Wembanyama drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
+     "title": "Why the debate for NY rookies Bailey, Reese is about preference, not production",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T05:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNXNmSzVYaGQyMlZLZ2JBa2xCUktDN3VJSUNLSG1LUXJBaU9Mb2w4VmZuV0lVVGw3X1pOYU9lVE10eFhhWkswekZObkV3WDRncXh1MGtRS2FjS0J4VjJzSjJKLTVkUGt2QWEyLUUzUzZGMlFaSWVCVnlBMVNtOEc1Rnc3NmYzaHpRYm5OOVZvSVdvOGZLMDhhSnhCTUI2Mi1Vd0lhaURCSGozN1JG?oc=5"
+     "pubDate": "2026-12-09T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSE1KU3VMWUpSVjVPb2tpb3lEX2ZrLW5tM3NGMmxiUzBsQXN3ZndDSTYzNnNxbERsOUFycmxNT1lYdHhOTUJ3SU9aenhEbEdXdEZ2dlRkaEdOZmdhTlQ2bV9WdEdYUkJqdndFajJoSUtXUjhZM0hwN1lOSi1XSHZyemNhTXltaEhKT09aeEF3?oc=5"
     },
     {
-     "title": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
+     "title": "Man City wronged by Arsenal goal and Viktor Gyökeres handball appeal - KMI panel",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T03:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ2V1hKU2toOVJJQ3RNaDNBZ2pKY1RRM3M1ckd2eG5ZNlBuN2xtaTFjLXFhZFUxM3dDNDRFWURYa0txZVFFUVJvUEdjNV9UbkdBbDhCdjdPYU5nYWhrQU1vclpIYUx3QThlMHlpbEprSnJJWDhWSFNxaGRxeDZHUkQySEdjZjlUTkV3aTVUZmNHRE4wWVg4Vk1qSDBIUDdkMFE?oc=5"
+     "pubDate": "2026-12-09T10:41:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWHZwYlQ3bUhTcVREN3ZsbVRfUWZQdXVTX1djT0t6WFZLUE9jSEZwZzdwamlUd0tXNjBJT0VFSlgzblZuRGpsRW5ST3hDQmdLRXplVnA1dXpGcXgzcy02TVRudkJfYXJGcmRZSzk5c3VvckhYdExBOXV2M1ZOY3NTTWFQWQ?oc=5"
     },
     {
-     "title": "No. 1 Houston fends off Alabama behind Dedan Thomas' 26 second-half points",
+     "title": "NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T02:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFdKejVKWDBpWnRlelo1Rno0LXh2SXRMOWVyelFlU2Y1anUxc3VLLTlmcEcyd2RZbGY0WkxjRzZxeHRtUjA0M3ptSnVLMkgtNU9nbElxaS1lYlhoNHRYdGtmMlEyOXQ1TExHWEVJUU9mVEF6QWpzTy1VOXhQWkJuZnl3SUM2TUtHWE5Eb1ZYZnZGaUJRTThFZEI0cjVPcERWNzJZR2xwcm1HRzB4WThCSG1mVDY?oc=5"
+     "pubDate": "2026-12-09T12:19:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU9xenBwRkg3VE9RQWNSZGZXenhQNjNHakd1RkhDT3hRaVNrUUIzUEdCYnBJa2ZvUlB0NE0tWEU4UkRSLXA0M2lhUXNPRTVrb05ub2dCcWQ1SUtBeXBGZGlrTWdMWHNjWEpFOUtiZGtvQzhjVHl6d2tRZVVsZGM5dDZNZXQ4MHdxaUdRdQ?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Bill Belichick refuses to address NFL rumors as UNC faces racial discrimination lawsuit",
-     "summary": "Bill Belichick brushed off NFL rumors at a UNC press conference, saying he's focused only on the Duke's Mayo Bowl matchup with Illinois on Dec. 26.",
-     "pubDate": "2026-12-09T12:10:34.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/bill-belichick-refuses-address-nfl-rumors-unc-faces-racial-discrimination-lawsuit"
+     "title": "Taylor Swift is now ripping refs just like any other NFL fan, Travis Kelce says",
+     "summary": "Kelce revealed on the \"New Heights\" podcast that Taylor Swift gets just as fired up at NFL referees as any fan, blasting bad calls from his suite.",
+     "pubDate": "2026-12-09T13:38:05.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/taylor-swift-ripping-refs-like-nfl-fan-travis-kelce-says"
     },
     {
-     "title": "FBI’s ‘Operation Blackout’ busts 370 suspects in historic sweep and more top headlines",
-     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-     "pubDate": "2026-12-09T12:08:04.000Z",
-     "link": "https://www.foxnews.com/us/fbis-operation-blackout-busts-suspects-historic-sweep-more-top-headlines"
+     "title": "DOJ rescinds grand jury subpoenas to FBI employees related to Mar-a-Lago search",
+     "summary": "The Justice Department withdrew grand jury subpoenas for former FBI agents tied to the 2022 Mar-a-Lago search, though it calls the probe still active.",
+     "pubDate": "2026-12-09T13:05:51.000Z",
+     "link": "https://www.foxnews.com/politics/doj-rescinds-grand-jury-subpoenas-fbi-employees-related-mar-a-lago-search"
     },
     {
-     "title": "NFL Hall of Famer Drew Brees seriously considered a comeback at age 47 and reveals the reason he shut it down",
-     "summary": "Drew Brees confirmed an NFL comeback with the Denver Broncos was a serious consideration, but a workout showed the Hall of Famer it wasn't possible.",
-     "pubDate": "2026-12-09T12:05:14.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/nfl-hall-famer-drew-brees-seriously-considered-comeback-age-47-reveals-reason-shut-down"
+     "title": "Afghanistan says strikes hit Pakistani spy agency facility after deadly mine attack",
+     "summary": "Afghanistan says its strikes on Pakistan's Balochistan hit an ISI-linked facility it accused of training ISIS militants, as Islamabad denies casualties.",
+     "pubDate": "2026-12-09T13:04:36.000Z",
+     "link": "https://www.foxnews.com/world/afghanistan-strikes-hit-pakistani-spy-agency-facility-deadly-mine-attack"
     },
     {
-     "title": "Man facing triple Alzheimer’s risk practices 5 key steps to protect brain",
-     "summary": "After a gene test revealed tripled Alzheimer's disease risk, Cedric Gousseau shares the daily brain health routine he follows, from sleep to supplements.",
-     "pubDate": "2026-12-09T12:00:47.000Z",
-     "link": "https://www.foxnews.com/health/man-facing-triple-alzheimers-risk-practices-5-key-steps-protect-brain"
+     "title": "Christian leaders point to Bible prophecy, warn UFO disclosures signal ‘spiritual deception,’ not aliens",
+     "summary": "\"The Confessionals\" host Tony Merkel says UAP disclosure is a spiritual deception, not aliens, warning pastors to prepare answers for their congregations.",
+     "pubDate": "2026-12-09T13:00:10.000Z",
+     "link": "https://www.foxnews.com/us/christian-leaders-point-bible-prophecy-warn-ufo-disclosures-signal-spiritual-deception-not-aliens"
     },
     {
-     "title": "Prince Harry called out for ‘inability to keep his mouth shut’ as he begs for royal reconciliation: experts",
-     "summary": "Royal experts say Prince Harry's public plea for peace with King Charles and Prince William is backfiring, with no Sandringham Christmas invite expected.",
-     "pubDate": "2026-12-09T12:00:26.000Z",
-     "link": "https://www.foxnews.com/entertainment/prince-harry-called-out-inability-keep-mouth-shut-begs-royal-reconciliation-experts"
+     "title": "‘Incredible demand’ fuels historic nonstop flights from US to booming Asian hub",
+     "summary": "Launching Dec. 11, United Airlines' new nonstop San Francisco to Sapporo flight will give skiers access to Niseko and Hokkaido resorts, with no Tokyo layover required.",
+     "pubDate": "2026-12-09T13:00:04.000Z",
+     "link": "https://www.foxnews.com/travel/incredible-demand-fuels-historic-nonstop-flights-us-booming-asian-hub"
     },
     {
-     "title": "When Hanukkah candles go out, the work of standing up to antisemitism goes on",
-     "summary": "The CEO of Warriors of Israel urges neighbors and colleagues to keep standing against antisemitism after the Hanukkah candles burn out in 2027.",
-     "pubDate": "2026-12-09T12:00:21.000Z",
-     "link": "https://www.foxnews.com/opinion/when-hanukkah-candles-go-out-work-standing-up-antisemitism-goes"
+     "title": "Rest in peace Frank Miller, the comic book writer who single-handedly made Batman cool again",
+     "summary": "Frank Miller's \"The Dark Knight Returns\" transformed Batman from the campy Adam West era into the brooding hero of the Christopher Nolan trilogy.",
+     "pubDate": "2026-12-09T12:55:06.000Z",
+     "link": "https://www.foxnews.com/outkick-culture/rest-peace-frank-miller-comic-book-writer-single-handedly-made-batman-cool-again"
     }
    ]
   },
@@ -274,6 +274,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Christian leaders point to Bible prophecy, warn UFO disclosures signal ‘spiritual deception,’ not aliens",
+     "summary": "\"The Confessionals\" host Tony Merkel says UAP disclosure is a spiritual deception, not aliens, warning pastors to prepare answers for their congregations.",
+     "pubDate": "2026-12-09T13:00:10.000Z",
+     "link": "https://www.foxnews.com/us/christian-leaders-point-bible-prophecy-warn-ufo-disclosures-signal-spiritual-deception-not-aliens"
+    },
+    {
+     "title": "FBI’s ‘Operation Blackout’ busts 370 suspects in historic sweep and more top headlines",
+     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+     "pubDate": "2026-12-09T12:08:04.000Z",
+     "link": "https://www.foxnews.com/us/fbis-operation-blackout-busts-suspects-historic-sweep-more-top-headlines"
+    },
     {
      "title": "Judge let illegal alien accused of killing police chief walk without bail after loaded-revolver bust",
      "summary": "Court records show suspect Jesdel Rabin Nicholas-Rodriguez skipped court and won no-bail release months before Elko New Market Chief Craig Bell's killing.",
@@ -297,18 +309,6 @@
      "summary": "Ginger's Bar in Park Slope, Brooklyn's oldest lesbian and queer bar, asked patrons to buy drinks on arrival, sparking fierce online backlash.",
      "pubDate": "2026-12-09T06:48:54.000Z",
      "link": "https://www.foxnews.com/us/lesbian-bar-faces-backlash-asking-patrons-buy-drinks-not-hang-out-free-amid-financial-woes"
-    },
-    {
-     "title": "FBI seizes nearly $17B in historic crackdown on global scam networks targeting Americans",
-     "summary": "The FBI says Operation Blackout seized nearly $17 billion and rescued more than 2,200 trafficking victims, per exclusive figures provided to Fox News Digital.",
-     "pubDate": "2026-12-09T06:48:34.000Z",
-     "link": "https://www.foxnews.com/us/fbi-seizes-17b-historic-crackdown-global-scam-networks-targeting-americans"
-    },
-    {
-     "title": "Bodycam video shows suspect hurl firebomb at Texas deputies before crawling out window",
-     "summary": "Bodycam video shows Florida man Boyd Baire allegedly hurl a burning bottle at Texas deputies, engulfing a bedroom in flames and burning an officer before a barefoot manhunt.",
-     "pubDate": "2026-12-09T02:46:50.000Z",
-     "link": "https://www.foxnews.com/us/bodycam-video-shows-suspect-hurl-firebomb-texas-deputies-before-crawling-out-window"
     }
    ]
   },
@@ -332,10 +332,10 @@
      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
     },
     {
-     "title": "The Federal Reserve is poised to hike interest rates for the second time this year",
-     "summary": "President Donald Trump wants a “giant” interest rate cut from the Federal Reserve.",
-     "pubDate": "2026-12-09T00:00:40.000Z",
-     "link": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
+     "title": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026",
+     "summary": "The eyes of the White House and Wall Street are on the Federal Reserve for its final interest rate decision of the year. NBC’s Christine Romans reports for TODAY with what to expect and the impact on your bottom line.",
+     "pubDate": "2026-12-09T12:18:50.000Z",
+     "link": "https://www.today.com/video/all-eyes-on-federal-reserve-s-final-interest-rate-decision-of-2026-274933829900"
     },
     {
      "title": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
+     "title": "Christian Eriksen retires from football, aged 34",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T08:31:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYU9oUnZWc1FiNzZxcFdPRXpxT1Z3TXRaZW5OSGFDNkdGOU5qZjVjOGl5SlZ5S1pkX3FqZVR2bjdTMllWeGgyLVRMUVlXWS1EeVRzY09VaXZZcjJBbmFyTHNsaWoyNFpjWDJzR3hLdnRVdnNxLWJRci01ekJuRFVwbWNta25zTnRMRV9JODh0aHJLRWRDRC0wcS1ma01ndExqeDFacg?oc=5"
+     "pubDate": "2026-12-09T12:22:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaG1hTloyLWRLS0NzNzJGQW13UHMwaGpCSTdxcS16WVRGdVgzazNyVWRQSmgwR0JUTTdCNWgyVW9zUmg3Qkp5a2R1cjBrZC11MUVBZVFNcVJhWHFqdnc1V19JM3A2Z2J4ZHdVSGFaNnN4aTFEZk91RVdrb0o2YkZFbkFFZTc4S0RvdENMLUM0LTlvZ3l0MEZLM3BB?oc=5"
     },
     {
-     "title": "Spurs 109-91 Grizzlies (Dec 8, 2026) Game Recap",
+     "title": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T05:37:30.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NR2NGVWlDaWxjSEtlU09BUldCMTgyaEd1VFZqQUpvOXBTWXNpVkJWYldNY3hJOWxTVm15blZSNW9KaG50WlQ5UERZNk4xMzJ0M3NIdzRRanRId0U?oc=5"
+     "pubDate": "2026-12-09T11:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTN0cWN2TGdyLWJxUEZOVVhISWRwdEFLaWhuMDZvSDJhSE80c1IwZG9kSTBkZmgzbzYtckhfbGhVSDN0elVuRV9nazZObmpGalZxUXdEeWdHX2ZqNWU3WmRydkZ5LU9CV2R0Tl8tcnJvWjdCazM0WHpGX0JEQ3dVOWgzN1VGbmxrZkVSeGM3d2UyOWtIbi1BV2xXOWhuekk?oc=5"
     },
     {
-     "title": "Spurs' Dylan Harper, Keldon Johnson exit NBA Cup semifinal win with injuries",
+     "title": "Ranking nine potential NFL head coach openings: What are the best, worst jobs?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T03:57:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFhMR3RuVXkyaWE3bV9IWmNsYmZTZnRjN2lzeUlxTzFaNW1fbjRaUDFPQjExX2owMjNEYlpnX2UxX0VfYmpfNlJIR01sTGg4R0kxLW9ibHRoMDNLZzg0b21obG0ydVRSbnAyTDdyY2hJVnN0VDEwY1F2eTVLWEFUXzNpeEZBc3haWktlbi1PZW11dHpSd05yaFoxQ3V2SU05dEVocmxIdDJWajFObkJEbjJGcw?oc=5"
+     "pubDate": "2026-12-09T11:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHFJd19sYWZtMWlha1JxQWdVeHU1aFNqTU0xelpueFh2VWl6T1NXWER5SVJNTE5SeTNVTmI0YlBVNFFxSVplcHZnRE1TZXRKUEtfRjJybS1veTY4Z09VaFhkTEYzcnFZdHhZc1BjUXJGM1paMm9VVG5fT18tczdsNG9sa2FTSmlGR1hQblR2WVVHV2ozRnpUd0lSazlIYkt3Q0VSdQ?oc=5"
     },
     {
-     "title": "Victor Wembanyama drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
+     "title": "Why the debate for NY rookies Bailey, Reese is about preference, not production",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T05:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNXNmSzVYaGQyMlZLZ2JBa2xCUktDN3VJSUNLSG1LUXJBaU9Mb2w4VmZuV0lVVGw3X1pOYU9lVE10eFhhWkswekZObkV3WDRncXh1MGtRS2FjS0J4VjJzSjJKLTVkUGt2QWEyLUUzUzZGMlFaSWVCVnlBMVNtOEc1Rnc3NmYzaHpRYm5OOVZvSVdvOGZLMDhhSnhCTUI2Mi1Vd0lhaURCSGozN1JG?oc=5"
+     "pubDate": "2026-12-09T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSE1KU3VMWUpSVjVPb2tpb3lEX2ZrLW5tM3NGMmxiUzBsQXN3ZndDSTYzNnNxbERsOUFycmxNT1lYdHhOTUJ3SU9aenhEbEdXdEZ2dlRkaEdOZmdhTlQ2bV9WdEdYUkJqdndFajJoSUtXUjhZM0hwN1lOSi1XSHZyemNhTXltaEhKT09aeEF3?oc=5"
     },
     {
-     "title": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
+     "title": "Man City wronged by Arsenal goal and Viktor Gyökeres handball appeal - KMI panel",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T03:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ2V1hKU2toOVJJQ3RNaDNBZ2pKY1RRM3M1ckd2eG5ZNlBuN2xtaTFjLXFhZFUxM3dDNDRFWURYa0txZVFFUVJvUEdjNV9UbkdBbDhCdjdPYU5nYWhrQU1vclpIYUx3QThlMHlpbEprSnJJWDhWSFNxaGRxeDZHUkQySEdjZjlUTkV3aTVUZmNHRE4wWVg4Vk1qSDBIUDdkMFE?oc=5"
+     "pubDate": "2026-12-09T10:41:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWHZwYlQ3bUhTcVREN3ZsbVRfUWZQdXVTX1djT0t6WFZLUE9jSEZwZzdwamlUd0tXNjBJT0VFSlgzblZuRGpsRW5ST3hDQmdLRXplVnA1dXpGcXgzcy02TVRudkJfYXJGcmRZSzk5c3VvckhYdExBOXV2M1ZOY3NTTWFQWQ?oc=5"
     },
     {
-     "title": "No. 1 Houston fends off Alabama behind Dedan Thomas' 26 second-half points",
+     "title": "NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T02:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFdKejVKWDBpWnRlelo1Rno0LXh2SXRMOWVyelFlU2Y1anUxc3VLLTlmcEcyd2RZbGY0WkxjRzZxeHRtUjA0M3ptSnVLMkgtNU9nbElxaS1lYlhoNHRYdGtmMlEyOXQ1TExHWEVJUU9mVEF6QWpzTy1VOXhQWkJuZnl3SUM2TUtHWE5Eb1ZYZnZGaUJRTThFZEI0cjVPcERWNzJZR2xwcm1HRzB4WThCSG1mVDY?oc=5"
+     "pubDate": "2026-12-09T12:19:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU9xenBwRkg3VE9RQWNSZGZXenhQNjNHakd1RkhDT3hRaVNrUUIzUEdCYnBJa2ZvUlB0NE0tWEU4UkRSLXA0M2lhUXNPRTVrb05ub2dCcWQ1SUtBeXBGZGlrTWdMWHNjWEpFOUtiZGtvQzhjVHl6d2tRZVVsZGM5dDZNZXQ4MHdxaUdRdQ?oc=5"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Mike McCarthy: We never lost faith in DK Metcalf",
-     "summary": "The Steelers have won two straight games since Aaron Rodgers's departure and increased contributions from wide receiver DK Metcalf on offense.",
-     "pubDate": "2026-12-09T12:08:59.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-never-lost-faith-120859241.html"
+     "title": "Erin Brooks, surfing's new star, makes waves for Canada",
+     "summary": "Erin Brooks was born in Texas and raised in Hawaii, but represents Canada.",
+     "pubDate": "2026-12-09T13:53:22.000Z",
+     "link": "https://sports.yahoo.com/general/articles/erin-brooks-surfings-star-makes-135322014.html"
     },
     {
-     "title": "Arsenal vs Real Madrid: Classic match - Declan Rice humbles Europe's kings at the Emirates",
-     "summary": "Relive the electric night of April 8, 2025, when Declan Rice curled home two extraordinary free-kicks to dismantle holders Real Madrid at the Emirates Stadium. Mikel Merino added a clinical third to seal a famous 3-0 Champions League quarter-final first-leg triumph in north London.",
-     "pubDate": "2026-12-09T12:06:29.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/arsenal-vs-real-madrid-classic-120629590.html"
+     "title": "Can Jeremiah Smith end Ohio State's Heisman drought?",
+     "summary": "Ryan Day has added another Heisman finalist to his Ohio State resume. Can this one finally break through as a winner?",
+     "pubDate": "2026-12-09T13:50:42.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-end-ohio-states-011332522.html"
     },
     {
-     "title": "Arizona volleyball’s Destiny Ndam-Simpson enters transfer portal",
-     "summary": "There are six Wildcats confirmed to be in the portal. A seventh is also rumored to be transferring.",
-     "pubDate": "2026-12-09T12:06:01.000Z",
-     "link": "https://sports.yahoo.com/college-sports/articles/arizona-volleyball-destiny-ndam-simpson-120601706.html"
+     "title": "NFL’s Super Bowl LXI announcement during MNF has MAGA raging: ‘I won’t watch’",
+     "summary": "The MAGA world has been clear about its dislike for the practice but the NFL refused to back down.",
+     "pubDate": "2026-12-09T13:50:40.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/nfl-super-bowl-lxi-announcement-104217074.html"
     },
     {
-     "title": "Sinfield sends support to runner hurt in Colombia",
-     "summary": "MND runner Mike Humphreys, from East Yorkshire, is in hospital after being hit by a motorbike.",
-     "pubDate": "2026-12-09T12:05:00.000Z",
-     "link": "https://sports.yahoo.com/general/articles/sinfield-sends-support-runner-hurt-120500134.html"
+     "title": "Browns defense leaves its mark on Joe Burrow's jersey",
+     "summary": "The Browns defense sacked Joe Burrow five times and hit him 18 times, forcing two turnovers in a dominant 27-10 divisional victory over the first-place Bengals.",
+     "pubDate": "2026-12-09T13:50:35.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/browns-defense-leaves-mark-joe-100157904.html"
     },
     {
-     "title": "4 key matchups to watch in Bengals vs. Chiefs",
-     "summary": "Who will the Bengals deploy in trying to slow down Travis Kelce this week?",
-     "pubDate": "2026-12-09T12:05:00.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/4-key-matchups-watch-bengals-120500767.html"
+     "title": "3 throws that reveal Sanders' promising development: 10 Tuesday Takes",
+     "summary": "Shedeur Sanders showed significant growth in decision-making during the Browns' win over the Bengals, demonstrating the ability to manage pressure and avoid costly mistakes in high-leverage situations.",
+     "pubDate": "2026-12-09T13:50:35.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/3-throws-reveal-sanders-promising-100201204.html"
     },
     {
-     "title": "Commanders, Titans create history in Week 13 game",
-     "summary": "The Commanders and Titans created some crazy history on Sunday.",
-     "pubDate": "2026-12-09T12:04:27.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/commanders-titans-create-history-week-120427760.html"
+     "title": "UFC analyst: Diego Lopes received 'pretty hard draw' with Charles Oliveira fight",
+     "summary": "Chael Sonnen is surprised to see Diego Lopes get Charles Oliveira for his lightweight debut.",
+     "pubDate": "2026-12-09T13:50:29.000Z",
+     "link": "https://sports.yahoo.com/mma/articles/ufc-analyst-diego-lopes-received-135029183.html"
     }
    ]
   }
