@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T19:50:54.316Z",
+ "generatedAt": "2026-12-09T20:58:40.736Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
      "summary": "The Federal Reserve hiked interest rates on Wednesday in an effort to beat back a monthslong surge of inflation.",
-     "pubDate": "2026-12-09T19:42:08.000Z",
+     "pubDate": "2026-12-09T19:58:02.000Z",
      "link": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377"
     },
     {
@@ -27,28 +27,28 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "McConnell speaks on the Senate floor for first time since June hospitalization",
-     "summary": "McConnell, who is retiring, was responding to Sen. John Barrasso's tribute.",
-     "pubDate": "2026-12-09T17:59:44.000Z",
-     "link": "https://abcnews.com/Politics/mcconnell-speaks-senate-floor-time-june-hospitalization/story?id=138790766"
+     "title": "House passes its funding bill as Republican tensions persist over potential shutdown",
+     "summary": "House passes bill to fund the government into March but tensions with Senate Republicans over their version could push the government into shutdown by Friday deadline.",
+     "pubDate": "2026-12-09T19:41:31.000Z",
+     "link": "https://abcnews.com/Politics/tensions-house-senate-republicans-push-government-shutdown/story?id=138786452"
     },
     {
-     "title": "12, 14-year-old suspects detained in alleged car theft ring in New Mexico",
-     "summary": "Police in Santa Fe, New Mexico, said they broke up a car theft operation that was allegedly being run by a group of boys whose ages ranged from 12 to 14.",
-     "pubDate": "2026-12-09T19:13:42.000Z",
-     "link": "https://abcnews.com/US/police-break-alleged-juvenile-car-theft-ring-new/story?id=138787385"
+     "title": "Man who falsely posed as pilot for free flights sentenced to 6 months in prison",
+     "summary": "Federal prosecutors said Dallas Pokornik took 245 free trips on three U.S. airlines as part of his yearslong, \"extensive\" fraud scheme.",
+     "pubDate": "2026-12-09T20:25:22.000Z",
+     "link": "https://abcnews.com/US/man-falsely-posed-pilot-free-flights-sentenced/story?id=138793028"
+    },
+    {
+     "title": "WATCH: 'Bad Santa': Man in red rescued, arrested after getting stuck in chimney",
+     "summary": "California deputies rescued a burglary suspect dressed in a red coat after he got stuck in a chimney, somewhere between the roof and living room, early Tuesday morning.",
+     "pubDate": "2026-12-09T20:42:08.000Z",
+     "link": "https://abcnews.com/video/138796891/"
     },
     {
      "title": "WATCH: 91-year-old soccer coach wins state championship",
      "summary": "Miller Bugliari just wrapped up his 66th year coaching New Jersey's Pingry School soccer team, capping off a 25-0 season with a state title.",
      "pubDate": "2026-12-09T12:08:48.000Z",
      "link": "https://abcnews.com/video/138780476/"
-    },
-    {
-     "title": "WATCH: Ceiling collapses on firefighters inside burning home, and still rescue animals",
-     "summary": "Firefighters saved three people, six dogs and four cats from the Fresno, California, home.",
-     "pubDate": "2026-12-09T01:32:05.000Z",
-     "link": "https://abcnews.com/video/138770484/"
     }
    ]
   },
@@ -66,28 +66,16 @@
    ],
    "items": [
     {
-     "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
-     "summary": "Wall Street followed global markets higher early following a two-day sell-off of Nvidia and other artificial intelligence stocks that dragged Wall Street benchmarks lower",
-     "pubDate": "2026-12-08T13:48:21.000Z",
-     "link": "https://abcnews.com/US/wireStory/wall-street-global-markets-higher-early-tuesday-after-138746065"
+     "title": "Democrats are on the cusp of generational change as Schumer, Pelosi make way for new leaders",
+     "summary": "Democrat Chuck Schumer’s decision to step down may seem obvious to Americans who look forward to retirement",
+     "pubDate": "2026-12-09T19:11:52.000Z",
+     "link": "https://abcnews.com/US/wireStory/democrats-cusp-generational-change-schumer-pelosi-make-new-138793464"
     },
     {
-     "title": "Former NBA star Malik Beasley expected to change his plea to guilty over gambling charges",
-     "summary": "Former NBA player Malik Beasley is expected to change his plea to guilty on charges that he altered his play in certain games to enrich sports bettors and ease his own debts",
-     "pubDate": "2026-12-09T14:29:20.000Z",
-     "link": "https://abcnews.com/US/wireStory/former-nba-star-malik-beasley-expected-change-plea-138776226"
-    },
-    {
-     "title": "Comic book icon Frank Miller, creator of 'Sin City' and '300,' dies at 69",
-     "summary": "Frank Miller, the legendary comic book artist and filmmaker known for works like “300,” “Sin City,” and “Batman: The Dark Knight Returns,” has died at 69",
-     "pubDate": "2026-12-09T06:38:19.000Z",
-     "link": "https://abcnews.com/US/wireStory/comic-book-icon-frank-miller-creator-sin-city-138760276"
-    },
-    {
-     "title": "The Latest: Supreme Court weighs deportations of people to countries other than their own",
-     "summary": "The Supreme Court is hearing arguments on the deportation of people to countries other than their own, a key feature of President Donald Trump’s immigration policy in his second term",
-     "pubDate": "2026-12-09T15:52:30.000Z",
-     "link": "https://abcnews.com/US/wireStory/latest-supreme-court-weighs-deportations-people-countries-138783540"
+     "title": "Megaspeed distances itself from Chinese CEO accused in scheme to divert Nvidia chips to China",
+     "summary": "Megaspeed is distancing itself from a Chinese electronics executive accused of working on its behalf to divert computer servers containing Nvidia’s high-powered artificial intelligence chips to China",
+     "pubDate": "2026-12-09T17:48:29.000Z",
+     "link": "https://abcnews.com/US/wireStory/megaspeed-distances-chinese-ceo-accused-scheme-divert-nvidia-138793055"
     },
     {
      "title": "The House tees up a short-term government funding bill to avoid a looming shutdown",
@@ -96,10 +84,22 @@
      "link": "https://abcnews.com/US/wireStory/house-tees-short-term-government-funding-bill-avoid-138792871"
     },
     {
-     "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
-     "summary": "Treasury Secretary Scott Bessent has announced that a global network of so-called illicit shipping facilitators is the latest target of the Trump administration’s monthslong economic campaign against Iran",
-     "pubDate": "2026-12-08T16:48:01.000Z",
-     "link": "https://abcnews.com/US/wireStory/us-sanctions-global-network-helped-transport-iranian-oil-138754461"
+     "title": "Why the Federal Reserve has historically been independent of the White House",
+     "summary": "An email from the White House is the latest extraordinary attempt by President Donald Trump to exert pressure on the U.S. Federal Reserve, an independent institution that holds substantial and apolitical influence over the nation’s economy",
+     "pubDate": "2026-12-09T17:48:32.000Z",
+     "link": "https://abcnews.com/US/wireStory/federal-reserve-historically-independent-white-house-138792552"
+    },
+    {
+     "title": "Relentless blackouts hit US Virgin Islands as residents demand emergency declaration",
+     "summary": "Residents in the U.S. Virgin Islands are facing daily power outages and blackouts, leading to a health and economic crisis",
+     "pubDate": "2026-12-09T17:48:36.000Z",
+     "link": "https://abcnews.com/US/wireStory/relentless-blackouts-hit-us-virgin-islands-residents-demand-138791711"
+    },
+    {
+     "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+     "summary": "The tight black “revenge dress” that Princess Diana wore on the day the world learned about her estranged husband’s infidelity has sold at auction for nearly $7.2 million",
+     "pubDate": "2026-12-09T17:48:35.000Z",
+     "link": "https://abcnews.com/US/wireStory/princess-dianas-iconic-black-revenge-dress-sells-auction-138791738"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
+     "title": "Fed raises rates despite Trump's push for cuts",
+     "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
+     "pubDate": "2026-12-09T20:56:12.000Z",
+     "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+    },
+    {
+     "title": "House passes narrow short-term funding bill to avoid shutdown",
+     "summary": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
+     "pubDate": "2026-12-09T20:24:52.000Z",
+     "link": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+    },
+    {
+     "title": "Pediatric group recommends earlier measles vaccine for some babies",
+     "summary": "An early dose of the MMR vaccine may be appropriate for some infants, the American Academy of Pediatrics said Wednesday.",
+     "pubDate": "2026-12-09T20:11:50.000Z",
+     "link": "https://www.cbsnews.com/news/measles-vaccine-american-academy-pediatrics-new-guidelines-mmr/"
+    },
+    {
      "title": "Kash Patel traveled to Russia on unannounced trip",
      "summary": "Patel's trip marked the first visit to Russia by an FBI director since Robert Mueller traveled there in 2013.",
      "pubDate": "2026-12-09T19:50:35.000Z",
      "link": "https://www.cbsnews.com/news/kash-patel-russia-fbi/"
     },
     {
-     "title": "Fed raises rates despite Trump's push for cuts",
-     "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
-     "pubDate": "2026-12-09T19:46:30.000Z",
-     "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
-    },
-    {
-     "title": "House passes narrow short-term funding bill to avoid shutdown",
-     "summary": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
-     "pubDate": "2026-12-09T19:44:48.000Z",
-     "link": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+     "title": "FBI Director Kash Patel made unannounced trip to Russia",
+     "summary": "FBI Director Kash Patel paid a visit to Russia on official FBI business, multiple sources told CBS News. CBS News' Sarah Lynch has more.",
+     "pubDate": "2026-12-09T19:49:33.000Z",
+     "link": "https://www.cbsnews.com/video/kash-patel-made-unannounced-trip-to-russia/"
     },
     {
      "title": "Ex-VIP host claims FanDuel targeted \"problem gamblers,\" including Jontay Porter",
      "summary": "Frank Cardenas, a former VIP host for FanDuel, claimed the company targeted \"problem gamblers\" with lavish gifts and cash bonuses, including former NBA player Jontay Porter. FanDuel said Cardenas' accusations are a \"smokescreen\" to hide his actions at the company and that he was fired for \"misconduct.\"",
      "pubDate": "2026-12-09T19:42:16.000Z",
      "link": "https://www.cbsnews.com/video/ex-vip-host-claims-fanduel-targeted-problem-gamblers-including-jontay-porter/"
-    },
-    {
-     "title": "Houses passes short-term funding bill with government shutdown looming",
-     "summary": "The House on Wednesday passed a short-term spending bill, sending the legislation to the Senate with a Friday deadline to avert a government shutdown. CBS News' Nikole Killion has more",
-     "pubDate": "2026-12-09T19:35:50.000Z",
-     "link": "https://www.cbsnews.com/video/houses-passes-short-term-funding-bill-with-government-shutdown-looming/"
-    },
-    {
-     "title": "Fed raises interest rates by 0.25% despite pressure from Trump",
-     "summary": "The Federal Reserve announced Wednesday that it would raise interest rates by 0.25%. CBS News' Kelly O'Grady and Nancy Cordes have more.",
-     "pubDate": "2026-12-09T19:24:54.000Z",
-     "link": "https://www.cbsnews.com/video/fed-raises-interest-rates-by-025/"
     }
    ]
   },
@@ -173,10 +173,28 @@
    ],
    "items": [
     {
+     "title": "Philadelphia makes Ryan Richter permanent coach after historic late-season surge",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T18:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOamt1al9ja1ZPWmItbUxydGN3dkxyczVIT0lnU3hYOEJaT1Q2QmQybEdGVE8xdUJFd0kyX2hxX1ZlTFQ4ajJWNWVhZUMyZ0Y2NkNuR0VLcFhIYXE3X3Q0eGN1MjhPUmozaUtMSmc5ZGNzZzNNUVVyVG80cDA0aWJLdldMRERoWnl5aUJ5U05tMWZnNTVv?oc=5"
+    },
+    {
+     "title": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T19:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMC1HT0k5aVJHS3g3VnpJY0JYU2ZRakFWLTY3MGI4c3NDZjVFbEt3ZXhKMkRiZHAxaUdoc0d2RHIwbFFWRUFHODZNMGhZeGNPQW8wMmFIXzRmTFlrMUNoT1VGYkpzR3FvbF9RNEliTnlHLW1ydGF2SlZzUmlzdTRMNUVHeXljT2l1UGVqMWRRVXBZRTc0QlBxeG0wS2R2SXN0?oc=5"
+    },
+    {
      "title": "Texans place RB David Montgomery on injured reserve with foot injury",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T17:43:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHV2bGV5TnRiS3A2MEl3WUhMR2hKMDBiN0VCTll6MW9pZWZ5em1XQi15QVoydEU3QkFtd2M5Z29yRFM3VzdRZVI2Y21GbjlxOVBtZDUtZEFORVBSYmxVeU9BaWFWMUM4bEpsVnBHRW1CWWlncXJGNjh0Q1laUG1ONVdCRzVvcnR6MjBsVE5PUWEycGEzM2s4?oc=5"
+    },
+    {
+     "title": "Browns' Sanders, always confident, says Monken's belief 'helpful'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T19:48:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGdmUkZVZzhWSFpKQ0pRaGRHRTdxSFFWZTdhWDJsN0dpUDdvY19iQ1YzdTNxQ19lM1BlanZfU1NzUDE3WkY5ZTA3S1pEMzFjNTQ2LXpmZDhWTWhWaHg0VEI4QXptZUV4OHo3Njl3OEZGeTZEb1ZNU1NlMTlOOGNlNjBJQ3Uzd0l2bzZsMmFDUGZMY0w4cVJGcHFmRFdqalpLWnowczln?oc=5"
     },
     {
      "title": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
@@ -189,24 +207,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T17:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSHBRSjBMeHl4dS1GZWtjWUdGOTFNaE1JYThmNTRQRFpoRWlqT09zSklibmxiNEYtVGlSZ1hKTm9UeGxJbERISGVKUkdMTEtodUtUbGMtd0dPSWNaaE1wcHQwMWxUQktudldmR1ZucldnLTJiemg0d1VXc0hyZk5iQjMyaHFqakVtakNtVzRkUm41SnRIVXc3Skx1Uk9QZW9sdHZVMjR0WFJEZVlVczM3eXRxNA?oc=5"
-    },
-    {
-     "title": "UMass Lowell 63-62 Sacred Heart (Dec 9, 2026) Final Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T16:02:58.000Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZR18zUDM2R1hhTURZRXVvNzNJMXpZTnJycVIwX0piN2J6RXF4aVlibGNpQmxBUDJNd1RvUDdOUk8xc3k3SFFxOWFKb3hOSGdPbFhJclhYREpjWVBmRDNuY2FkbHRCc1pOVUswM2IzSFByTmdLNG4w?oc=5"
-    },
-    {
-     "title": "Champions League live updates: Arsenal vs. Real Madrid, Liverpool vs. Porto",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T19:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGV6eS0wYUNZRVFGX1JoeEZITUE5TXAzeDh0UmNfenhIRlNOc1RJbUNPUHNqQkZwVExNOU12MnVnQlVGeHliTGM4WkhXUWFqMmVXY05IV0VRbWt0REdMUElLMnhqOEVVYVhydmdUaHM0Ry1qTHZkMUJIQm83aGR2alctV0NRakhWdTJURGVfbTZiVV9jOWRFbzFMTmZxZw?oc=5"
-    },
-    {
-     "title": "Facts vs. Feelings: Six players who can help you win this week and two that won't",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T14:30:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDU1bFZnUWQ2MXRSNzJnd0ZrNzVoNng0Q0hiX3RuRDFQWlYtVzFUbE5fSVZWYjZ0bXhQVTVRa1BwNzZ1T0IzMzY2SjZ6c2NrVU9wZmx3NktaUC1WZzh3Ulc2d3dFTGhPazFNTWwyMWVwWm5pdGcyUjRnQ2lNYTZVa1FZdTkwclFMTFdhVktsdFFzN2pvXy01M1R0RQ?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
-     "summary": "Marco Rubio called Volodymyr Zelenskyy \"ungrateful\" after the Ukraine leader claimed Donald Trump does not want his country to win its war against Russia.",
-     "pubDate": "2026-12-09T19:35:03.000Z",
-     "link": "https://www.foxnews.com/politics/rubio-says-zelenskyy-ungrateful-claims-trump-doesnt-want-ukraine-win"
+     "title": "US warns deadly Somalia clashes could embolden terrorists as NATO member denies F-16 strikes",
+     "summary": "The United States warns the Baidoa fighting in Somalia \"risks empowering terrorist groups\" as Turkey denies claims its F-16s conducted airstrikes.",
+     "pubDate": "2026-12-09T20:43:13.000Z",
+     "link": "https://www.foxnews.com/world/us-warns-deadly-somalia-clashes-embolden-terrorists-nato-member-denies-f-16-strikes"
     },
     {
-     "title": "My college coach gave me a chance. The Protect College Sports Act gives others that shot",
-     "summary": "A Tulane University beach volleyball player says the NCAA transfer portal and NIL squeeze high school recruits like her brother out of college sports.",
-     "pubDate": "2026-12-09T19:34:30.000Z",
-     "link": "https://www.foxnews.com/opinion/college-coach-gave-chance-protect-college-sports-act-gives-others-shot"
+     "title": "Famous national park lakes to limit daily visitors as peak crowds top 1,000 an hour",
+     "summary": "Parks Canada is planning to limit daily visitors at Moraine Lake at 6,000 by 2029 as crowds top 9,200 and shuttles replace personal vehicles in Banff National Park.",
+     "pubDate": "2026-12-09T20:36:23.000Z",
+     "link": "https://www.foxnews.com/travel/famous-national-park-lakes-limit-daily-visitors-peak-crowds-top-1000-hour"
     },
     {
-     "title": "Jim Furyk receives Hall of Fame inductee news from his father during trick interview in emotional scene",
-     "summary": "Jim Furyk thought he was discussing the 2027 Ryder Cup when his father, Mike, delivered the emotional World Golf Hall of Fame news, ending with a hug.",
-     "pubDate": "2026-12-09T19:28:16.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/jim-furyk-receives-hall-fame-inductee-news-father-trick-interview-emotional-scene"
+     "title": "Charley Hull drains a putt and then takes aim at 'half-naked' Sweeney critics & petty college football drama!",
+     "summary": "Charley Hull drained the winning putt in Tiger's TGL Golf League, then doubled down on her defense of Sydney Sweeney's controversial gambling ad.",
+     "pubDate": "2026-12-09T20:33:59.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/charley-hull-drains-putt-takes-aim-half-naked-sweeney-critics-petty-college-football-drama"
     },
     {
-     "title": "AI toys face Christmas crackdown after safety failures",
-     "summary": "Amazon and eBay are restricting AI toys for kids after all five failed Common Sense Media safety checks, with some encouraging secrecy from parents.",
-     "pubDate": "2026-12-09T19:24:34.000Z",
-     "link": "https://www.foxnews.com/tech/ai-toys-face-christmas-crackdown-safety-failures"
+     "title": "Over 1 million Americans unknowingly carry a gene that raises cancer risk, experts warn",
+     "summary": "Lynch syndrome affects 1 in 280 people, raising colorectal, uterine and ovarian cancer risks, yet 80% of U.S. adults don't know which cancers it causes.",
+     "pubDate": "2026-12-09T20:28:10.000Z",
+     "link": "https://www.foxnews.com/health/over-one-million-americans-unknowingly-carry-gene-raises-cancer-risk-experts-warn"
     },
     {
-     "title": "The Fed just threw a wrench in Trump's promise to lower costs for Americans",
-     "summary": "Donald Trump pushed for lower borrowing costs, but the Federal Reserve raised interest rates to fight stubborn inflation, clashing with Kevin Warsh.",
-     "pubDate": "2026-12-09T19:22:07.000Z",
-     "link": "https://www.foxnews.com/politics/fed-threw-wrench-trumps-promise-lower-costs-americans"
+     "title": "Communists call for Mamdani to resign",
+     "summary": "Protesters outside Gracie Mansion demanded New York City Mayor Zohran Mamdani resign over the Fulton and Elliott-Chelsea Houses plan, alleging a land grab.",
+     "pubDate": "2026-12-09T20:28:03.000Z",
+     "link": "https://www.foxnews.com/politics/communists-call-mamdani-resign"
     },
     {
-     "title": "Russiagate target accuses Obama-era FBI of ‘jaw-dropping’ bid to derail Trump after new ‘honey pot’ doc dump",
-     "summary": "The White House declassified Crossfire Hurricane files showing 13 FBI employees referred for misconduct over the Russia probe's \"thin\" evidence.",
-     "pubDate": "2026-12-09T19:21:37.000Z",
-     "link": "https://www.foxnews.com/politics/russiagate-target-accuses-obama-era-fbi-jaw-dropping-bid-derail-trump-after-new-honey-pot-doc-dump"
+     "title": "Brian Windhorst addresses criticism of Christian 'blasphemy' over LeBron James book title | Bobby Burack",
+     "summary": "Josh Hart calls Brian Windhorst's LeBron James book title \"The King James Bible\" outrageous, and Windhorst's response is raising plenty of eyebrows.",
+     "pubDate": "2026-12-09T20:25:09.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/brian-windhorst-addresses-criticism-christian-blasphemy-lebron-james-book-title-bobby-burack"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "California fitness trainer, mother of 2 killed in murder-suicide at gated retirement community",
+     "summary": "A GoFundMe for slain Southern California trainer Katarzyna Wasikowski-Serrano topped $40,000 for her daughters after the Laguna Woods Village gym shooting.",
+     "pubDate": "2026-12-09T20:24:46.000Z",
+     "link": "https://www.foxnews.com/us/california-fitness-trainer-mother-2-killed-murder-suicide-gated-retirement-community"
+    },
     {
      "title": "TSA bans English Christmas crackers from checked and carry-on bags",
      "summary": "The Transportation Security Administration bans English Christmas crackers from checked and carry-on bags, grouping the festive tubes with fireworks.",
@@ -303,12 +309,6 @@
      "summary": "Gabby Petito and Amanda Mayne's families appeal to the Utah Supreme Court Wednesday, arguing its constitution bars limits on wrongful death recovery.",
      "pubDate": "2026-12-09T15:43:25.000Z",
      "link": "https://www.foxnews.com/us/michael-ruiz-hearing-legal-roadblock-gabby-petito-family-looms-charlie-kirk"
-    },
-    {
-     "title": "Mother allegedly shoots and kills 2 girls fighting in Columbus, Ohio, leaving mayor 'furious'",
-     "summary": "Allesha Young, 37, allegedly opened fire on two girls fighting outside Weinland Park Elementary in Columbus, with police recovering a firearm at the scene.",
-     "pubDate": "2026-12-09T15:33:38.000Z",
-     "link": "https://www.foxnews.com/us/mother-allegedly-shoots-kills-2-girls-fighting-columbus-ohio-leaving-mayor-furious"
     }
    ]
   },
@@ -332,16 +332,16 @@
      "link": "https://www.nbcnews.com/now/video/federal-reserve-hikes-interest-rates-for-second-time-this-year-274967109779"
     },
     {
-     "title": "Secretary Rubio holds a press conference",
-     "summary": "Watch live coverage as Secretary of State Marco Rubio holds a press conference.",
-     "pubDate": "2026-12-09T16:20:54.000Z",
-     "link": "https://www.nbcnews.com/video/watch-live-secretary-rubio-holds-a-press-conference-274949701973"
+     "title": "US Accuses Chinese CEO of Smuggling Nvidia AI Chips to China",
+     "summary": "An indictment unsealed by the Justice Department alleges that a businessman with ties to the Chinese military conspired to help Megaspeed get hold of Nvidia’s high powered chips and divert them to China. Nvidia CEO Jensen Huang testified last week that he did not believe that Alice Huang, the Megaspeed executive that he had an affair with, was diverting chips to China. NBC’s Brian Cheung reports…",
+     "pubDate": "2026-12-09T12:13:54.000Z",
+     "link": "https://www.today.com/video/chinese-ceo-charged-in-nvidia-chip-smuggling-scheme-274934853611"
     },
     {
-     "title": "Supreme Court weighs policy that deports migrants to third-party countries",
-     "summary": "The Supreme Court is weighing the legality of a Trump administration policy that sent almost 30,000 immigrants to “third countries.” NBC News’ Gary Grumbach details when a decision could be reached and how it may affect people currently in detention.",
-     "pubDate": "2026-12-09T17:45:33.000Z",
-     "link": "https://www.nbcnews.com/video/supreme-court-hears-challenge-to-rapid-third-country-deportations-274958405887"
+     "title": "Pediatricians recommend measles vaccine for some babies as young as 6 months",
+     "summary": "Parents should consider an early measles vaccine dose for babies ages 6 to 11 months before traveling within the U.S., the the American Academy of Pediatrics said.",
+     "pubDate": "2026-12-09T18:34:57.000Z",
+     "link": "https://www.nbcnews.com/health/health-news/babies-6-months-get-early-measles-shots-pediatricians-rcna613696"
     },
     {
      "title": "Iran-backed Houthi strike on Saudi skyscraper injures at least 13",
@@ -350,16 +350,16 @@
      "link": "https://www.today.com/video/iran-backed-houthi-strike-on-saudi-skyscraper-injures-at-least-13-274941509752"
     },
     {
-     "title": "US Accuses Chinese CEO of Smuggling Nvidia AI Chips to China",
-     "summary": "An indictment unsealed by the Justice Department alleges that a businessman with ties to the Chinese military conspired to help Megaspeed get hold of Nvidia’s high powered chips and divert them to China. Nvidia CEO Jensen Huang testified last week that he did not believe that Alice Huang, the Megaspeed executive that he had an affair with, was diverting chips to China. NBC’s Brian Cheung reports…",
-     "pubDate": "2026-12-09T12:13:54.000Z",
-     "link": "https://www.today.com/video/chinese-ceo-charged-in-nvidia-chip-smuggling-scheme-274934853611"
-    },
-    {
      "title": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
      "summary": "The New York City police department said it would deploy 100 more officers into the subway after the deadly beating of Brooklyn chef Jacky Liang, who was attacked the day before Thanksgiving and ultimately died from his extensive injuries.",
      "pubDate": "2026-12-09T01:15:17.000Z",
      "link": "https://www.nbcnews.com/video/nypd-deploying-100-more-officers-to-the-subway-after-deadly-attack-on-jacky-liang-274914885859"
+    },
+    {
+     "title": "See the long-awaited first images from NASA’s Nancy Grace Roman Space Telescope",
+     "summary": "NASA is going wide-screen.",
+     "pubDate": "2026-12-07T20:55:38.000Z",
+     "link": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088"
     }
    ]
   },
@@ -377,7 +377,7 @@
    ],
    "items": [
     {
-     "title": "Ohio mom accused of fatally shooting two girls involved in fight with her daughter",
+     "title": "Ohio mom accused of fatally shooting 2 girls involved in fight with her daughter",
      "summary": "An Ohio mother has been charged with murder after two girls who were involved in a fight with her daughter were shot and killed, according to court documents.",
      "pubDate": "2026-12-09T16:37:16.000Z",
      "link": "https://www.nbcnews.com/news/us-news/ohio-mom-accused-murdering-two-girls-fight-daughter-rcna613673"
@@ -435,10 +435,28 @@
    ],
    "items": [
     {
+     "title": "Philadelphia makes Ryan Richter permanent coach after historic late-season surge",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T18:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOamt1al9ja1ZPWmItbUxydGN3dkxyczVIT0lnU3hYOEJaT1Q2QmQybEdGVE8xdUJFd0kyX2hxX1ZlTFQ4ajJWNWVhZUMyZ0Y2NkNuR0VLcFhIYXE3X3Q0eGN1MjhPUmozaUtMSmc5ZGNzZzNNUVVyVG80cDA0aWJLdldMRERoWnl5aUJ5U05tMWZnNTVv?oc=5"
+    },
+    {
+     "title": "Bears coach Johnson says CB Stevenson's release in 'best interest of everybody'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T19:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMC1HT0k5aVJHS3g3VnpJY0JYU2ZRakFWLTY3MGI4c3NDZjVFbEt3ZXhKMkRiZHAxaUdoc0d2RHIwbFFWRUFHODZNMGhZeGNPQW8wMmFIXzRmTFlrMUNoT1VGYkpzR3FvbF9RNEliTnlHLW1ydGF2SlZzUmlzdTRMNUVHeXljT2l1UGVqMWRRVXBZRTc0QlBxeG0wS2R2SXN0?oc=5"
+    },
+    {
      "title": "Texans place RB David Montgomery on injured reserve with foot injury",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T17:43:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHV2bGV5TnRiS3A2MEl3WUhMR2hKMDBiN0VCTll6MW9pZWZ5em1XQi15QVoydEU3QkFtd2M5Z29yRFM3VzdRZVI2Y21GbjlxOVBtZDUtZEFORVBSYmxVeU9BaWFWMUM4bEpsVnBHRW1CWWlncXJGNjh0Q1laUG1ONVdCRzVvcnR6MjBsVE5PUWEycGEzM2s4?oc=5"
+    },
+    {
+     "title": "Browns' Sanders, always confident, says Monken's belief 'helpful'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-09T19:48:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGdmUkZVZzhWSFpKQ0pRaGRHRTdxSFFWZTdhWDJsN0dpUDdvY19iQ1YzdTNxQ19lM1BlanZfU1NzUDE3WkY5ZTA3S1pEMzFjNTQ2LXpmZDhWTWhWaHg0VEI4QXptZUV4OHo3Njl3OEZGeTZEb1ZNU1NlMTlOOGNlNjBJQ3Uzd0l2bzZsMmFDUGZMY0w4cVJGcHFmRFdqalpLWnowczln?oc=5"
     },
     {
      "title": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
@@ -451,24 +469,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-09T17:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSHBRSjBMeHl4dS1GZWtjWUdGOTFNaE1JYThmNTRQRFpoRWlqT09zSklibmxiNEYtVGlSZ1hKTm9UeGxJbERISGVKUkdMTEtodUtUbGMtd0dPSWNaaE1wcHQwMWxUQktudldmR1ZucldnLTJiemg0d1VXc0hyZk5iQjMyaHFqakVtakNtVzRkUm41SnRIVXc3Skx1Uk9QZW9sdHZVMjR0WFJEZVlVczM3eXRxNA?oc=5"
-    },
-    {
-     "title": "UMass Lowell 63-62 Sacred Heart (Dec 9, 2026) Final Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T16:02:58.000Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZR18zUDM2R1hhTURZRXVvNzNJMXpZTnJycVIwX0piN2J6RXF4aVlibGNpQmxBUDJNd1RvUDdOUk8xc3k3SFFxOWFKb3hOSGdPbFhJclhYREpjWVBmRDNuY2FkbHRCc1pOVUswM2IzSFByTmdLNG4w?oc=5"
-    },
-    {
-     "title": "Champions League live updates: Arsenal vs. Real Madrid, Liverpool vs. Porto",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T19:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGV6eS0wYUNZRVFGX1JoeEZITUE5TXAzeDh0UmNfenhIRlNOc1RJbUNPUHNqQkZwVExNOU12MnVnQlVGeHliTGM4WkhXUWFqMmVXY05IV0VRbWt0REdMUElLMnhqOEVVYVhydmdUaHM0Ry1qTHZkMUJIQm83aGR2alctV0NRakhWdTJURGVfbTZiVV9jOWRFbzFMTmZxZw?oc=5"
-    },
-    {
-     "title": "Facts vs. Feelings: Six players who can help you win this week and two that won't",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-09T14:30:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDU1bFZnUWQ2MXRSNzJnd0ZrNzVoNng0Q0hiX3RuRDFQWlYtVzFUbE5fSVZWYjZ0bXhQVTVRa1BwNzZ1T0IzMzY2SjZ6c2NrVU9wZmx3NktaUC1WZzh3Ulc2d3dFTGhPazFNTWwyMWVwWm5pdGcyUjRnQ2lNYTZVa1FZdTkwclFMTFdhVktsdFFzN2pvXy01M1R0RQ?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Ravens designate Tyler Loop for return from IR",
-     "summary": "The Ravens may have a decision to make at kicker this week.",
-     "pubDate": "2026-12-09T19:44:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-designate-tyler-loop-for-return-from-ir"
+     "title": "Greg Rousseau out of Bills practice Wednesday",
+     "summary": "The Bills were missing their top pass rusher at practice on Wednesday.",
+     "pubDate": "2026-12-09T20:37:09.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-out-of-bills-practice-wednesday"
     },
     {
-     "title": "Deebo Samuel, Mike Evans won't practice Wednesday for 49ers",
-     "summary": "As the 49ers begin their practice week, they will still be without one of their key offensive weapons.",
-     "pubDate": "2026-12-09T19:40:50.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-mike-evans-wont-practice-wednesday-for-49ers"
+     "title": "Malik Willis could return to the lineup this week",
+     "summary": "Malik Willis returned to practice for the first time since landing on injured reserve Nov. 10 with a groin injury.",
+     "pubDate": "2026-12-09T20:29:01.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-could-return-to-the-lineup-this-week"
     },
     {
-     "title": "Ben Johnson: Releasing Tyrique Stevenson was best thing for everybody",
-     "summary": "The Bears waived cornerback Tyrique Stevenson on Tuesday and head coach Ben Johnson said on Wednesday that the move was in the \"best interests\" of all involved.",
-     "pubDate": "2026-12-09T19:31:36.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-releasing-tyrique-stevenson-was-best-thing-for-everybody"
+     "title": "Christian Barmore, Carlton Davis questionable for Patriots-Vikings",
+     "summary": "The Patriots may get two key defensive players back for Thursday night’s game against the Vikings.",
+     "pubDate": "2026-12-09T20:23:32.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-barmore-carlton-davis-questionable-for-patriots-vikings"
     },
     {
-     "title": "NFL Week 14 playoff scenarios: 49ers can clinch NFC West, Bills can clinch playoff berth",
-     "summary": "No NFL team has clinched a spot in the playoffs yet, but by Sunday night, two teams can.",
-     "pubDate": "2026-12-09T19:25:21.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-week-14-playoff-scenarios-49ers-can-clinch-nfc-west-bills-can-clinch-playoff-berth"
+     "title": "Broncos TE Caleb Lohner will finish season on IR",
+     "summary": "Broncos tight end Caleb Lohner will finish the season on injured reserve, Mike Klis of 9News reports.",
+     "pubDate": "2026-12-09T20:12:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-te-caleb-lohner-will-finish-season-on-ir"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Ravens designate Tyler Loop for return from IR",
-     "summary": "The Ravens may have a decision to make at kicker this week.",
-     "pubDate": "2026-12-09T19:44:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-designate-tyler-loop-for-return-from-ir"
+     "title": "Greg Rousseau out of Bills practice Wednesday",
+     "summary": "The Bills were missing their top pass rusher at practice on Wednesday.",
+     "pubDate": "2026-12-09T20:37:09.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-out-of-bills-practice-wednesday"
     },
     {
-     "title": "Deebo Samuel, Mike Evans won't practice Wednesday for 49ers",
-     "summary": "As the 49ers begin their practice week, they will still be without one of their key offensive weapons.",
-     "pubDate": "2026-12-09T19:40:50.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-mike-evans-wont-practice-wednesday-for-49ers"
+     "title": "Malik Willis could return to the lineup this week",
+     "summary": "Malik Willis returned to practice for the first time since landing on injured reserve Nov. 10 with a groin injury.",
+     "pubDate": "2026-12-09T20:29:01.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-could-return-to-the-lineup-this-week"
     },
     {
-     "title": "Ben Johnson: Releasing Tyrique Stevenson was best thing for everybody",
-     "summary": "The Bears waived cornerback Tyrique Stevenson on Tuesday and head coach Ben Johnson said on Wednesday that the move was in the \"best interests\" of all involved.",
-     "pubDate": "2026-12-09T19:31:36.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-releasing-tyrique-stevenson-was-best-thing-for-everybody"
+     "title": "Christian Barmore, Carlton Davis questionable for Patriots-Vikings",
+     "summary": "The Patriots may get two key defensive players back for Thursday night’s game against the Vikings.",
+     "pubDate": "2026-12-09T20:23:32.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-barmore-carlton-davis-questionable-for-patriots-vikings"
     },
     {
-     "title": "NFL Week 14 playoff scenarios: 49ers can clinch NFC West, Bills can clinch playoff berth",
-     "summary": "No NFL team has clinched a spot in the playoffs yet, but by Sunday night, two teams can.",
-     "pubDate": "2026-12-09T19:25:21.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-week-14-playoff-scenarios-49ers-can-clinch-nfc-west-bills-can-clinch-playoff-berth"
+     "title": "Broncos TE Caleb Lohner will finish season on IR",
+     "summary": "Broncos tight end Caleb Lohner will finish the season on injured reserve, Mike Klis of 9News reports.",
+     "pubDate": "2026-12-09T20:12:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-te-caleb-lohner-will-finish-season-on-ir"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Who Is Broc Feeney? Meet the Australian Champion Joining RFK Racing in NASCAR",
-     "summary": "At just 24 years old, Broc Feeney has already surpassed two Australian racing legends on the Supercars all-time wins list. Now, he's coming to NASCAR.",
-     "pubDate": "2026-12-09T19:43:28.000Z",
-     "link": "https://sports.yahoo.com/nascar/articles/broc-feeney-meet-australian-champion-194328145.html"
+     "title": "Mbappé takes a Champions League record from Messi with hot start for Real Madrid at Arsenal",
+     "summary": "LONDON (AP) — Kylian Mbappé extended his Champions League scoring streak to eight straight games by giving Real Madrid the lead after just 88 seconds against Arsenal on Wednesday, and then added a second inside 20 minutes in a stunning start for the Spanish club in north London. Mbappé first took a pass from Yan Diomande with little space in the goalmouth, then moved with quick feet from left to…",
+     "pubDate": "2026-12-09T20:49:43.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/mbapp-takes-champions-league-record-204943359.html"
     },
     {
-     "title": "Braves Jurickson Profar Makes Embarrassing Mistake In Winter Ball",
-     "summary": "Atlanta Braves fans are not going to be pleased with this",
-     "pubDate": "2026-12-09T19:40:53.000Z",
-     "link": "https://sports.yahoo.com/mlb/articles/braves-jurickson-profar-makes-embarrassing-194053227.html"
+     "title": "Zielinski suffers new Inter injury in Champions League",
+     "summary": "Inter have new injury problems to worry about, as Piotr Zielinski limped off just 24 minutes into their Champions League game against Borussia Dortmund.It kicked off at the Signal Iduna Park at 20.00 ...",
+     "pubDate": "2026-12-09T20:48:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/zielinski-suffers-inter-injury-champions-204800407.html"
     },
     {
-     "title": "Aurora, Roosevelt football combine to land five all-state selections",
-     "summary": "Five Portage County football players — three from Aurora and two from Roosevelt — earned all-state honors Dec. 9.",
-     "pubDate": "2026-12-09T19:40:46.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/aurora-roosevelt-football-combine-land-194046529.html"
+     "title": "Mike Vrabel gives injury updates on Tommy DeVito, Drake Maye, and other Patriots",
+     "summary": "New England’s head coach gave some updates ahead of the Patriots-Vikings game.",
+     "pubDate": "2026-12-09T20:47:17.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/mike-vrabel-gives-injury-updates-204717617.html"
     },
     {
-     "title": "Emmanuel Clase’s guilty verdict has new resonance amidst the lockout",
-     "summary": "Just over a century ago, Major League Baseball was nearly destroyed by the owners’ short-term greed. Rob Manfred should know this; he owes the existence of his job to it. Contrary to popular belief, the nickname “Black Sox” probably didn’t arise out of the infamous gambling scandal. There’s evidence to suggest that the 1919 White […]",
-     "pubDate": "2026-12-09T19:40:24.000Z",
-     "link": "https://sports.yahoo.com/betting/articles/emmanuel-clase-guilty-verdict-resonance-194024391.html"
+     "title": "Brendan Sorsby conveniently apologizes for betting scandal amid Senior Bowl talk",
+     "summary": "Brendan Sorsby is SO sorry for what he did. In totally unrelated news, he'll be in the 2027 NFL Draft.",
+     "pubDate": "2026-12-09T20:45:47.000Z",
+     "link": "https://sports.yahoo.com/betting/articles/brendan-sorsby-conveniently-apologizes-betting-204547413.html"
     },
     {
-     "title": "Shakhtar boost play-off bid with win in Bratislava",
-     "summary": "Shakhtar Donetsk secure their second win in the league phase of this season's Champions League as they beat Slovan Bratislava comfortably.",
-     "pubDate": "2026-12-09T19:40:09.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/shakhtar-boost-play-off-bid-194009886.html"
+     "title": "NFL news: Former first-round OL gets released, should Steelers pursue signing?",
+     "summary": "The Pittsburgh Steelers would be wise to pursue a newly released former first-round offensive lineman following his exit from the Green Bay Packers.",
+     "pubDate": "2026-12-09T20:45:20.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/nfl-news-former-first-round-204520898.html"
     },
     {
-     "title": "Exclusive | Yashasvi Jaiswal IPL trade: Delhi Capitals, Rajasthan Royals in a huddle over multi-player deal",
-     "summary": "Delhi Capitals have entered the race for Yashasvi Jaiswal, with Rajasthan Royals pushing for a multi-player deal involving David Miller, Ashutosh Sharma, Tristan Stubbs and Sameer Rizvi.",
-     "pubDate": "2026-12-09T19:40:00.000Z",
-     "link": "https://sports.yahoo.com/general/articles/exclusive-yashasvi-jaiswal-ipl-trade-194000456.html"
+     "title": "Stanford football's first bowl since 2018 is just the start for Andrew Luck",
+     "summary": "Stanford football finish 7-5, will play Oregon State in the Poinsettia Bowl in San Diego on Dec. 23. It's the Cardinal's first bowl game since 2018.",
+     "pubDate": "2026-12-09T20:45:08.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/stanford-footballs-first-bowl-since-204508272.html"
     }
    ]
   }
