@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T08:15:29.230Z",
+ "generatedAt": "2026-12-10T10:23:21.193Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "FBI Director Kash Patel makes rare visit to Russia, AG Todd Blanche confirms",
-     "summary": "Last weekend's trip marks the first by an FBI director since 2013.",
-     "pubDate": "2026-12-09T22:44:11.000Z",
-     "link": "https://abcnews.com/Politics/fbi-director-kash-patel-made-rare-visit-russia/story?id=138800441"
+     "title": "Judge to decide if Luigi Mangione will face separate state murder prosecution",
+     "summary": "Luigi Mangione, who pleaded guilty to federal charges of shooting CEO Brian Thompson, will learn Thursday whether state prosecutors can pursue charges against him.",
+     "pubDate": "2026-12-10T10:04:54.000Z",
+     "link": "https://abcnews.com/US/judge-decide-luigi-mangione-face-separate-state-murder/story?id=138794939"
     },
     {
-     "title": "Earth just experienced its warmest November on record by a wide margin",
-     "summary": "Record highs in global average temperature often occur during El Nino years.",
-     "pubDate": "2026-12-10T03:02:04.000Z",
-     "link": "https://abcnews.com/US/earth-experienced-warmest-november-record-noaa/story?id=138793613"
+     "title": "Thomas Markle Sr. to make 1st court appearance in Los Angeles",
+     "summary": "A federal grand jury in Los Angeles indicted Thomas Markle Sr. on two counts of possession of child sexual abuse material last month.",
+     "pubDate": "2026-12-10T10:07:30.000Z",
+     "link": "https://abcnews.com/GMA/News/thomas-markle-sr-transferred-california-set-make-1st/story?id=138796127"
     },
     {
      "title": "WATCH: Texas deputy injured after suspect set liquid on fire and throws it, police say",
@@ -117,9 +117,15 @@
    ],
    "items": [
     {
-     "title": "Outages impacting multiple state unemployment websites",
-     "summary": "Maryland Gov. Wes Moore appeared to acknowledge that the issue was widespread, writing that \"multiple states across the country, including Maryland, are currently managing outages in their unemployment insurance systems.\"",
-     "pubDate": "2026-12-10T05:53:00.000Z",
+     "title": "Rep. Raskin accuses Patel of cover-up after FBI data hacked",
+     "summary": "The likely incoming Democratic chair of the House Judiciary Committee accused FBI Director Kash Patel this week of trying to \"cover up\" the details of a recent cyberattack.",
+     "pubDate": "2026-12-10T09:45:05.000Z",
+     "link": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/"
+    },
+    {
+     "title": "Suspected AI cyberattacks hit multiple state unemployment websites",
+     "summary": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\"",
+     "pubDate": "2026-12-10T09:21:49.000Z",
      "link": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
     },
     {
@@ -145,12 +151,6 @@
      "summary": "Anthropic is banning users from using Claude to develop methods for breaking encryptions. CNET senior technology reporter Abrar Al-Heeti joins CBS News to discuss this and other tech stories.",
      "pubDate": "2026-12-10T03:32:20.000Z",
      "link": "https://www.cbsnews.com/video/anthropic-bans-users-using-claude-break-encryptions/"
-    },
-    {
-     "title": "NYC subway attack suspect had previous assault, gun, burglary arrests",
-     "summary": "About a third of minors who are arrested for felonies in New York City are re-arrested within a year, according to an analysis by city agencies.",
-     "pubDate": "2026-12-10T02:51:00.000Z",
-     "link": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
     }
    ]
   },
@@ -173,22 +173,22 @@
    ],
    "items": [
     {
+     "title": "Virgil van Dijk injury update: Andoni Iraola didn't 'risk' Liverpool defender",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T09:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclVfRWQybW9VcEY4QURnUnpUUFk5Ul9PX2hYNDl1QmdjS3lhWTlFRzREN0xkNWw0Z1BWYlFFR21zclR6RlFZVFFVWWFhZmZSNHQ3YzUtLTJBcmF6OFlyNU5nOEdFc1loMmdISHdHSklKVXZaZ3FJWGRRbHZFeFJ5YXA1SUxjVERoeVVxS3NnWHA4VnFBQU9waVJn?oc=5"
+    },
+    {
      "title": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T03:38:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEVLQWV6ajFzTVd5YTMteS0yMEFvOWIwVUlTWmRBTnlUcVlyY3J5d3BrT0ZZTVlyOFpvSGFGQkVkQmludGN0dWM1ZnNkVm1qVnBtcW5JTG1KZ2tzOXU4TjdoVXhkRUdhWXFpNGFXTHdMTEl2OHZxRUc1MkFkVkN5Uk5Bb2JxelFSaGRuRzhINVJaVE1BS1F4VzFEMk1lODg5QVUwWVo3alIwdjZU?oc=5"
     },
     {
-     "title": "Stars 3-0 Maple Leafs (Dec 9, 2026) Game Recap",
+     "title": "Bally's Corp. sues Athletics over Las Vegas stadium funding issues",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T03:45:17.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KaHg1RjlEUm90NU5IcWtGeEw4WW1JakR6SjFZbFRBTl9mM0ZBTWNEd29JcTRxRndZLTlqdGM1dHZTYl9ZOVkzN2o4WjNKbXJscUVadi1oa0U4ems?oc=5"
-    },
-    {
-     "title": "Giants' Kayvon Thibodeaux goes off after Boomer Esiason's critique",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T01:04:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUdXUS1WZXg1ekFxdkUyTzlROW54dV9pRW1fS2Ywd3lTb1pMUUdsV19hRnVKbG8yM2RRbkk3MGM5dlNCRW9EWEpPQlVKNUg5bW1LZUwwN25vbWVVMnJLdE5jR196RDd6emlEZWN2eFlEV3FOclk4S2dveWZWVk1kNlRBNEZHei1adm9UbUk2MzdnME5SaVJ4S3c2N25iUlE?oc=5"
+     "pubDate": "2026-12-10T02:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlJ1cW16c010cDFLMV9xbVQ0NFloSkNmSGZBUlo0QnZfQ1BrQ05OeUQ0b3g5X2J5amVUallnem9oY012aF9kZl9uYkNRdlRtVHpSRWVvbUwzVkpqeEp1azZRanFtQXRhdnExNFI4dnB4dUdhbnY1eTBISThHUUJNQXB0OVRlaGM0RG5yWHYxZG5yQnY0azBoNGk5OA?oc=5"
     },
     {
      "title": "Yale 98-47 Rhode Island College (Dec 9, 2026) Final Score",
@@ -197,10 +197,10 @@
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yX1BIMERCTE9DTzBkNmhHMWtOZlJMTWFqUEcwZWFzWEptUG1fc2k3YVB1NmFqZnJjMDNnZEFyX1lDN1pLU09tdkV6MUdvenRDbDdwTk9sdDN2UVlWWEVVOUdFb1VNLV9yUk9qUW94Q2lVX2JRd20w?oc=5"
     },
     {
-     "title": "Sacramento State 116-55 Bethesda (Dec 9, 2026) Final Score",
+     "title": "Giants' Kayvon Thibodeaux goes off after Boomer Esiason's critique",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T03:15:16.000Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dnJaVzJlY0JwRVM4b3Q0Nlg5aVBqeHhKYXROMkVPUFpnRFZUX0V3T2tveURKRnA2Y2FmbU9obl9WbVFHT1dpWVpvVTVtM2xYZ2FCbmNaRkJwSUdpcGVEQzZzUWQ0Mk9CYlVrVmdXdmFDTjR1am9r?oc=5"
+     "pubDate": "2026-12-10T01:04:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUdXUS1WZXg1ekFxdkUyTzlROW54dV9pRW1fS2Ywd3lTb1pMUUdsV19hRnVKbG8yM2RRbkk3MGM5dlNCRW9EWEpPQlVKNUg5bW1LZUwwN25vbWVVMnJLdE5jR196RDd6emlEZWN2eFlEV3FOclk4S2dveWZWVk1kNlRBNEZHei1adm9UbUk2MzdnME5SaVJ4S3c2N25iUlE?oc=5"
     },
     {
      "title": "Mourinho: 'Perfection' impossible, but Real Madrid on track atop UCL",
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Trump to be named honorary FBI special agent at Quantico graduation ceremony",
-     "summary": "President Donald Trump will be named an honorary FBI special agent at Quantico, joining past honorees like George W. Bush and Shaquille O'Neal.",
-     "pubDate": "2026-12-10T06:31:41.000Z",
-     "link": "https://www.foxnews.com/politics/trump-named-honorary-fbi-special-agent-quantico-graduation-ceremony"
+     "title": "HUGH HEWITT: JD Vance is fighting for young voters before AOC locks them down",
+     "summary": "Vice President Vance's Samford speech pitches young voters on home prices and school screens, leaving fans of Milton Friedman and Thomas Sowell uneasy.",
+     "pubDate": "2026-12-10T10:00:50.000Z",
+     "link": "https://www.foxnews.com/opinion/hugh-hewitt-jd-vance-fighting-young-voters-before-aoc-locks-them-down"
     },
     {
-     "title": "Pritzker renews call for Pete Hegseth to resign amid plan to cut Ukraine aid during shutdown: 'Negligence'",
-     "summary": "Illinois Gov. JB Pritzker renewed his call for Pentagon chief Pete Hegseth to resign over a memo threatening Ukraine military aid cuts if shutdown talks fail.",
-     "pubDate": "2026-12-10T06:10:39.000Z",
-     "link": "https://www.foxnews.com/politics/pritzker-renews-call-pete-hegseth-resign-amid-plan-cut-ukraine-aid-shutdown-negligence"
+     "title": "I escaped communism in East Germany. We can’t ignore the danger we face here in America",
+     "summary": "East German native who crossed Checkpoint Charlie in 1975 warns freedom can erode gradually, sharing his story in the memoir \"The Weight of Freedom.\"",
+     "pubDate": "2026-12-10T10:00:45.000Z",
+     "link": "https://www.foxnews.com/opinion/escaped-communism-east-germany-cant-ignore-danger-face-america"
     },
     {
-     "title": "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting",
-     "summary": "JD Vance warned Republicans they risk losing young Americans to socialism, citing declining homeownership and marriage rates and dimming economic optimism.",
-     "pubDate": "2026-12-10T04:35:28.000Z",
-     "link": "https://www.foxnews.com/politics/vance-warns-republicans-risk-losing-young-americans-socialism-details-el-sayed-meeting"
+     "title": "Jacky Liang’s murder raises uncomfortable questions about public safety",
+     "summary": "Jie Cai \"Jacky\" Liang was allegedly killed by three juveniles in a New York City subway, echoing Brian Watkins' 1990 murder and broken-windows policing.",
+     "pubDate": "2026-12-10T10:00:40.000Z",
+     "link": "https://www.foxnews.com/opinion/jacky-liang-murder-raises-uncomfortable-questions-public-safety"
     },
     {
-     "title": "Browns QB Shedeur Sanders sets the record straight on approach to reunion game with ex-coach Kevin Stefanski",
-     "summary": "Shedeur Sanders shrugs off facing ex-Browns coach Kevin Stefanski as the Falcons visit Cleveland, calling the reunion matchup \"just another game.\"",
-     "pubDate": "2026-12-10T03:54:53.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/browns-qb-shedeur-sanders-sets-record-straight-approach-reunion-game-ex-coach-kevin-stefanski"
+     "title": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum",
+     "summary": "Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward \"artistic excellence\" and away from DEI ahead of America 250.",
+     "pubDate": "2026-12-10T10:00:11.000Z",
+     "link": "https://www.foxnews.com/politics/rubio-deputy-teams-trump-economic-lieutenant-push-oust-dei-iconic-american-art-museum"
     },
     {
-     "title": "Jahmyr Gibbs' Week 14 status up in the air after head coach's comments: 'I don't know'",
-     "summary": "Detroit Lions running back Jahmyr Gibbs missed Wednesday's walk-through as coach Dan Campbell stays noncommittal on his ankle injury before Week 14.",
-     "pubDate": "2026-12-10T03:42:42.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/jahmyr-gibbs-week-14-status-air-head-coach-comments-dont-know"
+     "title": "Missouri family turns 21-reindeer farm into booming Christmas rental business charging over $2,000 per event",
+     "summary": "Renting real reindeer for Christmas can cost thousands of dollars, but a Missouri family spends the entire year caring for its animals and preparing for the holidays.",
+     "pubDate": "2026-12-10T09:14:05.000Z",
+     "link": "https://www.foxnews.com/family/rent-real-reindeer-christmas-business-missouri"
     },
     {
-     "title": "Trump honors heroic Israeli plumber who helped save 174 lives in touching Hanukkah celebration",
-     "summary": "Israeli plumber Yaniv Hayoun, who helped save 174 lives on Flydubai Flight 1073, got a White House tribute from Donald Trump at the Hanukkah celebration.",
-     "pubDate": "2026-12-10T03:24:16.000Z",
-     "link": "https://www.foxnews.com/politics/trump-honors-heroic-israeli-plumber-helped-save-174-lives-touching-hanukkah-celebration"
+     "title": "California parents fight hospital over its push for brain death testing for 18-month-old son",
+     "summary": "Justin and Ivy Carnegie say Rady Children's Hospital denied a religious exemption for brain death testing on their son Roone after he nearly drowned.",
+     "pubDate": "2026-12-10T08:51:58.000Z",
+     "link": "https://www.foxnews.com/us/california-parents-fight-hospital-toddler-brain-death-test"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "California parents fight hospital over its push for brain death testing for 18-month-old son",
+     "summary": "Justin and Ivy Carnegie say Rady Children's Hospital denied a religious exemption for brain death testing on their son Roone after he nearly drowned.",
+     "pubDate": "2026-12-10T08:51:58.000Z",
+     "link": "https://www.foxnews.com/us/california-parents-fight-hospital-toddler-brain-death-test"
+    },
     {
      "title": "Parents challenge Massachusetts school district over 'holiday-free' decoration rule in classrooms",
      "summary": "Parents challenged Monomoy Regional School District's holiday-free policy in Harwich, Massachusetts, citing student artwork bearing \"Merry Christmas.\"",
@@ -303,12 +309,6 @@
      "summary": "Witnesses say a Popeyes drive-thru dispute over extra sauce turned deadly in DeKalb County, Georgia, after a suspect threw a drink and fired a single shot.",
      "pubDate": "2026-12-10T00:30:59.000Z",
      "link": "https://www.foxnews.com/us/fight-over-dipping-sauce-popeyes-drive-thru-ends-grandmother-working-window-shot-dead-po"
-    },
-    {
-     "title": "Todd Blanche offers federal law enforcement surge for NYC subways as Mamdani rejects National Guard",
-     "summary": "Attorney General Todd Blanche offered a federal surge of FBI and DEA agents to secure the New York City subway, urging Zohran Mamdani to request help.",
-     "pubDate": "2026-12-09T23:44:08.000Z",
-     "link": "https://www.foxnews.com/us/todd-blanche-offers-federal-law-enforcement-surge-nyc-subways-mamdani-rejects-national-guard"
     }
    ]
   },
@@ -332,6 +332,12 @@
      "link": "https://www.nbcnews.com/nightly-news/video/montana-patient-has-six-figure-hospital-bill-reduced-to-zero-274990661855"
     },
     {
+     "title": "Eisenkot faces crucial vote to oust Netanyahu and form new Israeli government",
+     "summary": "Former Israeli military chief Gadi Eisenkot’s bid to become the next prime minister will face its final test Thursday, with lawmakers voting on whether his minority coalition government has the support to govern.",
+     "pubDate": "2026-12-10T08:41:00.000Z",
+     "link": "https://www.nbcnews.com/world/middle-east/prewrite-eisenkot-wins-key-vote-ensuring-will-israels-new-leader-bring-rcna612331"
+    },
+    {
      "title": "Fed raises interest rates despite pressure from President Trump",
      "summary": "The Federal Reserve raised a key interest rate by a quarter point despite heavy lobbying from President Trump to lower rates dramatically. NBC News’ Christine Romans reports on what the move could mean for borrowing costs for consumers.",
      "pubDate": "2026-12-10T00:00:34.000Z",
@@ -339,8 +345,8 @@
     },
     {
      "title": "Putin faces Russian public as questions mount over the Ukraine war",
-     "summary": "President Vladimir Putin will take questions from the Russian public and journalists Thursday, in what has become his trademark marathon, annual press conference.",
-     "pubDate": "2026-12-10T07:00:00.000Z",
+     "summary": "President Vladimir Putin is taking questions from the Russian public and journalists Thursday, in what has become his trademark marathon, annual press conference.",
+     "pubDate": "2026-12-10T07:00:40.000Z",
      "link": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
     },
     {
@@ -350,16 +356,10 @@
      "link": "https://www.nbcnews.com/politics/national-security/rubio-calls-zelenskyys-comments-ungrateful-rcna613405"
     },
     {
-     "title": "Potential progress as federal government shutdown looms",
-     "summary": "The House overwhelming passed a funding plan that would keep the government open, but the Senate still has to act before Friday’s deadline. NBC News’ Gabe Gutierrez reports.",
-     "pubDate": "2026-12-10T00:11:28.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/potential-progress-as-federal-government-shutdown-looms-274991173869"
-    },
-    {
-     "title": "Sen. Bill Cassidy calls vote to convict Trump the ‘best’ of his life",
-     "summary": "Sen. Bill Cassidy, R-La., defended his vote to convict President Donald Trump after the January 6, 20221, attack on the Capitol, during his farewell address.",
-     "pubDate": "2026-12-10T02:38:34.000Z",
-     "link": "https://www.nbcnews.com/video/sen-bill-cassidy-calls-vote-to-convict-trump-the-best-of-his-life-275002437850"
+     "title": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast",
+     "summary": "The boyfriend of an All-American gymnast at the University of Wisconsin-Whitewater was convicted Wednesday of first-degree intentional homicide in her death.",
+     "pubDate": "2026-12-10T05:46:39.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/boyfriend-convicted-shooting-death-university-wisconsin-whitewater-gym-rcna613845"
     }
    ]
   },
@@ -435,22 +435,22 @@
    ],
    "items": [
     {
+     "title": "Virgil van Dijk injury update: Andoni Iraola didn't 'risk' Liverpool defender",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T09:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclVfRWQybW9VcEY4QURnUnpUUFk5Ul9PX2hYNDl1QmdjS3lhWTlFRzREN0xkNWw0Z1BWYlFFR21zclR6RlFZVFFVWWFhZmZSNHQ3YzUtLTJBcmF6OFlyNU5nOEdFc1loMmdISHdHSklKVXZaZ3FJWGRRbHZFeFJ5YXA1SUxjVERoeVVxS3NnWHA4VnFBQU9waVJn?oc=5"
+    },
+    {
      "title": "BYU's Collin Chandler expected out 4-6 weeks after wrist surgery",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T03:38:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEVLQWV6ajFzTVd5YTMteS0yMEFvOWIwVUlTWmRBTnlUcVlyY3J5d3BrT0ZZTVlyOFpvSGFGQkVkQmludGN0dWM1ZnNkVm1qVnBtcW5JTG1KZ2tzOXU4TjdoVXhkRUdhWXFpNGFXTHdMTEl2OHZxRUc1MkFkVkN5Uk5Bb2JxelFSaGRuRzhINVJaVE1BS1F4VzFEMk1lODg5QVUwWVo3alIwdjZU?oc=5"
     },
     {
-     "title": "Stars 3-0 Maple Leafs (Dec 9, 2026) Game Recap",
+     "title": "Bally's Corp. sues Athletics over Las Vegas stadium funding issues",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T03:45:17.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KaHg1RjlEUm90NU5IcWtGeEw4WW1JakR6SjFZbFRBTl9mM0ZBTWNEd29JcTRxRndZLTlqdGM1dHZTYl9ZOVkzN2o4WjNKbXJscUVadi1oa0U4ems?oc=5"
-    },
-    {
-     "title": "Giants' Kayvon Thibodeaux goes off after Boomer Esiason's critique",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T01:04:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUdXUS1WZXg1ekFxdkUyTzlROW54dV9pRW1fS2Ywd3lTb1pMUUdsV19hRnVKbG8yM2RRbkk3MGM5dlNCRW9EWEpPQlVKNUg5bW1LZUwwN25vbWVVMnJLdE5jR196RDd6emlEZWN2eFlEV3FOclk4S2dveWZWVk1kNlRBNEZHei1adm9UbUk2MzdnME5SaVJ4S3c2N25iUlE?oc=5"
+     "pubDate": "2026-12-10T02:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlJ1cW16c010cDFLMV9xbVQ0NFloSkNmSGZBUlo0QnZfQ1BrQ05OeUQ0b3g5X2J5amVUallnem9oY012aF9kZl9uYkNRdlRtVHpSRWVvbUwzVkpqeEp1azZRanFtQXRhdnExNFI4dnB4dUdhbnY1eTBISThHUUJNQXB0OVRlaGM0RG5yWHYxZG5yQnY0azBoNGk5OA?oc=5"
     },
     {
      "title": "Yale 98-47 Rhode Island College (Dec 9, 2026) Final Score",
@@ -459,10 +459,10 @@
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yX1BIMERCTE9DTzBkNmhHMWtOZlJMTWFqUEcwZWFzWEptUG1fc2k3YVB1NmFqZnJjMDNnZEFyX1lDN1pLU09tdkV6MUdvenRDbDdwTk9sdDN2UVlWWEVVOUdFb1VNLV9yUk9qUW94Q2lVX2JRd20w?oc=5"
     },
     {
-     "title": "Sacramento State 116-55 Bethesda (Dec 9, 2026) Final Score",
+     "title": "Giants' Kayvon Thibodeaux goes off after Boomer Esiason's critique",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T03:15:16.000Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dnJaVzJlY0JwRVM4b3Q0Nlg5aVBqeHhKYXROMkVPUFpnRFZUX0V3T2tveURKRnA2Y2FmbU9obl9WbVFHT1dpWVpvVTVtM2xYZ2FCbmNaRkJwSUdpcGVEQzZzUWQ0Mk9CYlVrVmdXdmFDTjR1am9r?oc=5"
+     "pubDate": "2026-12-10T01:04:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUdXUS1WZXg1ekFxdkUyTzlROW54dV9pRW1fS2Ywd3lTb1pMUUdsV19hRnVKbG8yM2RRbkk3MGM5dlNCRW9EWEpPQlVKNUg5bW1LZUwwN25vbWVVMnJLdE5jR196RDd6emlEZWN2eFlEV3FOclk4S2dveWZWVk1kNlRBNEZHei1adm9UbUk2MzdnME5SaVJ4S3c2N25iUlE?oc=5"
     },
     {
      "title": "Mourinho: 'Perfection' impossible, but Real Madrid on track atop UCL",
@@ -486,6 +486,12 @@
    ],
    "items": [
     {
+     "title": "Derrick Henry closing in on NFL record eighth career season with 12+ rushing touchdowns",
+     "summary": "Henry needs just one more touchdown run to have 12 this season. No player in NFL history has scored 12 rushing touchdowns in eight different seasons.",
+     "pubDate": "2026-12-10T09:06:01.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-closing-in-on-nfl-record-eighth-career-season-with-12-rushing-touchdowns"
+    },
+    {
      "title": "Kayvon Thibodeaux fires back at Boomer Esiason",
      "summary": "On Monday, Boomer Esiason of WFAN had some strong words for Giants linebacker Kayvon Thibodeaux.",
      "pubDate": "2026-12-10T04:40:07.000Z",
@@ -502,12 +508,6 @@
      "summary": "Joe Brady has taken heat for the Bills' recent offensive struggles.",
      "pubDate": "2026-12-10T03:42:20.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-takes-the-blame-for-bills-struggles-i-havent-been-myself"
-    },
-    {
-     "title": "Former Eagles assistant Ted Williams dies at 83",
-     "summary": "Former Eagles coach Ted Williams has died, the team announced Wednesday.",
-     "pubDate": "2026-12-10T03:10:50.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-eagles-assistant-ted-williams-dies-at-83"
     }
    ]
   },
@@ -525,6 +525,12 @@
    ],
    "items": [
     {
+     "title": "Derrick Henry closing in on NFL record eighth career season with 12+ rushing touchdowns",
+     "summary": "Henry needs just one more touchdown run to have 12 this season. No player in NFL history has scored 12 rushing touchdowns in eight different seasons.",
+     "pubDate": "2026-12-10T09:06:01.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-closing-in-on-nfl-record-eighth-career-season-with-12-rushing-touchdowns"
+    },
+    {
      "title": "Kayvon Thibodeaux fires back at Boomer Esiason",
      "summary": "On Monday, Boomer Esiason of WFAN had some strong words for Giants linebacker Kayvon Thibodeaux.",
      "pubDate": "2026-12-10T04:40:07.000Z",
@@ -541,12 +547,6 @@
      "summary": "Joe Brady has taken heat for the Bills' recent offensive struggles.",
      "pubDate": "2026-12-10T03:42:20.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-takes-the-blame-for-bills-struggles-i-havent-been-myself"
-    },
-    {
-     "title": "Former Eagles assistant Ted Williams dies at 83",
-     "summary": "Former Eagles coach Ted Williams has died, the team announced Wednesday.",
-     "pubDate": "2026-12-10T03:10:50.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-eagles-assistant-ted-williams-dies-at-83"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "“David Stern Picked a Horrible Successor”: Fans Erupt After Adam Silver Reveals GTA 6-Inspired Plans to Let Viewers Virtually Experience NBA Arenas",
-     "summary": "NBA Commissioner Adam Silver is considering changing the viewing experience for fans by incorporating more behind-the-scenes details, taking a cue from GTA 6. The league has been evolving with modern technology to bring a state-of-the-art experience for fans watching digitally.",
-     "pubDate": "2026-12-10T08:09:16.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/david-stern-picked-horrible-successor-080916367.html"
+     "title": "2028 Illinois athlete names Tennessee football in top eight schools",
+     "summary": "2028 four-star athlete from Illinois names Tennessee in his top eight schools.",
+     "pubDate": "2026-12-10T10:16:35.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/2028-illinois-athlete-names-tennessee-101635924.html"
     },
     {
-     "title": "‘Too Many Turnovers, Too Many Errant Throws’ — Tom Brady Dissects Bills QB Josh Allen’s Slump Amid ‘Sky Is Falling’ Frenzy in Buffalo",
-     "summary": "The New England Patriots beat Josh Allen’s Buffalo Bills 29-26 in Week 4 before completing the season sweep with a 26-24 win in Sunday’s rematch. The second loss was especially painful for Buffalo, which had a chance to take control of the game during its final offensive possession but came up short.",
-     "pubDate": "2026-12-10T08:05:05.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/too-many-turnovers-too-many-080505758.html"
+     "title": "USWNT's road to Women's World Cup: Can a rebuilt identity deliver redemption under Emma Hayes?",
+     "summary": "When the U.S. women’s national team was sent home in the 2023 Women’s World Cup round of 16, by a matter of millimeters in a penalty kick shootout with Sweden, the clock reset on its legacy. The four-time and then-reigning champions had been dethroned in a way that would have been unfathomable four years ago. Three and a half years on, they are still crafting a new identity. Now that they’ve qual…",
+     "pubDate": "2026-12-10T10:16:06.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/uswnts-road-womens-world-cup-101606217.html"
     },
     {
-     "title": "Frank Rijkaard backs Barcelona to win the Champions League – “One of those teams”",
-     "summary": "The confidence has returned in the Barcelona camp following the club’s 2-1 win over Manchester City in the Champions League this week.It was a masterful performance that reminded top European clubs ...",
-     "pubDate": "2026-12-10T08:05:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/frank-rijkaard-backs-barcelona-win-080500770.html"
+     "title": "Czechia fans set for march to stadium before game",
+     "summary": "Visiting supporters are expected to head to the stadium from the area of Pokesdown train station.",
+     "pubDate": "2026-12-10T10:15:50.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/czechia-fans-set-march-stadium-101550169.html"
     },
     {
-     "title": "ILT20: James Vince and Brandon McMullen star as Sharjah Warriorz keep playoff hopes alive",
-     "summary": "Sharjah Warriorz kept their hopes of reaching the playoffs alive with a convincing 25-run victory over Abu Dhabi Knight Riders at the Sharjah Cricket Stadium on Wednesday. Half-centuries from James Vince and Brandon McMullen powered the Warriorz to 183/5 before their bowlers restricted the Knight Riders to 158/5.",
-     "pubDate": "2026-12-10T08:02:00.000Z",
-     "link": "https://sports.yahoo.com/cricket/articles/ilt20-james-vince-brandon-mcmullen-080200924.html"
+     "title": "Pirates GM gives injury updates on Endy Rodríguez and Mitch Keller",
+     "summary": "Injury updates on two Bucos.",
+     "pubDate": "2026-12-10T10:15:17.000Z",
+     "link": "https://sports.yahoo.com/mlb/articles/pirates-gm-gives-injury-updates-101517258.html"
     },
     {
-     "title": "Dan Quinn responds to Cam Ward calling the Commanders’ dirty’",
-     "summary": "What did Dan Quinn think of Cam Ward calling the Commanders dirty?",
-     "pubDate": "2026-12-10T08:00:26.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/dan-quinn-responds-cam-ward-080026137.html"
+     "title": "Anthony Joshua explains what caused reddened mark on face before Tyson Fury fight",
+     "summary": "Joshua was sporting a red mark on the side of his face during Wednesday’s pre-fight press conference",
+     "pubDate": "2026-12-10T10:14:57.000Z",
+     "link": "https://sports.yahoo.com/boxing/articles/anthony-joshua-explains-caused-reddened-101457958.html"
     },
     {
-     "title": "Do Bills need more help at WR? Here are 7 veterans they could still sign",
-     "summary": "Buffalo has the AFC's best record, but are struggling at receiver behind Khalil Shakir. Could another available veteran help?",
-     "pubDate": "2026-12-10T08:00:17.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/bills-more-help-wr-7-080017546.html"
+     "title": "Iconic BBC rugby commentator Ian Robertson dies aged 81",
+     "summary": "Former Scotland international fly half Robertson was the BBC’s rugby union correspondent for many years and his voice soundtracked some of the most iconic moments in rugby history",
+     "pubDate": "2026-12-10T10:14:49.000Z",
+     "link": "https://sports.yahoo.com/general/articles/iconic-bbc-rugby-commentator-ian-101449815.html"
     }
    ]
   }
