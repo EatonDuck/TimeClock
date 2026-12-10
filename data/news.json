@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T13:56:50.390Z",
+ "generatedAt": "2026-12-10T15:35:22.672Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "Inflation stays elevated in November as holiday shopping ramps up",
-     "summary": "An inflation report on Thursday provided a key gauge of prices, just a day after the Federal Reserve hiked interest rates in an effort to tackle cost woes.",
-     "pubDate": "2026-12-10T13:46:47.000Z",
-     "link": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
+     "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
+     "summary": "Several state unemployment websites are down or under maintenance amid cybersecurity incidents, according to the Department of Labor Inspector General.",
+     "pubDate": "2026-12-10T14:30:40.000Z",
+     "link": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Putin says Ukraine war will end only once Russia captures eastern Ukrainian region",
-     "summary": "Russian President Vladimir Putin will hold his annual marathon public press conference in Moscow on Thursday, with Moscow's war with Ukraine expected to feature.",
-     "pubDate": "2026-12-10T13:48:06.000Z",
-     "link": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+     "title": "Inflation stays elevated in November as holiday shopping ramps up",
+     "summary": "An inflation report on Thursday provided a key gauge of prices, just a day after the Federal Reserve hiked interest rates in an effort to tackle cost woes.",
+     "pubDate": "2026-12-10T15:29:36.000Z",
+     "link": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
     },
     {
      "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
      "summary": "The company said the data breach impacts information on employees and more.",
-     "pubDate": "2026-12-10T13:51:03.000Z",
-     "link": "https://abcnews.com/US/nestl-hit-cyberattack-impacting-consumer-data/story?id=138814047"
+     "pubDate": "2026-12-10T14:08:13.000Z",
+     "link": "https://abcnews.com/US/nestle-hit-cyberattack-impacting-consumer-data/story?id=138814047"
     },
     {
      "title": "WATCH: Texas deputy injured after suspect set liquid on fire and throws it, police say",
@@ -45,10 +45,10 @@
      "link": "https://abcnews.com/video/138799758/"
     },
     {
-     "title": "WATCH: 5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts",
-     "summary": "Five people are facing felony charges after authorities uncovered an international theft ring that allegedly used compromised Amazon accounts to steal merchandise, which was then shipped to China.",
-     "pubDate": "2026-12-10T11:57:57.000Z",
-     "link": "https://abcnews.com/video/138811381/"
+     "title": "WATCH: Nicky Hilton’s lobster salad comment sparks online etiquette debate & other stories",
+     "summary": "What the government shutdown means for travelers; Federal ban on hemp products is set to take effect on December 11; One lucky Illinois resident wins the $781M Mega Millions jackpot prize",
+     "pubDate": "2026-12-09T22:34:48.000Z",
+     "link": "https://abcnews.com/video/138801067/"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Israeli lawmakers poised to oust Prime Minister Netanyahu",
-     "summary": "Long-time Israeli leader and Trump ally Benjamin Netanyahu's government is widely expected to be replaced today by a new coalition helmed by centrist Gadi Eisenkot.",
-     "pubDate": "2026-12-10T13:50:41.000Z",
-     "link": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/"
+     "title": "A shadowy figure is seen dragging a suitcase in a parking lot after a woman's disappearance",
+     "summary": "An Army specialist disappeared while she was on vacation with her fiancé in Hollywood, California. Days later, surveillance video captured a shadowy figure dragging a suitcase in a parking lot. Natalie Morales reports this weekend for \"48 Hours.\"",
+     "pubDate": "2026-12-10T15:20:35.000Z",
+     "link": "https://www.cbsnews.com/video/a-shadowy-figure-is-seen-dragging-a-suitcase-in-a-parking-lot-after-a-womans-disappearance/"
     },
     {
-     "title": "Eisenkot's plan to topple Netanyahu and reset Israeli policy on Gaza, Iran",
-     "summary": "Israeli Prime Minister Benjamin Netanyahu's tenure will end if opposition leader Gadi Eisenkot secures the votes needed to oust him. CBS News' Dov Lieber reports.",
-     "pubDate": "2026-12-10T13:48:46.000Z",
-     "link": "https://www.cbsnews.com/video/eisenkots-israel-gaza-iran-netanyahu/"
+     "title": "Luigi Mangione's state murder trial will proceed as judge rejects double jeopardy argument",
+     "summary": "A New York judge ruled Luigi Mangione's state murder case will continue and double jeopardy from his federal case does not apply.",
+     "pubDate": "2026-12-10T15:16:56.000Z",
+     "link": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/"
     },
     {
-     "title": "Suspected AI cyberattacks hit multiple state unemployment websites",
-     "summary": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\"",
-     "pubDate": "2026-12-10T13:45:52.000Z",
-     "link": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+     "title": "Judge rules Luigi Mangione can face state murder trial despite federal guilty plea",
+     "summary": "A New York judge has ruled that Luigi Mangione's state murder trial can proceed. CBS News legal contributor Rebecca Roiphe shares her analysis.",
+     "pubDate": "2026-12-10T15:05:35.000Z",
+     "link": "https://www.cbsnews.com/video/judge-rules-luigi-mangione-can-face-state-murder-trial-despite-federal-guilty-plea/"
     },
     {
-     "title": "U.S. inflation eased in November, new CPI data shows",
-     "summary": "The latest CPI reading comes a day after the Fed announced it would raise interest rates by 0.25 percentage points to combat inflation.",
-     "pubDate": "2026-12-10T13:44:23.000Z",
-     "link": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+     "title": "Lamorne Morris on why he wanted to be the voice of Garfield",
+     "summary": "Lamorne Morris joins \"CBS Mornings\" to discuss his latest role as the voice of Garfield in the new Paramount+ series, \"Garfield.\"",
+     "pubDate": "2026-12-10T15:05:24.000Z",
+     "link": "https://www.cbsnews.com/video/lamorne-morris-on-why-he-wanted-to-be-the-voice-of-garfield/"
     },
     {
-     "title": "House votes to fund government through mid-March, sending bill to Senate",
-     "summary": "The House overwhelmingly passed a bill Wednesday to fund the government through mid-March, sending the bill to the Senate to avoid a shutdown. Weijia Jiang reports.",
-     "pubDate": "2026-12-10T13:40:08.000Z",
-     "link": "https://www.cbsnews.com/video/house-votes-to-fund-government-through-mid-march-sending-bill-to-senate/"
+     "title": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions",
+     "summary": "President Trump spoke to the press before heading to a graduation event at the FBI Academy in Virginia. Mr. Trump slammed the Federal Reserve's decision to raise interest rates and weighed in on New York Democratic Rep. Alexandria Ocasio-Cortez's Senate bid.",
+     "pubDate": "2026-12-10T14:54:52.000Z",
+     "link": "https://www.cbsnews.com/video/trump-says-fed-hurt-the-country-by-increasing-interest-rate/"
     },
     {
-     "title": "Cyberattacks impact at least 17 states, force shutdowns of unemployment sites",
-     "summary": "Cyberattacks have impacted at least 17 states across the U.S. so far, forcing shutdowns of unemployment sites. Officials are still unclear who's behind the attacks. Jo Ling Kent reports.",
-     "pubDate": "2026-12-10T13:36:23.000Z",
-     "link": "https://www.cbsnews.com/video/cyberattacks-impact-at-least-17-states-force-shutdowns-of-unemployment-sites/"
+     "title": "Rubio calls Ukraine's Zelenskyy \"ungrateful\"; Putin boasts about Russia's nuclear arsenal",
+     "summary": "U.S.-Ukrainian relations appear strained as Secretary of State Marco Rubio urged Ukrainian President Volodymyr Zelenskyy to show his gratitude for U.S. funding. Meanwhile, Russia's Vladimir Putin is speaking at an annual news conference in Moscow. CBS News' Ramy Inocencio reports.",
+     "pubDate": "2026-12-10T14:36:42.000Z",
+     "link": "https://www.cbsnews.com/video/rubio-calls-ukraines-zelenskyy-ungrateful/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid : 'How can I comment?'",
+     "title": "Sources: NBA expansion committee recommends Walmart heiress' bid for Vegas team",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T10:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2V2RktiSzZjSVNxVU1OTk9DUUNfeE1sRURWVGpoMURaTVE2WFRYb2IxMElYakRMTkRqYTVuZjdpSllnRjNpSXJpNWhjd0pBN09zV0VYQ0VmUkhfY2dSWGpheTlFRGFRR2dpbmVucXNJZzl2aDdKNlBWaURhZ1pNVV9GV0RHZENlZ0JGcHVPZ3RocU02RTJoQVZkWVI?oc=5"
+     "pubDate": "2026-12-10T13:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWc2V0lnNG94OTd5RW8zYXhIOVh3ZHgwZF9GRmc3YTlpU0ZBdjJ2eXlURmF5TGtaMlVLSjRWdUZvRy1GY3BUcUhwaTBaSnRRRm9xQXFhcHlBSW9HUmI5NERNUkVLQnd3TFcwcFlMOGtjbGRCUlhhRkNnWXlsY3BpOWpVeGxuVlRMNFhGNmM2aWdtZzFIeHkxbU9vVjZMVWpJN01tRG9MMmNHZGFWbUZn?oc=5"
     },
     {
-     "title": "The biggest contender holes coming out of MLB's free agent frenzy",
+     "title": "Boxing experts, celebrities make predictions for Tyson Fury vs. Anthony Joshua",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T12:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT3l0elJZSjJGRW9KNF9UcUdZaDFheFFhMjlwVUhTWUhvZ0o0SDVHMGlaOFp5cDlEanV3LU1JTEVRaXNtdVV2WE5mWWdsLVZGR3g2b0xOMTFjclA4Smw5VHE1dzhJVlo4QndFaHR5bVRxa3BYdlE3dDVPS2F4TnBxNnBaNzBnTDQ?oc=5"
-    },
-    {
-     "title": "Virgil van Dijk injury update: Andoni Iraola didn't 'risk' Liverpool defender",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T09:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclVfRWQybW9VcEY4QURnUnpUUFk5Ul9PX2hYNDl1QmdjS3lhWTlFRzREN0xkNWw0Z1BWYlFFR21zclR6RlFZVFFVWWFhZmZSNHQ3YzUtLTJBcmF6OFlyNU5nOEdFc1loMmdISHdHSklKVXZaZ3FJWGRRbHZFeFJ5YXA1SUxjVERoeVVxS3NnWHA4VnFBQU9waVJn?oc=5"
-    },
-    {
-     "title": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T10:55:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGk4emNIaW9CRldFaGtRRTkwN3dfR21LbEVvckpaSjUwNVhxQno3N0RmVVVINmlFZ24zVl9VdkNYb2VsVVZITmpFUUtuTmJfS0pfb1VOc21ZSFA4eFNsbURZazVrU2hucVRHZ3ZkVXNaTTRpMl91dzNWeHFmeFlLM0JkYkIxVnc5RkdtdUJJd0pOYUd4aEZIUVoyeUZCaTRSZUFBSVNB?oc=5"
-    },
-    {
-     "title": "Inside the history of Heisman hype, from billboards to bandages",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T12:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUEtpV3BhT2pBU1lCWlZkYUgwQXE5SkJZX25hNnNxMzVfUFRsTmQ0TTJoZDg2TzdIRG5hSmhDT245TTA3ZGIwMENDb0gtNXd5azJwREo5eDMtazlQQmdGTVYtVTU3UzhqbzRaRGlnMXNNQWVxLU5jejJ2VUdmUzRUUFBxWmhPbmFqc0JiT180dlI?oc=5"
+     "pubDate": "2026-12-10T12:45:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0VPQ2FmMVc4R1N0S0hLUmtsYnNacUlQUkwxWmVTUXBvNWU4bWNqMkw3Y1VUampzWU9jeEJYV0pLWTR5RDh6YXpLVHVHZW1mSFNUV1g4azhOX2tnVW82XzdDNUk5UjJxU0dmZXdCdkZ1MnVvNmoxWTIwcllyUzdCQ0l0X05KanVTakE?oc=5"
     },
     {
      "title": "What Karl-Anthony Towns' past can tell us about his Knicks future",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T12:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFhwV3ExZW5JQWxIYm9ZYW1MbGxRY05pdU9xRVJZdm5sSThSX1BNaEtnbTFOZVY3NGVTb2tRN3JubmxacEpNM0FhazdwUHlEcWVDdzRmc2dITkQ0OHNWZDVEOTM2dFJ0MXZLWWVQcjFNYXI5bWkzN1NPVEhWNzNyT2Y3MlpaU19OZXV3bFVCREtMWDBjMlhqdnhWTG4?oc=5"
+    },
+    {
+     "title": "Who is Bruce Meyer? Meet the union leader standing between MLB and a salary cap",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T13:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWRUWjdNanRKNzhaSy1RamZvdmRhd09DWTgwdm9ZbERfSTRkM2FYblhLZm1UZDN4eUV0ZjR5a2s3MVFmNlZsRWhrV19TM1g1ZmtlcWlRZmZXS0xSakdOOUJKdVVPT1BRc256ZzFiZ05VNXk4LXBQYURfeGROR1FSVTV2WV8xdEtLMnFLRzVXMV9Ja2JaTlpTaS1CTWY4WWc?oc=5"
+    },
+    {
+     "title": "How to bet Vikings-Patriots: Tips, analysis and our top prop plays",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T11:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWlBQlpUT2JRVVh6WTFFcTJOalFpa2N6bG5uWldTc1BTcDFqZHZjTjZRQUxZYXllMWpQTXRtdnptZU9Jd25vMGhvU1RyeXFxMVB6eExmX21ZV280aV9uTnI3bzMyWE9tOUM0WjcwRFk0LVBuY1pDdUxVN2hpaDdxUGhxd1RlSjlKYlJTY0piMFA2OHN0VWxHYl81a1NPemNCNUt5d0FkMUtjRFI3TFE?oc=5"
+    },
+    {
+     "title": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T10:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGk4emNIaW9CRldFaGtRRTkwN3dfR21LbEVvckpaSjUwNVhxQno3N0RmVVVINmlFZ24zVl9VdkNYb2VsVVZITmpFUUtuTmJfS0pfb1VOc21ZSFA4eFNsbURZazVrU2hucVRHZ3ZkVXNaTTRpMl91dzNWeHFmeFlLM0JkYkIxVnc5RkdtdUJJd0pOYUd4aEZIUVoyeUZCaTRSZUFBSVNB?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Jews fight for right to pray at home",
-     "summary": "Fox News' \"Antisemitism Exposed\" newsletter brings you stories on the rising anti-Jewish prejudice across the U.S. and the world.",
-     "pubDate": "2026-12-10T13:49:10.000Z",
-     "link": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-jews-fight-right-pray-home"
+     "title": "Meloni heads to Trump’s home turf after months of bitter clashes between once-close allies",
+     "summary": "Italian Prime Minister Giorgia Meloni heads to the G20 summit at Trump National Doral Miami, her first face-to-face with Donald Trump since tensions rose.",
+     "pubDate": "2026-12-10T15:27:34.000Z",
+     "link": "https://www.foxnews.com/politics/meloni-heads-trumps-home-turf-after-months-bitter-clashes-between-once-close-allies"
     },
     {
-     "title": "Outgoing GOP senator calls his vote to convict Trump after House impeachment the 'best vote' of his life",
-     "summary": "Outgoing Republican Sen. Bill Cassidy of Louisiana described his vote to convict Trump following the 2021 House impeachment as the \"best vote\" he has taken.",
-     "pubDate": "2026-12-10T13:41:35.000Z",
-     "link": "https://www.foxnews.com/politics/outgoing-gop-senator-calls-vote-convict-trump-after-house-impeachment-best-vote-life"
+     "title": "Baseball superagent Scott Boras says media rights are playing a big role in MLB's lockout",
+     "summary": "Baseball superagent Scott Boras said MLB's \"very damaging\" media rights deal could extend if the lockout forces over 60 games to be missed in 2027.",
+     "pubDate": "2026-12-10T15:13:40.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/baseball-superagent-scott-boras-media-rights-playing-big-role-mlbs-lockout"
     },
     {
-     "title": "Hillary Clinton predicts AOC's Senate race will be 'more contested' despite rush of Dem support behind her",
-     "summary": "Hillary Clinton predicts a contested Democratic primary for the New York Senate seat after Alexandria Ocasio-Cortez launched her 2028 Senate campaign.",
-     "pubDate": "2026-12-10T13:40:20.000Z",
-     "link": "https://www.foxnews.com/media/hillary-clinton-predicts-aocs-senate-race-more-contested-despite-rush-dem-support"
+     "title": "Patriots' playoff hopes hinge on a backup QB facing one of football's nastiest defenses",
+     "summary": "Justin Jefferson exploded for 13 catches and 219 yards against the Panthers as the 9-3 Vikings host a Patriots team missing Drake Maye for the season.",
+     "pubDate": "2026-12-10T15:05:58.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/patriots-playoff-hopes-hinge-backup-qb-facing-one-footballs-nastiest-defenses"
     },
     {
-     "title": "AEW star MJF explains why Revolution pay-per-view in April is far from a 'spiteful' move",
-     "summary": "AEW star MJF said running Revolution at SoFi Stadium opposite rumored WrestleMania weekend is \"for the fans,\" touting LA pro wrestling over Saudi Arabia.",
-     "pubDate": "2026-12-10T13:40:17.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/aew-star-mjf-explains-why-revolution-pay-per-view-april-far-spiteful-move"
+     "title": "This $50 Quince cashmere sweater is the MVP of holiday gifting",
+     "summary": "Quince’s Mongolian cashmere sweaters make thoughtful gifts without the luxury price tag. Shop women’s and men’s crewnecks for $50 and $59.",
+     "pubDate": "2026-12-10T15:04:30.000Z",
+     "link": "https://www.foxnews.com/deals/quince-sweater-deal"
     },
     {
-     "title": "WWE star Tiffany Stratton's boyfriend shows off risqué tattoo",
-     "summary": "Tiffany Stratton's boyfriend Shido Ash revealed a tattoo of her silhouette in her Instagram photo dump after her Money in the Bank cash-in at Crown Jewel.",
-     "pubDate": "2026-12-10T13:35:26.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/wwe-star-tiffany-stratton-boyfriend-shows-off-risque-tattoo"
+     "title": "Lauren Boebert cleared by Ethics Committee over sexual misconduct allegations",
+     "summary": "The House Ethics Committee found no evidence supporting misconduct allegations against Rep. Lauren Boebert, closing the case after a preliminary review.",
+     "pubDate": "2026-12-10T14:54:36.000Z",
+     "link": "https://www.foxnews.com/politics/lauren-boebert-cleared-ethics-committee-over-sexual-misconduct-allegations"
     },
     {
-     "title": "Country music star Sturgill Simpson trading in his guitar for a script in new streaming series",
-     "summary": "Sturgill Simpson lands the role of Boots in Netflix's \"Trigger Point,\" playing a soulful marksman at the heart of a group of ex-Special Forces operators.",
-     "pubDate": "2026-12-10T13:29:07.000Z",
-     "link": "https://www.foxnews.com/outkick-culture/country-music-star-sturgill-simpson-trading-guitar-script-new-streaming-series"
+     "title": "Grocery giant hit with GOP probe over 'slap in the face' slashing of US jobs amid foreign worker, H-1B push",
+     "summary": "Sen. Bernie Moreno demands Kroger disclose which U.S. roles are shifting to its new Bangalore center, citing 3,000 job cuts and 303 H-1B visas.",
+     "pubDate": "2026-12-10T14:45:13.000Z",
+     "link": "https://www.foxnews.com/politics/grocery-giant-hit-gop-probe-over-slap-face-slashing-us-jobs-amid-foreign-worker-h-1b-push"
     }
    ]
   },
@@ -287,7 +287,7 @@
      "link": "https://www.foxnews.com/us/man-stabbed-nyc-subway-weeks-after-jacky-liang-killing"
     },
     {
-     "title": "Former college wrestler takes the stand and claims self-defense in fatal shooting of gymnast girlfriend",
+     "title": "Former college wrestler convicted in fatal shooting of gymnast girlfriend",
      "summary": "College wrestler Chad Richards told jurors he shot gymnast Kara Welsh after she lunged at him, testifying in his Wisconsin self-defense homicide trial.",
      "pubDate": "2026-12-10T13:00:18.000Z",
      "link": "https://www.foxnews.com/us/former-college-wrestler-takes-stand-claims-self-defense-fatal-shooting-gymnast-girlfriend"
@@ -328,20 +328,20 @@
     {
      "title": "Israeli parliament to vote on new coalition government led by Eisenkot",
      "summary": "Israeli parliament will vote to formally usher in new leadership for the Jewish state, marking an end to Benjamin Netanyahu’s time as prime minister. NBC News’ Matt Bradley details what to expect from today’s vote.",
-     "pubDate": "2026-12-10T12:39:21.000Z",
-     "link": "https://www.nbcnews.com/now/video/israeli-parliament-to-vote-on-new-coalition-government-led-by-eisenkot-275015749958"
+     "pubDate": "2026-12-10T14:11:32.000Z",
+     "link": "https://www.nbcnews.com/now/video/israeli-parliament-to-vote-on-new-coalition-government-led-by-eisenkot-275023429902"
     },
     {
-     "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
-     "summary": "President Vladimir Putin boasted of Russia’s nuclear might and military advances in Ukraine while taking questions from the Russian public and journalists on Thursday, in what has become his trademark marathon, annual news conference.",
-     "pubDate": "2026-12-10T07:00:40.000Z",
-     "link": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
+     "title": "President Trump delivers remarks at the FBI Academy",
+     "summary": "Watch live coverage as President Trump delivers remarks at the FBI National Academy graduation ceremony.",
+     "pubDate": "2026-12-10T12:18:34.000Z",
+     "link": "https://www.nbcnews.com/video/watch-live-trump-delivers-remarks-at-the-fbi-academy-275015237903"
     },
     {
-     "title": "Rubio calls Zelenskyy’s comments ‘ungrateful’",
-     "summary": "Secretary of State Marco Rubio on Wednesday admonished Ukrainian President Volodymyr Zelenskyy.",
-     "pubDate": "2026-12-09T20:50:19.000Z",
-     "link": "https://www.nbcnews.com/politics/national-security/rubio-calls-zelenskyys-comments-ungrateful-rcna613405"
+     "title": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+     "summary": "A New York judge ruled that Luigi Mangione can be prosecuted on state murder and weapons charges in the killing of United Healthcare CEO Brian Thompson. NBC News’ Stephanie Gosk, Misty Marris, and Danny Cevallos detail the ruling and what will happen next.",
+     "pubDate": "2026-12-10T15:18:14.000Z",
+     "link": "https://www.nbcnews.com/video/luigi-mangione-to-face-state-murder-trial-after-n-y-judge-rejects-double-jeopardy-argument-275028037972"
     },
     {
      "title": "Montana patient has six figure hospital bill reduced to zero",
@@ -350,10 +350,10 @@
      "link": "https://www.nbcnews.com/nightly-news/video/montana-patient-has-six-figure-hospital-bill-reduced-to-zero-274990661855"
     },
     {
-     "title": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast",
-     "summary": "The boyfriend of an All-American gymnast at the University of Wisconsin-Whitewater was convicted Wednesday of first-degree intentional homicide in her death.",
-     "pubDate": "2026-12-10T05:46:39.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/boyfriend-convicted-shooting-death-university-wisconsin-whitewater-gym-rcna613845"
+     "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+     "summary": "President Vladimir Putin boasted of Russia’s nuclear might and military advances in Ukraine while taking questions from the Russian public and journalists on Thursday in a marathon news conference that has become an annual trademark.",
+     "pubDate": "2026-12-10T07:00:40.000Z",
+     "link": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
     },
     {
      "title": "A year after Australia’s teen social media ban: Is it working? Other nations are watching",
@@ -377,10 +377,22 @@
    ],
    "items": [
     {
+     "title": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+     "summary": "Luigi Mangione can be prosecuted on state murder and weapons charges in the killing of United Healthcare CEO Brian Thompson, a New York judge ruled Thursday, rejecting his lawyers’ argument that his guilty plea to federal stalking charges bars a separate trial.",
+     "pubDate": "2026-12-10T14:42:14.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713"
+    },
+    {
      "title": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast",
      "summary": "The boyfriend of an All-American gymnast at the University of Wisconsin-Whitewater was convicted Wednesday of first-degree intentional homicide in her death.",
      "pubDate": "2026-12-10T05:46:39.000Z",
      "link": "https://www.nbcnews.com/news/us-news/boyfriend-convicted-shooting-death-university-wisconsin-whitewater-gym-rcna613845"
+    },
+    {
+     "title": "November inflation rose 3.7% year over year and fell 0.1% month over month",
+     "summary": "Inflation cooled slightly last month as falling gas prices eased price pressures, the Bureau of Labor Statistics reported. Editor-in-Chief at Investopedia Caleb Silver reports on the inflation cool-off.",
+     "pubDate": "2026-12-10T14:31:31.000Z",
+     "link": "https://www.nbcnews.com/now/video/november-inflation-rose-3-7-year-over-year-and-fell-0-1-month-over-month-275023941935"
     },
     {
      "title": "Utah Supreme Court to decide if Gaby Petito wrongful death lawsuit can move forward",
@@ -399,18 +411,6 @@
      "summary": "A teenage boy is home alone in New Jersey when a man wearing an Amazon delivery uniform comes to the door. Police say an armed home invasion with two suspects ensues. NBC News’ Valerie Castro reports.",
      "pubDate": "2026-12-10T00:42:31.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/suspects-pose-as-amazon-workers-in-home-invasion-274995781834"
-    },
-    {
-     "title": "Hollywood stars head to Capitol Hill in push for tax credit as productions move overseas",
-     "summary": "As production continues to move overseas, big stars from Hollywood are heading to Washington, D.C. in an effort to get Congress to pass new federal tax credits for the film and television industry. NBC News’ Sahil Kapur looks into the bipartisan effort.",
-     "pubDate": "2026-12-10T00:35:24.000Z",
-     "link": "https://www.nbcnews.com/video/hollywood-stars-head-to-capitol-hill-in-push-for-federal-tax-credit-274995269562"
-    },
-    {
-     "title": "Why this El Niño could become one of the deadliest on record for sea animals",
-     "summary": "El Niño, compounded with the effects of climate change, is starting to take a grim toll on seabirds and sea lions in California. Scientists expect die-offs this winter.",
-     "pubDate": "2026-12-09T11:00:40.000Z",
-     "link": "https://www.nbcnews.com/science/environment/el-nino-sea-lions-seabirds-marine-animals-death-rcna613559"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid : 'How can I comment?'",
+     "title": "Sources: NBA expansion committee recommends Walmart heiress' bid for Vegas team",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T10:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2V2RktiSzZjSVNxVU1OTk9DUUNfeE1sRURWVGpoMURaTVE2WFRYb2IxMElYakRMTkRqYTVuZjdpSllnRjNpSXJpNWhjd0pBN09zV0VYQ0VmUkhfY2dSWGpheTlFRGFRR2dpbmVucXNJZzl2aDdKNlBWaURhZ1pNVV9GV0RHZENlZ0JGcHVPZ3RocU02RTJoQVZkWVI?oc=5"
+     "pubDate": "2026-12-10T13:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWc2V0lnNG94OTd5RW8zYXhIOVh3ZHgwZF9GRmc3YTlpU0ZBdjJ2eXlURmF5TGtaMlVLSjRWdUZvRy1GY3BUcUhwaTBaSnRRRm9xQXFhcHlBSW9HUmI5NERNUkVLQnd3TFcwcFlMOGtjbGRCUlhhRkNnWXlsY3BpOWpVeGxuVlRMNFhGNmM2aWdtZzFIeHkxbU9vVjZMVWpJN01tRG9MMmNHZGFWbUZn?oc=5"
     },
     {
-     "title": "The biggest contender holes coming out of MLB's free agent frenzy",
+     "title": "Boxing experts, celebrities make predictions for Tyson Fury vs. Anthony Joshua",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T12:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT3l0elJZSjJGRW9KNF9UcUdZaDFheFFhMjlwVUhTWUhvZ0o0SDVHMGlaOFp5cDlEanV3LU1JTEVRaXNtdVV2WE5mWWdsLVZGR3g2b0xOMTFjclA4Smw5VHE1dzhJVlo4QndFaHR5bVRxa3BYdlE3dDVPS2F4TnBxNnBaNzBnTDQ?oc=5"
-    },
-    {
-     "title": "Virgil van Dijk injury update: Andoni Iraola didn't 'risk' Liverpool defender",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T09:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclVfRWQybW9VcEY4QURnUnpUUFk5Ul9PX2hYNDl1QmdjS3lhWTlFRzREN0xkNWw0Z1BWYlFFR21zclR6RlFZVFFVWWFhZmZSNHQ3YzUtLTJBcmF6OFlyNU5nOEdFc1loMmdISHdHSklKVXZaZ3FJWGRRbHZFeFJ5YXA1SUxjVERoeVVxS3NnWHA4VnFBQU9waVJn?oc=5"
-    },
-    {
-     "title": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T10:55:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGk4emNIaW9CRldFaGtRRTkwN3dfR21LbEVvckpaSjUwNVhxQno3N0RmVVVINmlFZ24zVl9VdkNYb2VsVVZITmpFUUtuTmJfS0pfb1VOc21ZSFA4eFNsbURZazVrU2hucVRHZ3ZkVXNaTTRpMl91dzNWeHFmeFlLM0JkYkIxVnc5RkdtdUJJd0pOYUd4aEZIUVoyeUZCaTRSZUFBSVNB?oc=5"
-    },
-    {
-     "title": "Inside the history of Heisman hype, from billboards to bandages",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T12:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUEtpV3BhT2pBU1lCWlZkYUgwQXE5SkJZX25hNnNxMzVfUFRsTmQ0TTJoZDg2TzdIRG5hSmhDT245TTA3ZGIwMENDb0gtNXd5azJwREo5eDMtazlQQmdGTVYtVTU3UzhqbzRaRGlnMXNNQWVxLU5jejJ2VUdmUzRUUFBxWmhPbmFqc0JiT180dlI?oc=5"
+     "pubDate": "2026-12-10T12:45:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0VPQ2FmMVc4R1N0S0hLUmtsYnNacUlQUkwxWmVTUXBvNWU4bWNqMkw3Y1VUampzWU9jeEJYV0pLWTR5RDh6YXpLVHVHZW1mSFNUV1g4azhOX2tnVW82XzdDNUk5UjJxU0dmZXdCdkZ1MnVvNmoxWTIwcllyUzdCQ0l0X05KanVTakE?oc=5"
     },
     {
      "title": "What Karl-Anthony Towns' past can tell us about his Knicks future",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T12:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFhwV3ExZW5JQWxIYm9ZYW1MbGxRY05pdU9xRVJZdm5sSThSX1BNaEtnbTFOZVY3NGVTb2tRN3JubmxacEpNM0FhazdwUHlEcWVDdzRmc2dITkQ0OHNWZDVEOTM2dFJ0MXZLWWVQcjFNYXI5bWkzN1NPVEhWNzNyT2Y3MlpaU19OZXV3bFVCREtMWDBjMlhqdnhWTG4?oc=5"
+    },
+    {
+     "title": "Who is Bruce Meyer? Meet the union leader standing between MLB and a salary cap",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T13:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWRUWjdNanRKNzhaSy1RamZvdmRhd09DWTgwdm9ZbERfSTRkM2FYblhLZm1UZDN4eUV0ZjR5a2s3MVFmNlZsRWhrV19TM1g1ZmtlcWlRZmZXS0xSakdOOUJKdVVPT1BRc256ZzFiZ05VNXk4LXBQYURfeGROR1FSVTV2WV8xdEtLMnFLRzVXMV9Ja2JaTlpTaS1CTWY4WWc?oc=5"
+    },
+    {
+     "title": "How to bet Vikings-Patriots: Tips, analysis and our top prop plays",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T11:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWlBQlpUT2JRVVh6WTFFcTJOalFpa2N6bG5uWldTc1BTcDFqZHZjTjZRQUxZYXllMWpQTXRtdnptZU9Jd25vMGhvU1RyeXFxMVB6eExmX21ZV280aV9uTnI3bzMyWE9tOUM0WjcwRFk0LVBuY1pDdUxVN2hpaDdxUGhxd1RlSjlKYlJTY0piMFA2OHN0VWxHYl81a1NPemNCNUt5d0FkMUtjRFI3TFE?oc=5"
+    },
+    {
+     "title": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T10:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGk4emNIaW9CRldFaGtRRTkwN3dfR21LbEVvckpaSjUwNVhxQno3N0RmVVVINmlFZ24zVl9VdkNYb2VsVVZITmpFUUtuTmJfS0pfb1VOc21ZSFA4eFNsbURZazVrU2hucVRHZ3ZkVXNaTTRpMl91dzNWeHFmeFlLM0JkYkIxVnc5RkdtdUJJd0pOYUd4aEZIUVoyeUZCaTRSZUFBSVNB?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Jerry Jones: This is disappointing, I want to stop the pain",
-     "summary": "The Cowboys' owner and GM says, \"We all had higher expectations.\"",
-     "pubDate": "2026-12-10T13:40:01.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-this-is-disappointing-i-want-to-stop-the-pain"
+     "title": "Boomer Esiason elaborates on his criticism of Kayvon Thibodeaux's performance",
+     "summary": "On Monday, Boomer Esiason of WFAN had some pointed criticism of Giants linebacker Kayvon Thibodeaux.",
+     "pubDate": "2026-12-10T15:31:31.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/boomer-esiason-elaborates-on-his-criticism-of-kayvon-thibodeauxs-performance"
     },
     {
-     "title": "How will Tommy DeVito and Patriots fare against stout Vikings defense?",
-     "summary": "Chris Simms and Mike Florio break down the Vikings vs. Patriots matchup in Week 14, discussing Tommy DeVito’s play in 2026 and New England’s ability to pull off a win on Thursday Night Football.",
-     "pubDate": "2026-12-10T13:50:04.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/how-will-tommy-devito-and-patriots-fare-against-stout-vikings-defense"
+     "title": "Abdul Carter: Seahawks won't be able to run the ball on us",
+     "summary": "Giants linebacker Abdul Carter returned to practice on Wednesday, but he wasn't making any guarantees about returning to the lineup on Sunday.",
+     "pubDate": "2026-12-10T15:09:38.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-seahawks-wont-be-able-to-run-the-ball-on-us"
     },
     {
-     "title": "FLEX Finder Week 14: Caleb Douglas could be an easy answer",
-     "summary": "Rivers McCown offers running backs, wideouts, and tight ends he thinks can outperform low expectations in Week 14.",
-     "pubDate": "2026-12-10T13:09:35.000Z",
-     "link": "https://www.nbcsports.com/fantasy/football/news/flex-finder-week-14-caleb-douglas-could-be-an-easy-answer"
+     "title": "Caleb Williams on Rome Odunze: It's been fun for us to grow together in this offense",
+     "summary": "Because Bears quarterback Caleb Williams and receiver Rome Odunze were both top-10 draft picks in 2024, their careers will always be tied together.",
+     "pubDate": "2026-12-10T14:54:36.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-on-rome-odunze-its-been-fun-for-us-to-grow-together-in-this-offense"
     },
     {
-     "title": "Will Brian Flores land another head coaching job given NFL lawsuit?",
-     "summary": "Mike Florio and Chris Simms discuss the possibility of Brian Flores becoming a head coach once again, explaining how his lawsuit against the NFL complicates things.",
-     "pubDate": "2026-12-10T13:50:05.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/will-brian-flores-land-a-head-coaching-job-given-nfl-lawsuit"
+     "title": "NFL expands underclassman status to four years, requires early entries to renounce college eligibility",
+     "summary": "With the NCAA embracing a new five-year rule for player eligibility, the NFL has been required to adjust its own rules regarding the draft.",
+     "pubDate": "2026-12-10T15:06:42.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-expands-underclassman-status-to-four-years-requires-early-entries-to-renounce-college-eligibility"
     }
    ]
   },
@@ -516,7 +516,7 @@
    "label": "NBC Sports NFL",
    "ok": true,
    "via": "direct",
-   "count": 1,
+   "count": 4,
    "tried": [
     {
      "url": "https://www.nbcsports.com/nfl.atom",
@@ -525,10 +525,28 @@
    ],
    "items": [
     {
-     "title": "Jerry Jones: This is disappointing, I want to stop the pain",
-     "summary": "The Cowboys' owner and GM says, \"We all had higher expectations.\"",
-     "pubDate": "2026-12-10T13:40:01.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-this-is-disappointing-i-want-to-stop-the-pain"
+     "title": "Boomer Esiason elaborates on his criticism of Kayvon Thibodeaux's performance",
+     "summary": "On Monday, Boomer Esiason of WFAN had some pointed criticism of Giants linebacker Kayvon Thibodeaux.",
+     "pubDate": "2026-12-10T15:31:31.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/boomer-esiason-elaborates-on-his-criticism-of-kayvon-thibodeauxs-performance"
+    },
+    {
+     "title": "Abdul Carter: Seahawks won't be able to run the ball on us",
+     "summary": "Giants linebacker Abdul Carter returned to practice on Wednesday, but he wasn't making any guarantees about returning to the lineup on Sunday.",
+     "pubDate": "2026-12-10T15:09:38.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-seahawks-wont-be-able-to-run-the-ball-on-us"
+    },
+    {
+     "title": "Caleb Williams on Rome Odunze: It's been fun for us to grow together in this offense",
+     "summary": "Because Bears quarterback Caleb Williams and receiver Rome Odunze were both top-10 draft picks in 2024, their careers will always be tied together.",
+     "pubDate": "2026-12-10T14:54:36.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-on-rome-odunze-its-been-fun-for-us-to-grow-together-in-this-offense"
+    },
+    {
+     "title": "NFL expands underclassman status to four years, requires early entries to renounce college eligibility",
+     "summary": "With the NCAA embracing a new five-year rule for player eligibility, the NFL has been required to adjust its own rules regarding the draft.",
+     "pubDate": "2026-12-10T15:06:42.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-expands-underclassman-status-to-four-years-requires-early-entries-to-renounce-college-eligibility"
     }
    ]
   },
@@ -546,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "WWE star dead at 38; Cause of death revealed",
-     "summary": "His death was announced Nov. 27.",
-     "pubDate": "2026-12-10T13:50:50.000Z",
-     "link": "https://sports.yahoo.com/wrestling/articles/wwe-star-dead-38-cause-212637742.html"
+     "title": "Spain U17s knock out Senegal on penalties to reach World Cup final",
+     "summary": "Spain’s under-17 team reached the final of the 2026 World Cup in Qatar after beating Senegal 4-2 in a penalty shootout following a goalless draw in regulation time in Doha. David Cubillo’s side ...",
+     "pubDate": "2026-12-10T15:26:00.000Z",
+     "link": "https://sports.yahoo.com/college-sports/articles/spain-u17s-knock-senegal-penalties-152600500.html"
     },
     {
-     "title": "Derrick Henry wants the Ravens to ‘wreck everybody else’s season’",
-     "summary": "With the Ravens at 4-8, Derrick Henry is urging his teammates to stop dwelling on losses and just have fun.",
-     "pubDate": "2026-12-10T13:48:28.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/derrick-henry-wants-ravens-wreck-134828836.html"
+     "title": "3 Keys for the Browns' defense in Week 13 against the Falcons",
+     "summary": "The Browns' defense has three things they need to execute against the Falcons as they welcome Kevin Stefanski back.",
+     "pubDate": "2026-12-10T15:25:07.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/3-keys-browns-defense-week-152507668.html"
     },
     {
-     "title": "In the lab: Shortstop BPO",
-     "summary": "How much is Pena worth on the trade market?",
-     "pubDate": "2026-12-10T13:45:20.000Z",
-     "link": "https://sports.yahoo.com/mlb/articles/lab-shortstop-bpo-134520181.html"
+     "title": "Juve, Esposito chance 💣 Milan attack, Thuram worry: today's news 🔥",
+     "summary": "The January transfer window is approaching, and Serie A's biggest clubs are starting to weigh up their next moves. Juventus are considering Sebastiano Esposito as a potential opportunity to strengthen...",
+     "pubDate": "2026-12-10T15:25:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/juve-esposito-chance-milan-attack-152500720.html"
     },
     {
-     "title": "Bills vs. Packers: 5 things to watch during Sunday Night Football",
-     "summary": "Here are five things to watch for on the field between the Bills and Packers in Week 14",
-     "pubDate": "2026-12-10T13:45:17.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-5-things-134517183.html"
+     "title": "Belichick Shuts Down NFL Noise Before UNC Bowl Clash",
+     "summary": "Bill Belichick ignores NFL rumors to focus on the bowl game. His blunt response to reporters signals what's next for the Tar Heels coach.",
+     "pubDate": "2026-12-10T15:24:54.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/belichick-shuts-down-nfl-noise-152454582.html"
     },
     {
-     "title": "Kurt Warner shares why he thinks Brock Purdy is the MVP in the NFL",
-     "summary": "Kurt Warner has been speaking about who should be named the 2026 NFL MVP, with the winner clear in his mind. Matthew Stafford won the award in 2025 but both he and the Los Angeles Rams have had a pretty mixed campaign so far.",
-     "pubDate": "2026-12-10T13:45:00.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/kurt-warner-shares-why-thinks-134500511.html"
+     "title": "Kellen Moore is so desperate the Saints tried out a QB with child pornography charges",
+     "summary": "The latest move by the Saints is beyond gross.",
+     "pubDate": "2026-12-10T15:24:23.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/kellen-moore-desperate-saints-tried-152423592.html"
     },
     {
-     "title": "Roma confident about Mancini’s recovery ahead of Rome derby",
-     "summary": "Gianluca Mancini isn’t at his best, but there’s no reason to worry about his fitness in Trigoria ahead of the derby against Lazio, scheduled for Sunday at 12:30 PM. The Giallorossi center-back pic...",
-     "pubDate": "2026-12-10T13:44:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/roma-confident-mancini-recovery-ahead-134400537.html"
+     "title": "The Rockets are rolling and Kevin Durant has a reduced role. Is it sustainable?",
+     "summary": "In Year 20, Durant is seeing the ball less than ever — and his team is thriving.",
+     "pubDate": "2026-12-10T15:24:04.000Z",
+     "link": "https://sports.yahoo.com/nba/article/the-rockets-are-rolling-and-kevin-durant-has-a-reduced-role-is-it-sustainable-153017804.html"
     }
    ]
   }
