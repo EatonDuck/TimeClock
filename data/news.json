@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:36:14.156Z",
+ "generatedAt": "2026-12-10T20:09:43.746Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,28 +27,28 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
-     "summary": "Several state unemployment websites are down or under maintenance amid cybersecurity incidents, according to the Department of Labor Inspector General.",
-     "pubDate": "2026-12-10T14:30:40.000Z",
-     "link": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621"
+     "title": "Jensen Huang will tell House committee of steps taken to prevent chip smuggling",
+     "summary": "Huang is testifying in a classified, closed-door hearing about security concerns",
+     "pubDate": "2026-12-10T19:26:43.000Z",
+     "link": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
     },
     {
-     "title": "5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts",
-     "summary": "Five people are facing felony charges after authorities uncovered an international theft ring that allegedly used compromised Amazon accounts.",
-     "pubDate": "2026-12-10T15:03:34.000Z",
-     "link": "https://abcnews.com/US/5-arrested-1m-retail-theft-ring-involving-hacked/story?id=138814625"
+     "title": "Nurse killed by inmate killed at correctional facility, officials say",
+     "summary": "A nurse was killed at a correctional facility in Tennessee on Wednesday, according to officials.",
+     "pubDate": "2026-12-10T19:39:17.000Z",
+     "link": "https://abcnews.com/US/nurse-killed-tennessee-correctional-facility/story?id=138823660"
+    },
+    {
+     "title": "WATCH: Top questions about looming government shutdown answered",
+     "summary": "ABC News' Sam Sweeney, Steven Portnoy and Alex Presha answer some of the biggest questions people are searching for regarding a potential government shutdown.",
+     "pubDate": "2026-12-10T17:00:06.000Z",
+     "link": "https://abcnews.com/video/138819778/"
     },
     {
      "title": "WATCH: Fire departments across US warn of lithium-ion battery dangers",
      "summary": "Used in just about every electronic device you own, lithium-ion batteries can pose serious risks.",
      "pubDate": "2026-12-10T16:47:08.000Z",
      "link": "https://abcnews.com/video/138819538/"
-    },
-    {
-     "title": "WATCH: Texas deputy injured after suspect set liquid on fire and throws it, police say",
-     "summary": "The suspect fled the scene, was taken into custody the next day and is now facing charges.",
-     "pubDate": "2026-12-10T00:58:03.000Z",
-     "link": "https://abcnews.com/video/138799758/"
     }
    ]
   },
@@ -66,16 +66,16 @@
    ],
    "items": [
     {
-     "title": "Former NBA star Malik Beasley expected to change his plea to guilty over gambling charges",
-     "summary": "Former NBA player Malik Beasley is expected to change his plea to guilty on charges that he altered his play in certain games to enrich sports bettors and ease his own debts",
-     "pubDate": "2026-12-09T14:29:20.000Z",
-     "link": "https://abcnews.com/US/wireStory/former-nba-star-malik-beasley-expected-change-plea-138776226"
-    },
-    {
      "title": "The Latest: Supreme Court weighs deportations of people to countries other than their own",
      "summary": "The Supreme Court is hearing arguments on the deportation of people to countries other than their own, a key feature of President Donald Trump’s immigration policy in his second term",
      "pubDate": "2026-12-09T15:52:30.000Z",
      "link": "https://abcnews.com/US/wireStory/latest-supreme-court-weighs-deportations-people-countries-138783540"
+    },
+    {
+     "title": "Former NBA star Malik Beasley expected to change his plea to guilty over gambling charges",
+     "summary": "Former NBA player Malik Beasley is expected to change his plea to guilty on charges that he altered his play in certain games to enrich sports bettors and ease his own debts",
+     "pubDate": "2026-12-09T14:29:20.000Z",
+     "link": "https://abcnews.com/US/wireStory/former-nba-star-malik-beasley-expected-change-plea-138776226"
     },
     {
      "title": "The House tees up a short-term government funding bill to avoid a looming shutdown",
@@ -84,16 +84,16 @@
      "link": "https://abcnews.com/US/wireStory/house-tees-short-term-government-funding-bill-avoid-138792871"
     },
     {
-     "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
-     "summary": "Nvidia faces a Wednesday deadline to file a quarterly report with securities regulators after seeking an extension last week, citing a need to review disclosures in light of an extramarital affair of CEO Jensen Huang and congressional hearings into a s...",
-     "pubDate": "2026-12-09T21:12:49.000Z",
-     "link": "https://abcnews.com/US/wireStory/nvidia-faces-new-filing-deadline-after-requesting-time-138797250"
-    },
-    {
      "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo",
      "summary": "The World Health Organization chief urged the U.N. Security Council to demand a truce of at least six months in conflict-wracked eastern Congo to tackle the worsening Ebola epidemic",
      "pubDate": "2026-12-09T21:12:38.000Z",
      "link": "https://abcnews.com/US/wireStory/health-chief-urges-demand-truce-tackle-ebola-epidemic-138798437"
+    },
+    {
+     "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
+     "summary": "Nvidia faces a Wednesday deadline to file a quarterly report with securities regulators after seeking an extension last week, citing a need to review disclosures in light of an extramarital affair of CEO Jensen Huang and congressional hearings into a s...",
+     "pubDate": "2026-12-09T21:12:49.000Z",
+     "link": "https://abcnews.com/US/wireStory/nvidia-faces-new-filing-deadline-after-requesting-time-138797250"
     },
     {
      "title": "Nancy Pelosi's exiting advice to House Democratic leaders: 'Just do the bills'",
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Nvidia's Jensen Huang returns to Capitol Hill for classified hearing",
-     "summary": "The Nvidia executive returned to Capitol Hill on Thursday as lawmakers remain largely dissatisfied with answers about his conduct.",
-     "pubDate": "2026-12-10T18:35:57.000Z",
-     "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
+     "title": "Judge won't disqualify himself in Kohberger's bid to withdraw guilty plea",
+     "summary": "Bryan Kohberger is serving four consecutive life sentences for the murders of Ethan Chapin, Kaylee Goncalves, Xana Kernodle and Madison Mogen",
+     "pubDate": "2026-12-10T20:05:03.000Z",
+     "link": "https://www.cbsnews.com/news/bryan-kohberger-judge-wont-disqualify-himself-bid-withdraw-guilty-plea-idaho-murders/"
     },
     {
-     "title": "Thune says Senate will move forward with House funding bill \"unless something gels\" on broader bill",
-     "summary": "Senate Majority Leader John Thune said Thursday the Senate will move forward with a House-passed funding measure to avoid a government shutdown. CBS News' Taurean Small reports.",
-     "pubDate": "2026-12-10T18:23:29.000Z",
-     "link": "https://www.cbsnews.com/video/thune-says-senate-will-move-forward-with-house-funding-bill-unless-something-gels-on-broader-bill/"
+     "title": "Jensen Huang testifies behind closed doors again on Capitol Hill",
+     "summary": "Nvidia CEO Jensen Huang is back on Capitol Hill Thursday for more closed door testimony in a classified hearing before the House Intelligence Committee. CBS News' Caitlin Huey-Burns has more.",
+     "pubDate": "2026-12-10T19:55:05.000Z",
+     "link": "https://www.cbsnews.com/video/jensen-huang-testifies-behind-closed-doors-again-on-capitol-hill/"
     },
     {
-     "title": "Stocks tumble as investors fret over inflation and interest rates",
-     "summary": "Dow dives more than 1,000 points and other stock indexes slide as new economic data shows inflation remains hot.",
-     "pubDate": "2026-12-10T18:22:40.000Z",
-     "link": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
-    },
-    {
-     "title": "Million of Nutribullet blenders recalled after hundreds of injuries",
-     "summary": "Product safety regulators said the blenders, which were sold at major retailers such as Amazon and Walmart, can overpressurize.",
-     "pubDate": "2026-12-10T18:11:17.000Z",
-     "link": "https://www.cbsnews.com/news/nutribullet-blender-recall-amazon-walmart/"
+     "title": "Trump named honorary FBI special agent at graduation ceremony",
+     "summary": "President Trump was named an honorary special agent at a ceremony for new graduates of the FBI Academy in Quantico, Virginia.",
+     "pubDate": "2026-12-10T19:54:23.000Z",
+     "link": "https://www.cbsnews.com/news/trump-honorary-fbi-special-agent-kash-patel/"
     },
     {
      "title": "Hertz must explain how it uses AI car scanning tech, lawmaker says",
      "summary": "Hertz customers report being hit with big repair bills and other charges for minor damage detected by an AI scanning system. Sen. Richard Blumenthal wants answers.",
-     "pubDate": "2026-12-10T17:55:58.000Z",
+     "pubDate": "2026-12-10T19:39:05.000Z",
      "link": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/"
     },
     {
-     "title": "Luigi Mangione's state murder trial will proceed as judge rejects double jeopardy argument",
-     "summary": "A New York judge ruled Luigi Mangione's state murder case will continue and double jeopardy from his federal case does not apply.",
-     "pubDate": "2026-12-10T17:29:39.000Z",
-     "link": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/"
+     "title": "Stocks tumble as investors fret over inflation and interest rates",
+     "summary": "Dow dives more than 1,300 points and other stock indexes slide as new economic data shows inflation remains hot.",
+     "pubDate": "2026-12-10T19:36:28.000Z",
+     "link": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+    },
+    {
+     "title": "Trump comments on deadly NYC subway attack, signs executive order to crack down on violent crime",
+     "summary": "President Trump on Thursday spoke about the deadly New York City subway attack and signed an executive order aiming to crack down on violent crime. CBS News' Olivia Rinaldi has more.",
+     "pubDate": "2026-12-10T19:34:56.000Z",
+     "link": "https://www.cbsnews.com/video/trump-comments-on-deadly-nyc-subway-attack-signs-executive-order-to-crack-down-on-violent-crime/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
+     "title": "Source - Wake Forest's Jake Dickert gets offer from Michigan",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T19:11:28.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1hyQnNNa2lXeWpoSVNMZmlUOWYyVk9sMEJvNDBVSlZYQ0wxRUgtdVJ3ODJ2SVp6X0RvVmlNaWtMMmQ0MFR6U3oteXc1LWtmRzQzbnpiZy1xalE3R3FJc0UwTWszMVhZdTBYY255S1Bza0VraHZKT1BySTNETTNjbXM5NG92bGpmck1TWXJyekN5R3lDMlVjLUhnNjBvVGlkblE0LURTa01WR1VBdlE?oc=5"
+    },
+    {
+     "title": "Free agent DT Perrion Winfrey suspended by NFL for at least one year",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T18:19:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkRvd3ZlbDJ5REVLcFFPUzNJOTFnWUVwTGJKVUU1cUpydTJpT0F3cUpSVThuaWJQWmtGN21qMldDZ0VtWmJBa3hxcFg3d2NzWmRCQ05VNUVDTXdxTVRXX3Q1aDRZVjd2NmRmZHRITFV4ekhUeVVjb0hNYlJ5RTlPaXNLSW1RYWR5QU5fZVZpR3JYUVp6RHFz?oc=5"
+    },
+    {
      "title": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T15:24:00.000Z",
+     "pubDate": "2026-12-10T17:54:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2NDSkxhVUQzUTdxeU9ZNmpROUt2SFlrcjlQS1VXNW95Y0RXR0VtSlQzSzh2VUZITmVfZUptMTJpQndkdjFEUXNDaXZTWnEzLUV3elVqN1d5RHVfbVZkZXlXVEUtaGJTQW1hUWZ1TmFJLW9QYWk1d085cWFMUGtFbjJjb3pNeTYzNnlNSTgzQmF2NDNNMG9IcnE4NnVSMGVaUkRVZTNqSQ?oc=5"
     },
     {
-     "title": "Baylor's DJ Lagway to transfer portal; OC Jake Spavital to Arkansas, sources say",
+     "title": "Wetzel: Why the NFL's patience with Tyreek Hill may finally be up",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T15:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGl4NEw5cjZKdHMyRnFJMVdtYTRXYjRVTVM5RXpTTjZRdUtWX01LLXh0YmFfWVM2R3JGWXRCU0NIeVd3VUYwUU1HMEhmX2NCbUpLTldtczE3SHhpbno2Z2RjdXJOYllDZGREcnpPRHBkZkdBN2RJQU84Znl4VFRYR0s1UXpJbi1scnlBaW1qdENnUDZrRnhCU2VrSjFSS1lpbzBTeXF3aWJWdEhfeEo5WA?oc=5"
-    },
-    {
-     "title": "Sources: Spurs' Keldon Johnson to be out a few weeks with hamstring strain",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T16:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU0VxTVZyWnVXdk1sUXBJRnh4cUtZZF9TWFoyLXdQR3hjRWlMR25mbEhTcmhPN2RBbTJ6Vi1xaWdHRmNxeWhNTWhVRE52VEwwUXFnTzBIWkdrV256eWZ3TDQtOTVxZDZWS1RaRjdWMkJmWkNWbTFqT0M0UDluUk9uQjJGNFNadw?oc=5"
-    },
-    {
-     "title": "Sources: NBA expansion committee recommends Walmart heiress' bid for Vegas team",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T13:52:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWc2V0lnNG94OTd5RW8zYXhIOVh3ZHgwZF9GRmc3YTlpU0ZBdjJ2eXlURmF5TGtaMlVLSjRWdUZvRy1GY3BUcUhwaTBaSnRRRm9xQXFhcHlBSW9HUmI5NERNUkVLQnd3TFcwcFlMOGtjbGRCUlhhRkNnWXlsY3BpOWpVeGxuVlRMNFhGNmM2aWdtZzFIeHkxbU9vVjZMVWpJN01tRG9MMmNHZGFWbUZn?oc=5"
-    },
-    {
-     "title": "Source - Clemson QB Christopher Vizzina plans to transfer",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T17:22:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0lvUVZjUmRGdGZaWU9tZkZKcnJsQVlDZ2tHR1hteUhiY0lCYUEwZGFPbjdCN3A3NUhpanJXOEdkV1dtcWtzRUl4VDBrcWVYWjlCTlFiZWthR0ZYZUdVenFtTWZ0TTM2Tjg1Q1RLeVVEMmxkc0F2U3lYWlJoNGpIcDhJMGdiRmt0Mm9MTnlwRjFkOW9sU2dHak9Dbkp2ZXdxUHhtNUhZOVhVMGUydV9j?oc=5"
+     "pubDate": "2026-12-10T17:56:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYklHUWlmd2d3Q0FvdHNyendMQmNaVGNuRXo2MVBrRU02ZmROZnhZejMzckhRVVhIT1Axa0w3YzBWZzg4aXdBOWQzX3JfM3JzaThoN25FTW04SXh0QTBpUVFJTlI4YWZtN0l4M3FmcHJJbVExMWdobkJJbThndm1hYW8zUU1EY3hkeVk3ZGpWRjg?oc=5"
     },
     {
      "title": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T18:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUVQR3N1RDNRaThheURsVnZvRWNtdTkzUW12X0FDRzVYWDhvTEJ6UFY3OE9Zd2R0MS1CdHJ3QmtiWXZiZDJVZzEyMUN0bEFfOGRMUEMteWtDX29uOElXM25LbWRiajFLU2ZoeDA2X3lJVU4wbjhJUE1OdV80X2ZjUEx1ZUNwUHFrQnR1TDV1dUxIcUZNNFJmdjZtMjZWcUE?oc=5"
+    },
+    {
+     "title": "Baylor's DJ Lagway to transfer portal; OC Jake Spavital to Arkansas, sources say",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T15:20:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGl4NEw5cjZKdHMyRnFJMVdtYTRXYjRVTVM5RXpTTjZRdUtWX01LLXh0YmFfWVM2R3JGWXRCU0NIeVd3VUYwUU1HMEhmX2NCbUpLTldtczE3SHhpbno2Z2RjdXJOYllDZGREcnpPRHBkZkdBN2RJQU84Znl4VFRYR0s1UXpJbi1scnlBaW1qdENnUDZrRnhCU2VrSjFSS1lpbzBTeXF3aWJWdEhfeEo5WA?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Carly Simon shares the early Parkinson’s symptom she first noticed",
-     "summary": "Carly Simon discloses the subtle tremor she first noticed and the worsening mobility problems that led to her Parkinson’s diagnosis at Mayo Clinic.",
-     "pubDate": "2026-12-10T18:27:27.000Z",
-     "link": "https://www.foxnews.com/health/carly-simon-shares-early-parkinsons-symptom-she-first-noticed"
+     "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + Free Pick for the Vikings vs Patriots Thursday Night Footb",
+     "summary": "ParlayPlay promo code FOXNEWS unlocks a 100% deposit match up to $100 in promo entries plus a free pick for Vikings vs Patriots on Thursday Night Football.",
+     "pubDate": "2026-12-10T20:01:21.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/parlayplay-promo-code-foxnews-100-deposit-match-free-pick-vikings-vs-patriots-thursday-night-footb"
     },
     {
-     "title": "Trump Education Dept pulls federal backing from American Bar Association accreditor",
-     "summary": "The Department of Education stripped the American Bar Association Council of its federally recognized accrediting status, citing failures to meet federal statutory requirements.",
-     "pubDate": "2026-12-10T18:26:16.000Z",
-     "link": "https://www.foxnews.com/media/trump-education-dept-pulls-federal-backing-from-american-bar-association-accreditor"
+     "title": "Harvard Catholic conversion classes more than triple as students search for lasting meaning on campus",
+     "summary": "Harvard Catholic chaplain Father Nathaniel Sanders and recent convert Tasha Dambacher explain why students are flocking to the Church in search of lasting meaning.",
+     "pubDate": "2026-12-10T20:00:29.000Z",
+     "link": "https://www.foxnews.com/media/harvard-catholic-conversion-classes-triple-students-search-lasting-meaning-campus"
     },
     {
-     "title": "Cruise ship passenger goes missing on Caribbean island port call",
-     "summary": "Costa Cruises passenger Zoltan Ignácz vanished after disembarking at Port Zante in Basseterre, as police scan CCTV footage on Nevis for sightings of him.",
-     "pubDate": "2026-12-10T18:25:13.000Z",
-     "link": "https://www.foxnews.com/travel/cruise-ship-passenger-missing-caribbean-island-port-call"
+     "title": "BetMGM Bonus Code FOXNEWS Covers Your First Vikings vs Patriots Bet up to $1500 Ahead of Thursday Night Footba",
+     "summary": "BetMGM bonus code FOXNEWS covers new users' first Vikings vs Patriots bet up to $1,500 ahead of Thursday Night Football at Gillette Stadium.",
+     "pubDate": "2026-12-10T19:55:33.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-vikings-vs-patriots-bet-up-1500-ahead-thursday-night-footba"
     },
     {
-     "title": "Pittsburgh dealership owner says ex-Steelers QB Aaron Rodgers ditched loaner at airport following team fallout",
-     "summary": "Aaron Rodgers left Pittsburgh without returning a loaned Ford SUV, and Shults Ford owner Richard Bazzy says he tracked it down at an airport garage.",
-     "pubDate": "2026-12-10T18:19:08.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/pittsburgh-dealership-owner-says-ex-steelers-qb-aaron-rodgers-ditched-loaner-airport-following-team-fallout"
+     "title": "Dual US-Ecuadorian citizen charged with training Chinese military pilots",
+     "summary": "The Justice Department charged Augusto Borys Reyes Cuenca with training Chinese military pilots and laundering the $23,000 monthly payments.",
+     "pubDate": "2026-12-10T19:48:24.000Z",
+     "link": "https://www.foxnews.com/us/dual-us-ecuadorian-citizen-charged-training-chinese-military-pilots"
     },
     {
-     "title": "Legendary Eagles coach dead at 83: 'One of the finest human beings'",
-     "summary": "Ted Williams, the Philadelphia Eagles' longest-tenured coach at 20 years, mentored Duce Staley, Brian Westbrook and LeSean McCoy before his death at 83.",
-     "pubDate": "2026-12-10T18:12:14.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/legendary-eagles-coach-dead-83-finest-human-beings"
+     "title": "AI robot brain can handle more than 40 household tasks",
+     "summary": "Embo's Cortex AI robot brain lets humanoids load dishwashers and dust shelves, recovering from mistakes mid-task, but some chores still fail often.",
+     "pubDate": "2026-12-10T19:15:13.000Z",
+     "link": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks"
     },
     {
-     "title": "Trump says juvenile suspect in fatal NYC subway beating of ‘wonderful’ Jacky Liang is a ‘sick kid’",
-     "summary": "President Donald Trump said Thursday that one of the suspects in the fatal New York City subway beating of Jie Cai \"Jacky\" Liang is a \"sick kid.\"",
-     "pubDate": "2026-12-10T17:59:52.000Z",
-     "link": "https://www.foxnews.com/politics/trump-says-juvenile-suspect-fatal-nyc-subway-beating-wonderful-jacky-liang-sick-kid"
+     "title": "Agitators crash Senate cafeteria with anti-Israel protest",
+     "summary": "Anti-Israel protesters shouting pro-Gaza slogans squirted a red substance in a Capitol Hill cafeteria before Capitol Police escorted them out.",
+     "pubDate": "2026-12-10T19:10:42.000Z",
+     "link": "https://www.foxnews.com/politics/agitators-crash-senate-cafeteria-anti-israel-protest"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Dual US-Ecuadorian citizen charged with training Chinese military pilots",
+     "summary": "The Justice Department charged Augusto Borys Reyes Cuenca with training Chinese military pilots and laundering the $23,000 monthly payments.",
+     "pubDate": "2026-12-10T19:48:24.000Z",
+     "link": "https://www.foxnews.com/us/dual-us-ecuadorian-citizen-charged-training-chinese-military-pilots"
+    },
     {
      "title": "East Carolina fraternity suspended after hazing claim, 12 aggravated assault allegations",
      "summary": "East Carolina University suspended Kappa Alpha Order after one hazing and 12 aggravated assault allegations, as campus officials investigate the claims.",
@@ -303,12 +309,6 @@
      "summary": "A man was stabbed at a Bronx subway station while trying to break up a fight weeks after chef Jacky Liang was beaten in Brooklyn, reports said.",
      "pubDate": "2026-12-10T13:28:16.000Z",
      "link": "https://www.foxnews.com/us/man-stabbed-nyc-subway-weeks-after-jacky-liang-killing"
-    },
-    {
-     "title": "Former college wrestler convicted in fatal shooting of gymnast girlfriend",
-     "summary": "College wrestler Chad Richards told jurors he shot gymnast Kara Welsh after she lunged at him, testifying in his Wisconsin self-defense homicide trial.",
-     "pubDate": "2026-12-10T13:00:18.000Z",
-     "link": "https://www.foxnews.com/us/former-college-wrestler-takes-stand-claims-self-defense-fatal-shooting-gymnast-girlfriend"
     }
    ]
   },
@@ -350,10 +350,10 @@
      "link": "https://www.nbcnews.com/nightly-news/video/montana-patient-has-six-figure-hospital-bill-reduced-to-zero-274990661855"
     },
     {
-     "title": "A year after Australia’s teen social media ban: Is it working? Other nations are watching",
-     "summary": "One year after Australia banned social media for kids under 16, new research raises questions about whether it’s working. NBC News’ Janis Mackey Frayer takes a look at the impact on teens, what parents think, and why other countries are considering similar restrictions.",
-     "pubDate": "2026-12-10T00:33:51.000Z",
-     "link": "https://www.nbcnews.com/video/a-year-after-australia-s-teen-social-media-ban-is-it-working-274992709867"
+     "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+     "summary": "Anthropic co-founder and CEO Dario Amodei has been named TIME's 2026 Person of the Year amid a turbulent period for artificial intelligence. Anthropic is one of the world's leading AI companies, worth roughly $1.5 trillion.",
+     "pubDate": "2026-12-10T17:40:07.000Z",
+     "link": "https://www.nbcnews.com/now/video/anthropic-ceo-dario-amodei-named-time-s-2026-person-of-the-year-275040837646"
     },
     {
      "title": "Nicky Hilton apologizes for ‘insensitive’ comments about nanny’s $54 lobster salad",
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
+     "title": "Source - Wake Forest's Jake Dickert gets offer from Michigan",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T19:11:28.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1hyQnNNa2lXeWpoSVNMZmlUOWYyVk9sMEJvNDBVSlZYQ0wxRUgtdVJ3ODJ2SVp6X0RvVmlNaWtMMmQ0MFR6U3oteXc1LWtmRzQzbnpiZy1xalE3R3FJc0UwTWszMVhZdTBYY255S1Bza0VraHZKT1BySTNETTNjbXM5NG92bGpmck1TWXJyekN5R3lDMlVjLUhnNjBvVGlkblE0LURTa01WR1VBdlE?oc=5"
+    },
+    {
+     "title": "Free agent DT Perrion Winfrey suspended by NFL for at least one year",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T18:19:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkRvd3ZlbDJ5REVLcFFPUzNJOTFnWUVwTGJKVUU1cUpydTJpT0F3cUpSVThuaWJQWmtGN21qMldDZ0VtWmJBa3hxcFg3d2NzWmRCQ05VNUVDTXdxTVRXX3Q1aDRZVjd2NmRmZHRITFV4ekhUeVVjb0hNYlJ5RTlPaXNLSW1RYWR5QU5fZVZpR3JYUVp6RHFz?oc=5"
+    },
+    {
      "title": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T15:24:00.000Z",
+     "pubDate": "2026-12-10T17:54:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2NDSkxhVUQzUTdxeU9ZNmpROUt2SFlrcjlQS1VXNW95Y0RXR0VtSlQzSzh2VUZITmVfZUptMTJpQndkdjFEUXNDaXZTWnEzLUV3elVqN1d5RHVfbVZkZXlXVEUtaGJTQW1hUWZ1TmFJLW9QYWk1d085cWFMUGtFbjJjb3pNeTYzNnlNSTgzQmF2NDNNMG9IcnE4NnVSMGVaUkRVZTNqSQ?oc=5"
     },
     {
-     "title": "Baylor's DJ Lagway to transfer portal; OC Jake Spavital to Arkansas, sources say",
+     "title": "Wetzel: Why the NFL's patience with Tyreek Hill may finally be up",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T15:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGl4NEw5cjZKdHMyRnFJMVdtYTRXYjRVTVM5RXpTTjZRdUtWX01LLXh0YmFfWVM2R3JGWXRCU0NIeVd3VUYwUU1HMEhmX2NCbUpLTldtczE3SHhpbno2Z2RjdXJOYllDZGREcnpPRHBkZkdBN2RJQU84Znl4VFRYR0s1UXpJbi1scnlBaW1qdENnUDZrRnhCU2VrSjFSS1lpbzBTeXF3aWJWdEhfeEo5WA?oc=5"
-    },
-    {
-     "title": "Sources: Spurs' Keldon Johnson to be out a few weeks with hamstring strain",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T16:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU0VxTVZyWnVXdk1sUXBJRnh4cUtZZF9TWFoyLXdQR3hjRWlMR25mbEhTcmhPN2RBbTJ6Vi1xaWdHRmNxeWhNTWhVRE52VEwwUXFnTzBIWkdrV256eWZ3TDQtOTVxZDZWS1RaRjdWMkJmWkNWbTFqT0M0UDluUk9uQjJGNFNadw?oc=5"
-    },
-    {
-     "title": "Sources: NBA expansion committee recommends Walmart heiress' bid for Vegas team",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T13:52:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWc2V0lnNG94OTd5RW8zYXhIOVh3ZHgwZF9GRmc3YTlpU0ZBdjJ2eXlURmF5TGtaMlVLSjRWdUZvRy1GY3BUcUhwaTBaSnRRRm9xQXFhcHlBSW9HUmI5NERNUkVLQnd3TFcwcFlMOGtjbGRCUlhhRkNnWXlsY3BpOWpVeGxuVlRMNFhGNmM2aWdtZzFIeHkxbU9vVjZMVWpJN01tRG9MMmNHZGFWbUZn?oc=5"
-    },
-    {
-     "title": "Source - Clemson QB Christopher Vizzina plans to transfer",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T17:22:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0lvUVZjUmRGdGZaWU9tZkZKcnJsQVlDZ2tHR1hteUhiY0lCYUEwZGFPbjdCN3A3NUhpanJXOEdkV1dtcWtzRUl4VDBrcWVYWjlCTlFiZWthR0ZYZUdVenFtTWZ0TTM2Tjg1Q1RLeVVEMmxkc0F2U3lYWlJoNGpIcDhJMGdiRmt0Mm9MTnlwRjFkOW9sU2dHak9Dbkp2ZXdxUHhtNUhZOVhVMGUydV9j?oc=5"
+     "pubDate": "2026-12-10T17:56:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYklHUWlmd2d3Q0FvdHNyendMQmNaVGNuRXo2MVBrRU02ZmROZnhZejMzckhRVVhIT1Axa0w3YzBWZzg4aXdBOWQzX3JfM3JzaThoN25FTW04SXh0QTBpUVFJTlI4YWZtN0l4M3FmcHJJbVExMWdobkJJbThndm1hYW8zUU1EY3hkeVk3ZGpWRjg?oc=5"
     },
     {
      "title": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T18:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUVQR3N1RDNRaThheURsVnZvRWNtdTkzUW12X0FDRzVYWDhvTEJ6UFY3OE9Zd2R0MS1CdHJ3QmtiWXZiZDJVZzEyMUN0bEFfOGRMUEMteWtDX29uOElXM25LbWRiajFLU2ZoeDA2X3lJVU4wbjhJUE1OdV80X2ZjUEx1ZUNwUHFrQnR1TDV1dUxIcUZNNFJmdjZtMjZWcUE?oc=5"
+    },
+    {
+     "title": "Baylor's DJ Lagway to transfer portal; OC Jake Spavital to Arkansas, sources say",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T15:20:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGl4NEw5cjZKdHMyRnFJMVdtYTRXYjRVTVM5RXpTTjZRdUtWX01LLXh0YmFfWVM2R3JGWXRCU0NIeVd3VUYwUU1HMEhmX2NCbUpLTldtczE3SHhpbno2Z2RjdXJOYllDZGREcnpPRHBkZkdBN2RJQU84Znl4VFRYR0s1UXpJbi1scnlBaW1qdENnUDZrRnhCU2VrSjFSS1lpbzBTeXF3aWJWdEhfeEo5WA?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Dylan Stewart declares for 2027 NFL Draft",
-     "summary": "One of college football's top edge rushers will be available in the upcoming draft.",
-     "pubDate": "2026-12-10T18:13:53.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dylan-stewart-declares-for-2027-nfl-draft"
+     "title": "Giants OC Matt Nagy: Malik Nabers needs more targets, has to handle it a certain way too",
+     "summary": "Giants wide receiver Malik Nabers's sideline interaction with quarterback J.J.",
+     "pubDate": "2026-12-10T19:54:55.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-oc-matt-nagy-malik-nabers-needs-more-targets-has-to-handle-it-a-certain-way-too"
     },
     {
-     "title": "PFT's Week 14 2026 NFL picks",
-     "summary": "With five weeks left, the stakes are getting higher (for the teams that aren't already dead).",
-     "pubDate": "2026-12-10T18:10:10.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-picks"
+     "title": "Bengals' Boye Mafe leads the NFL in sacks, credits Dexter Lawrence for making it happen",
+     "summary": "Bengals defensive end Boye Mafe is the NFL leader with 12.5 sacks this season, but Mafe says it's nose tackle Dexter Lawrence who really makes the pass rush happen.",
+     "pubDate": "2026-12-10T19:48:06.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-boye-mafe-leads-the-nfl-in-sacks-credits-dexter-lawrence-for-making-it-happen"
     },
     {
-     "title": "Parker Washington returns to Jaguars practice Thursday",
-     "summary": "The Jaguars welcomed a key offensive player back to the practice field on Thursday.",
-     "pubDate": "2026-12-10T17:59:10.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-returns-to-jaguars-practice-thursday"
+     "title": "Maxx Crosby returns to Raiders practice on Thursday",
+     "summary": "While edge rusher Maxx Crosby did not practice on Wednesday, he appears to be trending toward playing Sunday's game against the Chargers.",
+     "pubDate": "2026-12-10T19:36:17.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-returns-to-raiders-practice-on-thursday"
     },
     {
-     "title": "Joe Milton: I haven't thought about offseason, but I'm here to stay if Eagles want me",
-     "summary": "Eagles quarterback Joe Milton said on Wednesday that the best part about being a starter is the opportunity to be \"the leader that you always said or wanted to be.\"",
-     "pubDate": "2026-12-10T17:42:21.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-i-havent-thought-about-offseason-but-im-here-to-stay-if-eagles-want-me"
+     "title": "Jahmyr Gibbs out of practice again on Thursday",
+     "summary": "Lions running back Jahmyr Gibbs was not back on the practice field on Thursday.",
+     "pubDate": "2026-12-10T19:28:53.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-out-of-practice-again-on-thursday"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Dylan Stewart declares for 2027 NFL Draft",
-     "summary": "One of college football's top edge rushers will be available in the upcoming draft.",
-     "pubDate": "2026-12-10T18:13:53.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dylan-stewart-declares-for-2027-nfl-draft"
+     "title": "Bengals' Boye Mafe leads the NFL in sacks, credits Dexter Lawrence for making it happen",
+     "summary": "Bengals defensive end Boye Mafe is the NFL leader with 12.5 sacks this season, but Mafe says it's nose tackle Dexter Lawrence who really makes the pass rush happen.",
+     "pubDate": "2026-12-10T19:48:06.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-boye-mafe-leads-the-nfl-in-sacks-credits-dexter-lawrence-for-making-it-happen"
     },
     {
-     "title": "PFT's Week 14 2026 NFL picks",
-     "summary": "With five weeks left, the stakes are getting higher (for the teams that aren't already dead).",
-     "pubDate": "2026-12-10T18:10:10.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-picks"
+     "title": "Maxx Crosby returns to Raiders practice on Thursday",
+     "summary": "While edge rusher Maxx Crosby did not practice on Wednesday, he appears to be trending toward playing Sunday's game against the Chargers.",
+     "pubDate": "2026-12-10T19:36:17.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-returns-to-raiders-practice-on-thursday"
     },
     {
-     "title": "Parker Washington returns to Jaguars practice Thursday",
-     "summary": "The Jaguars welcomed a key offensive player back to the practice field on Thursday.",
-     "pubDate": "2026-12-10T17:59:10.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-returns-to-jaguars-practice-thursday"
+     "title": "Jahmyr Gibbs out of practice again on Thursday",
+     "summary": "Lions running back Jahmyr Gibbs was not back on the practice field on Thursday.",
+     "pubDate": "2026-12-10T19:28:53.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-out-of-practice-again-on-thursday"
     },
     {
-     "title": "Joe Milton: I haven't thought about offseason, but I'm here to stay if Eagles want me",
-     "summary": "Eagles quarterback Joe Milton said on Wednesday that the best part about being a starter is the opportunity to be \"the leader that you always said or wanted to be.\"",
-     "pubDate": "2026-12-10T17:42:21.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-i-havent-thought-about-offseason-but-im-here-to-stay-if-eagles-want-me"
+     "title": "Seahawks add P Matt Haack to practice squad",
+     "summary": "A day after Michael Dickson missed practice due to a personal matter, the Seahawks have added a punter.",
+     "pubDate": "2026-12-10T19:05:17.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-add-p-matt-haack-to-practice-squad"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "NBA fines Grizzlies' Stewart $60,000 for improper conduct toward game official in NBA Cup semifinals",
-     "summary": "NEW YORK (AP) — The NBA fined Memphis Grizzlies forward-center Isaiah Stewart $60,000 on Thursday for improper conduct toward a game official.The league announced the fine a day after the 6-foot-8, 250-pound Stewart was whistled for a technical foul and ejected late in a loss to the San Antonio Spurs in the NBA Cup semifinals.",
-     "pubDate": "2026-12-10T18:27:26.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/nba-fines-grizzlies-stewart-60-182726307.html"
+     "title": "Michigan finalizing deal to hire Wake Forest's Jake Dickert as head coach",
+     "summary": "Dickert has been at Wake Forest for two seasons and led the Demon Deacons to the ACC title over Miami.",
+     "pubDate": "2026-12-10T20:03:33.000Z",
+     "link": "https://sports.yahoo.com/college-football/breaking-news/article/michigan-finalizing-deal-to-hire-wake-forests-jake-dickert-as-head-coach-200630549.html"
     },
     {
-     "title": "Trump ally Dana White apologized to Obama after White House UFC fight. Here’s why.",
-     "summary": "Dana White apologized to Barack Obama after a UFC fighter made disparaging comments about Michelle Obama.",
-     "pubDate": "2026-12-10T18:27:18.000Z",
-     "link": "https://sports.yahoo.com/mma/articles/trump-ally-dana-white-apologized-210107223.html"
+     "title": "Sindarov dethrones Gukesh to become world chess champion",
+     "summary": "Javokhir Sindarov won the World Chess Championship on Thursday, with a draw in the 13th game of the title match giving the 21-year-old the 7. 5 points needed to take the title from defending champion Gukesh Dommaraju.",
+     "pubDate": "2026-12-10T20:03:25.000Z",
+     "link": "https://sports.yahoo.com/general/articles/sindarov-dethrones-gukesh-become-world-200325742.html"
     },
     {
-     "title": "Hamstring injury to end Keldon Johnson's longevity streak",
-     "summary": "The NBA's reigning Sixth Man of the Year last missed a game in April 2025.",
-     "pubDate": "2026-12-10T18:26:55.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/hamstring-injury-end-keldon-johnsons-182655842.html"
+     "title": "Can Tiger Woods win another major championship? Padraig Harrington thinks so",
+     "summary": "Padraig Harrington said he thinks Tiger Woods can win another major championship before his competitive playing days are over.",
+     "pubDate": "2026-12-10T20:01:48.000Z",
+     "link": "https://sports.yahoo.com/golf/articles/tiger-woods-win-another-major-200148680.html"
     },
     {
-     "title": "Fantasy Football: Should you start Quinshon Judkins in Week 14?",
-     "summary": "Is Quinshon Judkins worth a play in Week 14?",
-     "pubDate": "2026-12-10T18:25:47.000Z",
-     "link": "https://sports.yahoo.com/fantasy/articles/fantasy-football-start-quinshon-judkins-182547531.html"
+     "title": "Jake Dickert to Michigan?! + The Revivalry renewed + Army/Navy and Heisman",
+     "summary": "On this episode of CFE Andy Staples and Steven Godfrey break down the Michigan coaching search with Wake Forest's Jake Dickert emerging as the top target, and debate how programs handle coaches leaving during a College Football Playoff run. Plus, the guys grade the biggest coaching hires of the cycle before making their Army-Navy and Heisman Trophy picks.",
+     "pubDate": "2026-12-10T20:01:31.000Z",
+     "link": "https://sports.yahoo.com/college-football/article/jake-dickert-to-michigan--the-revivalry-renewed--armynavy-and-heisman-200131480.html"
     },
     {
-     "title": "Where Alabama's 2028 recruiting class sits in early team rankings",
-     "summary": "Coming off their lowest-ranked recruiting class in recent memory, Alabama's 2028 class is already off to a fast start ranking among the nation's best.",
-     "pubDate": "2026-12-10T18:25:16.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/where-alabamas-2028-recruiting-class-182516340.html"
+     "title": "Legendary West Oso basketball coach Floyd Campbell dies",
+     "summary": "Campbell, who won 620 games, spent 23 seasons as a head coach, leaving a lasting impact on generations of West Oso students and the Coastal Bend community.",
+     "pubDate": "2026-12-10T20:01:16.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/legendary-west-oso-basketball-coach-200116754.html"
     },
     {
-     "title": "The Star ranks the area's Top 25 girls basketball teams",
-     "summary": "A stacked top 10 leads The Star's Top 25 girls basketball team rankings as league action is set to begin.",
-     "pubDate": "2026-12-10T18:24:29.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/star-ranks-areas-top-25-182429832.html"
+     "title": "Vancouver Whitecaps & St. Louis CITY clash for Western Conference crown",
+     "summary": "By Jaime UribarriOne win. That’s all that separates Vancouver Whitecaps FC (No. 1) and St. Louis CITY SC (No. 3) from playing in MLS Cup 2026 presented by Audi.Getting said result in Saturday’s We...",
+     "pubDate": "2026-12-10T20:01:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/vancouver-whitecaps-st-louis-city-200100692.html"
     }
    ]
   }
