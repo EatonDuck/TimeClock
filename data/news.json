@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:27:45.817Z",
+ "generatedAt": "2026-12-11T10:12:38.763Z",
  "feeds": [
   {
    "source": "ABC",
@@ -66,28 +66,16 @@
    ],
    "items": [
     {
-     "title": "House tees up farm bill vote with rare buy-in from both parties",
-     "summary": "House lawmakers are set to vote on a new five-year farm bill",
-     "pubDate": "2026-12-11T05:40:19.000Z",
-     "link": "https://abcnews.com/US/wireStory/house-tees-farm-bill-vote-rare-buy-parties-138838923"
+     "title": "2 arrested in NY subway violence that led to death set to appear in family court",
+     "summary": "Two youths are expected in court in connection with the violence aboard a New York City subway train that led to the death of a Chinese immigrant",
+     "pubDate": "2026-12-10T07:15:50.000Z",
+     "link": "https://abcnews.com/US/wireStory/2-arrested-ny-subway-violence-led-death-set-138807631"
     },
     {
-     "title": "Judge halts enforcement of transgender sports ban passed by Colorado voters",
-     "summary": "A Colorado judge has temporarily blocked new restrictions on transgender athletes, just weeks before they were set to take effect",
-     "pubDate": "2026-12-11T04:11:26.000Z",
-     "link": "https://abcnews.com/US/wireStory/judge-halts-enforcement-transgender-sports-ban-passed-colorado-138834624"
-    },
-    {
-     "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal",
-     "summary": "A federal ban on popular hemp-derived THC gummies, seltzers and other products is taking effect Friday, with advocates losing faith that a last-minute deal might save the multibillion-dollar industry",
-     "pubDate": "2026-12-11T06:34:21.000Z",
-     "link": "https://abcnews.com/US/wireStory/hemp-industry-calls-ban-takes-effect-friday-devastating-138838471"
-    },
-    {
-     "title": "Legislation designating Tulsa's Black Wall Street national monument heads to Trump",
-     "summary": "The U.S. Senate on Thursday passed legislation designating the Tulsa, Oklahoma, neighborhood of Greenwood, known as the Black Wall Street, a national monument",
-     "pubDate": "2026-12-10T23:48:09.000Z",
-     "link": "https://abcnews.com/US/wireStory/legislation-designating-tulsas-black-wall-street-national-monument-138832550"
+     "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+     "summary": "Lieutenant General Patrick Frank is facing criticism over his investigation into a deadly Iranian strike on Port Shuaiba in Kuwait",
+     "pubDate": "2026-12-10T22:15:03.000Z",
+     "link": "https://abcnews.com/US/wireStory/lawmakers-grill-army-general-review-deadly-iranian-drone-138828104"
     },
     {
      "title": "Ex-political aide sentenced to 2 years in prison for campaign fund theft scheme",
@@ -96,10 +84,22 @@
      "link": "https://abcnews.com/US/wireStory/former-california-political-aide-sentenced-2-years-prison-138832257"
     },
     {
-     "title": "Saudi crown prince will skip G20 summit as Houthi attacks on kingdom escalate",
-     "summary": "Saudi Crown Prince Mohammed bin Salman will skip next week’s Group of 20 summit in Florida as Houthi attacks on the kingdom have escalated",
-     "pubDate": "2026-12-10T23:47:09.000Z",
-     "link": "https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083"
+     "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
+     "summary": "Asian stocks have climbed and U.S. futures are trading lower after the Federal Reserve raised its benchmark interest rate as expected, despite President Donald Trump’s repeated calls for lower rates",
+     "pubDate": "2026-12-10T07:19:01.000Z",
+     "link": "https://abcnews.com/US/wireStory/asian-stocks-climb-us-futures-fall-after-fed-138806687"
+    },
+    {
+     "title": "'Making a Murderer' subject Brendan Dassey asks for early release from prison",
+     "summary": "Brendan Dassey, whose conviction for rape and homicide as a teenager was documented in the 2015 Netflix series “Making a Murderer,” gets a chance to argue why he deserves to be released from prison early after serving 20 years of a life sentence",
+     "pubDate": "2026-12-11T08:08:23.000Z",
+     "link": "https://abcnews.com/US/wireStory/making-murderer-subject-brendan-dassey-asks-released-early-138838830"
+    },
+    {
+     "title": "Legislation designating Tulsa's Black Wall Street national monument heads to Trump",
+     "summary": "The U.S. Senate on Thursday passed legislation designating the Tulsa, Oklahoma, neighborhood of Greenwood, known as the Black Wall Street, a national monument",
+     "pubDate": "2026-12-10T23:48:09.000Z",
+     "link": "https://abcnews.com/US/wireStory/legislation-designating-tulsas-black-wall-street-national-monument-138832550"
     }
    ]
   },
@@ -185,28 +185,28 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnFpc0w0U1k5XzVoNVBrdE1IaTV5YzYzcWhfZGRBQjVFaE9RaFlpU25LYUlod3d6MGlFb0RMVlZ5MzBBOVRCUXJuanJlYTdGUG9qZkhjeGtnRk94UXZ6Q0NhODQ4QTBIVUhzdXIxRUFZVVY4eU8yMnM3SWVZZTFBYURQeTZPZmM1T3RzRTRNY3B5SHFqSkE?oc=5"
     },
     {
+     "title": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T06:51:50.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHVkcHBWcy1uQ0xncFFXQ1h3X0IxS0hLQnBMUDlpXzZmWGk1NFZ1d0RWQ3V2VGlrRHhEZTk3dFhGQUtMMEZOeV9uaWFXYnhzYUd4dDV1bDdXLVA0SVdzSy1YWWp3OXJjdk5JZE53ZTJIUEw3MXZ1cmVTTmxCcUNHQkhyVUNaWXRHd01PbTRENk1wUkpOMko4Z18tV0hqQQ?oc=5"
+    },
+    {
      "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-11T05:06:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlRieEdBeHJqa3pXaHFuTkw5bmN1bTBjaWFoSHpvUDl6SThRWV9HZTlvak1TVVV3a1p6OHl4Q1FrTkdEb1IxUW5ENWhVVXVvbEFyejRLSmRpeVlzSjc0V3FMQzhyYUFJMmJkYjM4Nlc3NV9VcDFZOUFBWkRUYmU3dWN1dkZoejczMDBVWXhn?oc=5"
     },
     {
-     "title": "Timberwolves vs. Kings (Dec 10, 2026) Live Score",
+     "title": "Rockets 127-113 Clippers (Dec 10, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T03:20:57.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IOHNzQkNDZ2tneXlpb1N2SWZQbE9oSFhsVmJ0dERmaVc2Nm94OTV0aGt3TE9LMGJpVUQ4QmlmeTZjMnRUcjFMWVp4dTQ1WTV2eVg1M0o0ODQ4UQ?oc=5"
+     "pubDate": "2026-12-11T06:22:02.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93WHdYRHo0OUhfLXFLdGdWS3FuVTBUTllxeXRUQ2lCOHJDX0F2U2t0Z0x2VXBSSzh4Rk02NFZrTnpxME5wd29yUVE5blNIRUFfTjhCLW1KNm91Ulk?oc=5"
     },
     {
-     "title": "Dwyane Wade's son Zaire indicted on attempted murder, animal cruelty charges",
+     "title": "Warriors 142-117 Nuggets (Dec 10, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T02:25:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0RmNVQ0eGtmMmoxWFBiU0JvQTNnOW9NLUtyT2NSMjA3dU5JNXpEbTZyT3NGNDVtUGdQQUE2aTFGR2xrX2hFU0RHdlh0NVJiSlZjNi1WNlozSXhPNGU5d3RmWVNPNVlhbFhqSXRFMThZR3Z5WDlGdnVodjRUS3NTaHFCTVJvRWV1RlYtN2F0dWJ0MnFxbkE?oc=5"
-    },
-    {
-     "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T07:38:09.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RZ1VQamtzSjUyRUM1dGZUXzloY0JsTVJXY090U0JTSTJmM3V4d2FKWjQxT2hmTWVFVm9leWZvRGU0NW1TN1RrekFGbE1PNW5HOTlpWE9wMHktckE?oc=5"
+     "pubDate": "2026-12-11T05:46:36.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5c0VzWFJwbVNLaDYtR3psNHM0QjJyNjVIaTV3dkZPX3RKekR4MG1QVWVxREQ4d0RyVHkwMUo1QXZaRzRFTmlDZmpqV1l0SVR1eW1iZVRiN0o1dW8?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
-     "summary": "FBI Director Kash Patel presented President Trump with a framed badge and plaque at Quantico, declaring him \"Special Agent Donald J. Trump\" before graduates.",
-     "pubDate": "2026-12-11T07:16:43.000Z",
-     "link": "https://www.foxnews.com/politics/trump-bestowed-honorary-fbi-special-agent-title-national-academy-graduation"
+     "title": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests",
+     "summary": "The District of Columbia council is urging six Democratic governors-elect to pull National Guard troops deployed under Trump's public-safety initiative.",
+     "pubDate": "2026-12-11T10:00:54.000Z",
+     "link": "https://www.foxnews.com/politics/dc-leaders-urge-incoming-dem-governors-pull-national-guard-troops-white-house-touts-20000-arrests"
     },
     {
-     "title": "Vikings survive sloppy Thursday night game against New England Patriots with a one-point victory",
-     "summary": "Kirk Cousins threw two interceptions as the Minnesota Vikings sputtered past the New England Patriots 10-9, with Jordan Mason's 3-yard run the lone TD.",
-     "pubDate": "2026-12-11T05:04:09.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/vikings-survive-sloppy-thursday-night-game-against-new-england-patriots-one-point-victory"
+     "title": "Now that they won midterms, Democrats are coming for your kids’ futures",
+     "summary": "New state Democrat majorities are targeting parents' bills of rights, curriculum transparency and review of library materials, along with school choice.",
+     "pubDate": "2026-12-11T10:00:47.000Z",
+     "link": "https://www.foxnews.com/opinion/democrats-coming-kids-futures"
     },
     {
-     "title": "Marco Rubio celebrates America’s love of an underdog in Patriot of the Year speech",
-     "summary": "Secretary of State Marco Rubio accepted the Patriot of the Year award and traced Norman Rockwell's \"Freedom of Speech\" painting to America's soul.",
-     "pubDate": "2026-12-11T04:13:26.000Z",
-     "link": "https://www.foxnews.com/politics/marco-rubio-celebrates-americas-love-underdog-patriot-year-speech"
+     "title": "Hospital bills are insane. My daughter learned to walk before the random bills stopped",
+     "summary": "Riley Gaines is a new mother and she shares her unexplained medical bills after childbirth, arguing healthcare price transparency would let patients compare costs before care.",
+     "pubDate": "2026-12-11T10:00:43.000Z",
+     "link": "https://www.foxnews.com/opinion/hospital-bills-insane-daughter-learned-walk-random-bills-stopped"
     },
     {
-     "title": "Marco Rubio delivers powerful patriotic message while accepting Patriot Awards' top honor",
-     "summary": "Marco Rubio took home the \"Patriot of the Year Award\" at the 2026 Fox Nation Patriot Awards, honored for his America-first foreign policy work.",
-     "pubDate": "2026-12-11T03:58:51.000Z",
-     "link": "https://www.foxnews.com/media/marco-rubio-delivers-powerful-patriotic-message-accepting-patriot-awards-top-honor"
+     "title": "World powers remain divided over next UN secretary-general as Guterres' term nears its end",
+     "summary": "With United Nations Secretary-General António Guterres leaving office, the Trump administration backs Lana Nusseibeh as Britain blocks her UN bid.",
+     "pubDate": "2026-12-11T10:00:35.000Z",
+     "link": "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end"
     },
     {
-     "title": "Victor Wembanyama shrugs off revenge talk as Spurs eye NBA Cup title a year after losing to Knicks",
-     "summary": "Victor Wembanyama downplays a Spurs revenge tour as San Antonio and the Boston Celtics meet at historic Hinkle Fieldhouse for the NBA Cup title.",
-     "pubDate": "2026-12-11T03:37:15.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/victor-wembanyama-shrugs-off-revenge-talk-spurs-eye-nba-cup-title-year-after-losing-knicks"
+     "title": "Accidental IRS group text to wrong lawyer fuels debate over policy critics say unfairly crushed landowners",
+     "summary": "Unsealed texts show IRS attorneys weighing fraud charges without badges of evidence as 75% penalties hit conservation easement cases.",
+     "pubDate": "2026-12-11T10:00:21.000Z",
+     "link": "https://www.foxnews.com/politics/accidental-irs-group-text-wrong-lawyer-fuels-debate-policy-critics-say-unfairly-crushed-landowners"
     },
     {
-     "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
-     "summary": "Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13.",
-     "pubDate": "2026-12-11T03:23:06.000Z",
-     "link": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom"
+     "title": "California’s $25 billion housing gamble has echoes of the 2008 financial crisis",
+     "summary": "Proposition 37 authorizes $25 billion in revenue bonds for California homebuyers putting down just 3%, raising fears of negative equity and foreclosure.",
+     "pubDate": "2026-12-11T10:00:05.000Z",
+     "link": "https://www.foxnews.com/opinion/californias-25-billion-housing-gamble-echoes-2008-financial-crisis"
     }
    ]
   },
@@ -338,12 +338,6 @@
      "link": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005"
     },
     {
-     "title": "Singer-songwriter Don McLean dies at 81",
-     "summary": "Don McLean, known for his song “American Pie,” has died. The song was loved by fans for generations. McLean was inducted into the Songwriters Hall of Fame. NBC News’ Anne Thompson reports.",
-     "pubDate": "2026-12-11T01:15:49.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963"
-    },
-    {
      "title": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack",
      "summary": "A trial against the 15-year-old girl accused of instigating a fatal subway attack against immigrant chef Liang Jie Cai last month was delayed on Thursday as the suspect’s lawyers argued that she was actually a victim.",
      "pubDate": "2026-12-10T20:23:01.000Z",
@@ -354,6 +348,12 @@
      "summary": "Cyberattacks are blocking Americans from unemployment claims right before the holidays. Thousands are feared to have lost sensitive information, as new details also emerge about hacks at the Department of Defense and Nestle. NBC News’ Brian Cheung reports.",
      "pubDate": "2026-12-11T00:10:22.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997"
+    },
+    {
+     "title": "Singer-songwriter Don McLean dies at 81",
+     "summary": "Don McLean, known for his song “American Pie,” has died. The song was loved by fans for generations. McLean was inducted into the Songwriters Hall of Fame. NBC News’ Anne Thompson reports.",
+     "pubDate": "2026-12-11T01:15:49.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963"
     },
     {
      "title": "Nicky Hilton apologizes for ‘insensitive’ comments about nanny’s $54 lobster salad",
@@ -377,7 +377,7 @@
    ],
    "items": [
     {
-     "title": "Northwestern didn’t act on warnings about student with history of sexual misconduct, lawsuit says",
+     "title": "Northwestern ignored warnings about student with history of sexual misconduct, suit says",
      "summary": "A Northwestern University student filed a federal lawsuit against the school Wednesday, alleging it failed to prevent the “extreme trauma and distress” she endured at the hands of a fellow student with a history of alleged sexual misconduct.",
      "pubDate": "2026-12-10T21:34:47.000Z",
      "link": "https://www.nbcnews.com/news/us-news/northwestern-lawsuit-student-athlete-history-sexual-misconduct-rcna613909"
@@ -447,28 +447,28 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnFpc0w0U1k5XzVoNVBrdE1IaTV5YzYzcWhfZGRBQjVFaE9RaFlpU25LYUlod3d6MGlFb0RMVlZ5MzBBOVRCUXJuanJlYTdGUG9qZkhjeGtnRk94UXZ6Q0NhODQ4QTBIVUhzdXIxRUFZVVY4eU8yMnM3SWVZZTFBYURQeTZPZmM1T3RzRTRNY3B5SHFqSkE?oc=5"
     },
     {
+     "title": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T06:51:50.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHVkcHBWcy1uQ0xncFFXQ1h3X0IxS0hLQnBMUDlpXzZmWGk1NFZ1d0RWQ3V2VGlrRHhEZTk3dFhGQUtMMEZOeV9uaWFXYnhzYUd4dDV1bDdXLVA0SVdzSy1YWWp3OXJjdk5JZE53ZTJIUEw3MXZ1cmVTTmxCcUNHQkhyVUNaWXRHd01PbTRENk1wUkpOMko4Z18tV0hqQQ?oc=5"
+    },
+    {
      "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-11T05:06:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlRieEdBeHJqa3pXaHFuTkw5bmN1bTBjaWFoSHpvUDl6SThRWV9HZTlvak1TVVV3a1p6OHl4Q1FrTkdEb1IxUW5ENWhVVXVvbEFyejRLSmRpeVlzSjc0V3FMQzhyYUFJMmJkYjM4Nlc3NV9VcDFZOUFBWkRUYmU3dWN1dkZoejczMDBVWXhn?oc=5"
     },
     {
-     "title": "Timberwolves vs. Kings (Dec 10, 2026) Live Score",
+     "title": "Rockets 127-113 Clippers (Dec 10, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T03:20:57.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IOHNzQkNDZ2tneXlpb1N2SWZQbE9oSFhsVmJ0dERmaVc2Nm94OTV0aGt3TE9LMGJpVUQ4QmlmeTZjMnRUcjFMWVp4dTQ1WTV2eVg1M0o0ODQ4UQ?oc=5"
+     "pubDate": "2026-12-11T06:22:02.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93WHdYRHo0OUhfLXFLdGdWS3FuVTBUTllxeXRUQ2lCOHJDX0F2U2t0Z0x2VXBSSzh4Rk02NFZrTnpxME5wd29yUVE5blNIRUFfTjhCLW1KNm91Ulk?oc=5"
     },
     {
-     "title": "Dwyane Wade's son Zaire indicted on attempted murder, animal cruelty charges",
+     "title": "Warriors 142-117 Nuggets (Dec 10, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T02:25:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0RmNVQ0eGtmMmoxWFBiU0JvQTNnOW9NLUtyT2NSMjA3dU5JNXpEbTZyT3NGNDVtUGdQQUE2aTFGR2xrX2hFU0RHdlh0NVJiSlZjNi1WNlozSXhPNGU5d3RmWVNPNVlhbFhqSXRFMThZR3Z5WDlGdnVodjRUS3NTaHFCTVJvRWV1RlYtN2F0dWJ0MnFxbkE?oc=5"
-    },
-    {
-     "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T07:38:09.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RZ1VQamtzSjUyRUM1dGZUXzloY0JsTVJXY090U0JTSTJmM3V4d2FKWjQxT2hmTWVFVm9leWZvRGU0NW1TN1RrekFGbE1PNW5HOTlpWE9wMHktckE?oc=5"
+     "pubDate": "2026-12-11T05:46:36.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5c0VzWFJwbVNLaDYtR3psNHM0QjJyNjVIaTV3dkZPX3RKekR4MG1QVWVxREQ4d0RyVHkwMUo1QXZaRzRFTmlDZmpqV1l0SVR1eW1iZVRiN0o1dW8?oc=5"
     }
    ]
   },
@@ -486,6 +486,18 @@
    ],
    "items": [
     {
+     "title": "Mike Vrabel not happy with Patriots' run game in loss to Vikings",
+     "summary": "Vrabel said the Patriots' running attack for the last two weeks has not been good enough.",
+     "pubDate": "2026-12-11T09:19:15.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-not-happy-with-patriots-run-game-in-loss-to-vikings"
+    },
+    {
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+     "summary": "The 49ers will clinch the NFC West if they beat the Rams.",
+     "pubDate": "2026-12-11T09:04:06.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
+    },
+    {
      "title": "Kevin O'Connell to Vikings' locker room: \"Start dreaming of what it could be\"",
      "summary": "After Thursday night's 10-9 win over the Patriots, which moved the Vikings to 10-3 on the season, coach Kevin O'Connell had a message for his team in the locker room.",
      "pubDate": "2026-12-11T05:52:44.000Z",
@@ -496,18 +508,6 @@
      "summary": "It was ugly.",
      "pubDate": "2026-12-11T05:08:37.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-break-a-couple-of-long-streaks-with-win-at-new-england"
-    },
-    {
-     "title": "Malik Nabers denies mocking J.J. McCarthy",
-     "summary": "On Sunday, the Giants collectively downplayed a sideline interaction between receiver Malik Nabers and quarterback J.J.",
-     "pubDate": "2026-12-11T04:51:37.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-denies-mocking-j-j-mccarthy"
-    },
-    {
-     "title": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
-     "summary": "The Vikings held the Patriots to 193 yards and totaled three sacks and two takeaways.",
-     "pubDate": "2026-12-11T04:38:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots"
     }
    ]
   },
@@ -525,6 +525,18 @@
    ],
    "items": [
     {
+     "title": "Mike Vrabel not happy with Patriots' run game in loss to Vikings",
+     "summary": "Vrabel said the Patriots' running attack for the last two weeks has not been good enough.",
+     "pubDate": "2026-12-11T09:19:15.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-not-happy-with-patriots-run-game-in-loss-to-vikings"
+    },
+    {
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+     "summary": "The 49ers will clinch the NFC West if they beat the Rams.",
+     "pubDate": "2026-12-11T09:04:06.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
+    },
+    {
      "title": "Kevin O'Connell to Vikings' locker room: \"Start dreaming of what it could be\"",
      "summary": "After Thursday night's 10-9 win over the Patriots, which moved the Vikings to 10-3 on the season, coach Kevin O'Connell had a message for his team in the locker room.",
      "pubDate": "2026-12-11T05:52:44.000Z",
@@ -535,18 +547,6 @@
      "summary": "It was ugly.",
      "pubDate": "2026-12-11T05:08:37.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-break-a-couple-of-long-streaks-with-win-at-new-england"
-    },
-    {
-     "title": "Malik Nabers denies mocking J.J. McCarthy",
-     "summary": "On Sunday, the Giants collectively downplayed a sideline interaction between receiver Malik Nabers and quarterback J.J.",
-     "pubDate": "2026-12-11T04:51:37.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-denies-mocking-j-j-mccarthy"
-    },
-    {
-     "title": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
-     "summary": "The Vikings held the Patriots to 193 yards and totaled three sacks and two takeaways.",
-     "pubDate": "2026-12-11T04:38:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Trump ally Dana White apologized to Obama after White House UFC fight. Here’s why.",
-     "summary": "Dana White apologized to Barack Obama after a UFC fighter made disparaging comments about Michelle Obama.",
-     "pubDate": "2026-12-11T08:17:16.000Z",
-     "link": "https://sports.yahoo.com/mma/articles/trump-ally-dana-white-apologized-210107223.html"
+     "title": "Sheff Utd's Peck wins player of the month award",
+     "summary": "Sheffield United midfielder Sydie Peck is named the Championship's player of the month for November",
+     "pubDate": "2026-12-11T10:04:43.000Z",
+     "link": "https://sports.yahoo.com/college-sports/articles/sheff-utds-peck-wins-player-095211776.html"
     },
     {
-     "title": "ILT20: Dubai Capitals pull off last-ball heist against Gulf Giants, need one more win to enter playoffs",
-     "summary": "Dubai Capitals pulled off a thrilling last-ball victory against Gulf Giants, winning by four wickets after Karim Janat smashed a six off the final delivery at the Dubai International Stadium on Thursday.",
-     "pubDate": "2026-12-11T08:17:00.000Z",
-     "link": "https://sports.yahoo.com/general/articles/ilt20-dubai-capitals-pull-off-081700842.html"
+     "title": "Ohio State makes the cut for 4-star safety, remains in pursuit of nation’s top 2028 prospect",
+     "summary": "Ohio State makes the final eight for a four-star safety, continues to make an impression on the nation’s No. 1 prospect in the 2028 class, and has plenty to be excited about with its 2027 defensive line haul.",
+     "pubDate": "2026-12-11T10:01:00.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/ohio-state-makes-cut-4-100100550.html"
     },
     {
-     "title": "Sunderland fans ecstatic as move to 142 European matches behind Newcastle United",
-     "summary": "Delirious scenes in a half empty San Siro as Sunderland fans really showed up Newcastle United fans, Mackems watching on as AC Milan strolled to a 3-0 lead inside 38 minutes and then the Serie A side cruising the rest of the Europa League match. Around four thousand Mackems inside the Stadio Giuseppe Meazza for a match that clearly wasn’t seen as overly important by the locals, judging by the hug…",
-     "pubDate": "2026-12-11T08:11:23.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/sunderland-fans-ecstatic-move-142-081123452.html"
+     "title": "MotoGP confirms new race start times for 2027",
+     "summary": "Most races will start later in 2027 as part of a revised weekend format implemented by MotoGP in consultation with teams",
+     "pubDate": "2026-12-11T10:00:47.000Z",
+     "link": "https://sports.yahoo.com/f1/articles/motogp-confirms-race-start-times-100047620.html"
     },
     {
-     "title": "Ohio State loses 5-star QB St. Clair to the transfer portal",
-     "summary": "Ohio State has lost a member of its 2026 roster to the transfer portal.",
-     "pubDate": "2026-12-11T08:10:44.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/ohio-state-loses-5-star-220137054.html"
+     "title": "Bills vs. Packers: Could freezing temperatures affect Sunday's game?",
+     "summary": "Freezing temperatures are expected at Lambeau Field. See the latest game conditions.",
+     "pubDate": "2026-12-11T10:00:43.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-could-freezing-100043706.html"
     },
     {
-     "title": "Deshaun Watson voted by teammates as the Browns’ 2026 Ed Block Courage Award recipient",
-     "summary": "Watson's teammates honored his resilience and leadership by voting him the Browns' 2026 Ed Block Courage Award recipient despite his season-ending knee injury.",
-     "pubDate": "2026-12-11T08:10:44.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/deshaun-watson-voted-teammates-browns-004314861.html"
+     "title": "He once babysat his coach's son. Now they'll meet in a CIAC football championship game as coaches",
+     "summary": "Lyman Hall and Masuk battle for the Class M championship on Saturday at Trumbull High School.",
+     "pubDate": "2026-12-11T10:00:00.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/once-babysat-coachs-son-now-100000676.html"
     },
     {
-     "title": "Denzel Ward selected as the Browns’ recipient of prestigious NFL award",
-     "summary": "Browns cornerback Denzel Ward earned his third Walter Payton NFL Man of the Year nomination, driven by his foundation's heart health and CPR awareness efforts honoring his late father.",
-     "pubDate": "2026-12-11T08:10:43.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/denzel-ward-selected-browns-recipient-185044628.html"
+     "title": "FC Barcelona News: 11 December 2026",
+     "summary": "A round-up of the latest Barcelona news and rumors",
+     "pubDate": "2026-12-11T10:00:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-11-december-100000529.html"
     }
    ]
   }
