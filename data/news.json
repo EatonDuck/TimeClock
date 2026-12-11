@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T01:25:56.283Z",
+ "generatedAt": "2026-12-11T03:09:35.615Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
      "summary": "The Israeli Knesset voted to approve Eisenkot's new government.",
-     "pubDate": "2026-12-10T23:58:11.000Z",
+     "pubDate": "2026-12-11T01:51:54.000Z",
      "link": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
     },
     {
@@ -66,22 +66,10 @@
    ],
    "items": [
     {
-     "title": "2 arrested in NY subway violence that led to death set to appear in family court",
-     "summary": "Two youths are expected in court in connection with the violence aboard a New York City subway train that led to the death of a Chinese immigrant",
-     "pubDate": "2026-12-10T07:15:50.000Z",
-     "link": "https://abcnews.com/US/wireStory/2-arrested-ny-subway-violence-led-death-set-138807631"
-    },
-    {
-     "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
-     "summary": "Lieutenant General Patrick Frank is facing criticism over his investigation into a deadly Iranian strike on Port Shuaiba in Kuwait",
-     "pubDate": "2026-12-10T22:15:03.000Z",
-     "link": "https://abcnews.com/US/wireStory/lawmakers-grill-army-general-review-deadly-iranian-drone-138828104"
-    },
-    {
-     "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
-     "summary": "Asian stocks have climbed and U.S. futures are trading lower after the Federal Reserve raised its benchmark interest rate as expected, despite President Donald Trump’s repeated calls for lower rates",
-     "pubDate": "2026-12-10T07:19:01.000Z",
-     "link": "https://abcnews.com/US/wireStory/asian-stocks-climb-us-futures-fall-after-fed-138806687"
+     "title": "Legislation designating Tulsa's Black Wall Street national monument heads to Trump",
+     "summary": "The U.S. Senate on Thursday passed legislation designating the Tulsa, Oklahoma, neighborhood of Greenwood, known as the Black Wall Street, a national monument",
+     "pubDate": "2026-12-10T23:48:09.000Z",
+     "link": "https://abcnews.com/US/wireStory/legislation-designating-tulsas-black-wall-street-national-monument-138832550"
     },
     {
      "title": "Ex-political aide sentenced to 2 years in prison for campaign fund theft scheme",
@@ -90,16 +78,28 @@
      "link": "https://abcnews.com/US/wireStory/former-california-political-aide-sentenced-2-years-prison-138832257"
     },
     {
-     "title": "Legislation designating Tulsa's Black Wall Street national monument heads to Trump",
-     "summary": "The U.S. Senate on Thursday passed legislation designating the Tulsa, Oklahoma, neighborhood of Greenwood, known as the Black Wall Street, a national monument",
-     "pubDate": "2026-12-10T23:48:09.000Z",
-     "link": "https://abcnews.com/US/wireStory/legislation-designating-tulsas-black-wall-street-national-monument-138832550"
-    },
-    {
      "title": "Saudi crown prince will skip G20 summit as Houthi attacks on kingdom escalate",
      "summary": "Saudi Crown Prince Mohammed bin Salman will skip next week’s Group of 20 summit in Florida as Houthi attacks on the kingdom have escalated",
      "pubDate": "2026-12-10T23:47:09.000Z",
      "link": "https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083"
+    },
+    {
+     "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+     "summary": "Lieutenant General Patrick Frank is facing criticism over his investigation into a deadly Iranian strike on Port Shuaiba in Kuwait",
+     "pubDate": "2026-12-10T22:15:03.000Z",
+     "link": "https://abcnews.com/US/wireStory/lawmakers-grill-army-general-review-deadly-iranian-drone-138828104"
+    },
+    {
+     "title": "US Army missile unit once focused on Europe shifts to support Asia in latest pivot from Europe",
+     "summary": "The Pentagon has reassigned a U.S.-based Army unit with long-range missile strike capabilities from Europe to the Pacific",
+     "pubDate": "2026-12-10T18:30:27.000Z",
+     "link": "https://abcnews.com/US/wireStory/us-army-missile-unit-focused-europe-shifts-support-138822881"
+    },
+    {
+     "title": "Gretchen Whitmer shuts the door on presidential bid",
+     "summary": "Michigan Gov. Gretchen Whitmer is preparing to step away from the spotlight after two terms often defined by her relationship with President Donald Trump",
+     "pubDate": "2026-12-10T05:40:20.000Z",
+     "link": "https://abcnews.com/US/wireStory/gretchen-whitmer-shuts-door-presidential-bid-explains-started-138808197"
     }
    ]
   },
@@ -116,6 +116,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Nurse killed by inmate at Tennessee prison, authorities say",
+     "summary": "CoreCivic said the nurse died after being assaulted by an inmate at the South Central Correctional Facility in Clifton on Wednesday.",
+     "pubDate": "2026-12-11T02:36:00.000Z",
+     "link": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/"
+    },
+    {
+     "title": "Lawmakers express disgust, frustration after Jensen Huang's latest congressional testimony",
+     "summary": "Lawmakers expressed disgust and frustration after Nvidia CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door hearing on Thursday, which they say left many questions unanswered. Patrick McGee, a contributing writer at The Free Press, joins CBS News to share more.",
+     "pubDate": "2026-12-11T01:22:19.000Z",
+     "link": "https://www.cbsnews.com/video/takeaways-from-jensen-huangs-third-congressional-hearing/"
+    },
     {
      "title": "Nicky Hilton apologizes after blasting her nanny for ordering a lobster salad",
      "summary": "After facing online backlash, Heiress Nicky Hilton has apologized for comments she made on a podcast criticizing her nanny for ordering a $54 lobster salad. Jason Frank, a writer at Vulture, joins \"The Daily Report\" to discuss.",
@@ -139,18 +151,6 @@
      "summary": "This Sunday on 60 Minutes, Dario Amodei talks about AI breakthroughs and the responsibility of tech giants to slow or stop AI before a model becomes too dangerous.",
      "pubDate": "2026-12-11T01:10:29.000Z",
      "link": "https://www.cbsnews.com/video/anthropic-ceo-dario-amodei-some-tech-leaders-dont-understand-the-nature-of-ai-systems/"
-    },
-    {
-     "title": "Don McLean, \"American Pie\" singer, dies at 81",
-     "summary": "Don McLean's eulogy for the American dream, set on \"the day the music died\" in the song \"American Pie,\" became a nostalgic anthem for generations.",
-     "pubDate": "2026-12-11T01:09:24.000Z",
-     "link": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/"
-    },
-    {
-     "title": "Latest on suspected AI cyberattacks against state unemployment websites",
-     "summary": "Unemployment sites in more than a dozen states faced outages on Thursday in what authorities fear could be an AI-powered cyberattack. Chris Krebs, former director of the Cybersecurity and Infrastructure Security Agency, joins \"The Daily Report\" to discuss.",
-     "pubDate": "2026-12-11T01:08:35.000Z",
-     "link": "https://www.cbsnews.com/video/unemployment-sites-face-outages-in-more-than-a-dozen-states-in-feared-ai-cyberattack/"
     }
    ]
   },
@@ -173,6 +173,18 @@
    ],
    "items": [
     {
+     "title": "Pistons vs. 76ers (Dec 10, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T00:17:56.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xbFl1cFhBWDc5UFdfeGtSalpsbk5waTNHYzBCaUZyYVJDa2M0UkV3VEFpRzc2YjN1bUVnNWx4WXYxbEtkSnpIR0h6aVUxRXpmeGh5aHhBUEFjUQ?oc=5"
+    },
+    {
+     "title": "Truck driver's attorneys say lawsuit vs. Mark Sanchez 'successfully resolved'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T23:48:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcndHQ3ZDeWhVNkl3NnBCYVhpa2xRaUxuMU53eTRPQVBlMUsxVHZaN3JuM1hORzhLSXFaekhIa3VnZkhRcjV3TFVCQzAtcGtrWGRUU0EyLU1FRzlKbzNyR1lIcjVwSEdCanF6dVR2SFZRWHJLbFp2T2lJYWJ2VXQxNWdPcEpwRF93eHVWdTRSZnBsb3l0MFdGdzlNOUt0eWRkTHJnUTVpWQ?oc=5"
+    },
+    {
      "title": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T22:48:00.000Z",
@@ -185,28 +197,16 @@
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEltNFRaNElieVdTUlVXdkgyR1lUVjB4SGZlU1Z5MDlZOERkcjBsaTloYy1vYkVWQTVHY1pza3Q0cE10SmQ2S092TEVFeUphYnVhV05XVmI3eTJycExua05jeGU2ekJEbkJ0OHBNdm5PZEpjS3MtZEVmSzR4bWxyY3VQMU4yR3ZBcURTWll1WFFuNG1wX0dfVjc5NVpJZ2dlSjEw?oc=5"
     },
     {
+     "title": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T00:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdC1ycGtsNXlBZG1BSkVJTjhRTlV0YXR3aXhYbDV5eVJydFp6NnBNZUhqS0Vob0ZQdzVIcDFjYVhGVEg1MWItUW1kWDk3MjFKbmdVN0JFVFdCNlpQSm5OWkFfTzhWaHh2akNFQjBqRWpSRHZhN2htTUVJYVhPQjlwSEduUmpUQUwwYkZaVjVHbWo3ZE5RM2hYQjR5UWZIQQ?oc=5"
+    },
+    {
      "title": "Alabama AD 'highly convinced' Kalen DeBoer wouldn't leave",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T22:10:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGFFbE83ZWEyUmlxZGxta1FoN3JVMWxIMjA5MS1xNk83bDhOZFZDYjdkLUgxdHd5Q2FyR05uVklibHcwdFA3Vm1jM0h5R1MwUVUyeURVQjdxekt1ZWF6VEZoejhtYjRKVXRHNGxaai1vQVV3Z0xVUFJYWHp0Z3d2UkgxUEdYWFdsWlg0QnJ6akpnbkF6NTdNUFZBSV95dkVVZzY4dGg3dw?oc=5"
-    },
-    {
-     "title": "U.S. representatives query Manfred about MLB's lockout",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T23:25:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRWE0alhmSFpyU094d2laWV9SOEE0c1I1Q3VLWXpkTXJHdUplb1VzTE5CR2xjaGZ6UVRZMDBWOTd3OVNWS2tQVVhoTXZkdXMtMThaUVlRM1lic20xaFVqR09RZ0hFQnJ5SmlpamNzeFhDUTlfclRNZXBGeFJZSFJlQ284c3U1TXdYT2tBWVZFYU1aNkk?oc=5"
-    },
-    {
-     "title": "Sources - Michigan finalizing deal with Wake Forest's Dickert",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T20:09:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFM0LUhfeWpMWnMxOHJHWmRMdHczZmU0NUVrTkcyNGZ6M3pMUWNpZXphSmJkcmVhV3diM3RYOGFUc3phTDhmOVJYaDB6dHFUZEFsTC04RnJZUGRxd0NYOG1kbllpTWUxbTM1TWdiMEt2N0xWRTBLMVpvT3RWenBwNkpnbkc3dnRpQWhfRV80cU5yUGYwT3BKaHEyQUVRRklXNVJXTXpJNlk0WmNuMGk0?oc=5"
-    },
-    {
-     "title": "USL Super League and players end standoff, ratify first CBA agreement",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T22:26:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdmpSQ3dSYTRndzlNX3hxcEM5S2NBMTNZZ0RQaThpVzJ6d3VhbFNwdnZuYTJYLVh6LXpWTWZxWFl4eVpLZndWNndMMkxwa3MtbGtkVUlaMFl6eGJvVm5ja3RyMGxXMVp4TVJJRFhYa05GWkNfOU5RVjdFS29PUDZFQXlGNzBNcGllaHBIZlpLS1RPcW9ueElDS0F4cTcwcVk?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Rep Haley Stevens declares, 'Long live capital markets,' calls El-Sayed book deal a 'slap in the face'",
-     "summary": "Rep. Haley Stevens declares, \"Long live capital markets\" and pushes back against socialism, touting American manufacturing and entrepreneurship.",
-     "pubDate": "2026-12-11T00:59:15.000Z",
-     "link": "https://www.foxnews.com/politics/rep-haley-stevens-declares-long-live-capital-markets-calls-el-sayed-book-deal-slap-face"
+     "title": "Nick Shirley calls on Americans to embrace courage in Patriot Awards acceptance speech",
+     "summary": "Nick Shirley earned recognition at the Fox Nation Patriot Awards after his viral Minnesota daycare fraud video showed empty buildings receiving federal funding.",
+     "pubDate": "2026-12-11T02:39:42.000Z",
+     "link": "https://www.foxnews.com/media/nick-shirley-calls-americans-embrace-courage-patriot-awards-acceptance-speech"
     },
     {
-     "title": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
-     "summary": "The Trump administration asked the Supreme Court to pause a ruling restoring Venezuela TPS, warning DHS could be forced to release 2,000 detainees.",
-     "pubDate": "2026-12-11T00:46:06.000Z",
-     "link": "https://www.foxnews.com/politics/trump-administration-asks-supreme-court-block-9th-circuit-ruling-restoring-venezuelan-tps"
+     "title": "John Wayne’s son wants airport statue to spend a few years in Texas, then come home to Newport Beach",
+     "summary": "Ethan Wayne asked Orange County supervisors to give the John Wayne statue to the John Wayne Cancer Foundation, eyeing Fort Worth before Newport Beach.",
+     "pubDate": "2026-12-11T02:37:44.000Z",
+     "link": "https://www.foxnews.com/media/john-wayne-son-wants-airport-statue-spend-few-years-texas-then-come-home-newport-beach"
     },
     {
-     "title": "Flight passengers trap unruly flyer in plane bathroom for 3 hours before smoke seeps out",
-     "summary": "United Airlines passengers barricaded a man inside a bathroom for over three hours after he threw food and cursed at travelers, according to an account on X.",
-     "pubDate": "2026-12-11T00:42:40.000Z",
-     "link": "https://www.foxnews.com/travel/passengers-trap-unruly-flyer-plane-bathroom-3-hours-smoke-seeps"
+     "title": "Natural Ozempic alternative sparks weight loss without side effects, research finds",
+     "summary": "Stanford researchers say peptide BRP3 suppressed appetite in obese mice and boosted weight loss when paired with semaglutide, Ozempic's active ingredient.",
+     "pubDate": "2026-12-11T01:56:52.000Z",
+     "link": "https://www.foxnews.com/health/natural-ozempic-alternative-sparks-weight-loss-without-side-effects-research-finds"
     },
     {
-     "title": "Ex-Giants player Jack Brewer demands crackdown after NYC subway killing: 'Stop funding this mess'",
-     "summary": "Former Giants player Jack Brewer demands tougher penalties for violent juvenile offenders after the fatal subway beating of Brooklyn chef Jacky Liang.",
-     "pubDate": "2026-12-11T00:40:13.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/ex-giants-player-jack-brewer-demands-crackdown-nyc-subway-killing-stop-funding-mess"
+     "title": "ICE nabs mother-daughter duo wanted on 100 warrants tied to alleged $100M fraud",
+     "summary": "ICE arrested a mother and daughter in Omaha wanted in Mexico on 100 warrants tied to an alleged $100 million fraud scheme spanning five years.",
+     "pubDate": "2026-12-11T01:45:23.000Z",
+     "link": "https://www.foxnews.com/us/ice-nabs-mother-daughter-duo-wanted-100-warrants-tied-alleged-100m-fraud"
     },
     {
-     "title": "California professor suggests Blacks get ‘800 credit scores’ on top of a check as reparations compensation",
-     "summary": "Reparations scholar Marcus Anthony Hunter said Black Americans could get 800 point credit scores and debt cancellation instead of cash payouts.",
-     "pubDate": "2026-12-11T00:35:45.000Z",
-     "link": "https://www.foxnews.com/media/calif-professor-suggests-blacks-should-get-800-credit-scores-top-check-reparations-compensation"
+     "title": "Stephen A Smith says he 'can't wait' to leave New York City after Jacky Liang subway murder",
+     "summary": "Stephen A. Smith said he \"can't wait\" to leave New York City after Jacky Liang's subway murder, slamming Mayor Zohran Mamdani's soft-on-crime policies.",
+     "pubDate": "2026-12-11T01:30:34.000Z",
+     "link": "https://www.foxnews.com/media/stephen-smith-says-he-cant-wait-leave-new-york-city-after-jacky-liang-subway-murder"
     },
     {
-     "title": "Trump eyes bringing back ‘tremendously talented’ Republican from election loss with vacant UN role",
-     "summary": "Donald Trump floated Mike Lawler as a possible U.N. ambassador pick, but Senate confirmation may prove tricky with Democrats set to hold 56 seats in January.",
-     "pubDate": "2026-12-11T00:20:19.000Z",
-     "link": "https://www.foxnews.com/world/trump-eyes-bringing-back-tremendously-talented-republican-from-election-loss-vacant-un-role"
+     "title": "Dwyane Wade’s eldest son Zaire pleads not guilty to attempted murder, domestic violence and animal torture",
+     "summary": "Zaire Wade, son of Dwyane Wade, pleaded not guilty to attempted murder, animal cruelty, and firearm charges after a grand jury indictment in Los Angeles.",
+     "pubDate": "2026-12-11T01:26:23.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/dwyane-wade-eldest-son-zaire-pleads-not-guilty-attempted-murder-domestic-violence-animal-torture"
     }
    ]
   },
@@ -275,7 +275,13 @@
    ],
    "items": [
     {
-     "title": "Missing Arkansas socialite Linda Beall found dead after disappearance near lakefront home",
+     "title": "ICE nabs mother-daughter duo wanted on 100 warrants tied to alleged $100M fraud",
+     "summary": "ICE arrested a mother and daughter in Omaha wanted in Mexico on 100 warrants tied to an alleged $100 million fraud scheme spanning five years.",
+     "pubDate": "2026-12-11T01:45:23.000Z",
+     "link": "https://www.foxnews.com/us/ice-nabs-mother-daughter-duo-wanted-100-warrants-tied-alleged-100m-fraud"
+    },
+    {
+     "title": "Missing Arkansas socialite Linda Beall found dead, husband charged with murder",
      "summary": "Linda Beall was found dead after vanishing near her Lake Hamilton home after the \"Ice on Ice\" gala, after sonar, drones and a helicopter scoured the waterways for the socialite.",
      "pubDate": "2026-12-10T22:31:15.000Z",
      "link": "https://www.foxnews.com/us/missing-arkansas-socialite-linda-beall-found-dead-after-disappearance-near-lakefront"
@@ -303,12 +309,6 @@
      "summary": "Three people were injured and construction workers evacuated after a basement fire broke out at the former Pfizer headquarters in Midtown Manhattan, marking its second emergency this year.",
      "pubDate": "2026-12-10T16:13:59.000Z",
      "link": "https://www.foxnews.com/us/former-pfizer-headquarters-evacuated-second-time-year-basement-fire"
-    },
-    {
-     "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Jews fight for right to pray at home",
-     "summary": "Fox News' \"Antisemitism Exposed\" newsletter brings you stories on the rising anti-Jewish prejudice across the U.S. and the world.",
-     "pubDate": "2026-12-10T13:49:10.000Z",
-     "link": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-jews-fight-right-pray-home"
     }
    ]
   },
@@ -350,16 +350,16 @@
      "link": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
     },
     {
-     "title": "Sources: Luigi Mangione busted for smuggling USB flash drive in federal jail",
-     "summary": "NBC News has learned within the last few weeks, Mangione was recently moved to the special housing at Brooklyn’s Metropolitan Detention Center after attempting to smuggle a USB flash drive, according to two sources with knowledge of the situation. Mangione also faced a legal defeat in court, as a judge denied his request to dismiss his state murder case. NBC News’ Chloe Melas reports.",
-     "pubDate": "2026-12-11T00:15:26.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/sources-luigi-mangione-busted-for-smuggling-usb-flash-drive-in-federal-jail-275072069519"
-    },
-    {
      "title": "State unemployment sites hacked",
      "summary": "Cyberattacks are blocking Americans from unemployment claims right before the holidays. Thousands are feared to have lost sensitive information, as new details also emerge about hacks at the Department of Defense and Nestle. NBC News’ Brian Cheung reports.",
      "pubDate": "2026-12-11T00:10:22.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997"
+    },
+    {
+     "title": "Nicky Hilton apologizes for ‘insensitive’ comments about nanny’s $54 lobster salad",
+     "summary": "Nicky Hilton may have drawn criticism for blasting her former nanny’s pricey takeout request, but the restaurant behind the now-infamous $54 lobster salad says the controversy has helped boost business this week.",
+     "pubDate": "2026-12-10T02:46:24.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/nicky-hilton-viral-lobster-salad-nanny-comments-the-ivy-business-rcna613778"
     }
    ]
   },
@@ -389,6 +389,18 @@
      "link": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
     },
     {
+     "title": "Stock market tanks over A.I. buildout concerns",
+     "summary": "The DOW was down more than 1,500 points today as worries are building over borrowing costs and if the tech sector can keep driving the economy. NBC News’s Christine Romans breaks down what’s driving the drop.",
+     "pubDate": "2026-12-11T01:21:24.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/stock-market-tanks-over-a-i-buildout-concerns-275076677533"
+    },
+    {
+     "title": "Singer-songwriter Don McLean dies at 81",
+     "summary": "Don McLean, known for his song “American Pie,” has died. The song was loved by fans for generations. McLean was inducted into the Songwriters Hall of Fame. NBC News’ Anne Thompson reports.",
+     "pubDate": "2026-12-11T01:15:49.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963"
+    },
+    {
      "title": "Justin Timberlake opens up about career and private life in new documentary after controversy",
      "summary": "After years of controversy overshadowing his music, Justin Timberlake opens up about his career and private life in a new documentary set to premiere on Apple TV. NBC News’ Chloe Melas reports.",
      "pubDate": "2026-12-11T00:45:04.000Z",
@@ -399,18 +411,6 @@
      "summary": "NBC News has learned within the last few weeks, Mangione was recently moved to the special housing at Brooklyn’s Metropolitan Detention Center after attempting to smuggle a USB flash drive, according to two sources with knowledge of the situation. Mangione also faced a legal defeat in court, as a judge denied his request to dismiss his state murder case. NBC News’ Chloe Melas reports.",
      "pubDate": "2026-12-11T00:15:26.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/sources-luigi-mangione-busted-for-smuggling-usb-flash-drive-in-federal-jail-275072069519"
-    },
-    {
-     "title": "State unemployment sites hacked",
-     "summary": "Cyberattacks are blocking Americans from unemployment claims right before the holidays. Thousands are feared to have lost sensitive information, as new details also emerge about hacks at the Department of Defense and Nestle. NBC News’ Brian Cheung reports.",
-     "pubDate": "2026-12-11T00:10:22.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang grilled by lawmakers",
-     "summary": "Nvidia CEO Jensen Huang said the company will introduce a new security framework to stop the smuggling of its AI computer chips to China. NBC News’ Ryan Nobles reports.",
-     "pubDate": "2026-12-10T23:48:24.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/nvidia-ceo-jensen-huang-grilled-by-lawmakers-275068485848"
     }
    ]
   }
@@ -435,6 +435,18 @@
    ],
    "items": [
     {
+     "title": "Pistons vs. 76ers (Dec 10, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T00:17:56.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xbFl1cFhBWDc5UFdfeGtSalpsbk5waTNHYzBCaUZyYVJDa2M0UkV3VEFpRzc2YjN1bUVnNWx4WXYxbEtkSnpIR0h6aVUxRXpmeGh5aHhBUEFjUQ?oc=5"
+    },
+    {
+     "title": "Truck driver's attorneys say lawsuit vs. Mark Sanchez 'successfully resolved'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-10T23:48:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcndHQ3ZDeWhVNkl3NnBCYVhpa2xRaUxuMU53eTRPQVBlMUsxVHZaN3JuM1hORzhLSXFaekhIa3VnZkhRcjV3TFVCQzAtcGtrWGRUU0EyLU1FRzlKbzNyR1lIcjVwSEdCanF6dVR2SFZRWHJLbFp2T2lJYWJ2VXQxNWdPcEpwRF93eHVWdTRSZnBsb3l0MFdGdzlNOUt0eWRkTHJnUTVpWQ?oc=5"
+    },
+    {
      "title": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T22:48:00.000Z",
@@ -447,28 +459,16 @@
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEltNFRaNElieVdTUlVXdkgyR1lUVjB4SGZlU1Z5MDlZOERkcjBsaTloYy1vYkVWQTVHY1pza3Q0cE10SmQ2S092TEVFeUphYnVhV05XVmI3eTJycExua05jeGU2ekJEbkJ0OHBNdm5PZEpjS3MtZEVmSzR4bWxyY3VQMU4yR3ZBcURTWll1WFFuNG1wX0dfVjc5NVpJZ2dlSjEw?oc=5"
     },
     {
+     "title": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T00:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdC1ycGtsNXlBZG1BSkVJTjhRTlV0YXR3aXhYbDV5eVJydFp6NnBNZUhqS0Vob0ZQdzVIcDFjYVhGVEg1MWItUW1kWDk3MjFKbmdVN0JFVFdCNlpQSm5OWkFfTzhWaHh2akNFQjBqRWpSRHZhN2htTUVJYVhPQjlwSEduUmpUQUwwYkZaVjVHbWo3ZE5RM2hYQjR5UWZIQQ?oc=5"
+    },
+    {
      "title": "Alabama AD 'highly convinced' Kalen DeBoer wouldn't leave",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T22:10:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGFFbE83ZWEyUmlxZGxta1FoN3JVMWxIMjA5MS1xNk83bDhOZFZDYjdkLUgxdHd5Q2FyR05uVklibHcwdFA3Vm1jM0h5R1MwUVUyeURVQjdxekt1ZWF6VEZoejhtYjRKVXRHNGxaai1vQVV3Z0xVUFJYWHp0Z3d2UkgxUEdYWFdsWlg0QnJ6akpnbkF6NTdNUFZBSV95dkVVZzY4dGg3dw?oc=5"
-    },
-    {
-     "title": "U.S. representatives query Manfred about MLB's lockout",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T23:25:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRWE0alhmSFpyU094d2laWV9SOEE0c1I1Q3VLWXpkTXJHdUplb1VzTE5CR2xjaGZ6UVRZMDBWOTd3OVNWS2tQVVhoTXZkdXMtMThaUVlRM1lic20xaFVqR09RZ0hFQnJ5SmlpamNzeFhDUTlfclRNZXBGeFJZSFJlQ284c3U1TXdYT2tBWVZFYU1aNkk?oc=5"
-    },
-    {
-     "title": "Sources - Michigan finalizing deal with Wake Forest's Dickert",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T20:09:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFM0LUhfeWpMWnMxOHJHWmRMdHczZmU0NUVrTkcyNGZ6M3pMUWNpZXphSmJkcmVhV3diM3RYOGFUc3phTDhmOVJYaDB6dHFUZEFsTC04RnJZUGRxd0NYOG1kbllpTWUxbTM1TWdiMEt2N0xWRTBLMVpvT3RWenBwNkpnbkc3dnRpQWhfRV80cU5yUGYwT3BKaHEyQUVRRklXNVJXTXpJNlk0WmNuMGk0?oc=5"
-    },
-    {
-     "title": "USL Super League and players end standoff, ratify first CBA agreement",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T22:26:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdmpSQ3dSYTRndzlNX3hxcEM5S2NBMTNZZ0RQaThpVzJ6d3VhbFNwdnZuYTJYLVh6LXpWTWZxWFl4eVpLZndWNndMMkxwa3MtbGtkVUlaMFl6eGJvVm5ja3RyMGxXMVp4TVJJRFhYa05GWkNfOU5RVjdFS29PUDZFQXlGNzBNcGllaHBIZlpLS1RPcW9ueElDS0F4cTcwcVk?oc=5"
     }
    ]
   },
@@ -486,6 +486,18 @@
    ],
    "items": [
     {
+     "title": "Thursday Night Football: Patriots lead Vikings 3-0 at halftime",
+     "summary": "Kirk Cousins has thrown two interceptions, and the Vikings turned it over on downs at the New England 13.",
+     "pubDate": "2026-12-11T02:39:46.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime"
+    },
+    {
+     "title": "Mark Sanchez officially settles lawsuit filed by victim of October 2025 assault",
+     "summary": "As expected, former NFL quarterback and former Fox broadcaster Mark Sanchez has settled the civil lawsuit filed against him by a truck driver Sanchez assaulted in October 2025.",
+     "pubDate": "2026-12-11T01:48:37.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mark-sanchez-officially-settles-lawsuit-filed-by-victim-of-october-2025-assault"
+    },
+    {
      "title": "Rams OLB Myles Garrett did not practice again Thursday",
      "summary": "Rams outside linebacker Myles Garrett (hamstring/knee) remained out of practice Thursday.",
      "pubDate": "2026-12-11T00:50:05.000Z",
@@ -496,18 +508,6 @@
      "summary": "The Vikings will have linebacker Blake Cashman for Thursday Night Football.",
      "pubDate": "2026-12-11T00:11:57.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-lb-blake-cashman-is-active-for-vikings-vs-patriots"
-    },
-    {
-     "title": "CBs Kelee Ringo, Jonathan Jones, Tariq Woolen remain out of Eagles' practice",
-     "summary": "The Eagles are banged up in the secondary.",
-     "pubDate": "2026-12-10T23:33:48.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-kelee-ringo-jonathan-jones-tariq-woolen-remain-out-of-eagles-practice"
-    },
-    {
-     "title": "Harold Fannin, Mason Graham return to practice for Browns",
-     "summary": "The Browns had six players out of practice on Wednesday and five of them were able to get back on the field Thursday.",
-     "pubDate": "2026-12-10T22:56:15.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-mason-graham-return-to-practice-for-browns"
     }
    ]
   },
@@ -525,6 +525,18 @@
    ],
    "items": [
     {
+     "title": "Thursday Night Football: Patriots lead Vikings 3-0 at halftime",
+     "summary": "Kirk Cousins has thrown two interceptions, and the Vikings turned it over on downs at the New England 13.",
+     "pubDate": "2026-12-11T02:39:46.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime"
+    },
+    {
+     "title": "Mark Sanchez officially settles lawsuit filed by victim of October 2025 assault",
+     "summary": "As expected, former NFL quarterback and former Fox broadcaster Mark Sanchez has settled the civil lawsuit filed against him by a truck driver Sanchez assaulted in October 2025.",
+     "pubDate": "2026-12-11T01:48:37.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mark-sanchez-officially-settles-lawsuit-filed-by-victim-of-october-2025-assault"
+    },
+    {
      "title": "Rams OLB Myles Garrett did not practice again Thursday",
      "summary": "Rams outside linebacker Myles Garrett (hamstring/knee) remained out of practice Thursday.",
      "pubDate": "2026-12-11T00:50:05.000Z",
@@ -535,18 +547,6 @@
      "summary": "The Vikings will have linebacker Blake Cashman for Thursday Night Football.",
      "pubDate": "2026-12-11T00:11:57.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-lb-blake-cashman-is-active-for-vikings-vs-patriots"
-    },
-    {
-     "title": "CBs Kelee Ringo, Jonathan Jones, Tariq Woolen remain out of Eagles' practice",
-     "summary": "The Eagles are banged up in the secondary.",
-     "pubDate": "2026-12-10T23:33:48.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-kelee-ringo-jonathan-jones-tariq-woolen-remain-out-of-eagles-practice"
-    },
-    {
-     "title": "Harold Fannin, Mason Graham return to practice for Browns",
-     "summary": "The Browns had six players out of practice on Wednesday and five of them were able to get back on the field Thursday.",
-     "pubDate": "2026-12-10T22:56:15.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-mason-graham-return-to-practice-for-browns"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Giants WR Malik Nabers insists sideline tirade captured on camera was not directed at QB J.J. McCarthy",
-     "summary": "Nabers said his outburst was aimed at the entire team, something not accurately shown by Fox TV cameras.",
-     "pubDate": "2026-12-11T01:22:28.000Z",
-     "link": "https://sports.yahoo.com/nfl/article/giants-wr-malik-nabers-insists-sideline-tirade-captured-on-camera-was-not-directed-at-qb-jj-mccarthy-012228458.html"
-    },
-    {
-     "title": "The most impressive stats from the Rockets' six-game winning streak",
-     "summary": "The Rockets have continued their dominance at home and still rank as the league's best offense",
-     "pubDate": "2026-12-11T01:16:45.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/most-impressive-stats-rockets-six-011645286.html"
-    },
-    {
-     "title": "Beyond Anthony Joshua's record: 10 facts you didn't know about former heavyweight champion",
-     "summary": "The Sporting News provides all you need to know about Anthony Joshua, the fighter and the man.",
-     "pubDate": "2026-12-11T01:16:18.000Z",
-     "link": "https://sports.yahoo.com/boxing/articles/beyond-anthony-joshuas-record-10-011618881.html"
-    },
-    {
-     "title": "Marcelo Portugal Gouvêa elected São Paulo president",
-     "summary": "At a regular meeting of the Deliberative Council held this Thursday (10), Marcelo Marcucci Portugal Gouvêa, 44, was elected president of São Paulo Futebol Clube for the 2027–2029 term. The winning...",
-     "pubDate": "2026-12-11T01:15:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/marcelo-portugal-gouv-elected-o-011500788.html"
-    },
-    {
      "title": "Trump ally Dana White apologized to Obama after White House UFC fight. Here’s why.",
      "summary": "Dana White apologized to Barack Obama after a UFC fighter made disparaging comments about Michelle Obama.",
-     "pubDate": "2026-12-11T01:12:09.000Z",
+     "pubDate": "2026-12-11T03:07:04.000Z",
      "link": "https://sports.yahoo.com/mma/articles/trump-ally-dana-white-apologized-210107223.html"
     },
     {
-     "title": "Celtics' Payton Pritchard Provides Encouraging Reminder Before NBA Cup Championship",
-     "summary": "Jayson Tatum understandably received considerable attention Tuesday, but Payton Pritchard's fourth-quarter performance revealed another encouraging development for the Boston Celtics.",
-     "pubDate": "2026-12-11T01:11:37.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/celtics-payton-pritchard-provides-encouraging-011137483.html"
+     "title": "Bruins roll past the Lightning 5-1 as DiPietro shines with 33 saves",
+     "summary": "(AP) — Fraser Minten, JJ Peterka and Morgan Geekie had a goal and an assist each, Michael DiPietro made 33 saves, and the Boston Bruins beat the Tampa Bay Lightning 5-1 on Thursday night.Matthew Poitras and Marat Khusnutdinov also scored for Boston, which played without captain David Pastrnak who was placed on injured reserve on Wednesday.",
+     "pubDate": "2026-12-11T03:05:11.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/bruins-roll-past-lightning-5-030511360.html"
+    },
+    {
+     "title": "Battle Red Blog community year in review: The top commenters of 2026",
+     "summary": "Looking back on the Battle Red Blog community this year!",
+     "pubDate": "2026-12-11T03:03:42.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/battle-red-blog-community-review-030342223.html"
+    },
+    {
+     "title": "Patriots vs. Vikings live updates: Score, news, discussion for NFL Week 14",
+     "summary": "The Patriots are back on Thursday Night Football.",
+     "pubDate": "2026-12-11T03:03:33.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/patriots-vs-vikings-live-updates-005540124.html"
+    },
+    {
+     "title": "Mets Sign Catcher After Career Year With Dodgers",
+     "summary": "The New York Mets are reportedly signing Griffin Lockwood-Powell",
+     "pubDate": "2026-12-11T03:03:08.000Z",
+     "link": "https://sports.yahoo.com/mlb/articles/mets-sign-catcher-career-dodgers-030308896.html"
+    },
+    {
+     "title": "Full practice for Treylon Burks Thursday",
+     "summary": "Washington Commanders WR Treylon Burks fully practices Thursday",
+     "pubDate": "2026-12-11T03:02:00.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/full-practice-treylon-burks-thursday-030200988.html"
     }
    ]
   }
