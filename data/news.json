@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:12:38.763Z",
+ "generatedAt": "2026-12-11T11:46:49.450Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "'Counterintelligence catastrophe': Lawmakers criticize Huang after hearing",
      "summary": "The Nvidia CEO faced more questions about chips smuggled to China.",
-     "pubDate": "2026-12-11T07:12:04.000Z",
+     "pubDate": "2026-12-11T10:51:27.000Z",
      "link": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
     },
     {
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Rubio's plans for early 2027 leave door open for presidential run: Sources",
-     "summary": "Multiple sources said Rubio's plans are being designed around the possibility he'll exit in the first few months of the new year to launch his presidential campaign.",
-     "pubDate": "2026-12-11T01:04:22.000Z",
-     "link": "https://abcnews.com/Politics/rubios-plans-early-2027-leave-door-open-presidential/story?id=138831341"
+     "title": "Why are Nvidia chips important to the global economy? Experts explain",
+     "summary": "Scrutiny over Nvidia CEO Jensen Huang has cast attention on the company's chips.",
+     "pubDate": "2026-12-11T11:36:32.000Z",
+     "link": "https://abcnews.com/Business/nvidia-chips-important-global-economy-experts-explain/story?id=138813613"
     },
     {
      "title": "Former UFC fighters indicted for alleged scheme of match fixing, bribery",
@@ -117,6 +117,30 @@
    ],
    "items": [
     {
+     "title": "Politician who replaced murdered daughter on ballot is shot dead",
+     "summary": "Enrique Navarrete, 67, had taken the place of his daughter, Amy Navarrete, who was murdered in September.",
+     "pubDate": "2026-12-11T11:37:34.000Z",
+     "link": "https://www.cbsnews.com/news/mayoral-candidate-replaced-murdered-daughter-on-ballot-killed-mexico/"
+    },
+    {
+     "title": "Car explodes in Ukraine's capital Kyiv, killing 4, mayor says",
+     "summary": "Mayor Vitali Klitschko confirmed that a car exploded in Ukraine's capital, killing four people, and prosecutors call it a terror attack.",
+     "pubDate": "2026-12-11T11:17:40.000Z",
+     "link": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/"
+    },
+    {
+     "title": "Punch, the internet's favorite baby monkey, dies in Japan zoo",
+     "summary": "Punch, a baby monkey that became a viral sensation, clutching a soft toy after he was abandoned by his mother, has died at a zoo in Japan, officials say.",
+     "pubDate": "2026-12-11T11:10:00.000Z",
+     "link": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
+    },
+    {
+     "title": "A Round w/ Fisher Stevens: Justin Timberlake & Viral Lobster Salad | Straight Up with Vlad and Kelly",
+     "summary": "Justin Timberlake is back in the headlines, and this time, he's letting the cameras in. So is his documentary an honest look at the man behind the music, or an attempt to rewrite the narrative? Vlad and Kelly are joined by Oscar-winning filmmaker Fisher Stevens, who spent years documenting Justin's life, to talk about the art of the celebrity documentary. But first, they couldn't resist chatting…",
+     "pubDate": "2026-12-11T11:00:15.000Z",
+     "link": "https://www.cbsnews.com/video/a-round-w-fisher-stevens-justin-timberlake-viral-lobster-salad-straight-up-with-vlad-and-kelly/"
+    },
+    {
      "title": "Gadi Eisenkot becomes Israeli leader, ousting Benjamin Netanyahu",
      "summary": "Longtime Israeli leader and Trump ally Benjamin Netanyahu's government has been replaced by a new coalition helmed by centrist Gadi Eisenkot.",
      "pubDate": "2026-12-11T07:06:53.000Z",
@@ -127,30 +151,6 @@
      "summary": "A Los Angeles County grand jury indicted Zaire Wade, the son of Miami Heat legend Dwyane Wade, on several charges related to an alleged domestic violence case from earlier this year.",
      "pubDate": "2026-12-11T04:46:22.000Z",
      "link": "https://www.cbsnews.com/news/dwyane-wade-zaire-wade-indicted-attempted-murder-la-county/"
-    },
-    {
-     "title": "Nurse killed by inmate at Tennessee prison, authorities say",
-     "summary": "CoreCivic said the nurse died after being assaulted by an inmate at the South Central Correctional Facility in Clifton on Wednesday.",
-     "pubDate": "2026-12-11T02:36:00.000Z",
-     "link": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/"
-    },
-    {
-     "title": "Lawmakers express disgust, frustration after Jensen Huang's latest congressional testimony",
-     "summary": "Lawmakers expressed disgust and frustration after Nvidia CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door hearing on Thursday, which they say left many questions unanswered. Patrick McGee, a contributing writer at The Free Press, joins CBS News to share more.",
-     "pubDate": "2026-12-11T01:22:19.000Z",
-     "link": "https://www.cbsnews.com/video/takeaways-from-jensen-huangs-third-congressional-hearing/"
-    },
-    {
-     "title": "Nicky Hilton apologizes after blasting her nanny for ordering a lobster salad",
-     "summary": "After facing online backlash, Heiress Nicky Hilton has apologized for comments she made on a podcast criticizing her nanny for ordering a $54 lobster salad. Jason Frank, a writer at Vulture, joins \"The Daily Report\" to discuss.",
-     "pubDate": "2026-12-11T01:14:47.000Z",
-     "link": "https://www.cbsnews.com/video/nicky-hilton-apologizes-for-blasting-her-nanny-for-ordering-a-lobster-salad/"
-    },
-    {
-     "title": "Former U.S. ambassador to Israel on Netanyahu's ousting, Eisenkot's new government",
-     "summary": "Former U.S. Ambassador to Israel Daniel Kurtzer joins \"The Daily Report\" to share more on Benjamin Netanyahu's ousting as Israeli prime minister and Gadi Eisenkot's new government.",
-     "pubDate": "2026-12-11T01:11:00.000Z",
-     "link": "https://www.cbsnews.com/video/former-us-ambassador-to-israel-on-netanyahus-ousting-eisenkots-new-government/"
     }
    ]
   },
@@ -173,6 +173,18 @@
    ],
    "items": [
     {
+     "title": "Transfer rumors, news: Could Man United stop Rüdiger returning to Chelsea?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T09:20:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkxjMVpfUjAxS0R5Z1BhRzI1UGw3MGgtTXYxR3BwTXNTYVhMWXZrTXZMMFlRTF9taTBFc2tyOFRuYnFxbXkteFB2Z3ctVlktUVlZeUZBUHZPMW5mQ0Uyc3NZc25CWTJjby1pamRFSXlwWGE1b0YtSzFIeTBieURNY1ItdW9ibXk5cmFOSWprTXV0LWIxWWx1UnNiTEh1VmNxa004UEFB?oc=5"
+    },
+    {
+     "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T05:06:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlRieEdBeHJqa3pXaHFuTkw5bmN1bTBjaWFoSHpvUDl6SThRWV9HZTlvak1TVVV3a1p6OHl4Q1FrTkdEb1IxUW5ENWhVVXVvbEFyejRLSmRpeVlzSjc0V3FMQzhyYUFJMmJkYjM4Nlc3NV9VcDFZOUFBWkRUYmU3dWN1dkZoejczMDBVWXhn?oc=5"
+    },
+    {
      "title": "Sources -- Nets acquiring Poole, Murphy from Pelicans for Porter, two 1st-round picks",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-11T04:55:00.000Z",
@@ -185,22 +197,10 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnFpc0w0U1k5XzVoNVBrdE1IaTV5YzYzcWhfZGRBQjVFaE9RaFlpU25LYUlod3d6MGlFb0RMVlZ5MzBBOVRCUXJuanJlYTdGUG9qZkhjeGtnRk94UXZ6Q0NhODQ4QTBIVUhzdXIxRUFZVVY4eU8yMnM3SWVZZTFBYURQeTZPZmM1T3RzRTRNY3B5SHFqSkE?oc=5"
     },
     {
-     "title": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+     "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T06:51:50.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHVkcHBWcy1uQ0xncFFXQ1h3X0IxS0hLQnBMUDlpXzZmWGk1NFZ1d0RWQ3V2VGlrRHhEZTk3dFhGQUtMMEZOeV9uaWFXYnhzYUd4dDV1bDdXLVA0SVdzSy1YWWp3OXJjdk5JZE53ZTJIUEw3MXZ1cmVTTmxCcUNHQkhyVUNaWXRHd01PbTRENk1wUkpOMko4Z18tV0hqQQ?oc=5"
-    },
-    {
-     "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T05:06:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlRieEdBeHJqa3pXaHFuTkw5bmN1bTBjaWFoSHpvUDl6SThRWV9HZTlvak1TVVV3a1p6OHl4Q1FrTkdEb1IxUW5ENWhVVXVvbEFyejRLSmRpeVlzSjc0V3FMQzhyYUFJMmJkYjM4Nlc3NV9VcDFZOUFBWkRUYmU3dWN1dkZoejczMDBVWXhn?oc=5"
-    },
-    {
-     "title": "Rockets 127-113 Clippers (Dec 10, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T06:22:02.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93WHdYRHo0OUhfLXFLdGdWS3FuVTBUTllxeXRUQ2lCOHJDX0F2U2t0Z0x2VXBSSzh4Rk02NFZrTnpxME5wd29yUVE5blNIRUFfTjhCLW1KNm91Ulk?oc=5"
+     "pubDate": "2026-12-11T07:38:09.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RZ1VQamtzSjUyRUM1dGZUXzloY0JsTVJXY090U0JTSTJmM3V4d2FKWjQxT2hmTWVFVm9leWZvRGU0NW1TN1RrekFGbE1PNW5HOTlpWE9wMHktckE?oc=5"
     },
     {
      "title": "Warriors 142-117 Nuggets (Dec 10, 2026) Game Recap",
@@ -224,6 +224,30 @@
    ],
    "items": [
     {
+     "title": "MICHAEL RUIZ: Bryan Kohberger loses bid to remove judge from Idaho student murders case",
+     "summary": "Judge Steven Hippler denied Bryan Kohberger's bid to disqualify him from post-conviction proceedings, saying he has a duty to sit and hear the case.",
+     "pubDate": "2026-12-11T11:00:51.000Z",
+     "link": "https://www.foxnews.com/us/michael-ruiz-bryan-kohberger-loses-bid-remove-judge-idaho-student-murders-case"
+    },
+    {
+     "title": "Fox News Digital's News Quiz: December 11, 2026",
+     "summary": "Test your knowledge of the week's biggest headlines, from a Senate panel's release of Fauci's text messages to rising HOA fees in North Carolina.",
+     "pubDate": "2026-12-11T11:00:31.000Z",
+     "link": "https://www.foxnews.com/lifestyle/fox-news-digital-news-quiz-december-11-2026"
+    },
+    {
+     "title": "Costco shoppers snatching up new bakery item as soon as it's put out for sale",
+     "summary": "The Kirkland Signature Maple Pecan Coffee Cake, baked in-house at Costco, blends maple crème, brown sugar pecan crumble and icing for $14.99 in reviews.",
+     "pubDate": "2026-12-11T11:00:26.000Z",
+     "link": "https://www.foxnews.com/food-drink/costco-shoppers-snatching-up-new-bakery-item-soon-its-put-out-sale"
+    },
+    {
+     "title": "Cyberattack disrupts major financial company",
+     "summary": "Principal Financial Group's cyberattack has blocked retirement accounts for over a week, and its earlier customer data assurance has quietly disappeared.",
+     "pubDate": "2026-12-11T10:43:49.000Z",
+     "link": "https://www.foxnews.com/tech/cyberattack-disrupts-major-financial-company"
+    },
+    {
      "title": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests",
      "summary": "The District of Columbia council is urging six Democratic governors-elect to pull National Guard troops deployed under Trump's public-safety initiative.",
      "pubDate": "2026-12-11T10:00:54.000Z",
@@ -234,30 +258,6 @@
      "summary": "New state Democrat majorities are targeting parents' bills of rights, curriculum transparency and review of library materials, along with school choice.",
      "pubDate": "2026-12-11T10:00:47.000Z",
      "link": "https://www.foxnews.com/opinion/democrats-coming-kids-futures"
-    },
-    {
-     "title": "Hospital bills are insane. My daughter learned to walk before the random bills stopped",
-     "summary": "Riley Gaines is a new mother and she shares her unexplained medical bills after childbirth, arguing healthcare price transparency would let patients compare costs before care.",
-     "pubDate": "2026-12-11T10:00:43.000Z",
-     "link": "https://www.foxnews.com/opinion/hospital-bills-insane-daughter-learned-walk-random-bills-stopped"
-    },
-    {
-     "title": "World powers remain divided over next UN secretary-general as Guterres' term nears its end",
-     "summary": "With United Nations Secretary-General António Guterres leaving office, the Trump administration backs Lana Nusseibeh as Britain blocks her UN bid.",
-     "pubDate": "2026-12-11T10:00:35.000Z",
-     "link": "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end"
-    },
-    {
-     "title": "Accidental IRS group text to wrong lawyer fuels debate over policy critics say unfairly crushed landowners",
-     "summary": "Unsealed texts show IRS attorneys weighing fraud charges without badges of evidence as 75% penalties hit conservation easement cases.",
-     "pubDate": "2026-12-11T10:00:21.000Z",
-     "link": "https://www.foxnews.com/politics/accidental-irs-group-text-wrong-lawyer-fuels-debate-policy-critics-say-unfairly-crushed-landowners"
-    },
-    {
-     "title": "California’s $25 billion housing gamble has echoes of the 2008 financial crisis",
-     "summary": "Proposition 37 authorizes $25 billion in revenue bonds for California homebuyers putting down just 3%, raising fears of negative equity and foreclosure.",
-     "pubDate": "2026-12-11T10:00:05.000Z",
-     "link": "https://www.foxnews.com/opinion/californias-25-billion-housing-gamble-echoes-2008-financial-crisis"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "MICHAEL RUIZ: Bryan Kohberger loses bid to remove judge from Idaho student murders case",
+     "summary": "Judge Steven Hippler denied Bryan Kohberger's bid to disqualify him from post-conviction proceedings, saying he has a duty to sit and hear the case.",
+     "pubDate": "2026-12-11T11:00:51.000Z",
+     "link": "https://www.foxnews.com/us/michael-ruiz-bryan-kohberger-loses-bid-remove-judge-idaho-student-murders-case"
+    },
     {
      "title": "ICE nabs mother-daughter duo wanted on 100 warrants tied to alleged $100M fraud",
      "summary": "ICE arrested a mother and daughter in Omaha wanted in Mexico on 100 warrants tied to an alleged $100 million fraud scheme spanning five years.",
@@ -303,12 +309,6 @@
      "summary": "Judge Gregory Carro rejected Luigi Mangione's double jeopardy claim, clearing New York prosecutors to seek 25 years to life on second-degree murder.",
      "pubDate": "2026-12-10T17:01:17.000Z",
      "link": "https://www.foxnews.com/us/new-york-judge-denies-luigi-mangione-double-jeopardy-motion-clearing-way-state-murder-trial"
-    },
-    {
-     "title": "Former Pfizer headquarters evacuated for second time this year after basement fire",
-     "summary": "Three people were injured and construction workers evacuated after a basement fire broke out at the former Pfizer headquarters in Midtown Manhattan, marking its second emergency this year.",
-     "pubDate": "2026-12-10T16:13:59.000Z",
-     "link": "https://www.foxnews.com/us/former-pfizer-headquarters-evacuated-second-time-year-basement-fire"
     }
    ]
   },
@@ -332,6 +332,12 @@
      "link": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704"
     },
     {
+     "title": "Four dead after car blast and fire in central Kyiv, police say",
+     "summary": "Four people died after a “car explosion” set two vehicles on fire in downtown Kyiv on Friday, police in the Ukrainian capital said.",
+     "pubDate": "2026-12-11T10:37:16.000Z",
+     "link": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
+    },
+    {
      "title": "‘Counterintelligence catastrophe’: Jensen Huang criticized by lawmakers after latest testimony",
      "summary": "After listening to closed-door testimony from embattled Nvidia CEO Jensen Huang Thursday, members of the House Intelligence Committee said they are still left with more questions than answers.",
      "pubDate": "2026-12-11T03:19:53.000Z",
@@ -344,22 +350,16 @@
      "link": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
     },
     {
-     "title": "State unemployment sites hacked",
-     "summary": "Cyberattacks are blocking Americans from unemployment claims right before the holidays. Thousands are feared to have lost sensitive information, as new details also emerge about hacks at the Department of Defense and Nestle. NBC News’ Brian Cheung reports.",
-     "pubDate": "2026-12-11T00:10:22.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997"
-    },
-    {
-     "title": "Singer-songwriter Don McLean dies at 81",
-     "summary": "Don McLean, known for his song “American Pie,” has died. The song was loved by fans for generations. McLean was inducted into the Songwriters Hall of Fame. NBC News’ Anne Thompson reports.",
-     "pubDate": "2026-12-11T01:15:49.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963"
-    },
-    {
      "title": "Nicky Hilton apologizes for ‘insensitive’ comments about nanny’s $54 lobster salad",
      "summary": "Nicky Hilton may have drawn criticism for blasting her former nanny’s pricey takeout request, but the restaurant behind the now-infamous $54 lobster salad says the controversy has helped boost business this week.",
      "pubDate": "2026-12-10T02:46:24.000Z",
      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/nicky-hilton-viral-lobster-salad-nanny-comments-the-ivy-business-rcna613778"
+    },
+    {
+     "title": "Why this El Niño could become one of the deadliest on record for sea animals",
+     "summary": "El Niño, compounded with the effects of climate change, is starting to take a grim toll on seabirds and sea lions in California. Scientists expect die-offs this winter.",
+     "pubDate": "2026-12-09T11:00:40.000Z",
+     "link": "https://www.nbcnews.com/science/environment/el-nino-sea-lions-seabirds-marine-animals-death-rcna613559"
     }
    ]
   },
@@ -381,12 +381,6 @@
      "summary": "A Northwestern University student filed a federal lawsuit against the school Wednesday, alleging it failed to prevent the “extreme trauma and distress” she endured at the hands of a fellow student with a history of alleged sexual misconduct.",
      "pubDate": "2026-12-10T21:34:47.000Z",
      "link": "https://www.nbcnews.com/news/us-news/northwestern-lawsuit-student-athlete-history-sexual-misconduct-rcna613909"
-    },
-    {
-     "title": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack",
-     "summary": "A trial against the 15-year-old girl accused of instigating a fatal subway attack against immigrant chef Liang Jie Cai last month was delayed on Thursday as the suspect’s lawyers argued that she was actually a victim.",
-     "pubDate": "2026-12-10T20:23:01.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
     },
     {
      "title": "Stock market tanks over A.I. buildout concerns",
@@ -411,6 +405,12 @@
      "summary": "NBC News has learned within the last few weeks, Mangione was recently moved to the special housing at Brooklyn’s Metropolitan Detention Center after attempting to smuggle a USB flash drive, according to two sources with knowledge of the situation. Mangione also faced a legal defeat in court, as a judge denied his request to dismiss his state murder case. NBC News’ Chloe Melas reports.",
      "pubDate": "2026-12-11T00:15:26.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/sources-luigi-mangione-busted-for-smuggling-usb-flash-drive-in-federal-jail-275072069519"
+    },
+    {
+     "title": "Why this El Niño could become one of the deadliest on record for sea animals",
+     "summary": "El Niño, compounded with the effects of climate change, is starting to take a grim toll on seabirds and sea lions in California. Scientists expect die-offs this winter.",
+     "pubDate": "2026-12-09T11:00:40.000Z",
+     "link": "https://www.nbcnews.com/science/environment/el-nino-sea-lions-seabirds-marine-animals-death-rcna613559"
     }
    ]
   }
@@ -435,6 +435,18 @@
    ],
    "items": [
     {
+     "title": "Transfer rumors, news: Could Man United stop Rüdiger returning to Chelsea?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T09:20:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkxjMVpfUjAxS0R5Z1BhRzI1UGw3MGgtTXYxR3BwTXNTYVhMWXZrTXZMMFlRTF9taTBFc2tyOFRuYnFxbXkteFB2Z3ctVlktUVlZeUZBUHZPMW5mQ0Uyc3NZc25CWTJjby1pamRFSXlwWGE1b0YtSzFIeTBieURNY1ItdW9ibXk5cmFOSWprTXV0LWIxWWx1UnNiTEh1VmNxa004UEFB?oc=5"
+    },
+    {
+     "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T05:06:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlRieEdBeHJqa3pXaHFuTkw5bmN1bTBjaWFoSHpvUDl6SThRWV9HZTlvak1TVVV3a1p6OHl4Q1FrTkdEb1IxUW5ENWhVVXVvbEFyejRLSmRpeVlzSjc0V3FMQzhyYUFJMmJkYjM4Nlc3NV9VcDFZOUFBWkRUYmU3dWN1dkZoejczMDBVWXhn?oc=5"
+    },
+    {
      "title": "Sources -- Nets acquiring Poole, Murphy from Pelicans for Porter, two 1st-round picks",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-11T04:55:00.000Z",
@@ -447,22 +459,10 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnFpc0w0U1k5XzVoNVBrdE1IaTV5YzYzcWhfZGRBQjVFaE9RaFlpU25LYUlod3d6MGlFb0RMVlZ5MzBBOVRCUXJuanJlYTdGUG9qZkhjeGtnRk94UXZ6Q0NhODQ4QTBIVUhzdXIxRUFZVVY4eU8yMnM3SWVZZTFBYURQeTZPZmM1T3RzRTRNY3B5SHFqSkE?oc=5"
     },
     {
-     "title": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
+     "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T06:51:50.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHVkcHBWcy1uQ0xncFFXQ1h3X0IxS0hLQnBMUDlpXzZmWGk1NFZ1d0RWQ3V2VGlrRHhEZTk3dFhGQUtMMEZOeV9uaWFXYnhzYUd4dDV1bDdXLVA0SVdzSy1YWWp3OXJjdk5JZE53ZTJIUEw3MXZ1cmVTTmxCcUNHQkhyVUNaWXRHd01PbTRENk1wUkpOMko4Z18tV0hqQQ?oc=5"
-    },
-    {
-     "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T05:06:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlRieEdBeHJqa3pXaHFuTkw5bmN1bTBjaWFoSHpvUDl6SThRWV9HZTlvak1TVVV3a1p6OHl4Q1FrTkdEb1IxUW5ENWhVVXVvbEFyejRLSmRpeVlzSjc0V3FMQzhyYUFJMmJkYjM4Nlc3NV9VcDFZOUFBWkRUYmU3dWN1dkZoejczMDBVWXhn?oc=5"
-    },
-    {
-     "title": "Rockets 127-113 Clippers (Dec 10, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T06:22:02.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93WHdYRHo0OUhfLXFLdGdWS3FuVTBUTllxeXRUQ2lCOHJDX0F2U2t0Z0x2VXBSSzh4Rk02NFZrTnpxME5wd29yUVE5blNIRUFfTjhCLW1KNm91Ulk?oc=5"
+     "pubDate": "2026-12-11T07:38:09.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RZ1VQamtzSjUyRUM1dGZUXzloY0JsTVJXY090U0JTSTJmM3V4d2FKWjQxT2hmTWVFVm9leWZvRGU0NW1TN1RrekFGbE1PNW5HOTlpWE9wMHktckE?oc=5"
     },
     {
      "title": "Warriors 142-117 Nuggets (Dec 10, 2026) Game Recap",
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Mike Vrabel not happy with Patriots' run game in loss to Vikings",
-     "summary": "Vrabel said the Patriots' running attack for the last two weeks has not been good enough.",
-     "pubDate": "2026-12-11T09:19:15.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-not-happy-with-patriots-run-game-in-loss-to-vikings"
+     "title": "Chapter Fifty-five",
+     "summary": "Jack stood on the sideline, holding his helmet against his chest.",
+     "pubDate": "2026-12-11T11:39:43.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-fifty-five"
     },
     {
-     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
-     "summary": "The 49ers will clinch the NFC West if they beat the Rams.",
-     "pubDate": "2026-12-11T09:04:06.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
+     "title": "Justin Jefferson is fine after taking a \"good football hit\" from Kevin Byard III",
+     "summary": "Before the Vikings' defense slammed the door on the Patriots' final drive of the game, the offense had the opportunity to close it shut more gently.",
+     "pubDate": "2026-12-11T11:26:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-is-fine-after-taking-a-good-football-hit-from-kevin-byard-iii"
     },
     {
-     "title": "Kevin O'Connell to Vikings' locker room: \"Start dreaming of what it could be\"",
-     "summary": "After Thursday night's 10-9 win over the Patriots, which moved the Vikings to 10-3 on the season, coach Kevin O'Connell had a message for his team in the locker room.",
-     "pubDate": "2026-12-11T05:52:44.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-to-vikings-locker-room-start-dreaming-of-what-it-could-be"
+     "title": "Aaron Donald: \"Don't listen to the stats\" about my double-team rate",
+     "summary": "Rams defensive tackle Aaron Donald has played 10 games this season, after a two-year retirement.",
+     "pubDate": "2026-12-11T10:59:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-dont-listen-to-the-stats-about-my-double-team-rate"
     },
     {
-     "title": "Vikings break a couple of long streaks with win at New England",
-     "summary": "It was ugly.",
-     "pubDate": "2026-12-11T05:08:37.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-break-a-couple-of-long-streaks-with-win-at-new-england"
+     "title": "Vikings improve to 2-2 when scoring less than 12 points, all other teams combined are 0-48",
+     "summary": "The Vikings are winning with defense like no other team in the NFL.",
+     "pubDate": "2026-12-11T10:39:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-improve-to-2-2-when-scoring-less-than-12-points-all-other-teams-combined-are-0-48"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Mike Vrabel not happy with Patriots' run game in loss to Vikings",
-     "summary": "Vrabel said the Patriots' running attack for the last two weeks has not been good enough.",
-     "pubDate": "2026-12-11T09:19:15.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-not-happy-with-patriots-run-game-in-loss-to-vikings"
+     "title": "Chapter Fifty-five",
+     "summary": "Jack stood on the sideline, holding his helmet against his chest.",
+     "pubDate": "2026-12-11T11:39:43.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-fifty-five"
     },
     {
-     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
-     "summary": "The 49ers will clinch the NFC West if they beat the Rams.",
-     "pubDate": "2026-12-11T09:04:06.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
+     "title": "Justin Jefferson is fine after taking a \"good football hit\" from Kevin Byard III",
+     "summary": "Before the Vikings' defense slammed the door on the Patriots' final drive of the game, the offense had the opportunity to close it shut more gently.",
+     "pubDate": "2026-12-11T11:26:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-is-fine-after-taking-a-good-football-hit-from-kevin-byard-iii"
     },
     {
-     "title": "Kevin O'Connell to Vikings' locker room: \"Start dreaming of what it could be\"",
-     "summary": "After Thursday night's 10-9 win over the Patriots, which moved the Vikings to 10-3 on the season, coach Kevin O'Connell had a message for his team in the locker room.",
-     "pubDate": "2026-12-11T05:52:44.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-to-vikings-locker-room-start-dreaming-of-what-it-could-be"
+     "title": "Aaron Donald: \"Don't listen to the stats\" about my double-team rate",
+     "summary": "Rams defensive tackle Aaron Donald has played 10 games this season, after a two-year retirement.",
+     "pubDate": "2026-12-11T10:59:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-dont-listen-to-the-stats-about-my-double-team-rate"
     },
     {
-     "title": "Vikings break a couple of long streaks with win at New England",
-     "summary": "It was ugly.",
-     "pubDate": "2026-12-11T05:08:37.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-break-a-couple-of-long-streaks-with-win-at-new-england"
+     "title": "Vikings improve to 2-2 when scoring less than 12 points, all other teams combined are 0-48",
+     "summary": "The Vikings are winning with defense like no other team in the NFL.",
+     "pubDate": "2026-12-11T10:39:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-improve-to-2-2-when-scoring-less-than-12-points-all-other-teams-combined-are-0-48"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Sheff Utd's Peck wins player of the month award",
-     "summary": "Sheffield United midfielder Sydie Peck is named the Championship's player of the month for November",
-     "pubDate": "2026-12-11T10:04:43.000Z",
-     "link": "https://sports.yahoo.com/college-sports/articles/sheff-utds-peck-wins-player-095211776.html"
+     "title": "Adam Schefter predicts Jalen Hurts’ future with the Philadelphia Eagles",
+     "summary": "Jalen Hurts’ future with the Philadelphia Eagles has come under some scrutiny in recent days, with the quarterback said to be considering all of his options during his recovery. The 28-year-old has not played for Philadelphia since the game in London back in October, following a diagnosis showing blood clots in his lungs.",
+     "pubDate": "2026-12-11T11:35:00.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/adam-schefter-predicts-jalen-hurts-113500417.html"
     },
     {
-     "title": "Ohio State makes the cut for 4-star safety, remains in pursuit of nation’s top 2028 prospect",
-     "summary": "Ohio State makes the final eight for a four-star safety, continues to make an impression on the nation’s No. 1 prospect in the 2028 class, and has plenty to be excited about with its 2027 defensive line haul.",
-     "pubDate": "2026-12-11T10:01:00.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/ohio-state-makes-cut-4-100100550.html"
+     "title": "Maresca explains why knowing Chelsea players may not help Man City",
+     "summary": "Manchester City manager Enzo Maresca has played down the idea that he has an advantage ahead of Saturday’s Premier League clash with Chelsea at the Etihad Stadium.Maresca was in charge of the Blues ...",
+     "pubDate": "2026-12-11T11:35:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/maresca-explains-why-knowing-chelsea-113500080.html"
     },
     {
-     "title": "MotoGP confirms new race start times for 2027",
-     "summary": "Most races will start later in 2027 as part of a revised weekend format implemented by MotoGP in consultation with teams",
-     "pubDate": "2026-12-11T10:00:47.000Z",
-     "link": "https://sports.yahoo.com/f1/articles/motogp-confirms-race-start-times-100047620.html"
+     "title": "Roma tracking Real Madrid’s Carreras",
+     "summary": "Roma’s search for a left-back in January has taken them to Madrid. According to La Gazzetta dello Sport, sporting director Tony D’Amico is working to bring 23-year-old Real Madrid player Álvaro C...",
+     "pubDate": "2026-12-11T11:35:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/roma-tracking-real-madrid-carreras-113500873.html"
     },
     {
-     "title": "Bills vs. Packers: Could freezing temperatures affect Sunday's game?",
-     "summary": "Freezing temperatures are expected at Lambeau Field. See the latest game conditions.",
-     "pubDate": "2026-12-11T10:00:43.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-could-freezing-100043706.html"
+     "title": "Buffalo Bills' loss against Patriots called ‘better’ for future amid Josh Allen struggles",
+     "summary": "Star QB Josh Allen’s struggles during the Buffalo Bills’ recent defeat presented a fresh perspective. After suffering a 26-24 defeat against the New England Patriots, the Buffalo Bills dropped to a 10-2 record this season.",
+     "pubDate": "2026-12-11T11:34:54.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/buffalo-bills-loss-against-patriots-113454226.html"
     },
     {
-     "title": "He once babysat his coach's son. Now they'll meet in a CIAC football championship game as coaches",
-     "summary": "Lyman Hall and Masuk battle for the Class M championship on Saturday at Trumbull High School.",
-     "pubDate": "2026-12-11T10:00:00.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/once-babysat-coachs-son-now-100000676.html"
+     "title": "Fury vs Joshua betting offer: 50/1 for either fighter to win with Sky Bet",
+     "summary": "New signs ups can claim 50/1 odds for either Joshua or Fury to win with the Sky Bet free bet offer",
+     "pubDate": "2026-12-11T11:34:32.000Z",
+     "link": "https://sports.yahoo.com/betting/articles/fury-vs-joshua-betting-offer-190000000.html"
     },
     {
-     "title": "FC Barcelona News: 11 December 2026",
-     "summary": "A round-up of the latest Barcelona news and rumors",
-     "pubDate": "2026-12-11T10:00:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-11-december-100000529.html"
+     "title": "FPL: Defender to keep providing returns?",
+     "summary": "Leeds have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season.Scout will be using their expertise to provide advice a...",
+     "pubDate": "2026-12-11T11:34:00.000Z",
+     "link": "https://sports.yahoo.com/fantasy/articles/fpl-defender-keep-providing-returns-113400009.html"
     }
    ]
   }
