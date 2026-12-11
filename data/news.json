@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T19:10:12.025Z",
+ "generatedAt": "2026-12-11T20:35:16.361Z",
  "feeds": [
   {
    "source": "ABC",
@@ -16,8 +16,8 @@
    "items": [
     {
      "title": "Senate easily advances government funding in key test vote",
-     "summary": "The timing for the final vote is still not clear.",
-     "pubDate": "2026-12-11T18:09:34.000Z",
+     "summary": "The Senate easily clears test vote on House-passed stopgap bill to fund the government until March 19 as a midnight deadline looms.",
+     "pubDate": "2026-12-11T19:24:48.000Z",
      "link": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
     },
     {
@@ -29,7 +29,7 @@
     {
      "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
      "summary": "Trump says Putin agrees to a holiday ceasefire in Ukraine to celebrate the New Year and Orthodox Christmas.",
-     "pubDate": "2026-12-11T18:57:41.000Z",
+     "pubDate": "2026-12-11T19:14:15.000Z",
      "link": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
     },
     {
@@ -39,16 +39,16 @@
      "link": "https://abcnews.com/GMA/Food/31-million-nutribullet-blenders-voluntarily-recalled-potential-laceration/story?id=138843010"
     },
     {
+     "title": "WATCH: Disney teases 'Frozen 3,' 'Zootopia 3' and 1st look at 'Hexed'",
+     "summary": "Will Ganss shares the buzziest stories of the day in \"GMA\" Pop News.",
+     "pubDate": "2026-12-11T20:23:13.000Z",
+     "link": "https://abcnews.com/video/138856930/"
+    },
+    {
      "title": "WATCH: What to know ahead of ‘Avengers: Doomsday’ release day",
      "summary": "ABC News’ Chris Connelly shares a refresher as fans await the release of the highly-anticipated “Avengers: Doomsday.”",
      "pubDate": "2026-12-11T16:17:40.000Z",
      "link": "https://abcnews.com/video/138844476/"
-    },
-    {
-     "title": "WATCH: NYC, Amazon clash over delivery worker rules",
-     "summary": "New York City and Amazon are clashing over a bill regulating delivery worker hiring. Amazon says it could put thousands of jobs at risk.",
-     "pubDate": "2026-12-11T16:39:24.000Z",
-     "link": "https://abcnews.com/video/138843009/"
     }
    ]
   },
@@ -84,12 +84,6 @@
      "link": "https://abcnews.com/US/wireStory/us-stocks-hold-steadier-oil-prices-ease-ai-138849144"
     },
     {
-     "title": "Ex-political aide sentenced to 2 years in prison for campaign fund theft scheme",
-     "summary": "A former aide to Gov. Gavin Newsom who pleaded guilty to conspiring to steal campaign funds from Gov.-elect Xavier Becerra has been sentenced to two years in federal prison",
-     "pubDate": "2026-12-10T23:47:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/former-california-political-aide-sentenced-2-years-prison-138832257"
-    },
-    {
      "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
      "summary": "Asian stocks have climbed and U.S. futures are trading lower after the Federal Reserve raised its benchmark interest rate as expected, despite President Donald Trump’s repeated calls for lower rates",
      "pubDate": "2026-12-10T07:19:01.000Z",
@@ -100,6 +94,12 @@
      "summary": "Brendan Dassey, whose conviction for rape and homicide as a teenager was documented in the 2015 Netflix series “Making a Murderer,” gets a chance to argue why he deserves to be released from prison early after serving 20 years of a life sentence",
      "pubDate": "2026-12-11T08:08:23.000Z",
      "link": "https://abcnews.com/US/wireStory/making-murderer-subject-brendan-dassey-asks-released-early-138838830"
+    },
+    {
+     "title": "Ex-political aide sentenced to 2 years in prison for campaign fund theft scheme",
+     "summary": "A former aide to Gov. Gavin Newsom who pleaded guilty to conspiring to steal campaign funds from Gov.-elect Xavier Becerra has been sentenced to two years in federal prison",
+     "pubDate": "2026-12-10T23:47:48.000Z",
+     "link": "https://abcnews.com/US/wireStory/former-california-political-aide-sentenced-2-years-prison-138832257"
     }
    ]
   },
@@ -123,34 +123,34 @@
      "link": "https://www.cbsnews.com/video/121126-48-hours-case-by-case-episode-34/"
     },
     {
-     "title": "Mangione moved to special housing unit in lockup, source says",
-     "summary": "Mangione, who is facing murder charges, was moved to the special housing unit at the Metropolitan Detention Center in Brooklyn, a source told CBS News.",
-     "pubDate": "2026-12-11T19:07:20.000Z",
-     "link": "https://www.cbsnews.com/news/luigi-mangione-special-housing-unit-brooklyn-mdc-flash-drive/"
+     "title": "5 reasons investors are freaking out about AI and fleeing stocks",
+     "summary": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil.",
+     "pubDate": "2026-12-11T20:33:43.000Z",
+     "link": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/"
     },
     {
-     "title": "Maps and charts show record number of measles cases in U.S. this year",
-     "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
-     "pubDate": "2026-12-11T19:05:49.000Z",
-     "link": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/"
+     "title": "Shooting reported at Milwaukee Islamic center, mayor's office says",
+     "summary": "Police urged people to avoid the area near the Islamic Dawa Center in Milwaukee after reports of a shooting, but did not provide additional details.",
+     "pubDate": "2026-12-11T20:28:37.000Z",
+     "link": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
     },
     {
-     "title": "Musk building wall taller than the Great Wall to hush data center",
-     "summary": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
-     "pubDate": "2026-12-11T18:54:01.000Z",
-     "link": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/"
+     "title": "From the archives: Don McLean on writing \"American Pie\"",
+     "summary": "Folk singer-songwriter Don McLean, whose 1971 song \"American Pie\" became a cultural touchstone about the end of an era, died on Dec. 10, 2026 at age 81. In this \"Sunday Morning\" profile that originally aired July 6, 2003, McLean talked with correspondent Russ Mitchell about writing \"American Pie,\" his ode to \"the day the music died\" – an ambiguous, eight-and-a-half-minute-long song that broke the…",
+     "pubDate": "2026-12-11T20:27:20.000Z",
+     "link": "https://www.cbsnews.com/video/from-the-archives-don-mclean-on-writing-american-pie/"
     },
     {
-     "title": "Luigi Mangione moved into special housing unit after being caught with flash drive, source says",
-     "summary": "Luigi Mangione was moved to the special housing unit at the Brooklyn Metropolitan Detention Center after he attempted to smuggle a flash drive into the prison, according to a source with knowledge of the situation. CBS News' Anna Schecter has more.",
-     "pubDate": "2026-12-11T18:49:38.000Z",
-     "link": "https://www.cbsnews.com/video/luigi-mangione-moved-into-special-housing-unit/"
+     "title": "116-year-old Pennsylvania woman confirmed as the world's oldest living person",
+     "summary": "Guinness World Records confirmed that Naomi Whitehead, who currently lives in Mercer County, is the world's oldest person.",
+     "pubDate": "2026-12-11T19:45:34.000Z",
+     "link": "https://www.cbsnews.com/news/mercer-county-woman-named-oldest-living-person-on-earth/"
     },
     {
-     "title": "Senate advances House bill to avoid government shutdown",
-     "summary": "The Senate advanced a House-passed measure on Friday to keep the government funded, teeing up a final vote to avoid a shutdown just hours before the midnight deadline. CBS News' Caitlin Huey-Burns has more.",
-     "pubDate": "2026-12-11T18:42:02.000Z",
-     "link": "https://www.cbsnews.com/video/senate-advances-house-bill-to-avoid-government-shutdown/"
+     "title": "This week on \"Sunday Morning\" (Dec. 13)",
+     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+     "pubDate": "2026-12-11T19:44:15.000Z",
+     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/"
     }
    ]
   },
@@ -175,14 +175,14 @@
     {
      "title": "2027 Women's World Cup: USWNT to face familiar foe Sweden after tough draw",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T16:12:00.000Z",
+     "pubDate": "2026-12-11T18:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWo2cTZSc2dkNDg5Q1VNaG10SmlBeVE3Y1VSRENSWFE4bzR6RjFjenZUalp4eENvZ1VrODhPLUwxVW0waGFfblJ0V0UxT2ViNE52RWx5VGsxWFU3MWUtX0doMXUwZUhXQzlkM1RWc3ZuLXQ3LUI2Zm41YU5uVThpc2VIaE9KWFBtZFFuX01SbUVZalRhTF9GYXY4X3llOVdPZk01SnlSZw?oc=5"
     },
     {
-     "title": "Denver vs. UTSA (Dec 11, 2026) Live Score",
+     "title": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T17:52:04.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tM29GUG4xRktEOG1VaDN6cUFXRHZWMDhqc2dXakRkNmh2eU1lU3Blc3A3eTBHYnRYX2Q0aXJBeVBNWXkweTZ1d2l1TkNOa1ZOd1FHUzdGV0hDdTEzcWg4bV9EWkJNQ002c0FtOTYyNGdGTjRC?oc=5"
+     "pubDate": "2026-12-11T19:06:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOEhIOVZQRVZKSk9JUDdobkdLV2hVajBGYm5nUXd4Yzh5dkluWEJBdk9CbUdBSlhfZnhDNEh4X3p2NlZnT2hKaDZSNGYzcWx5Tk5KN3MtMzZJZGlzWlhvM3F6VjUycjVsWUpUd2FRRk1WRTZoWlFqWjRBemtiNWhEOEY1N0p1azBYNXJod29hRm1GZE5sZTJLMm85RW5ueDNhR0FRc1lwSC1OWVJTS3RjRXRnMA?oc=5"
     },
     {
      "title": "Jake Dickert won't coach Wake Forest in CFP",
@@ -191,22 +191,22 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZi1vV0RtLUNPdnFfVG10WVE5MlYybmlaU0R1NU03MzVIcnlEY2lLMHRybGY4Z1hGTXU0N1ppandqRElQNlhRQ0pPMTJhc0VsWWhVbEtIbm8yZ2JKcVVlYW14Ym9MdERORjNuQ1JFOE1wM2RTSmlLQlBhSGhocTRMZndXdkdjRlRVZGlEUG5Zc3JMcjZiVnJV?oc=5"
     },
     {
+     "title": "Denver vs. UTSA (Dec 11, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T17:52:04.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tM29GUG4xRktEOG1VaDN6cUFXRHZWMDhqc2dXakRkNmh2eU1lU3Blc3A3eTBHYnRYX2Q0aXJBeVBNWXkweTZ1d2l1TkNOa1ZOd1FHUzdGV0hDdTEzcWg4bV9EWkJNQ002c0FtOTYyNGdGTjRC?oc=5"
+    },
+    {
+     "title": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T19:34:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVBISkVrMndGVndiTTNpQlZiajFZaHU5Sk5COWEyTXY3ZE1fdXhtSlBUd0s2VUN3cTZIc3ZaeEhjTnppbWh4QS12TlBmN2x2LVVCMS1mQlh4bGFXbXU3RXNrYWpxVlQwWTd0SkZfMU1WdlBOc3d6SXFpQS10QnR2Sy1OX3gwOFNBSHNCcmxrOGZpbWRtNkE?oc=5"
+    },
+    {
      "title": "Sources -- Jaxson Dart's return highly unlikely this season",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-11T17:43:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnhER2R2WVVnTUJ2UWpoeUZmTXhuRTctZFl4ZzVRUWdVU05KS3JiT3ByTklaV1g4TnRiT3JwX3BnWnhoOFpscFp5d3FiU294aHhvWWFuQlBDaHhmLVFqd3JGVFdsT2VpTEg0aldSOVktaW9UWEFNajFyZGV1Qi1PWUZ5MVdCLVZDWGlTOXdzcw?oc=5"
-    },
-    {
-     "title": "Who are the candidates and roster priorities with Dickert leaving Wake Forest",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T02:55:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlFJMFBHUXVTUE52UTE2UElPc3VCV3hxc3dSWWIyTU41d3Bfd0VPRFNMMHh5ZmV4TWl0ZnFfOGZkSVFzQmQzM0xCTFppTEcyRmRhSHJoeGUyM1RvSkxVVW9LRG1YNXRCZHNKLWpRb2N6OWVNM3JjX2F3cGpNTzh5NnJNUnE3ZC1MUFZ5QUNUSXJUOXBiWjY5TjZZTQ?oc=5"
-    },
-    {
-     "title": "Which players benefit the most from the trade between the Pelicans and Nets?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T17:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN3d5TkdBZWlPUFFNMU12SzVwbW5pMThna0U3RDFnQXZaTVpEYTh3WEl2NVAyTmFyMnZvQnlTTFJUSWgzamRCcXBUYVNJVlFPY2xuSzVpTWgza2tESnhSRXNSRFJ1OWloSnVEQ2o5WnNKaDNWQUNRUWZ2anNSell0N3p0bVF6VjZNdzJUQzRESFJsMXZPSFpWVTNudnRpMWdVUW9md2V5RkRvZnpSakZJUg?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "FBI uncovers 'kill' list targeting federal judges, members of congress",
-     "summary": "Texas prosecutors say a sovereign-citizen-style group drew up a \"KILL LIST\" of roughly 20 public servants as the FBI seized dozens of firearms in Bedford.",
-     "pubDate": "2026-12-11T19:02:42.000Z",
-     "link": "https://www.foxnews.com/us/fbi-uncovers-kill-list-targeting-federal-judges-members-congress"
+     "title": "Milwaukee police responding to shooting at city's Islamic Dawa Center: 'Multiple victims'",
+     "summary": "Milwaukee police are responding to a shooting with a large police presence at the Islamic Dawa Center on North Teutonia Avenue in Milwaukee on Friday.",
+     "pubDate": "2026-12-11T20:28:04.000Z",
+     "link": "https://www.foxnews.com/us/milwaukee-police-responding-shooting-citys-islamic-dawa-center"
     },
     {
-     "title": "Top Trump adviser under scrutiny for 17-month delay in blacklisting alleged Chinese spy’s firm",
-     "summary": "An ex-Commerce export control chief says the 17-month delay in blacklisting China-linked Megaspeed may have sought to appease Nvidia CEO Jensen Huang.",
-     "pubDate": "2026-12-11T19:00:54.000Z",
-     "link": "https://www.foxnews.com/politics/top-trump-adviser-scrutiny-17-month-delay-blacklisting-alleged-chinese-spy-firm"
+     "title": "Brock Purdy welcomes coach's criticism after leading 49ers past Giants: 'I want the truth'",
+     "summary": "Brock Purdy is posting league-leading numbers with a 71.3% completion percentage and 120.6 passer rating, but Kyle Shanahan still offered honest critique.",
+     "pubDate": "2026-12-11T20:26:57.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/brock-purdy-welcomes-coachs-criticism-leading-49ers-past-giants-want-truth"
     },
     {
-     "title": "Mamdani isn’t just horsing around with carriage ban. He’s riding roughshod over families",
-     "summary": "Central Park carriage operators are suing to stop Mayor Zohran Mamdani's horse-drawn carriage ban, arguing the city is seizing their horses without compensation.",
-     "pubDate": "2026-12-11T18:47:31.000Z",
-     "link": "https://www.foxnews.com/opinion/mamdani-horsing-around-carriage-ban-riding-roughshod-families"
+     "title": "Trump renders verdict on Netanyahu exit",
+     "summary": "Gadi Eisenkot's win drew immediate reaction from Donald Trump, who said it was time, as Hamas and the Palestinian Authority signaled what comes next.",
+     "pubDate": "2026-12-11T20:21:21.000Z",
+     "link": "https://www.foxnews.com/world/trump-renders-verdict-netanyahu-exit"
     },
     {
-     "title": "Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1",
-     "summary": "Viral Japanese zoo monkey Punch, beloved for hugging a stuffed orangutan toy, died after losing his appetite, with the Ichikawa zoo announcing a memorial.",
-     "pubDate": "2026-12-11T18:45:43.000Z",
-     "link": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1"
+     "title": "Former CIA executive details what top-secret Chinese intel AI firms like OpenAI, Anthropic may be receiving",
+     "summary": "Top U.S. tech faces Chinese economic espionage costing up to $600 billion yearly, says ex-CIA official William Usher, as AI firms get briefings.",
+     "pubDate": "2026-12-11T20:09:38.000Z",
+     "link": "https://www.foxnews.com/us/former-cia-executive-details-top-secret-chinese-intel-ai-firms-openai-anthropic-receiving"
     },
     {
-     "title": "South American drug cartels swamp Africa as US spearheads massive drugs seizures",
-     "summary": "Dagvin Anderson says cocaine trafficking through Africa surged sixfold in two years as Mexican cartels like Sinaloa build super labs across the continent.",
-     "pubDate": "2026-12-11T18:40:54.000Z",
-     "link": "https://www.foxnews.com/world/south-american-drug-cartels-swamp-africa-us-spearheads-massive-drugs-seizures"
+     "title": "How to Bet on Anthony Joshua vs Tyson Fury Including Best Odds and Over $2000 in Bonuses",
+     "summary": "How to bet on Anthony Joshua vs Tyson Fury, including moneyline, method of victory and round betting odds, plus more than $2,000 in sportsbook bonuses.",
+     "pubDate": "2026-12-11T20:04:55.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/how-bet-anthony-joshua-vs-tyson-fury-including-best-odds-over-2000-bonuses"
     },
     {
-     "title": "PEOPLE claimed Dak Prescott’s ex was 'clearing the air' on their split—then delivered zero fireworks",
-     "summary": "Sarah Jane Ramos promised to reveal why her engagement to Dak Prescott fell apart, but the PEOPLE interview delivered no news, leaving Dez Bryant duped.",
-     "pubDate": "2026-12-11T18:27:18.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/people-claimed-dak-prescott-ex-clearing-air-split-then-delivered-zero-fireworks"
+     "title": "Best Sportsbook Promos for the Anthony Joshua vs Tyson Fury Fight: $2000+ Available Win or Lose",
+     "summary": "The best sportsbook promos for Anthony Joshua vs Tyson Fury, with more than $2,000 in bonuses from BetMGM, Fanatics, bet365 and FanDuel, including win-or-lose offers.",
+     "pubDate": "2026-12-11T19:54:48.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-anthony-joshua-vs-tyson-fury-fight-2000-available-win-lose"
     }
    ]
   },
@@ -275,7 +275,19 @@
    ],
    "items": [
     {
-     "title": "FBI uncovers 'kill' list targeting federal judges, members of congress",
+     "title": "Milwaukee police responding to shooting at city's Islamic Dawa Center: 'Multiple victims'",
+     "summary": "Milwaukee police are responding to a shooting with a large police presence at the Islamic Dawa Center on North Teutonia Avenue in Milwaukee on Friday.",
+     "pubDate": "2026-12-11T20:28:04.000Z",
+     "link": "https://www.foxnews.com/us/milwaukee-police-responding-shooting-citys-islamic-dawa-center"
+    },
+    {
+     "title": "Former CIA executive details what top-secret Chinese intel AI firms like OpenAI, Anthropic may be receiving",
+     "summary": "Top U.S. tech faces Chinese economic espionage costing up to $600 billion yearly, says ex-CIA official William Usher, as AI firms get briefings.",
+     "pubDate": "2026-12-11T20:09:38.000Z",
+     "link": "https://www.foxnews.com/us/former-cia-executive-details-top-secret-chinese-intel-ai-firms-openai-anthropic-receiving"
+    },
+    {
+     "title": "FBI uncovers 'kill' list targeting federal judges, members of Congress",
      "summary": "Texas prosecutors say a sovereign-citizen-style group drew up a \"KILL LIST\" of roughly 20 public servants as the FBI seized dozens of firearms in Bedford.",
      "pubDate": "2026-12-11T19:02:42.000Z",
      "link": "https://www.foxnews.com/us/fbi-uncovers-kill-list-targeting-federal-judges-members-congress"
@@ -297,18 +309,6 @@
      "summary": "Luigi Mangione was allegedly moved to a special housing unit at the Brooklyn federal jail after a reported flash drive smuggling attempt, reports say.",
      "pubDate": "2026-12-11T16:23:43.000Z",
      "link": "https://www.foxnews.com/us/luigi-mangione-thrown-solitary-alleged-attempt-smuggle-flash-drive-reports-claim"
-    },
-    {
-     "title": "Florida puts 80-year-old child killer to death in nation's final execution of year",
-     "summary": "Florida executed Willie Seth Crain Jr. by lethal injection for the kidnapping and murder of 7-year-old Amanda Brown, whose body was never found.",
-     "pubDate": "2026-12-11T14:13:52.000Z",
-     "link": "https://www.foxnews.com/us/florida-puts-80-year-old-child-killer-death-nations-final-execution-year"
-    },
-    {
-     "title": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
-     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-     "pubDate": "2026-12-11T12:08:45.000Z",
-     "link": "https://www.foxnews.com/us/marco-rubio-accepts-patriot-awards-honor-more-top-headlines"
     }
    ]
   },
@@ -377,10 +377,10 @@
    ],
    "items": [
     {
-     "title": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack",
-     "summary": "A trial against the 15-year-old girl accused of instigating a fatal subway attack against immigrant chef Liang Jie Cai last month was delayed on Thursday as the suspect’s lawyers argued that she was actually a victim.",
-     "pubDate": "2026-12-10T20:23:01.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+     "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating",
+     "summary": "Local organizations across the country will hold rallies and vigils Saturday to remember Liang Jie Cai, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces.",
+     "pubDate": "2026-12-11T19:10:13.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/national-jacky-liang-day-rallies-nationwide-rcna614087"
     },
     {
      "title": "23-year-old man beaten in NYC subway amid outrage over Jacky Liang's death",
@@ -407,10 +407,10 @@
      "link": "https://www.nbcnews.com/video/justin-timberlake-opens-up-about-career-and-private-live-in-new-documentary-275074117624"
     },
     {
-     "title": "35+ gifts for people who have everything — except maybe these",
-     "summary": "From space-grown lip balm to a portable pizza oven, shop gifts for people who have everything — except maybe these.",
-     "pubDate": "2026-12-01T22:05:19.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/gifts-for-people-who-have-everything-rcna612251"
+     "title": "How to store your vinyl records, CDs and DVDs to prevent damage",
+     "summary": "Space-saving storage for vinyl records, CDs, DVDs, Blu-ray discs and cassettes that help protect your collection from damage and warping.",
+     "pubDate": "2026-12-11T20:00:16.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/best-physical-media-storage-rcna614089"
     }
    ]
   }
@@ -437,14 +437,14 @@
     {
      "title": "2027 Women's World Cup: USWNT to face familiar foe Sweden after tough draw",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T16:12:00.000Z",
+     "pubDate": "2026-12-11T18:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWo2cTZSc2dkNDg5Q1VNaG10SmlBeVE3Y1VSRENSWFE4bzR6RjFjenZUalp4eENvZ1VrODhPLUwxVW0waGFfblJ0V0UxT2ViNE52RWx5VGsxWFU3MWUtX0doMXUwZUhXQzlkM1RWc3ZuLXQ3LUI2Zm41YU5uVThpc2VIaE9KWFBtZFFuX01SbUVZalRhTF9GYXY4X3llOVdPZk01SnlSZw?oc=5"
     },
     {
-     "title": "Denver vs. UTSA (Dec 11, 2026) Live Score",
+     "title": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T17:52:04.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tM29GUG4xRktEOG1VaDN6cUFXRHZWMDhqc2dXakRkNmh2eU1lU3Blc3A3eTBHYnRYX2Q0aXJBeVBNWXkweTZ1d2l1TkNOa1ZOd1FHUzdGV0hDdTEzcWg4bV9EWkJNQ002c0FtOTYyNGdGTjRC?oc=5"
+     "pubDate": "2026-12-11T19:06:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOEhIOVZQRVZKSk9JUDdobkdLV2hVajBGYm5nUXd4Yzh5dkluWEJBdk9CbUdBSlhfZnhDNEh4X3p2NlZnT2hKaDZSNGYzcWx5Tk5KN3MtMzZJZGlzWlhvM3F6VjUycjVsWUpUd2FRRk1WRTZoWlFqWjRBemtiNWhEOEY1N0p1azBYNXJod29hRm1GZE5sZTJLMm85RW5ueDNhR0FRc1lwSC1OWVJTS3RjRXRnMA?oc=5"
     },
     {
      "title": "Jake Dickert won't coach Wake Forest in CFP",
@@ -453,22 +453,22 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZi1vV0RtLUNPdnFfVG10WVE5MlYybmlaU0R1NU03MzVIcnlEY2lLMHRybGY4Z1hGTXU0N1ppandqRElQNlhRQ0pPMTJhc0VsWWhVbEtIbm8yZ2JKcVVlYW14Ym9MdERORjNuQ1JFOE1wM2RTSmlLQlBhSGhocTRMZndXdkdjRlRVZGlEUG5Zc3JMcjZiVnJV?oc=5"
     },
     {
+     "title": "Denver vs. UTSA (Dec 11, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T17:52:04.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tM29GUG4xRktEOG1VaDN6cUFXRHZWMDhqc2dXakRkNmh2eU1lU3Blc3A3eTBHYnRYX2Q0aXJBeVBNWXkweTZ1d2l1TkNOa1ZOd1FHUzdGV0hDdTEzcWg4bV9EWkJNQ002c0FtOTYyNGdGTjRC?oc=5"
+    },
+    {
+     "title": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T19:34:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVBISkVrMndGVndiTTNpQlZiajFZaHU5Sk5COWEyTXY3ZE1fdXhtSlBUd0s2VUN3cTZIc3ZaeEhjTnppbWh4QS12TlBmN2x2LVVCMS1mQlh4bGFXbXU3RXNrYWpxVlQwWTd0SkZfMU1WdlBOc3d6SXFpQS10QnR2Sy1OX3gwOFNBSHNCcmxrOGZpbWRtNkE?oc=5"
+    },
+    {
      "title": "Sources -- Jaxson Dart's return highly unlikely this season",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-11T17:43:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnhER2R2WVVnTUJ2UWpoeUZmTXhuRTctZFl4ZzVRUWdVU05KS3JiT3ByTklaV1g4TnRiT3JwX3BnWnhoOFpscFp5d3FiU294aHhvWWFuQlBDaHhmLVFqd3JGVFdsT2VpTEg0aldSOVktaW9UWEFNajFyZGV1Qi1PWUZ5MVdCLVZDWGlTOXdzcw?oc=5"
-    },
-    {
-     "title": "Who are the candidates and roster priorities with Dickert leaving Wake Forest",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T02:55:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlFJMFBHUXVTUE52UTE2UElPc3VCV3hxc3dSWWIyTU41d3Bfd0VPRFNMMHh5ZmV4TWl0ZnFfOGZkSVFzQmQzM0xCTFppTEcyRmRhSHJoeGUyM1RvSkxVVW9LRG1YNXRCZHNKLWpRb2N6OWVNM3JjX2F3cGpNTzh5NnJNUnE3ZC1MUFZ5QUNUSXJUOXBiWjY5TjZZTQ?oc=5"
-    },
-    {
-     "title": "Which players benefit the most from the trade between the Pelicans and Nets?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T17:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN3d5TkdBZWlPUFFNMU12SzVwbW5pMThna0U3RDFnQXZaTVpEYTh3WEl2NVAyTmFyMnZvQnlTTFJUSWgzamRCcXBUYVNJVlFPY2xuSzVpTWgza2tESnhSRXNSRFJ1OWloSnVEQ2o5WnNKaDNWQUNRUWZ2anNSell0N3p0bVF6VjZNdzJUQzRESFJsMXZPSFpWVTNudnRpMWdVUW9md2V5RkRvZnpSakZJUg?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Zac Taylor: Tee Higgins is good to go for Sunday vs. Chiefs",
-     "summary": "It sounds like Tee Higgins will be available for Sunday's game against the Chiefs.",
-     "pubDate": "2026-12-11T18:54:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-tee-higgins-is-good-to-go-for-sunday-vs-chiefs"
+     "title": "Commanders rule out DL Charles Omenihu, two others",
+     "summary": "The Commanders added defensive end Charles Omenihu to Thursday's injury report as a limited participant with a calf injury.",
+     "pubDate": "2026-12-11T20:18:57.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-rule-out-dl-charles-omenihu-two-others"
     },
     {
-     "title": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
-     "summary": "The Giants are looking healthier this week than they were in last Sunday's loss to the 49ers.",
-     "pubDate": "2026-12-11T18:34:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-expect-to-have-abdul-carter-cam-skattebo-back-in-the-lineup-sunday"
+     "title": "Next Thursday, the 11-1 49ers visit the 1-11 Chargers",
+     "summary": "During Thursday night's Vikings-Patriots game on Prime Video, a promo emerged for next Thursday's game.",
+     "pubDate": "2026-12-11T20:07:07.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/next-thursday-the-11-1-49ers-visit-the-1-11-chargers"
     },
     {
-     "title": "Chris Simms' NFL Week 14 Best Bets: Lions, Seahawks to win and cover",
-     "summary": "Chris Simms and Connor Rogers reveal their best bets for Week 14.",
-     "pubDate": "2026-12-11T19:00:03.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/chris-simms-unbuttoned/chris-simms-nfl-week-14-best-bets-lions-seahawks-to-win-and-cover"
+     "title": "Jaxson Dart unlikely to return to the Giants for the playoffs",
+     "summary": "When Giants quarterback Jaxson Dart suffered a knee injury in Week 2, the team said he was unlikely to return in the regular season, but could play in the playoffs.",
+     "pubDate": "2026-12-11T20:05:23.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-unlikely-to-return-to-the-giants-for-the-playoffs"
     },
     {
-     "title": "NFL Week 14 Preview 2026: Pittsburgh Steelers vs. Jacksonville Jaguars",
-     "summary": "Trevor Lawrence has delivered “MVP play” at home this season, but the Pittsburgh Steelers pass rush could take advantage of Jacksonville’s plethora of injuries in the trenches.",
-     "pubDate": "2026-12-11T19:00:02.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/chris-simms-unbuttoned/nfl-week-14-preview-2026-pittsburgh-steelers-vs-jacksonville-jaguars"
+     "title": "LSU TE Trey'Dez Green declares for the draft",
+     "summary": "One of the top tight ends in the country has declared for the 2027 NFL Draft.",
+     "pubDate": "2026-12-11T19:40:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lsu-te-treydez-green-declares-for-the-draft"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Zac Taylor: Tee Higgins is good to go for Sunday vs. Chiefs",
-     "summary": "It sounds like Tee Higgins will be available for Sunday's game against the Chiefs.",
-     "pubDate": "2026-12-11T18:54:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-tee-higgins-is-good-to-go-for-sunday-vs-chiefs"
+     "title": "Commanders rule out DL Charles Omenihu, two others",
+     "summary": "The Commanders added defensive end Charles Omenihu to Thursday's injury report as a limited participant with a calf injury.",
+     "pubDate": "2026-12-11T20:18:57.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-rule-out-dl-charles-omenihu-two-others"
     },
     {
-     "title": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
-     "summary": "The Giants are looking healthier this week than they were in last Sunday's loss to the 49ers.",
-     "pubDate": "2026-12-11T18:34:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-expect-to-have-abdul-carter-cam-skattebo-back-in-the-lineup-sunday"
+     "title": "Next Thursday, the 11-1 49ers visit the 1-11 Chargers",
+     "summary": "During Thursday night's Vikings-Patriots game on Prime Video, a promo emerged for next Thursday's game.",
+     "pubDate": "2026-12-11T20:07:07.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/next-thursday-the-11-1-49ers-visit-the-1-11-chargers"
     },
     {
-     "title": "Quinshon Judkins will not play this week",
-     "summary": "The Browns will be down a running back for Sunday's game against the Falcons.",
-     "pubDate": "2026-12-11T18:28:03.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quinshon-judkins-will-not-play-this-week"
+     "title": "Jaxson Dart unlikely to return to the Giants for the playoffs",
+     "summary": "When Giants quarterback Jaxson Dart suffered a knee injury in Week 2, the team said he was unlikely to return in the regular season, but could play in the playoffs.",
+     "pubDate": "2026-12-11T20:05:23.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-unlikely-to-return-to-the-giants-for-the-playoffs"
     },
     {
-     "title": "Dan Quinn on Brandon Aiyuk: I’ve been very impressed by what I’ve seen so far",
-     "summary": "Brandon Aiyuk is getting closer to making his Commanders debut.",
-     "pubDate": "2026-12-11T18:22:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-on-brandon-aiyuk-ive-been-very-impressed-by-what-ive-seen-so-far"
+     "title": "LSU TE Trey'Dez Green declares for the draft",
+     "summary": "One of the top tight ends in the country has declared for the 2027 NFL Draft.",
+     "pubDate": "2026-12-11T19:40:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lsu-te-treydez-green-declares-for-the-draft"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "UFC 335: Charles Oliveira vs Diego Lopes: How to watch and live stream, date, walkouts, start time",
-     "summary": "GOAL has all you need to know about how to watch UFC 335 from T-Mobile Arena in Paradise, Nevada.",
-     "pubDate": "2026-12-11T19:00:05.000Z",
-     "link": "https://sports.yahoo.com/mma/articles/ufc-335-charles-oliveira-vs-190005880.html"
+     "title": "Rookie Tarris Reed Jr. aims to keep it simple in bigger role for depleted Spurs",
+     "summary": "The 26th overall pick has an opportunity for more playing time with Luke Kornet out for personal reasons and Keldon Johnson sidelined with an injured hamstring.",
+     "pubDate": "2026-12-11T19:13:42.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/rookie-tarris-reed-jr-aims-191342319.html"
     },
     {
-     "title": "Tyson Fury vs. Anthony Joshua live fight updates, results, highlights from 2026 Netflix boxing event",
-     "summary": "The Sporting News will provide results, analysis, and highlights from the entire Tyson Fury vs. Anthony Joshua fight card.",
-     "pubDate": "2026-12-11T19:00:01.000Z",
-     "link": "https://sports.yahoo.com/boxing/articles/tyson-fury-vs-anthony-joshua-190001712.html"
+     "title": "Houston Texans at Washington Commanders, Week 14: The Chronicle's sports staff makes its picks",
+     "summary": "The Texans are in virtual must-win territory with five games left. The Chronicle staff makes its picks for Sunday's game against the Commanders.",
+     "pubDate": "2026-12-11T19:11:11.000Z",
+     "link": "https://sports.yahoo.com/betting/articles/houston-texans-washington-commanders-week-191111628.html"
     },
     {
-     "title": "Betr Promo Code YAHOOBONUS: Up to $200 Back + Celtics vs. Spurs NBA Cup Final Picks",
-     "summary": "Sign up with the Betr promo code YAHOOBONUS and use four No Sweat Tokens on your entries. The NBA Cup Final is tonight. The Spurs take on the Celtics - a possible NBA Finals preview.",
-     "pubDate": "2026-12-11T19:00:00.000Z",
-     "link": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-200-back--celtics-vs-spurs-nba-cup-final-picks-190000548.html"
+     "title": "Fanatics Studios will award one-of-one Topps trading card worth estimated $1 million to winner of All-Star Slam Dunk Contest",
+     "summary": "Fanatics Studios will award one-of-one Topps trading card worth estimated $1 million to winner of All-Star Slam Dunk Contest",
+     "pubDate": "2026-12-11T19:09:59.000Z",
+     "link": "https://sports.yahoo.com/collectibles/articles/fanatics-studios-award-one-one-190959124.html"
     },
     {
-     "title": "Arsenal target agrees to increase his release clause",
-     "summary": "Arsenal are among the clubs monitoring Victor Froholdt as the midfielder continues to impress at FC Porto, but any potential move could prove expensive for the Gunners.Porto have established a reputat...",
-     "pubDate": "2026-12-11T19:00:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/arsenal-target-agrees-increase-release-190000932.html"
+     "title": "\"There are multiple big name players that are already …",
+     "summary": "\"There are multiple big name players that are already …",
+     "pubDate": "2026-12-11T19:09:58.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/multiple-big-name-players-already-190958487.html"
     },
     {
-     "title": "Relief for Real Madrid as key player’s injury scare proves to be a false alarm",
-     "summary": "Real Madrid resumed training today after their midweek trip to England, where they beat Arsenal 4-2 in the UEFA Champions League.Up next for the Spanish capital giants is a crucial La Liga clash again...",
-     "pubDate": "2026-12-11T19:00:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/relief-real-madrid-key-player-190000868.html"
+     "title": "Pacers in the trade market for guard and shooting help",
+     "summary": "Pacers in the trade market for guard and shooting help",
+     "pubDate": "2026-12-11T19:09:57.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/pacers-trade-market-guard-shooting-190957203.html"
     },
     {
-     "title": "Group C: head-to-head records ahead of the 2027 Women's World Cup",
-     "summary": "The draw for the 2027 Women’s World Cup brought together Spain, Argentina, Australia and Malawi in Group C, a line-up combining past friendly encounters with first-ever meetings on the World Cup sta...",
-     "pubDate": "2026-12-11T19:00:00.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/group-c-head-head-records-190000031.html"
+     "title": "Anthony Davis, Herb Jones candidates to be traded next?",
+     "summary": "Anthony Davis, Herb Jones candidates to be traded next?",
+     "pubDate": "2026-12-11T19:09:56.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/anthony-davis-herb-jones-candidates-190956461.html"
     }
    ]
   }
