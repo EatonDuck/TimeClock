@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T03:09:35.615Z",
+ "generatedAt": "2026-12-11T04:47:44.344Z",
  "feeds": [
   {
    "source": "ABC",
@@ -66,6 +66,12 @@
    ],
    "items": [
     {
+     "title": "Judge halts enforcement of transgender sports ban passed by Colorado voters",
+     "summary": "A Colorado judge has temporarily blocked new restrictions on transgender athletes, just weeks before they were set to take effect",
+     "pubDate": "2026-12-11T04:11:26.000Z",
+     "link": "https://abcnews.com/US/wireStory/judge-halts-enforcement-transgender-sports-ban-passed-colorado-138834624"
+    },
+    {
      "title": "Legislation designating Tulsa's Black Wall Street national monument heads to Trump",
      "summary": "The U.S. Senate on Thursday passed legislation designating the Tulsa, Oklahoma, neighborhood of Greenwood, known as the Black Wall Street, a national monument",
      "pubDate": "2026-12-10T23:48:09.000Z",
@@ -94,12 +100,6 @@
      "summary": "The Pentagon has reassigned a U.S.-based Army unit with long-range missile strike capabilities from Europe to the Pacific",
      "pubDate": "2026-12-10T18:30:27.000Z",
      "link": "https://abcnews.com/US/wireStory/us-army-missile-unit-focused-europe-shifts-support-138822881"
-    },
-    {
-     "title": "Gretchen Whitmer shuts the door on presidential bid",
-     "summary": "Michigan Gov. Gretchen Whitmer is preparing to step away from the spotlight after two terms often defined by her relationship with President Donald Trump",
-     "pubDate": "2026-12-10T05:40:20.000Z",
-     "link": "https://abcnews.com/US/wireStory/gretchen-whitmer-shuts-door-presidential-bid-explains-started-138808197"
     }
    ]
   },
@@ -116,6 +116,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Zaire Wade, son of Dwyane Wade, indicted on attempted murder",
+     "summary": "A Los Angeles County grand jury indicted Zaire Wade, the son of Miami Heat legend Dwyane Wade, on several charges related to an alleged domestic violence case from earlier this year.",
+     "pubDate": "2026-12-11T04:46:22.000Z",
+     "link": "https://www.cbsnews.com/news/dwyane-wade-zaire-wade-indicted-attempted-murder-la-county/"
+    },
     {
      "title": "Nurse killed by inmate at Tennessee prison, authorities say",
      "summary": "CoreCivic said the nurse died after being assaulted by an inmate at the South Central Correctional Facility in Clifton on Wednesday.",
@@ -145,12 +151,6 @@
      "summary": "This Sunday on 60 Minutes, Anthropic's Dario Amodei talks about AI breakthroughs and the responsibility of tech giants to slow or stop AI before a model becomes too dangerous.",
      "pubDate": "2026-12-11T01:10:53.000Z",
      "link": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
-    },
-    {
-     "title": "Anthropic's Dario Amodei says AI \"unpredictable\" compared to other tech",
-     "summary": "This Sunday on 60 Minutes, Dario Amodei talks about AI breakthroughs and the responsibility of tech giants to slow or stop AI before a model becomes too dangerous.",
-     "pubDate": "2026-12-11T01:10:29.000Z",
-     "link": "https://www.cbsnews.com/video/anthropic-ceo-dario-amodei-some-tech-leaders-dont-understand-the-nature-of-ai-systems/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
+     "title": "Dwyane Wade's son Zaire indicted on attempted murder, animal cruelty charges",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T02:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0RmNVQ0eGtmMmoxWFBiU0JvQTNnOW9NLUtyT2NSMjA3dU5JNXpEbTZyT3NGNDVtUGdQQUE2aTFGR2xrX2hFU0RHdlh0NVJiSlZjNi1WNlozSXhPNGU5d3RmWVNPNVlhbFhqSXRFMThZR3Z5WDlGdnVodjRUS3NTaHFCTVJvRWV1RlYtN2F0dWJ0MnFxbkE?oc=5"
+    },
+    {
+     "title": "Pacers vs. Wizards (Dec 10, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T01:09:23.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83X1N4Z2ZTdGVRMU5WV1VBT3hSOWl4b3llRTlQTko2QzZoUmpVRU5sZHlYSnRSYVVfUUFxMHNxZEFtSnFBajl3SlpYN0pNcGJXbnJVdHNiVDZOQQ?oc=5"
+    },
+    {
+     "title": "Pelicans vs. Nets (Dec 10, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T00:49:51.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSUlfTlVQb2pzeTloYm5FeTJ4MnhqNDJ5bTg0ZXQ1YjJyRXlSN3VDQ3laeExIWjl4QUNXeVBqc25kS0t1OXlyZjQ4ejZ6bi1qY09IMHVIcEREZw?oc=5"
+    },
+    {
      "title": "Pistons vs. 76ers (Dec 10, 2026) Live Score",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-11T00:17:56.000Z",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xbFl1cFhBWDc5UFdfeGtSalpsbk5waTNHYzBCaUZyYVJDa2M0UkV3VEFpRzc2YjN1bUVnNWx4WXYxbEtkSnpIR0h6aVUxRXpmeGh5aHhBUEFjUQ?oc=5"
     },
     {
-     "title": "Truck driver's attorneys say lawsuit vs. Mark Sanchez 'successfully resolved'",
+     "title": "Sources: Sabres trade Ryan McLeod to Rangers, get back Braden Schneider",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T23:48:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcndHQ3ZDeWhVNkl3NnBCYVhpa2xRaUxuMU53eTRPQVBlMUsxVHZaN3JuM1hORzhLSXFaekhIa3VnZkhRcjV3TFVCQzAtcGtrWGRUU0EyLU1FRzlKbzNyR1lIcjVwSEdCanF6dVR2SFZRWHJLbFp2T2lJYWJ2VXQxNWdPcEpwRF93eHVWdTRSZnBsb3l0MFdGdzlNOUt0eWRkTHJnUTVpWQ?oc=5"
+     "pubDate": "2026-12-11T03:57:08.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNU51aE9qTm1TWkxab2Z4bnNodG1IMGVieUstdS0tcVBfU0lTQzBETHRUdk9pRkpZQjkyTnBNOU5kVkVPcnZiMUVRTzVfaWhNa3FSSU1wUTk1WU40YU5rdlRBSHZOcXczcEVsRS1TbmxlNTM4aWZHNXRrX19tNXNicGpJa3otblNOQnNWYzV0SGwyUDlQTFJ6bXpn?oc=5"
     },
     {
      "title": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T22:48:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZW80ZGd2WlgtbGFULWlDcVZldDVOSXRwNmhLcjBHcVhfWTVXNWlVV3dLd2I3d25qLTFHVFRUVkNJbmxONmhUUm5JRE5oY3RQS3JwSEx6THNicjZ3WDhXRWVzcmt2YUpJa2tzYVRJampDS1hyZlBHQTQwRS1tUTFyWllaWnROMEgwd21MUGxtUzBpanNQ?oc=5"
-    },
-    {
-     "title": "What's next for Michigan, Wake Forest with Jake Dickert heading to Ann Arbor?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T22:22:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEltNFRaNElieVdTUlVXdkgyR1lUVjB4SGZlU1Z5MDlZOERkcjBsaTloYy1vYkVWQTVHY1pza3Q0cE10SmQ2S092TEVFeUphYnVhV05XVmI3eTJycExua05jeGU2ekJEbkJ0OHBNdm5PZEpjS3MtZEVmSzR4bWxyY3VQMU4yR3ZBcURTWll1WFFuNG1wX0dfVjc5NVpJZ2dlSjEw?oc=5"
-    },
-    {
-     "title": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T00:09:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdC1ycGtsNXlBZG1BSkVJTjhRTlV0YXR3aXhYbDV5eVJydFp6NnBNZUhqS0Vob0ZQdzVIcDFjYVhGVEg1MWItUW1kWDk3MjFKbmdVN0JFVFdCNlpQSm5OWkFfTzhWaHh2akNFQjBqRWpSRHZhN2htTUVJYVhPQjlwSEduUmpUQUwwYkZaVjVHbWo3ZE5RM2hYQjR5UWZIQQ?oc=5"
-    },
-    {
-     "title": "Alabama AD 'highly convinced' Kalen DeBoer wouldn't leave",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T22:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGFFbE83ZWEyUmlxZGxta1FoN3JVMWxIMjA5MS1xNk83bDhOZFZDYjdkLUgxdHd5Q2FyR05uVklibHcwdFA3Vm1jM0h5R1MwUVUyeURVQjdxekt1ZWF6VEZoejhtYjRKVXRHNGxaai1vQVV3Z0xVUFJYWHp0Z3d2UkgxUEdYWFdsWlg0QnJ6akpnbkF6NTdNUFZBSV95dkVVZzY4dGg3dw?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Nick Shirley calls on Americans to embrace courage in Patriot Awards acceptance speech",
-     "summary": "Nick Shirley earned recognition at the Fox Nation Patriot Awards after his viral Minnesota daycare fraud video showed empty buildings receiving federal funding.",
-     "pubDate": "2026-12-11T02:39:42.000Z",
-     "link": "https://www.foxnews.com/media/nick-shirley-calls-americans-embrace-courage-patriot-awards-acceptance-speech"
+     "title": "Marco Rubio celebrates America’s love of an underdog in Patriot of the Year speech",
+     "summary": "Secretary of State Marco Rubio accepted the Patriot of the Year award and traced Norman Rockwell's \"Freedom of Speech\" painting to America's soul.",
+     "pubDate": "2026-12-11T04:13:26.000Z",
+     "link": "https://www.foxnews.com/politics/marco-rubio-celebrates-americas-love-underdog-patriot-year-speech"
     },
     {
-     "title": "John Wayne’s son wants airport statue to spend a few years in Texas, then come home to Newport Beach",
-     "summary": "Ethan Wayne asked Orange County supervisors to give the John Wayne statue to the John Wayne Cancer Foundation, eyeing Fort Worth before Newport Beach.",
-     "pubDate": "2026-12-11T02:37:44.000Z",
-     "link": "https://www.foxnews.com/media/john-wayne-son-wants-airport-statue-spend-few-years-texas-then-come-home-newport-beach"
+     "title": "Marco Rubio delivers powerful patriotic message while accepting Patriot Awards' top honor",
+     "summary": "Marco Rubio took home the \"Patriot of the Year Award\" at the 2026 Fox Nation Patriot Awards, honored for his America-first foreign policy work.",
+     "pubDate": "2026-12-11T03:58:51.000Z",
+     "link": "https://www.foxnews.com/media/marco-rubio-delivers-powerful-patriotic-message-accepting-patriot-awards-top-honor"
     },
     {
-     "title": "Natural Ozempic alternative sparks weight loss without side effects, research finds",
-     "summary": "Stanford researchers say peptide BRP3 suppressed appetite in obese mice and boosted weight loss when paired with semaglutide, Ozempic's active ingredient.",
-     "pubDate": "2026-12-11T01:56:52.000Z",
-     "link": "https://www.foxnews.com/health/natural-ozempic-alternative-sparks-weight-loss-without-side-effects-research-finds"
+     "title": "Victor Wembanyama shrugs off revenge talk as Spurs eye NBA Cup title a year after losing to Knicks",
+     "summary": "Victor Wembanyama downplays a Spurs revenge tour as San Antonio and the Boston Celtics meet at historic Hinkle Fieldhouse for the NBA Cup title.",
+     "pubDate": "2026-12-11T03:37:15.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/victor-wembanyama-shrugs-off-revenge-talk-spurs-eye-nba-cup-title-year-after-losing-knicks"
     },
     {
-     "title": "ICE nabs mother-daughter duo wanted on 100 warrants tied to alleged $100M fraud",
-     "summary": "ICE arrested a mother and daughter in Omaha wanted in Mexico on 100 warrants tied to an alleged $100 million fraud scheme spanning five years.",
-     "pubDate": "2026-12-11T01:45:23.000Z",
-     "link": "https://www.foxnews.com/us/ice-nabs-mother-daughter-duo-wanted-100-warrants-tied-alleged-100m-fraud"
+     "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+     "summary": "Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13.",
+     "pubDate": "2026-12-11T03:23:06.000Z",
+     "link": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom"
     },
     {
-     "title": "Stephen A Smith says he 'can't wait' to leave New York City after Jacky Liang subway murder",
-     "summary": "Stephen A. Smith said he \"can't wait\" to leave New York City after Jacky Liang's subway murder, slamming Mayor Zohran Mamdani's soft-on-crime policies.",
-     "pubDate": "2026-12-11T01:30:34.000Z",
-     "link": "https://www.foxnews.com/media/stephen-smith-says-he-cant-wait-leave-new-york-city-after-jacky-liang-subway-murder"
+     "title": "A list of all the honorees in the 8th annual Fox Nation Patriot Awards",
+     "summary": "Marco Rubio earned 'Patriot of the Year' at the Fox Nation Patriot Awards in Washington, D.C., as Nick Shirley, Teagan McCoy and other heroes were honored.",
+     "pubDate": "2026-12-11T03:06:50.000Z",
+     "link": "https://www.foxnews.com/media/list-honorees-8th-annual-fox-nation-patriot-awards"
     },
     {
-     "title": "Dwyane Wade’s eldest son Zaire pleads not guilty to attempted murder, domestic violence and animal torture",
-     "summary": "Zaire Wade, son of Dwyane Wade, pleaded not guilty to attempted murder, animal cruelty, and firearm charges after a grand jury indictment in Los Angeles.",
-     "pubDate": "2026-12-11T01:26:23.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/dwyane-wade-eldest-son-zaire-pleads-not-guilty-attempted-murder-domestic-violence-animal-torture"
+     "title": "NBA's gambling problem spirals as former player Ed Davis pleads guilty to rigging props",
+     "summary": "Ed Davis flipped his plea to guilty in the NBA betting scandal one day after ex-teammate Malik Beasley, admitting he leaked prop bet info as a loan shark.",
+     "pubDate": "2026-12-11T03:01:44.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/nbas-gambling-problem-spirals-former-player-ed-davis-pleads-guilty-rigging-props"
     }
    ]
   },
@@ -332,10 +332,10 @@
      "link": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704"
     },
     {
-     "title": "Nvidia CEO Jensen Huang grilled by lawmakers",
-     "summary": "Nvidia CEO Jensen Huang said the company will introduce a new security framework to stop the smuggling of its AI computer chips to China. NBC News’ Ryan Nobles reports.",
-     "pubDate": "2026-12-10T23:48:24.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/nvidia-ceo-jensen-huang-grilled-by-lawmakers-275068485848"
+     "title": "Lawmakers not satisfied with Jensen Huang’s answers after closed-door testimony",
+     "summary": "After listening to closed-door testimony from embattled Nvidia CEO Jensen Huang Thursday, members of the House Intelligence Committee said they are still left with more questions than answers.",
+     "pubDate": "2026-12-11T03:19:53.000Z",
+     "link": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005"
     },
     {
      "title": "Singer-songwriter Don McLean dies at 81",
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
+     "title": "Dwyane Wade's son Zaire indicted on attempted murder, animal cruelty charges",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T02:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0RmNVQ0eGtmMmoxWFBiU0JvQTNnOW9NLUtyT2NSMjA3dU5JNXpEbTZyT3NGNDVtUGdQQUE2aTFGR2xrX2hFU0RHdlh0NVJiSlZjNi1WNlozSXhPNGU5d3RmWVNPNVlhbFhqSXRFMThZR3Z5WDlGdnVodjRUS3NTaHFCTVJvRWV1RlYtN2F0dWJ0MnFxbkE?oc=5"
+    },
+    {
+     "title": "Pacers vs. Wizards (Dec 10, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T01:09:23.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83X1N4Z2ZTdGVRMU5WV1VBT3hSOWl4b3llRTlQTko2QzZoUmpVRU5sZHlYSnRSYVVfUUFxMHNxZEFtSnFBajl3SlpYN0pNcGJXbnJVdHNiVDZOQQ?oc=5"
+    },
+    {
+     "title": "Pelicans vs. Nets (Dec 10, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T00:49:51.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSUlfTlVQb2pzeTloYm5FeTJ4MnhqNDJ5bTg0ZXQ1YjJyRXlSN3VDQ3laeExIWjl4QUNXeVBqc25kS0t1OXlyZjQ4ejZ6bi1qY09IMHVIcEREZw?oc=5"
+    },
+    {
      "title": "Pistons vs. 76ers (Dec 10, 2026) Live Score",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-11T00:17:56.000Z",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xbFl1cFhBWDc5UFdfeGtSalpsbk5waTNHYzBCaUZyYVJDa2M0UkV3VEFpRzc2YjN1bUVnNWx4WXYxbEtkSnpIR0h6aVUxRXpmeGh5aHhBUEFjUQ?oc=5"
     },
     {
-     "title": "Truck driver's attorneys say lawsuit vs. Mark Sanchez 'successfully resolved'",
+     "title": "Sources: Sabres trade Ryan McLeod to Rangers, get back Braden Schneider",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T23:48:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcndHQ3ZDeWhVNkl3NnBCYVhpa2xRaUxuMU53eTRPQVBlMUsxVHZaN3JuM1hORzhLSXFaekhIa3VnZkhRcjV3TFVCQzAtcGtrWGRUU0EyLU1FRzlKbzNyR1lIcjVwSEdCanF6dVR2SFZRWHJLbFp2T2lJYWJ2VXQxNWdPcEpwRF93eHVWdTRSZnBsb3l0MFdGdzlNOUt0eWRkTHJnUTVpWQ?oc=5"
+     "pubDate": "2026-12-11T03:57:08.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNU51aE9qTm1TWkxab2Z4bnNodG1IMGVieUstdS0tcVBfU0lTQzBETHRUdk9pRkpZQjkyTnBNOU5kVkVPcnZiMUVRTzVfaWhNa3FSSU1wUTk1WU40YU5rdlRBSHZOcXczcEVsRS1TbmxlNTM4aWZHNXRrX19tNXNicGpJa3otblNOQnNWYzV0SGwyUDlQTFJ6bXpn?oc=5"
     },
     {
      "title": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-10T22:48:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZW80ZGd2WlgtbGFULWlDcVZldDVOSXRwNmhLcjBHcVhfWTVXNWlVV3dLd2I3d25qLTFHVFRUVkNJbmxONmhUUm5JRE5oY3RQS3JwSEx6THNicjZ3WDhXRWVzcmt2YUpJa2tzYVRJampDS1hyZlBHQTQwRS1tUTFyWllaWnROMEgwd21MUGxtUzBpanNQ?oc=5"
-    },
-    {
-     "title": "What's next for Michigan, Wake Forest with Jake Dickert heading to Ann Arbor?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T22:22:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEltNFRaNElieVdTUlVXdkgyR1lUVjB4SGZlU1Z5MDlZOERkcjBsaTloYy1vYkVWQTVHY1pza3Q0cE10SmQ2S092TEVFeUphYnVhV05XVmI3eTJycExua05jeGU2ekJEbkJ0OHBNdm5PZEpjS3MtZEVmSzR4bWxyY3VQMU4yR3ZBcURTWll1WFFuNG1wX0dfVjc5NVpJZ2dlSjEw?oc=5"
-    },
-    {
-     "title": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T00:09:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdC1ycGtsNXlBZG1BSkVJTjhRTlV0YXR3aXhYbDV5eVJydFp6NnBNZUhqS0Vob0ZQdzVIcDFjYVhGVEg1MWItUW1kWDk3MjFKbmdVN0JFVFdCNlpQSm5OWkFfTzhWaHh2akNFQjBqRWpSRHZhN2htTUVJYVhPQjlwSEduUmpUQUwwYkZaVjVHbWo3ZE5RM2hYQjR5UWZIQQ?oc=5"
-    },
-    {
-     "title": "Alabama AD 'highly convinced' Kalen DeBoer wouldn't leave",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-10T22:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGFFbE83ZWEyUmlxZGxta1FoN3JVMWxIMjA5MS1xNk83bDhOZFZDYjdkLUgxdHd5Q2FyR05uVklibHcwdFA3Vm1jM0h5R1MwUVUyeURVQjdxekt1ZWF6VEZoejhtYjRKVXRHNGxaai1vQVV3Z0xVUFJYWHp0Z3d2UkgxUEdYWFdsWlg0QnJ6akpnbkF6NTdNUFZBSV95dkVVZzY4dGg3dw?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
+     "title": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
+     "summary": "The Vikings held the Patriots to 193 yards and totaled three sacks and two takeaways.",
+     "pubDate": "2026-12-11T04:38:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots"
+    },
+    {
+     "title": "Vikings TE Gavin Bartholomew ruled out with knee injury",
+     "summary": "Vikings tight end Gavin Bartholomew was injured on Jordan Mason's 12-yard run on third-and-1 with 3:33 remaining in the third quarter.",
+     "pubDate": "2026-12-11T03:33:34.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-ruled-out-with-knee-injury"
+    },
+    {
+     "title": "Vikings take 7-3 lead in third quarter",
+     "summary": "The end zones are not off limits in Gillette Stadium tonight after all.",
+     "pubDate": "2026-12-11T03:16:28.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-take-7-3-lead-in-third-quarter"
+    },
+    {
      "title": "Thursday Night Football: Patriots lead Vikings 3-0 at halftime",
      "summary": "Kirk Cousins has thrown two interceptions, and the Vikings turned it over on downs at the New England 13.",
      "pubDate": "2026-12-11T02:39:46.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime"
-    },
-    {
-     "title": "Mark Sanchez officially settles lawsuit filed by victim of October 2025 assault",
-     "summary": "As expected, former NFL quarterback and former Fox broadcaster Mark Sanchez has settled the civil lawsuit filed against him by a truck driver Sanchez assaulted in October 2025.",
-     "pubDate": "2026-12-11T01:48:37.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mark-sanchez-officially-settles-lawsuit-filed-by-victim-of-october-2025-assault"
-    },
-    {
-     "title": "Rams OLB Myles Garrett did not practice again Thursday",
-     "summary": "Rams outside linebacker Myles Garrett (hamstring/knee) remained out of practice Thursday.",
-     "pubDate": "2026-12-11T00:50:05.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-de-myles-garrett-did-not-practice-again-thursday"
-    },
-    {
-     "title": "Thursday Night Football: LB Blake Cashman is active for Vikings vs. Patriots",
-     "summary": "The Vikings will have linebacker Blake Cashman for Thursday Night Football.",
-     "pubDate": "2026-12-11T00:11:57.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-lb-blake-cashman-is-active-for-vikings-vs-patriots"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
+     "title": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
+     "summary": "The Vikings held the Patriots to 193 yards and totaled three sacks and two takeaways.",
+     "pubDate": "2026-12-11T04:38:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots"
+    },
+    {
+     "title": "Vikings TE Gavin Bartholomew ruled out with knee injury",
+     "summary": "Vikings tight end Gavin Bartholomew was injured on Jordan Mason's 12-yard run on third-and-1 with 3:33 remaining in the third quarter.",
+     "pubDate": "2026-12-11T03:33:34.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-ruled-out-with-knee-injury"
+    },
+    {
+     "title": "Vikings take 7-3 lead in third quarter",
+     "summary": "The end zones are not off limits in Gillette Stadium tonight after all.",
+     "pubDate": "2026-12-11T03:16:28.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-take-7-3-lead-in-third-quarter"
+    },
+    {
      "title": "Thursday Night Football: Patriots lead Vikings 3-0 at halftime",
      "summary": "Kirk Cousins has thrown two interceptions, and the Vikings turned it over on downs at the New England 13.",
      "pubDate": "2026-12-11T02:39:46.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime"
-    },
-    {
-     "title": "Mark Sanchez officially settles lawsuit filed by victim of October 2025 assault",
-     "summary": "As expected, former NFL quarterback and former Fox broadcaster Mark Sanchez has settled the civil lawsuit filed against him by a truck driver Sanchez assaulted in October 2025.",
-     "pubDate": "2026-12-11T01:48:37.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mark-sanchez-officially-settles-lawsuit-filed-by-victim-of-october-2025-assault"
-    },
-    {
-     "title": "Rams OLB Myles Garrett did not practice again Thursday",
-     "summary": "Rams outside linebacker Myles Garrett (hamstring/knee) remained out of practice Thursday.",
-     "pubDate": "2026-12-11T00:50:05.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-de-myles-garrett-did-not-practice-again-thursday"
-    },
-    {
-     "title": "Thursday Night Football: LB Blake Cashman is active for Vikings vs. Patriots",
-     "summary": "The Vikings will have linebacker Blake Cashman for Thursday Night Football.",
-     "pubDate": "2026-12-11T00:11:57.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-lb-blake-cashman-is-active-for-vikings-vs-patriots"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
+     "title": "Warriors' Draymond Green late scratch for game against Nuggets because of neck issue",
+     "summary": "Golden State Warriors forward Draymond Green was a late lineup scratch against the Denver Nuggets on Thursday, a consequential absence in a contest against three-time MVP Nikola Jokic.",
+     "pubDate": "2026-12-11T04:42:30.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/warriors-draymond-green-scratch-game-044230932.html"
+    },
+    {
+     "title": "Vanderbilt Fans Have Every Reason to Celebrate After Major Announcement",
+     "summary": "Vanderbilt Makes Huge Move by Re-Signing Jared Curtis for 2027 Season The Vanderbilt Commodores have secured one of the most important pieces of their football program’s future. Quarterback Jared Curtis has announced that he will return to Nashville for the 2027 season, giving head coach Clark Lea and the Commodores a major boost heading into the offseason. Curtis confirmed his decision on Decemb…",
+     "pubDate": "2026-12-11T04:38:09.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/vanderbilt-fans-every-reason-celebrate-043809701.html"
+    },
+    {
      "title": "Trump ally Dana White apologized to Obama after White House UFC fight. Here’s why.",
      "summary": "Dana White apologized to Barack Obama after a UFC fighter made disparaging comments about Michelle Obama.",
-     "pubDate": "2026-12-11T03:07:04.000Z",
+     "pubDate": "2026-12-11T04:37:34.000Z",
      "link": "https://sports.yahoo.com/mma/articles/trump-ally-dana-white-apologized-210107223.html"
     },
     {
-     "title": "Bruins roll past the Lightning 5-1 as DiPietro shines with 33 saves",
-     "summary": "(AP) — Fraser Minten, JJ Peterka and Morgan Geekie had a goal and an assist each, Michael DiPietro made 33 saves, and the Boston Bruins beat the Tampa Bay Lightning 5-1 on Thursday night.Matthew Poitras and Marat Khusnutdinov also scored for Boston, which played without captain David Pastrnak who was placed on injured reserve on Wednesday.",
-     "pubDate": "2026-12-11T03:05:11.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/bruins-roll-past-lightning-5-030511360.html"
+     "title": "Shai Gilgeous-Alexander leads OKC Thunder past Phoenix Suns to return to .500 mark",
+     "summary": "The OKC Thunder secured a 123-104 road win over the Phoenix Suns on Thursday to return to .500 on the season. Here are takeaways.",
+     "pubDate": "2026-12-11T04:37:15.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/shai-gilgeous-alexander-leads-okc-043715797.html"
     },
     {
-     "title": "Battle Red Blog community year in review: The top commenters of 2026",
-     "summary": "Looking back on the Battle Red Blog community this year!",
-     "pubDate": "2026-12-11T03:03:42.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/battle-red-blog-community-review-030342223.html"
+     "title": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
+     "summary": "The Vikings held the Patriots to 193 yards and totaled three sacks and two takeaways.",
+     "pubDate": "2026-12-11T04:36:49.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/thursday-night-football-vikings-hold-043649969.html"
     },
     {
-     "title": "Patriots vs. Vikings live updates: Score, news, discussion for NFL Week 14",
-     "summary": "The Patriots are back on Thursday Night Football.",
-     "pubDate": "2026-12-11T03:03:33.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/patriots-vs-vikings-live-updates-005540124.html"
-    },
-    {
-     "title": "Mets Sign Catcher After Career Year With Dodgers",
-     "summary": "The New York Mets are reportedly signing Griffin Lockwood-Powell",
-     "pubDate": "2026-12-11T03:03:08.000Z",
-     "link": "https://sports.yahoo.com/mlb/articles/mets-sign-catcher-career-dodgers-030308896.html"
-    },
-    {
-     "title": "Full practice for Treylon Burks Thursday",
-     "summary": "Washington Commanders WR Treylon Burks fully practices Thursday",
-     "pubDate": "2026-12-11T03:02:00.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/full-practice-treylon-burks-thursday-030200988.html"
+     "title": "BYU coach Kalani Sitake, CFP not worried about field conditions for playoff game against Indiana",
+     "summary": "PROVO, Utah (AP) — BYU coach Kalani Sitake is not worried about the field for the 10th-ranked Cougars' College Football Playoff game against No.Despite a forecast for below-freezing temperatures leading into the Dec.",
+     "pubDate": "2026-12-11T04:33:33.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/byu-coach-kalani-sitake-cfp-043333969.html"
     }
    ]
   }
