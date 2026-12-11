@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:44:50.809Z",
+ "generatedAt": "2026-12-11T22:46:06.066Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,15 +15,15 @@
    ],
    "items": [
     {
-     "title": "1 dead, 1 injured in Milwaukee Islamic center shooting: Officials",
+     "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center shooting: Police",
      "summary": "The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.",
-     "pubDate": "2026-12-11T21:37:19.000Z",
+     "pubDate": "2026-12-11T22:37:19.000Z",
      "link": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
     },
     {
      "title": "LIVE: ABC News Live",
      "summary": "24/7 coverage of breaking news and live events",
-     "pubDate": "2026-12-11T21:19:54.000Z",
+     "pubDate": "2026-12-11T22:41:22.000Z",
      "link": "https://abcnews.com/video/41463246/"
     },
     {
@@ -90,16 +90,16 @@
      "link": "https://abcnews.com/US/wireStory/supreme-court-weigh-trump-bid-us-attorneys-power-138859405"
     },
     {
+     "title": "Ex-political aide sentenced to 2 years in prison for campaign fund theft scheme",
+     "summary": "A former aide to Gov. Gavin Newsom who pleaded guilty to conspiring to steal campaign funds from Gov.-elect Xavier Becerra has been sentenced to two years in federal prison",
+     "pubDate": "2026-12-10T23:47:48.000Z",
+     "link": "https://abcnews.com/US/wireStory/former-california-political-aide-sentenced-2-years-prison-138832257"
+    },
+    {
      "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
      "summary": "Asian stocks have climbed and U.S. futures are trading lower after the Federal Reserve raised its benchmark interest rate as expected, despite President Donald Trump’s repeated calls for lower rates",
      "pubDate": "2026-12-10T07:19:01.000Z",
      "link": "https://abcnews.com/US/wireStory/asian-stocks-climb-us-futures-fall-after-fed-138806687"
-    },
-    {
-     "title": "'Making a Murderer' subject Brendan Dassey asks for early release from prison",
-     "summary": "Brendan Dassey, whose conviction for rape and homicide as a teenager was documented in the 2015 Netflix series “Making a Murderer,” gets a chance to argue why he deserves to be released from prison early after serving 20 years of a life sentence",
-     "pubDate": "2026-12-11T08:08:23.000Z",
-     "link": "https://abcnews.com/US/wireStory/making-murderer-subject-brendan-dassey-asks-released-early-138838830"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "At least 1 killed in shooting at Milwaukee Islamic center, sources say",
-     "summary": "At least one person was killed in a shooting Friday afternoon at the Islamic Dawa Center in Milwaukee, and the gunman was wounded, law enforcement sources told CBS News.",
-     "pubDate": "2026-12-11T21:44:36.000Z",
+     "title": "Deadly shooting at Islamic center was \"targeted attack, police say",
+     "summary": "At least one person was killed and a second wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
+     "pubDate": "2026-12-11T22:43:55.000Z",
      "link": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+    },
+    {
+     "title": "Alleged Milwaukee Islamic center shooter livestreamed attack, sources say",
+     "summary": "The alleged shooter in Friday's Milwaukee Islamic center attack that killed at least one person appears to have livestreamed the act, according to law enforcement sources. CBS News' Anna Schecter and Rodney Harrison have the details.",
+     "pubDate": "2026-12-11T22:25:07.000Z",
+     "link": "https://www.cbsnews.com/video/milwaukee-islamic-center-shooter-livestreamed-the-attack/"
     },
     {
      "title": "Principal 401(k)s remain inaccessible. Customers are suing.",
      "summary": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
-     "pubDate": "2026-12-11T21:35:02.000Z",
+     "pubDate": "2026-12-11T22:11:27.000Z",
      "link": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/"
     },
     {
-     "title": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
-     "summary": "The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada.",
-     "pubDate": "2026-12-11T21:29:51.000Z",
-     "link": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/"
+     "title": "Alleged gunman in Milwaukee Islamic center shooting wore white supremacist symbols, sources say",
+     "summary": "The alleged gunman in the deadly Milwaukee Islamic center shooting was wearing a bulletproof vest bearing white supremacist symbols, including a swastika, sources say. CBS News' Anna Schecter reports and former Bergen County Police Chief Brian Higgins joins with his thoughts.",
+     "pubDate": "2026-12-11T22:04:45.000Z",
+     "link": "https://www.cbsnews.com/video/alleged-gunman-in-milwaukee-islamic-center-shooting-wore-white-supremacist-symbols-sources-say/"
     },
     {
-     "title": "Berry crunch cereals sold nationwide recalled due to choking risk",
-     "summary": "Post Consumer Brands is recalling a dozen cereal products after receiving several consumer reports of choking and dental injuries.",
-     "pubDate": "2026-12-11T21:08:27.000Z",
-     "link": "https://www.cbsnews.com/news/post-berry-crunch-cereal-recall-choking-hazard/"
+     "title": "Musk building wall taller than the Great Wall to hush data center",
+     "summary": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
+     "pubDate": "2026-12-11T22:02:41.000Z",
+     "link": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/"
     },
     {
-     "title": "What the new hemp ban means for THC-infused products",
-     "summary": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
-     "pubDate": "2026-12-11T21:02:33.000Z",
-     "link": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/"
-    },
-    {
-     "title": "Police respond to shooting at Islamic center in Milwaukee",
-     "summary": "Police are responding to a shooting at an Islamic center in Milwaukee, the mayor's office says. CBS News' Anna Schecter has more.",
-     "pubDate": "2026-12-11T20:58:18.000Z",
-     "link": "https://www.cbsnews.com/video/police-respond-to-shooting-at-islamic-center-in-milwaukee/"
+     "title": "Watch: Milwaukee mayor speaks after deadly Islamic Center shooting",
+     "summary": "Milwaukee Mayor Cavalier Johnson addressed reporters after a deadly shooting at an Islamic Center on Friday that killed at least one. Following the mayor's comments, former Boston Police Commissioner Ed Davis joins CBS News to share his thoughts.",
+     "pubDate": "2026-12-11T21:57:10.000Z",
+     "link": "https://www.cbsnews.com/video/watch-milwaukee-mayor-speaks-after-deadly-islamic-center-shooting/"
     }
    ]
   },
@@ -173,10 +173,28 @@
    ],
    "items": [
     {
-     "title": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
+     "title": "Lions keeping TE Sam LaPorta by reaching 4-year, $76M extension",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T19:06:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOEhIOVZQRVZKSk9JUDdobkdLV2hVajBGYm5nUXd4Yzh5dkluWEJBdk9CbUdBSlhfZnhDNEh4X3p2NlZnT2hKaDZSNGYzcWx5Tk5KN3MtMzZJZGlzWlhvM3F6VjUycjVsWUpUd2FRRk1WRTZoWlFqWjRBemtiNWhEOEY1N0p1azBYNXJod29hRm1GZE5sZTJLMm85RW5ueDNhR0FRc1lwSC1OWVJTS3RjRXRnMA?oc=5"
+     "pubDate": "2026-12-11T21:27:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclg5S1VLZEtEdWZlNGxBTi11c3BXbWRUdFhxUzVoVVQ1WHN5bmpsMTRXRkFPN2RCNjhnbTE1eU1wSGl1YTNhOXNXTkhvbG1Wc1VqcVpXZVVTN0puMTlTODg3MC1rZkNXQkxVZ2l5SDFydUpyel9QSUk4a0Jfb3BWRi1CMlpib2U5d1hGbW9uNHJ0b0FaNjFz?oc=5"
+    },
+    {
+     "title": "Alabama re-signs starting QB Keelon Russell for '27 season",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T21:21:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEN5MGZJMV92RURXRWJPQ0RyX1JrRWpocVV3MHJoSWg4NkNPeVo2WE1qU21mSWlsaXc3NHl1V2NJRHlNdkFmcWl4cDFFdGFGNklzV1U1bjVwZjcydE1kYmJETGpNbWNRYnVaVDR4OEJUdFc3a1Rjb1gxTTJCTFVHSHFDc3B4UHlLOW4xQzRUN1hIbF9UWjhGM3RITnZ1OTduZklpNHFVZnl4czItUDNOMw?oc=5"
+    },
+    {
+     "title": "Tyson Fury vs. Anthony Joshua LIVE: Latest updates, results, analysis",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T22:35:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR05CMFFQdnRuVDdJeWVhbkNMWHY1QUNYZ1NkV1VTWTB5M3lDbEU2ZUs1SXlGMTgzbV84cUZsTS0wWWdTaE5waVFSUXlrcFhiMnZVUm9TV194SkY5bUlOcVhxX25ldXpibEp5Q1doUW1MVDJvRFlnRXFFcWcxNnFJQVZ0NDg3Z2hZUWh4MVRFMkt3RWJaeUh2Mg?oc=5"
+    },
+    {
+     "title": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T21:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWhFQUpXdnNud3RqeEFzTVI3SDJMSktmTU9MY3lHRFNPelhTcmRmN3FMb29VVWJ2Wm9uUW9XTHpTRy02ZmVrTDEwVER3cmhpazZ2OEp3TWZyc00taHMwVWR2Vk9pTnNmbWZ4ODQxekZjVkxrT3FsZmFKWFVDRzkyYzcydm91dVp4cWZiaVZUX1FlUU5iZVJrMDktQ002SmdFTFgw?oc=5"
     },
     {
      "title": "2027 Women's World Cup: USWNT to face familiar foe Sweden after tough draw",
@@ -185,28 +203,10 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWo2cTZSc2dkNDg5Q1VNaG10SmlBeVE3Y1VSRENSWFE4bzR6RjFjenZUalp4eENvZ1VrODhPLUwxVW0waGFfblJ0V0UxT2ViNE52RWx5VGsxWFU3MWUtX0doMXUwZUhXQzlkM1RWc3ZuLXQ3LUI2Zm41YU5uVThpc2VIaE9KWFBtZFFuX01SbUVZalRhTF9GYXY4X3llOVdPZk01SnlSZw?oc=5"
     },
     {
-     "title": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+     "title": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T20:27:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmpwWW5tZUNTV2JoNEM4cFBsSDFVVFBQc2t1MnB2OEZsZHZTS2RhU0VsUzlKSE9MWlpEREdpNmNMMTZ0V0xQM2RlalBHZWd5NklLeUxOX3Z4dGhNX2hHVExxMjFhLU9ROXV3bngzajl2RWtuWWx3c2JEZ1dORFZqRXdCbk14cllENm5MeFBWXy14Y1NpNFJULQ?oc=5"
-    },
-    {
-     "title": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T19:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHVTQ1ljVVREZWRVVk96RVBEMVJmZm9BTllUeWVDS19QY2dGU0FjUTE0YzdRUmh0Zzd6YmZqZWt3UGNmVm9TUnZ5bHYwTlRqeFU1UURxbGl2aWdSdDQwR3FDTU80b20zeXdxZ01jZnhOWlhGZ2ZDY290cDZlX29OWTNYS2xqekljUmR6V2gtcjJjYnRsWGc?oc=5"
-    },
-    {
-     "title": "Jake Dickert won't coach Wake Forest in CFP",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T17:07:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZi1vV0RtLUNPdnFfVG10WVE5MlYybmlaU0R1NU03MzVIcnlEY2lLMHRybGY4Z1hGTXU0N1ppandqRElQNlhRQ0pPMTJhc0VsWWhVbEtIbm8yZ2JKcVVlYW14Ym9MdERORjNuQ1JFOE1wM2RTSmlLQlBhSGhocTRMZndXdkdjRlRVZGlEUG5Zc3JMcjZiVnJV?oc=5"
-    },
-    {
-     "title": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T19:34:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVBISkVrMndGVndiTTNpQlZiajFZaHU5Sk5COWEyTXY3ZE1fdXhtSlBUd0s2VUN3cTZIc3ZaeEhjTnppbWh4QS12TlBmN2x2LVVCMS1mQlh4bGFXbXU3RXNrYWpxVlQwWTd0SkZfMU1WdlBOc3d6SXFpQS10QnR2Sy1OX3gwOFNBSHNCcmxrOGZpbWRtNkE?oc=5"
+     "pubDate": "2026-12-11T19:06:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOEhIOVZQRVZKSk9JUDdobkdLV2hVajBGYm5nUXd4Yzh5dkluWEJBdk9CbUdBSlhfZnhDNEh4X3p2NlZnT2hKaDZSNGYzcWx5Tk5KN3MtMzZJZGlzWlhvM3F6VjUycjVsWUpUd2FRRk1WRTZoWlFqWjRBemtiNWhEOEY1N0p1azBYNXJod29hRm1GZE5sZTJLMm85RW5ueDNhR0FRc1lwSC1OWVJTS3RjRXRnMA?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
+     "title": "Obama called out by Chinese social media users for silence on Jacky Liang's death",
+     "summary": "Barack Obama faces backlash on Chinese social media over his silence on Jacky Liang's fatal NYC subway beating, with posts drawing 50 million views.",
+     "pubDate": "2026-12-11T22:39:05.000Z",
+     "link": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+    },
+    {
+     "title": "President Donald Trump signs Muhammad Ali American Boxing Revival Act of 2026 into law",
+     "summary": "Dana White backed the Muhammad Ali American Boxing Revival Act as Trump signed it into law, creating UBOs, anti-doping rules and $200 per round minimums.",
+     "pubDate": "2026-12-11T22:20:03.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/president-donald-trump-signs-muhammad-ali-american-boxing-revival-act-2026-law"
+    },
+    {
+     "title": "Trump to be in attendance for Army-Navy game for the third consecutive year",
+     "summary": "President Donald Trump will attend the Army-Navy game on Saturday, marking the third consecutive year he will be in attendance for the unique rivalry.",
+     "pubDate": "2026-12-11T21:55:30.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/trump-attendance-army-navy-game-third-consecutive-year"
+    },
+    {
+     "title": "Obama takes aim at America’s past, argues national unity was never what it seemed",
+     "summary": "Barack Obama claimed America's social cohesion was imagined, saying it was \"purchased through excluding\" women and minorities, as trust in government fell.",
+     "pubDate": "2026-12-11T21:52:06.000Z",
+     "link": "https://www.foxnews.com/politics/obama-takes-aim-americas-past-argues-national-unity-never-what-seemed"
+    },
+    {
+     "title": "Dry winter skin? These dermatologist-recommended solutions are $10 and under",
+     "summary": "Winter dry skin relief starts here: expert-backed hand cream, foot cream, cuticle oil and cotton gloves, all $10 or less, plus when to apply moisturizer.",
+     "pubDate": "2026-12-11T21:43:06.000Z",
+     "link": "https://www.foxnews.com/deals/dry-winter-skin-expert-solutions"
+    },
+    {
      "title": "Protect your car from winter grime with Husky Liners all-weather floor mats, starting at $70",
      "summary": "These American-made Husky Liners car floor liners offer a snug fit for your vehicle's make and model, plus a limited lifetime warranty and a 4.7-star review rating.",
      "pubDate": "2026-12-11T21:35:39.000Z",
      "link": "https://www.foxnews.com/deals/husky-liners-car-floor-mats"
-    },
-    {
-     "title": "Supporters demand justice as teen suspects appear in court facing charges for Jacky Liang's subway death",
-     "summary": "Two juveniles face a New York City Family Court hearing in Jacky Liang's subway death as the 13-year-old suspect faces a maximum of just 18 months.",
-     "pubDate": "2026-12-11T21:32:43.000Z",
-     "link": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death"
-    },
-    {
-     "title": "Recent history suggests only two teams might be Super Bowl contenders this season | Bobby Burack",
-     "summary": "The Minnesota Vikings edged the Patriots 10-9, but their Super Bowl odds may deceive. Only the San Francisco 49ers and Chicago Bears inspire trust.",
-     "pubDate": "2026-12-11T21:19:58.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/bobby-burrack-recent-history-suggests-two-teams-might-super-bowl-contenders-season"
-    },
-    {
-     "title": "JJ McCarthy got frostbite as a rookie walking barefoot in the snow to get a poker table: report",
-     "summary": "J.J. McCarthy reportedly walked barefoot through Minnesota snow to fetch a poker table from the Vikings facility in 15-degree weather, which ended in frostbite.",
-     "pubDate": "2026-12-11T21:10:46.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/jj-mccarthy-frostbite-rookie-walking-barefoot-snow-poker-table-report"
-    },
-    {
-     "title": "NBA Cup Final Picks and Props: Four Plays for Spurs-Celtics in Indianapolis",
-     "summary": "NBA Cup final picks for Spurs vs. Celtics: Celtics +1.5, Victor Wembanyama under 29.5 points and two Jayson Tatum props for Friday night in Indianapolis.",
-     "pubDate": "2026-12-11T21:01:30.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/nba-cup-final-picks-props-four-plays-spurs-celtics-indianapolis"
-    },
-    {
-     "title": "Alcohol crackdown ahead of rowdy SantaCon event announced: See the photos",
-     "summary": "A temporary alcohol ban is in place for SantaCon on certain transit lines for two weekends as thousands of costumed revelers head to the event in New York City and Hoboken.",
-     "pubDate": "2026-12-11T20:46:25.000Z",
-     "link": "https://www.foxnews.com/travel/alcohol-crackdown-ahead-rowdy-santacon-event-announced-see-photos"
     }
    ]
   },
@@ -275,8 +275,14 @@
    ],
    "items": [
     {
+     "title": "Obama called out by Chinese social media users for silence on Jacky Liang's death",
+     "summary": "Barack Obama faces backlash on Chinese social media over his silence on Jacky Liang's fatal NYC subway beating, with posts drawing 50 million views.",
+     "pubDate": "2026-12-11T22:39:05.000Z",
+     "link": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+    },
+    {
      "title": "Supporters demand justice as teen suspects appear in court facing charges for Jacky Liang's subway death",
-     "summary": "Two juveniles face a New York City Family Court hearing in Jacky Liang's subway death as the 13-year-old suspect faces a maximum of just 18 months.",
+     "summary": "Two juveniles face a New York City Family Court hearing in Jacky Liang's subway death, and a 13-year-old suspect faces a maximum of just 18 months.",
      "pubDate": "2026-12-11T21:32:43.000Z",
      "link": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death"
     },
@@ -303,12 +309,6 @@
      "summary": "Nurse Elizabeth Kelly Robinson was fatally attacked at South Central Correctional Facility, where officials say eight murders occurred in two years.",
      "pubDate": "2026-12-11T18:12:23.000Z",
      "link": "https://www.foxnews.com/us/convicted-child-killer-accused-fatally-attacking-prison-nurse-mom-two-despite-warnings"
-    },
-    {
-     "title": "Husband accused of murdering socialite used ‘imagination’ to help with serial killer novel, author wrote",
-     "summary": "Garry Odom, 71, faces murder charges in Linda Beall's death, the Garland County sheriff said, seven years after he helped write a killer diver novel.",
-     "pubDate": "2026-12-11T17:27:19.000Z",
-     "link": "https://www.foxnews.com/us/husband-accused-murdering-socialite-used-imagination-help-serial-killer-novel-author-wrote"
     }
    ]
   },
@@ -325,6 +325,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Man who was inside Milwaukee Islamic Da’wa Center describes hearing gunshots",
+     "summary": "A man who was inside the Islamic Da’wa Center to pray describes the moment he heard gunshots and what he was after the shooting.",
+     "pubDate": "2026-12-11T21:12:53.000Z",
+     "link": "https://www.nbcnews.com/video/man-who-was-inside-milwaukee-islamic-da-wa-center-describes-hearing-gunshots-275134533986"
+    },
+    {
+     "title": "Witness saw cop cars 'fly by' to respond to Milwaukee Islamic Center shooting",
+     "summary": "A man shares how he saw police cars \"fly by\" as they responded to the shooting at the Islamic Da’wa Center in Milwaukee.",
+     "pubDate": "2026-12-11T21:30:56.000Z",
+     "link": "https://www.nbcnews.com/video/witness-saw-cop-cars-fly-by-to-respond-to-milwaukee-islamic-center-shooting-275136069907"
+    },
     {
      "title": "House passes farm bill that includes two-year delay to SNAP cuts",
      "summary": "The House of Representatives has voted to pass a farm bill that includes a two-year delay to planned cuts to SNAP benefits, the assistance program formerly known as food stamps. NBC News' Sahil Kapur reports on the bipartisan support for the legislation and how the Senate may choose to act.",
@@ -348,18 +360,6 @@
      "summary": "FIFA held a live broadcast Friday from Brazil for the draw, which determines each nation’s group for the 2027 tournament.",
      "pubDate": "2026-12-11T17:42:40.000Z",
      "link": "https://www.nbcnews.com/sports/soccer/us-face-sweden-ireland-philippines-womens-world-cup-rcna613998"
-    },
-    {
-     "title": "Nicky Hilton apologizes for ‘insensitive’ comments about nanny’s $54 lobster salad",
-     "summary": "Nicky Hilton may have drawn criticism for blasting her former nanny’s pricey takeout request, but the restaurant behind the now-infamous $54 lobster salad says the controversy has helped boost business this week.",
-     "pubDate": "2026-12-10T02:46:24.000Z",
-     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/nicky-hilton-viral-lobster-salad-nanny-comments-the-ivy-business-rcna613778"
-    },
-    {
-     "title": "Supreme Court to hear Trump appeal over U.S. attorney appointments",
-     "summary": "WASHINGTON — The Supreme Court on Friday agreed to consider the Trump administration’s attempt to circumvent the Senate in appointing U.S. attorneys.",
-     "pubDate": "2026-12-11T20:59:43.000Z",
-     "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290"
     }
    ]
   },
@@ -377,10 +377,10 @@
    ],
    "items": [
     {
-     "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating",
-     "summary": "Local organizations across the country will hold rallies and vigils Saturday to remember Liang Jie Cai, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces.",
-     "pubDate": "2026-12-11T19:10:13.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/national-jacky-liang-day-rallies-nationwide-rcna614087"
+     "title": "Milwaukee police give timeline of 'targeted attack on Muslim community'",
+     "summary": "Police Chief Jeffrey Norman details how events unfolded at Milwaukee’s Islamic Da’wa Center on Friday. One person was killed and another injured. The suspected shooter, who has not been identified, is also dead.",
+     "pubDate": "2026-12-11T22:33:39.000Z",
+     "link": "https://www.nbcnews.com/video/milwaukee-police-give-timeline-of-targeted-attack-on-muslim-community-275138630002"
     },
     {
      "title": "Witness saw cop cars 'fly by' to respond to Milwaukee Islamic Center shooting",
@@ -401,16 +401,16 @@
      "link": "https://www.nbcnews.com/now/video/23-year-old-man-beaten-in-nyc-subway-amid-outrage-over-jacky-liang-s-death-275120709749"
     },
     {
-     "title": "Stock market tanks over A.I. buildout concerns",
-     "summary": "The DOW was down more than 1,500 points today as worries are building over borrowing costs and if the tech sector can keep driving the economy. NBC News’s Christine Romans breaks down what’s driving the drop.",
-     "pubDate": "2026-12-11T01:21:24.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/stock-market-tanks-over-a-i-buildout-concerns-275076677533"
+     "title": "The best gifts on Amazon come with fast, free shipping: Le Creuset, Breville, Ugg and more",
+     "summary": "This year, shop the best gifts on Amazon from brands like Apple, Lego, Carhartt and more.",
+     "pubDate": "2026-11-16T20:00:30.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/best-gifts-amazon-rcna609650"
     },
     {
-     "title": "Peptides vs retinol — which one’s actually better for your skin?",
-     "summary": "Peptides can help support collagen for firmer-looking skin. Here’s what experts say, how to use them and the best peptide products to shop.",
-     "pubDate": "2026-12-11T21:14:45.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/best-peptides-in-skin-care-rcna614104"
+     "title": "The best gifts for people who are really, really into their pets",
+     "summary": "I found more than 19 gifts for pet owners, including self-cleaning litter boxes, dog shoes, embroidered blankets and even jewelry and clothes with nods to your pet.",
+     "pubDate": "2026-12-04T20:20:01.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/best-gifts-for-pet-owners-rcna612855"
     }
    ]
   }
@@ -435,10 +435,28 @@
    ],
    "items": [
     {
-     "title": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
+     "title": "Lions keeping TE Sam LaPorta by reaching 4-year, $76M extension",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T19:06:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOEhIOVZQRVZKSk9JUDdobkdLV2hVajBGYm5nUXd4Yzh5dkluWEJBdk9CbUdBSlhfZnhDNEh4X3p2NlZnT2hKaDZSNGYzcWx5Tk5KN3MtMzZJZGlzWlhvM3F6VjUycjVsWUpUd2FRRk1WRTZoWlFqWjRBemtiNWhEOEY1N0p1azBYNXJod29hRm1GZE5sZTJLMm85RW5ueDNhR0FRc1lwSC1OWVJTS3RjRXRnMA?oc=5"
+     "pubDate": "2026-12-11T21:27:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclg5S1VLZEtEdWZlNGxBTi11c3BXbWRUdFhxUzVoVVQ1WHN5bmpsMTRXRkFPN2RCNjhnbTE1eU1wSGl1YTNhOXNXTkhvbG1Wc1VqcVpXZVVTN0puMTlTODg3MC1rZkNXQkxVZ2l5SDFydUpyel9QSUk4a0Jfb3BWRi1CMlpib2U5d1hGbW9uNHJ0b0FaNjFz?oc=5"
+    },
+    {
+     "title": "Alabama re-signs starting QB Keelon Russell for '27 season",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T21:21:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEN5MGZJMV92RURXRWJPQ0RyX1JrRWpocVV3MHJoSWg4NkNPeVo2WE1qU21mSWlsaXc3NHl1V2NJRHlNdkFmcWl4cDFFdGFGNklzV1U1bjVwZjcydE1kYmJETGpNbWNRYnVaVDR4OEJUdFc3a1Rjb1gxTTJCTFVHSHFDc3B4UHlLOW4xQzRUN1hIbF9UWjhGM3RITnZ1OTduZklpNHFVZnl4czItUDNOMw?oc=5"
+    },
+    {
+     "title": "Tyson Fury vs. Anthony Joshua LIVE: Latest updates, results, analysis",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T22:35:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR05CMFFQdnRuVDdJeWVhbkNMWHY1QUNYZ1NkV1VTWTB5M3lDbEU2ZUs1SXlGMTgzbV84cUZsTS0wWWdTaE5waVFSUXlrcFhiMnZVUm9TV194SkY5bUlOcVhxX25ldXpibEp5Q1doUW1MVDJvRFlnRXFFcWcxNnFJQVZ0NDg3Z2hZUWh4MVRFMkt3RWJaeUh2Mg?oc=5"
+    },
+    {
+     "title": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-11T21:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWhFQUpXdnNud3RqeEFzTVI3SDJMSktmTU9MY3lHRFNPelhTcmRmN3FMb29VVWJ2Wm9uUW9XTHpTRy02ZmVrTDEwVER3cmhpazZ2OEp3TWZyc00taHMwVWR2Vk9pTnNmbWZ4ODQxekZjVkxrT3FsZmFKWFVDRzkyYzcydm91dVp4cWZiaVZUX1FlUU5iZVJrMDktQ002SmdFTFgw?oc=5"
     },
     {
      "title": "2027 Women's World Cup: USWNT to face familiar foe Sweden after tough draw",
@@ -447,28 +465,10 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWo2cTZSc2dkNDg5Q1VNaG10SmlBeVE3Y1VSRENSWFE4bzR6RjFjenZUalp4eENvZ1VrODhPLUwxVW0waGFfblJ0V0UxT2ViNE52RWx5VGsxWFU3MWUtX0doMXUwZUhXQzlkM1RWc3ZuLXQ3LUI2Zm41YU5uVThpc2VIaE9KWFBtZFFuX01SbUVZalRhTF9GYXY4X3llOVdPZk01SnlSZw?oc=5"
     },
     {
-     "title": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+     "title": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T20:27:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmpwWW5tZUNTV2JoNEM4cFBsSDFVVFBQc2t1MnB2OEZsZHZTS2RhU0VsUzlKSE9MWlpEREdpNmNMMTZ0V0xQM2RlalBHZWd5NklLeUxOX3Z4dGhNX2hHVExxMjFhLU9ROXV3bngzajl2RWtuWWx3c2JEZ1dORFZqRXdCbk14cllENm5MeFBWXy14Y1NpNFJULQ?oc=5"
-    },
-    {
-     "title": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T19:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHVTQ1ljVVREZWRVVk96RVBEMVJmZm9BTllUeWVDS19QY2dGU0FjUTE0YzdRUmh0Zzd6YmZqZWt3UGNmVm9TUnZ5bHYwTlRqeFU1UURxbGl2aWdSdDQwR3FDTU80b20zeXdxZ01jZnhOWlhGZ2ZDY290cDZlX29OWTNYS2xqekljUmR6V2gtcjJjYnRsWGc?oc=5"
-    },
-    {
-     "title": "Jake Dickert won't coach Wake Forest in CFP",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T17:07:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZi1vV0RtLUNPdnFfVG10WVE5MlYybmlaU0R1NU03MzVIcnlEY2lLMHRybGY4Z1hGTXU0N1ppandqRElQNlhRQ0pPMTJhc0VsWWhVbEtIbm8yZ2JKcVVlYW14Ym9MdERORjNuQ1JFOE1wM2RTSmlLQlBhSGhocTRMZndXdkdjRlRVZGlEUG5Zc3JMcjZiVnJV?oc=5"
-    },
-    {
-     "title": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T19:34:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVBISkVrMndGVndiTTNpQlZiajFZaHU5Sk5COWEyTXY3ZE1fdXhtSlBUd0s2VUN3cTZIc3ZaeEhjTnppbWh4QS12TlBmN2x2LVVCMS1mQlh4bGFXbXU3RXNrYWpxVlQwWTd0SkZfMU1WdlBOc3d6SXFpQS10QnR2Sy1OX3gwOFNBSHNCcmxrOGZpbWRtNkE?oc=5"
+     "pubDate": "2026-12-11T19:06:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOEhIOVZQRVZKSk9JUDdobkdLV2hVajBGYm5nUXd4Yzh5dkluWEJBdk9CbUdBSlhfZnhDNEh4X3p2NlZnT2hKaDZSNGYzcWx5Tk5KN3MtMzZJZGlzWlhvM3F6VjUycjVsWUpUd2FRRk1WRTZoWlFqWjRBemtiNWhEOEY1N0p1azBYNXJod29hRm1GZE5sZTJLMm85RW5ueDNhR0FRc1lwSC1OWVJTS3RjRXRnMA?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
+     "title": "49ers list Mike Evans, Deebo Samuel as questionable",
+     "summary": "The 49ers had wide receivers Mike Evans and Deebo Samuel on the field for Friday's practice and they could have both players in the lineup against the Rams on Sunday as well.",
+     "pubDate": "2026-12-11T22:36:15.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-list-mike-evans-deebo-samuel-as-questionable"
+    },
+    {
+     "title": "Myles Garrett returned to practice Friday, questionable for Sunday",
+     "summary": "Rams outside linebacker Myles Garrett (hamstring/knee) returned to practice Friday on a limited basis.",
+     "pubDate": "2026-12-11T22:43:06.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-returned-to-practice-friday-questionable-for-sunday"
+    },
+    {
+     "title": "Saints place RB CJ Donaldson on injured reserve",
+     "summary": "The Saints placed rookie running back CJ Donaldson on injured reserve Friday, the team announced.",
+     "pubDate": "2026-12-11T21:46:49.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-place-rb-cj-donaldson-on-injured-reserve"
+    },
+    {
      "title": "Malik Willis listed as questionable to come off injured reserve",
      "summary": "Dolphins quarterback Malik Willis practiced for the third straight day on Friday, but the team isn't ready to say if he'll come off of injured reserve to start against the Bears on Sunday.",
      "pubDate": "2026-12-11T21:42:44.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-listed-as-questionable-to-come-off-injured-reserve"
-    },
-    {
-     "title": "Josh Jacobs among Packers questionable for Sunday vs. Bills",
-     "summary": "The Packers may or may not have running back Josh Jacobs available when they play the Bills on Sunday night.",
-     "pubDate": "2026-12-11T21:38:41.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-among-packers-questionable-for-sunday-vs-bills"
-    },
-    {
-     "title": "Rashee Rice explains decision to file for bankruptcy",
-     "summary": "Last month, Chiefs receiver Rashee Rice filed for federal bankruptcy protection, citing $3.45 million in debt.",
-     "pubDate": "2026-12-11T21:31:49.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rashee-rice-explains-decision-to-file-for-bankruptcy"
-    },
-    {
-     "title": "Texans WR Tank Dell is questionable; DE Danielle Hunter is set to return",
-     "summary": "Texans wide receiver Tank Dell (shoulder) returned to full participation in Friday's practice.",
-     "pubDate": "2026-12-11T21:24:52.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-wr-tank-dell-is-questionable-de-danielle-hunter-is-set-to-return"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Josh Jacobs among Packers questionable for Sunday vs. Bills",
-     "summary": "The Packers may or may not have running back Josh Jacobs available when they play the Bills on Sunday night.",
-     "pubDate": "2026-12-11T21:38:41.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-among-packers-questionable-for-sunday-vs-bills"
+     "title": "49ers list Mike Evans, Deebo Samuel as questionable",
+     "summary": "The 49ers had wide receivers Mike Evans and Deebo Samuel on the field for Friday's practice and they could have both players in the lineup against the Rams on Sunday as well.",
+     "pubDate": "2026-12-11T22:36:15.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-list-mike-evans-deebo-samuel-as-questionable"
     },
     {
-     "title": "Rashee Rice explains decision to file for bankruptcy",
-     "summary": "Last month, Chiefs receiver Rashee Rice filed for federal bankruptcy protection, citing $3.45 million in debt.",
-     "pubDate": "2026-12-11T21:31:49.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rashee-rice-explains-decision-to-file-for-bankruptcy"
+     "title": "Myles Garrett returned to practice Friday, questionable for Sunday",
+     "summary": "Rams outside linebacker Myles Garrett (hamstring/knee) returned to practice Friday on a limited basis.",
+     "pubDate": "2026-12-11T22:43:06.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-returned-to-practice-friday-questionable-for-sunday"
     },
     {
-     "title": "Texans WR Tank Dell is questionable; DE Danielle Hunter is set to return",
-     "summary": "Texans wide receiver Tank Dell (shoulder) returned to full participation in Friday's practice.",
-     "pubDate": "2026-12-11T21:24:52.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-wr-tank-dell-is-questionable-de-danielle-hunter-is-set-to-return"
+     "title": "Saints place RB CJ Donaldson on injured reserve",
+     "summary": "The Saints placed rookie running back CJ Donaldson on injured reserve Friday, the team announced.",
+     "pubDate": "2026-12-11T21:46:49.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-place-rb-cj-donaldson-on-injured-reserve"
     },
     {
-     "title": "Bears put DB Josh Blackwell on injured reserve",
-     "summary": "The Bears ruled defensive back Josh Blackwell out for Sunday's game against the Dolphins with an ankle injury and Blackwell's absence from the lineup will go beyond this weekend.",
-     "pubDate": "2026-12-11T21:21:47.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-put-db-josh-blackwell-on-injured-reserve"
+     "title": "Malik Willis listed as questionable to come off injured reserve",
+     "summary": "Dolphins quarterback Malik Willis practiced for the third straight day on Friday, but the team isn't ready to say if he'll come off of injured reserve to start against the Bears on Sunday.",
+     "pubDate": "2026-12-11T21:42:44.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-listed-as-questionable-to-come-off-injured-reserve"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Koivun and Romero have big finish to share Grant Thornton lead with Bridgeman and Henseleit",
-     "summary": "(AP) — Jackson Koivun and Kiara Romero felt like they were kids again Friday with birdies on their last seven holes in the scramble format for a 14-under 58 to share the lead in the Grant Thornton Invitational with Jacob Bridgeman and Esther Henseleit.Bridgeman and Henseleit matched the stellar streak at Tiburon Golf Club by closing with seven birdies to catch Koivun and Romero.",
-     "pubDate": "2026-12-11T21:37:23.000Z",
-     "link": "https://sports.yahoo.com/golf/articles/koivun-romero-big-finish-share-213723195.html"
+     "title": "USWNT's World Cup draw looks favorable, but let's not get too far ahead of ourselves",
+     "summary": "A manageable group doesn't erase the lessons of 2023 or the challenges facing Emma Hayes over the next six months.",
+     "pubDate": "2026-12-11T22:42:07.000Z",
+     "link": "https://sports.yahoo.com/soccer/article/uswnts-world-cup-draw-looks-favorable-but-lets-not-get-too-far-ahead-of-ourselves-224207137.html"
     },
     {
-     "title": "Germany draw Norway, South Korea, and Ghana or Haiti in Women’s World Cup group",
-     "summary": "Germany's opponents at the Women's World Cup have been determined.",
-     "pubDate": "2026-12-11T21:35:32.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/germany-draw-norway-south-korea-213532920.html"
+     "title": "Littler sweeps past Kist to start Worlds title defence",
+     "summary": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+     "pubDate": "2026-12-11T22:38:40.000Z",
+     "link": "https://sports.yahoo.com/general/articles/littler-sweeps-past-kist-start-222546675.html"
     },
     {
-     "title": "Iowa State football quarterback Jaylen Raynor announces return to Ames",
-     "summary": "Iowa State quarterback Jaylen Raynor has announced his plans for the 2027 season.",
-     "pubDate": "2026-12-11T21:35:02.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/iowa-state-football-quarterback-jaylen-213502537.html"
+     "title": "Linfield fight back to salvage draw at Bangor",
+     "summary": "Linfield fight back to rescue a 1-1 draw against Bangor at Clandeboye Park.",
+     "pubDate": "2026-12-11T22:37:12.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/linfield-fight-back-salvage-draw-221446870.html"
     },
     {
-     "title": "Houston quarterback Conner Weigman gets treatment options for injury, hopes to play in Alamo Bowl",
-     "summary": "UH quarterback Conner Weigman has been given treatment options for his injured right shoulder, raising hope he could be available for the Cougars in the Alamo Bowl against Oregon.",
-     "pubDate": "2026-12-11T21:33:54.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/houston-quarterback-conner-weigman-gets-213354986.html"
+     "title": "Clemson basketball guard Dillon Hunter denied 5th year of eligibility",
+     "summary": "Dillon Hunter has been denied an extra season by a Pickens County court.",
+     "pubDate": "2026-12-11T22:36:09.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/clemson-basketball-guard-dillon-hunter-223609627.html"
     },
     {
-     "title": "Filled with spirit, Vero Beach High School fans head to Miami",
-     "summary": "These Vero Beach High School football fans are ready to cheer for the Fighting Indians.",
-     "pubDate": "2026-12-11T21:33:47.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/filled-spirit-vero-beach-high-213347048.html"
+     "title": "Fifteen-year MLB veteran joins Cardinals as analyst immediately after retiring",
+     "summary": "Rob Refsnyder never signed with another MLB team after he was designated for assignment midway through the 2026 season by the Seattle Mariners. One report in August suggested Refsnyder had interest from at least one big league team but would…",
+     "pubDate": "2026-12-11T22:36:03.000Z",
+     "link": "https://sports.yahoo.com/mlb/articles/fifteen-mlb-veteran-joins-cardinals-223603762.html"
     },
     {
-     "title": "Why C.J. Stroud could be in for a huge game in Texans vs. Commanders matchup",
-     "summary": "This matchup is a fantastic one for C.J. Stroud for a few reasons.",
-     "pubDate": "2026-12-11T21:33:28.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/why-c-j-stroud-could-213328944.html"
+     "title": "Ravens will turn to young pass rushers with Trey Hendrickson out",
+     "summary": "Trey Hendrickson is out for the Ravens against the Buccaneers, giving young pass rushers a chance to prove themselves.",
+     "pubDate": "2026-12-11T22:35:20.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-turn-young-pass-rushers-223520498.html"
     }
    ]
   }
