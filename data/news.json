@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T01:09:48.567Z",
+ "generatedAt": "2026-12-12T02:54:57.054Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,9 +15,9 @@
    ],
    "items": [
     {
-     "title": "Senate to vote on government funding bill as midnight deadline nears",
-     "summary": "Senate to vote Friday night on bill to keep the government funded through March 19 ahead of a midnight deadline.",
-     "pubDate": "2026-12-12T01:04:48.000Z",
+     "title": "Senate passes funding bill to avert shutdown, sending measure to Trump",
+     "summary": "The Senate on Friday night passed a stopgap government funding bill ahead of a midnight deadline to keep the government open through March 19.",
+     "pubDate": "2026-12-12T02:30:49.000Z",
      "link": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
     },
     {
@@ -29,7 +29,7 @@
     {
      "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
      "summary": "The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.",
-     "pubDate": "2026-12-12T00:44:16.000Z",
+     "pubDate": "2026-12-12T02:53:28.000Z",
      "link": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
     },
     {
@@ -78,10 +78,10 @@
      "link": "https://abcnews.com/US/wireStory/supreme-court-weigh-trump-bid-us-attorneys-power-138859405"
     },
     {
-     "title": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
-     "summary": "Wisdom, a Laysan albatross believed to be the world's oldest wild bird, was spotted this week on a Hawaiian island where she will hopefully lay an egg",
-     "pubDate": "2026-12-11T22:59:46.000Z",
-     "link": "https://abcnews.com/US/wireStory/wisdom-believed-worlds-oldest-wild-bird-spotted-biologist-138862087"
+     "title": "Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90",
+     "summary": "Robert Singleton, an educator and civil rights activist who spearheaded the Freedom Rides as a University of California, Los Angeles student and later helped create the school’s Center for African American Studies, has died",
+     "pubDate": "2026-12-12T02:48:34.000Z",
+     "link": "https://abcnews.com/US/wireStory/robert-singleton-freedom-rider-shaped-african-american-studies-138863932"
     },
     {
      "title": "Judge halts enforcement of transgender sports ban passed by Colorado voters",
@@ -90,16 +90,16 @@
      "link": "https://abcnews.com/US/wireStory/judge-halts-enforcement-transgender-sports-ban-passed-colorado-138834624"
     },
     {
+     "title": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
+     "summary": "Wisdom, a Laysan albatross believed to be the world's oldest wild bird, was spotted this week on a Hawaiian island where she will hopefully lay an egg",
+     "pubDate": "2026-12-11T22:59:46.000Z",
+     "link": "https://abcnews.com/US/wireStory/wisdom-believed-worlds-oldest-wild-bird-spotted-biologist-138862087"
+    },
+    {
      "title": "Trump: Putin agreed to holiday ceasefires with Ukraine, finalized prisoner exchange",
      "summary": "U.S. President Donald Trump says Russian President Vladimir Putin has agreed to two holiday ceasefires with Ukraine and completed arrangements for a prisoner exchange",
      "pubDate": "2026-12-11T18:25:11.000Z",
      "link": "https://abcnews.com/US/wireStory/trump-putin-agreed-2-holiday-ceasefires-ukraine-finalized-138851513"
-    },
-    {
-     "title": "Judge declines to release girl involved in NYC subway clash that led to Chinese chef’s beating death",
-     "summary": "A family court judge has declined to immediately release a 15-year-old girl involved in a New York City subway train confrontation that led to a Chinese chef’s beating death",
-     "pubDate": "2026-12-11T22:58:59.000Z",
-     "link": "https://abcnews.com/US/wireStory/judge-declines-release-girl-involved-nyc-subway-clash-138862088"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
-     "summary": "\"It was clear that a decision was made to not shine a bad light on a company that's 10% of the S&P 500,\" a former Commerce Department official said of Nvidia.",
-     "pubDate": "2026-12-12T00:54:39.000Z",
-     "link": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/"
+     "title": "Senate passes House bill to avoid government shutdown",
+     "summary": "The Senate approved a House-passed measure late Friday to keep the government funded, eliminating the threat of a shutdown hours ahead of the midnight deadline.",
+     "pubDate": "2026-12-12T02:13:36.000Z",
+     "link": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+    },
+    {
+     "title": "Senate passes House-approved spending bill to avoid government shutdown",
+     "summary": "The Senate on Friday passed a House-approved government funding bill before the shutdown deadline. The legislation now goes to President Trump for signature. Caitlin Huey-Burns reports.",
+     "pubDate": "2026-12-12T02:12:59.000Z",
+     "link": "https://www.cbsnews.com/video/senate-passes-house-approved-spending-bill-to-avoid-government-shutdown/"
+    },
+    {
+     "title": "Punch, the internet's favorite baby monkey, dies in Japan zoo",
+     "summary": "Punch, a baby monkey that became a viral sensation, clutching a soft toy after he was abandoned by his mother, has died at a zoo in Japan, officials say.",
+     "pubDate": "2026-12-12T01:46:24.000Z",
+     "link": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
+    },
+    {
+     "title": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead",
+     "summary": "One person was killed and a second person wounded in a shooting Friday at an Islamic center in Milwaukee. The 19-year-old suspect, who was shot and killed by an armed bystander, according to police, was wearing white supremacist symbols, four current and former law enforcement officials told CBS News. Ian Lee reports.",
+     "pubDate": "2026-12-12T01:45:14.000Z",
+     "link": "https://www.cbsnews.com/video/at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead/"
+    },
+    {
+     "title": "Woman delivers annual card to trooper who arrested her for DUI",
+     "summary": "For more than a decade, Kim Slavens has hand-delivered an annual thank you card to the trooper who arrested her for a DUI.",
+     "pubDate": "2026-12-12T01:44:00.000Z",
+     "link": "https://www.cbsnews.com/news/kim-slavens-thank-you-card-ohio-trooper-dui-arrest/"
     },
     {
      "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
      "summary": "One person was killed and another wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
-     "pubDate": "2026-12-12T00:33:00.000Z",
+     "pubDate": "2026-12-12T01:42:29.000Z",
      "link": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
-    },
-    {
-     "title": "Latest on congressional efforts to avoid government shutdown",
-     "summary": "The Senate is expected to pass a House-approved government funding bill to avoid a shutdown. CBS News' Caitlin Huey Burns and Ed O'Keefe have more.",
-     "pubDate": "2026-12-12T00:22:50.000Z",
-     "link": "https://www.cbsnews.com/video/latest-on-congressional-efforts-to-avoid-government-shutdown/"
-    },
-    {
-     "title": "What to know about deadly Milwaukee Islamic center shooting",
-     "summary": "At least one person was killed when a gunman opened fire Friday inside an Islamic center in Milwaukee, Wisconsin. An armed bystander shot the gunman, who later died. CBS News' Anna Schecter reports and Felipe Rodriguez, professor of law and police science at the John Jay College of Criminal Justice, joins with analysis.",
-     "pubDate": "2026-12-12T00:07:21.000Z",
-     "link": "https://www.cbsnews.com/video/what-to-know-about-deadly-milwaukee-islamic-center-shooting/"
-    },
-    {
-     "title": "West Virginia governor says he was disappointed by AI data center building pause",
-     "summary": "West Virginia Governor Patrick Morrisey joins \"The Takeout\" to discuss the pause in development of a major AI data center in his state amid financing concerns.",
-     "pubDate": "2026-12-11T23:51:29.000Z",
-     "link": "https://www.cbsnews.com/video/west-virginia-governor-says-he-was-disappointed-by-ai-data-center-building-pause/"
-    },
-    {
-     "title": "Armed bystander shot gunman in Milwaukee Islamic center shooting, saving lives, police says",
-     "summary": "The gunman in Friday's Islamic center shooting in Milwaukee is dead after being shot by an armed bystander, police say. CBS News' Anna Schecter has more.",
-     "pubDate": "2026-12-11T23:48:02.000Z",
-     "link": "https://www.cbsnews.com/video/armed-bystander-shot-gunman-in-milwaukee-islamic-center-shooting-saving-lives-police-says/"
     }
    ]
   },
@@ -173,16 +173,10 @@
    ],
    "items": [
     {
-     "title": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
+     "title": "Fury vs. Joshua: Deontay Wilder KO'd by Martin Bakole on undercard",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T23:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1NMM2h3ZUZNLXZRbTFKWUJxTHZYanhCMnZ1QWsyNGhjVldtb3ZkNTg4MEI1cHJ4MVo2Y0E0cGxUTnJ2ejE4YnJPUzJwWjZmUHBiZTltYTdqU0UtYzhuMFBKdHFkeDJqbU5sLXVtOUpzWUpLUnRlSTVHczBfc3RzdnExTTdzbG4zbWlSRw?oc=5"
-    },
-    {
-     "title": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T22:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaG9faDRjRnBhYUFtTHlHVzMyQjl6SEszQ0dNbkNRNG1KQUZvMXZ2UkgxQ0JCSFUyaDdpMm93YXBFaFpreGpWZEhpa3NrZS0tWXc4NXJpRms0b1FTMlNfUDhhVEUzUUd1N2RYSUR4YWtoRERxMERpSnBpQlozZGhPM2JPSkhxeGZTeFVTamRnWHBXYmZsQl9oTlpLYV9CVXY2eFpOSmNDQXFPeUNK?oc=5"
+     "pubDate": "2026-12-12T01:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUZOekNQemdtb1FJUHJpLUdBUm1ZVEhrM21pYkxPT0I1OHppQWdMdHFFZ3N3TUdPbGtVTmo3UzZZR3N6Smk3S2NlX2tZRDVDS2kwQklGZ1JmT3UwTEhCYjNmM1BxSTNQUGdiMkt2cWltcFQwY0VULWltN0NPNGc2RkFYMTk5U2doeFlPQ2xDT3pIdw?oc=5"
     },
     {
      "title": "Sources: Miami OL Jackson Cantwell plans to enter transfer portal",
@@ -191,10 +185,10 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEVvdGxZNEZNSUFjSkU0UHdhS0ZGQmdTNnFvbXVTVkxUdXlmS05WZFdwM1U4ajRLcDIwSnlZd1VWdEJMeGF1S1owOWg0QVoyTG9aYjNtYmdkRHQ1bG5uc3FPcndOS0dRUDN5V0V0aEV6Y0RGSTAyR195UmpXRklWSHZPTGQxTl9WanRYZUItdWRHMjd3Qk1xZnJCVGdEMkJBcjYxNTE0ZTdqeWZNTHVWWEN2Qzg3TnlGX1dfUm1naFdGVGtqY0VR?oc=5"
     },
     {
-     "title": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+     "title": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T21:27:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclg5S1VLZEtEdWZlNGxBTi11c3BXbWRUdFhxUzVoVVQ1WHN5bmpsMTRXRkFPN2RCNjhnbTE1eU1wSGl1YTNhOXNXTkhvbG1Wc1VqcVpXZVVTN0puMTlTODg3MC1rZkNXQkxVZ2l5SDFydUpyel9QSUk4a0Jfb3BWRi1CMlpib2U5d1hGbW9uNHJ0b0FaNjFz?oc=5"
+     "pubDate": "2026-12-11T23:41:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1NMM2h3ZUZNLXZRbTFKWUJxTHZYanhCMnZ1QWsyNGhjVldtb3ZkNTg4MEI1cHJ4MVo2Y0E0cGxUTnJ2ejE4YnJPUzJwWjZmUHBiZTltYTdqU0UtYzhuMFBKdHFkeDJqbU5sLXVtOUpzWUpLUnRlSTVHczBfc3RzdnExTTdzbG4zbWlSRw?oc=5"
     },
     {
      "title": "Wake Forest QB Gio Lopez holds 'nothing against' Jake Dickert for Michigan move",
@@ -203,10 +197,16 @@
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYkszby1ROUlVc2xLMTExcHYxU2VHYWFQY3lmSEtFUXd1N2RUeTRlU3RrTTJHNG5HbmVGMG5wNlp6c29QeDZwR3ZQMlU0aTBBeTNfS3V3RU82V29NUkFlaHRXZVYyOC1qaXctNW5ub2JpNlliUGZvUFdHYzdycmdwVXFJMlcyZGFNZThSUWU4b0E5V29ZWXVsSWU5RGNPeW9ZbFY3Um9aVDRyS1lfUFV1YVNMdUhFTzhYTE1jNVFsLXFhYkc2eURkVkprMk82MzhWSkEwVg?oc=5"
     },
     {
-     "title": "Alabama re-signs Keelon Russell, Lotzeir Brooks for '27 season",
+     "title": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T21:21:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEN5MGZJMV92RURXRWJPQ0RyX1JrRWpocVV3MHJoSWg4NkNPeVo2WE1qU21mSWlsaXc3NHl1V2NJRHlNdkFmcWl4cDFFdGFGNklzV1U1bjVwZjcydE1kYmJETGpNbWNRYnVaVDR4OEJUdFc3a1Rjb1gxTTJCTFVHSHFDc3B4UHlLOW4xQzRUN1hIbF9UWjhGM3RITnZ1OTduZklpNHFVZnl4czItUDNOMw?oc=5"
+     "pubDate": "2026-12-11T22:59:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaG9faDRjRnBhYUFtTHlHVzMyQjl6SEszQ0dNbkNRNG1KQUZvMXZ2UkgxQ0JCSFUyaDdpMm93YXBFaFpreGpWZEhpa3NrZS0tWXc4NXJpRms0b1FTMlNfUDhhVEUzUUd1N2RYSUR4YWtoRERxMERpSnBpQlozZGhPM2JPSkhxeGZTeFVTamRnWHBXYmZsQl9oTlpLYV9CVXY2eFpOSmNDQXFPeUNK?oc=5"
+    },
+    {
+     "title": "Why Jake Dickert's Michigan move is a sign of a broken college football system",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T00:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSm9fdEo0LXlCSG9sczdHNFRmaXpILVZPUjFsYVBGSW12eGFReHFheW90eTVibm96N0RLdVItMnhyR2U0M1M4TU9QX3Bsal90M1k3UVhiUndBQkJyYWdxUHA2R0dLcHlPV0xPZml6Um1PUXVWVlctbWR1TVZGdU1yd1dBTFljZEJhNFhzbjFDa0tsY2RuZUxtcVFJdXA4REFjT1lhVTZBcHI?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "NBA hopes $1 million trading card prize can revive once-great All-Star Slam Dunk Contest",
-     "summary": "Mac McClung won three straight NBA Slam Dunk Contests, but now a one-of-one Topps trading card estimated at $1 million is the prize luring stars back.",
-     "pubDate": "2026-12-12T01:00:41.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/nba-hopes-1-million-trading-card-prize-revive-once-great-all-star-slam-dunk-contest"
+     "title": "Georgia legend Buck Belue quits Heisman voting, blasts 'rigged' process after Gunner Stockton omission",
+     "summary": "Former Georgia quarterback Buck Belue resigns as a Heisman Trophy voter after Gunner Stockton's finalist snub, calling the selection process rigged.",
+     "pubDate": "2026-12-12T02:40:46.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/georgia-legend-buck-belue-quits-heisman-voting-blasts-rigged-process-gunner-stockton-omission"
     },
     {
-     "title": "Top NYC chefs rally to raise money for family of Jie Cai “Jacky\" Liang, Chinese chef fatally beaten in subway",
-     "summary": "NYC restaurants including Cote Flatiron and Shota Omakase are hosting fundraiser lunches for the family of Chinese chef Jie Cai \"Jacky\" Liang.",
-     "pubDate": "2026-12-12T00:55:25.000Z",
-     "link": "https://www.foxnews.com/us/nyc-chefs-rally-raise-money-family-jie-cai-jacky-liang-chinese-chef-fatally-beaten-subway"
+     "title": "Letitia James passes on 2028 Senate run, avoiding primary clash with AOC",
+     "summary": "New York Attorney General Letitia James says she will skip the New York Senate race, staying focused on her current role, as Rep. Alexandria Ocasio-Cortez joins the Senate race.",
+     "pubDate": "2026-12-12T02:24:55.000Z",
+     "link": "https://www.foxnews.com/politics/letitia-james-passes-2028-senate-run-avoiding-primary-clash-aoc"
     },
     {
-     "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
-     "summary": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\"",
-     "pubDate": "2026-12-12T00:53:12.000Z",
-     "link": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report"
+     "title": "Florida forward Brad Marchand says he's trying to get Sidney Crosby to come to the Panthers",
+     "summary": "Brad Marchand says his push to bring Sidney Crosby to the Florida Panthers started the day he got traded, but admits Nathan MacKinnon is recruiting harder.",
+     "pubDate": "2026-12-12T02:15:43.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/florida-forward-brad-marchand-trying-get-sidney-crosby-panthers"
     },
     {
-     "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
-     "summary": "Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace.",
-     "pubDate": "2026-12-12T00:23:59.000Z",
-     "link": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself"
+     "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
+     "summary": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official.",
+     "pubDate": "2026-12-12T02:07:09.000Z",
+     "link": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat"
     },
     {
-     "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
-     "summary": "Jie Cai \"Jacky\" Liang's family arrived in New York City from China after Donald Trump approved their U.S. visas, Mayor Zohran Mamdani said Friday.",
-     "pubDate": "2026-12-12T00:10:13.000Z",
-     "link": "https://www.foxnews.com/us/family-slain-subway-victim-jacky-liang-arrives-nyc-trump-approves-visas-mamdani-says"
+     "title": "Gamers can't stop showing up, gawking at 'real life' locations from 'Grand Theft Auto VI'",
+     "summary": "'Grand Theft Auto VI' fans keep visiting The Caribbean Club in Key Largo, the bar behind The Rusty Anchor, and a Florida native says leave cameras home.",
+     "pubDate": "2026-12-12T01:52:11.000Z",
+     "link": "https://www.foxnews.com/outkick-culture/gamers-cant-stop-showing-up-gawking-real-life-locations-grand-theft-auto-vi"
     },
     {
-     "title": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
-     "summary": "President Donald Trump's executive order gives federal workers a four-day Christmas weekend, closing agencies Dec. 24 with OPM handling pay and leave.",
-     "pubDate": "2026-12-12T00:00:30.000Z",
-     "link": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order"
+     "title": "Carville and Al Hunt applaud AOC not running for president: 'She would have caused problems'",
+     "summary": "Co-hosts of the \"Politics War Room\" podcast praised Alexandria Ocasio-Cortez's Senate run, and James Carville predicted she will win and called her smart.",
+     "pubDate": "2026-12-12T01:35:25.000Z",
+     "link": "https://www.foxnews.com/media/carville-al-hunt-applaud-aoc-not-running-president-would-have-caused-problems"
     }
    ]
   },
@@ -275,8 +275,8 @@
    ],
    "items": [
     {
-     "title": "Top NYC chefs rally to raise money for family of Jie Cai “Jacky\" Liang, Chinese chef fatally beaten in subway",
-     "summary": "NYC restaurants including Cote Flatiron and Shota Omakase are hosting fundraiser lunches for the family of Chinese chef Jie Cai \"Jacky\" Liang.",
+     "title": "Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway",
+     "summary": "NYC restaurants, including Cote Flatiron and Shota Omakase, are hosting fundraiser lunches for the family of Chinese chef Jie Cai \"Jacky\" Liang.",
      "pubDate": "2026-12-12T00:55:25.000Z",
      "link": "https://www.foxnews.com/us/nyc-chefs-rally-raise-money-family-jie-cai-jacky-liang-chinese-chef-fatally-beaten-subway"
     },
@@ -305,7 +305,7 @@
      "link": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death"
     },
     {
-     "title": "Shooting at Milwaukee Islamic center leaves 2 dead, including suspected shooter in 'targeted attack'",
+     "title": "Shooting at Milwaukee Islamic center leaves 2 dead, including suspected shooter, in 'targeted attack'",
      "summary": "A gunman killed one person and wounded another outside Milwaukee’s Islamic Dawah Center before an armed bystander fatally shot the 19-year-old suspect, police said. Investigators believe the attack targeted the Muslim community.",
      "pubDate": "2026-12-11T20:28:04.000Z",
      "link": "https://www.foxnews.com/us/shooting-milwaukee-islamic-center-leaves-2-dead-including-suspected-shooter"
@@ -350,10 +350,10 @@
      "link": "https://www.nbcnews.com/video/witness-saw-cop-cars-fly-by-to-respond-to-milwaukee-islamic-center-shooting-275136069907"
     },
     {
-     "title": "Senate advances a short-term funding bill to avert a shutdown this weekend",
-     "summary": "With a midnight deadline approaching, a short-term funding bill cleared a procedural hurdle in the Senate on Friday, paving the way for the Congress to pass it later in the day.",
-     "pubDate": "2026-12-11T18:04:45.000Z",
-     "link": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+     "title": "Senate passes funding bill to avoid government shutdown",
+     "summary": "The Senate gave final passage to a short-term funding bill just in time to avert a government shutdown. NBC News' Sahil Kapur has more on what the bill means and what happens next.",
+     "pubDate": "2026-12-12T02:13:55.000Z",
+     "link": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735"
     },
     {
      "title": "Pentagon cannot retaliate against Mark Kelly for urging troops to disobey illegal orders, appeals court says",
@@ -377,6 +377,12 @@
    ],
    "items": [
     {
+     "title": "Arizona bus driver accused of driving under the influence with kids on board",
+     "summary": "An Arizona school bus driver is accused of driving under the influence with children on board after police received reports of reckless driving. The arrest comes amid calls for alcohol detection technology on school buses. NBC News' Dana Griffin reports.",
+     "pubDate": "2026-12-12T01:50:50.000Z",
+     "link": "https://www.nbcnews.com/video/arizona-bus-driver-accused-of-driving-under-the-influence-with-kids-on-board-275150917602"
+    },
+    {
      "title": "Gunman kills one in targeted mosque attack",
      "summary": "In Wisconsin, a terrifying attack on a Milwaukee mosque. Authorities say a 19-year-old man shot two people outside the Islamic Dawah Center, killing one of them. NBC News’ Maggie Vespa reports.",
      "pubDate": "2026-12-12T00:40:42.000Z",
@@ -393,12 +399,6 @@
      "summary": "Prince Harry, Sam Altman, Angelina Jolie and a number of world leaders were among those whose passports were exposed online as a security researcher sought to identify flaws in the systems of several countries. NBC News’ Brian Cheung spoke to the hacker about what he did and why.",
      "pubDate": "2026-12-12T00:21:35.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/massive-international-hack-exposes-passports-of-world-leaders-275145285660"
-    },
-    {
-     "title": "Video shows the moments gunshots are heard from inside Milwaukee Islamic center",
-     "summary": "New video shows the moments gunshots were head from those inside Milwaukee’s Islamic Da’wa Center during a shooting that killed one person and injured another. NBC News' Tom Winter has details on what is known about the alleged shooter.",
-     "pubDate": "2026-12-11T23:03:07.000Z",
-     "link": "https://www.nbcnews.com/video/video-shows-the-moments-gunshots-are-heard-from-inside-milwaukee-islamic-center-275140165898"
     },
     {
      "title": "The best gifts on Amazon come with fast, free shipping: Le Creuset, Breville, Ugg and more",
@@ -435,16 +435,10 @@
    ],
    "items": [
     {
-     "title": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
+     "title": "Fury vs. Joshua: Deontay Wilder KO'd by Martin Bakole on undercard",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T23:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1NMM2h3ZUZNLXZRbTFKWUJxTHZYanhCMnZ1QWsyNGhjVldtb3ZkNTg4MEI1cHJ4MVo2Y0E0cGxUTnJ2ejE4YnJPUzJwWjZmUHBiZTltYTdqU0UtYzhuMFBKdHFkeDJqbU5sLXVtOUpzWUpLUnRlSTVHczBfc3RzdnExTTdzbG4zbWlSRw?oc=5"
-    },
-    {
-     "title": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T22:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaG9faDRjRnBhYUFtTHlHVzMyQjl6SEszQ0dNbkNRNG1KQUZvMXZ2UkgxQ0JCSFUyaDdpMm93YXBFaFpreGpWZEhpa3NrZS0tWXc4NXJpRms0b1FTMlNfUDhhVEUzUUd1N2RYSUR4YWtoRERxMERpSnBpQlozZGhPM2JPSkhxeGZTeFVTamRnWHBXYmZsQl9oTlpLYV9CVXY2eFpOSmNDQXFPeUNK?oc=5"
+     "pubDate": "2026-12-12T01:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUZOekNQemdtb1FJUHJpLUdBUm1ZVEhrM21pYkxPT0I1OHppQWdMdHFFZ3N3TUdPbGtVTmo3UzZZR3N6Smk3S2NlX2tZRDVDS2kwQklGZ1JmT3UwTEhCYjNmM1BxSTNQUGdiMkt2cWltcFQwY0VULWltN0NPNGc2RkFYMTk5U2doeFlPQ2xDT3pIdw?oc=5"
     },
     {
      "title": "Sources: Miami OL Jackson Cantwell plans to enter transfer portal",
@@ -453,10 +447,10 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEVvdGxZNEZNSUFjSkU0UHdhS0ZGQmdTNnFvbXVTVkxUdXlmS05WZFdwM1U4ajRLcDIwSnlZd1VWdEJMeGF1S1owOWg0QVoyTG9aYjNtYmdkRHQ1bG5uc3FPcndOS0dRUDN5V0V0aEV6Y0RGSTAyR195UmpXRklWSHZPTGQxTl9WanRYZUItdWRHMjd3Qk1xZnJCVGdEMkJBcjYxNTE0ZTdqeWZNTHVWWEN2Qzg3TnlGX1dfUm1naFdGVGtqY0VR?oc=5"
     },
     {
-     "title": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+     "title": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T21:27:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclg5S1VLZEtEdWZlNGxBTi11c3BXbWRUdFhxUzVoVVQ1WHN5bmpsMTRXRkFPN2RCNjhnbTE1eU1wSGl1YTNhOXNXTkhvbG1Wc1VqcVpXZVVTN0puMTlTODg3MC1rZkNXQkxVZ2l5SDFydUpyel9QSUk4a0Jfb3BWRi1CMlpib2U5d1hGbW9uNHJ0b0FaNjFz?oc=5"
+     "pubDate": "2026-12-11T23:41:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1NMM2h3ZUZNLXZRbTFKWUJxTHZYanhCMnZ1QWsyNGhjVldtb3ZkNTg4MEI1cHJ4MVo2Y0E0cGxUTnJ2ejE4YnJPUzJwWjZmUHBiZTltYTdqU0UtYzhuMFBKdHFkeDJqbU5sLXVtOUpzWUpLUnRlSTVHczBfc3RzdnExTTdzbG4zbWlSRw?oc=5"
     },
     {
      "title": "Wake Forest QB Gio Lopez holds 'nothing against' Jake Dickert for Michigan move",
@@ -465,10 +459,16 @@
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYkszby1ROUlVc2xLMTExcHYxU2VHYWFQY3lmSEtFUXd1N2RUeTRlU3RrTTJHNG5HbmVGMG5wNlp6c29QeDZwR3ZQMlU0aTBBeTNfS3V3RU82V29NUkFlaHRXZVYyOC1qaXctNW5ub2JpNlliUGZvUFdHYzdycmdwVXFJMlcyZGFNZThSUWU4b0E5V29ZWXVsSWU5RGNPeW9ZbFY3Um9aVDRyS1lfUFV1YVNMdUhFTzhYTE1jNVFsLXFhYkc2eURkVkprMk82MzhWSkEwVg?oc=5"
     },
     {
-     "title": "Alabama re-signs Keelon Russell, Lotzeir Brooks for '27 season",
+     "title": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T21:21:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEN5MGZJMV92RURXRWJPQ0RyX1JrRWpocVV3MHJoSWg4NkNPeVo2WE1qU21mSWlsaXc3NHl1V2NJRHlNdkFmcWl4cDFFdGFGNklzV1U1bjVwZjcydE1kYmJETGpNbWNRYnVaVDR4OEJUdFc3a1Rjb1gxTTJCTFVHSHFDc3B4UHlLOW4xQzRUN1hIbF9UWjhGM3RITnZ1OTduZklpNHFVZnl4czItUDNOMw?oc=5"
+     "pubDate": "2026-12-11T22:59:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaG9faDRjRnBhYUFtTHlHVzMyQjl6SEszQ0dNbkNRNG1KQUZvMXZ2UkgxQ0JCSFUyaDdpMm93YXBFaFpreGpWZEhpa3NrZS0tWXc4NXJpRms0b1FTMlNfUDhhVEUzUUd1N2RYSUR4YWtoRERxMERpSnBpQlozZGhPM2JPSkhxeGZTeFVTamRnWHBXYmZsQl9oTlpLYV9CVXY2eFpOSmNDQXFPeUNK?oc=5"
+    },
+    {
+     "title": "Why Jake Dickert's Michigan move is a sign of a broken college football system",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T00:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSm9fdEo0LXlCSG9sczdHNFRmaXpILVZPUjFsYVBGSW12eGFReHFheW90eTVibm96N0RLdVItMnhyR2U0M1M4TU9QX3Bsal90M1k3UVhiUndBQkJyYWdxUHA2R0dLcHlPV0xPZml6Um1PUXVWVlctbWR1TVZGdU1yd1dBTFljZEJhNFhzbjFDa0tsY2RuZUxtcVFJdXA4REFjT1lhVTZBcHI?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
+     "title": "Chapter Fifty-seven",
+     "summary": "Carolyn and Lawrence Bryan exited Pitt Stadium.",
+     "pubDate": "2026-12-12T02:18:28.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-fifty-seven"
+    },
+    {
+     "title": "Vikings TE Gavin Bartholomew has an MCL injury",
+     "summary": "The Vikings have lost another backup tight end, for an undetermined period of time.",
+     "pubDate": "2026-12-12T02:09:29.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-has-an-mcl-injury"
+    },
+    {
+     "title": "Chapter Fifty-six",
+     "summary": "The huddle broke.",
+     "pubDate": "2026-12-12T02:19:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-fifty-six"
+    },
+    {
      "title": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act",
      "summary": "The Protect College Sports Act is nearly dead.",
      "pubDate": "2026-12-12T01:00:56.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act"
-    },
-    {
-     "title": "Sean Payton doesn't have much to say about J.K. Dobbins's recent comments",
-     "summary": "On Thursday, new Jaguars running back J.K.",
-     "pubDate": "2026-12-12T00:43:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-doesnt-have-much-to-say-about-j-k-dobbinss-recent-comments"
-    },
-    {
-     "title": "Chiefs haven't beaten the Bengals in Cincinnati since 1984",
-     "summary": "When the Chiefs visit the Bengals on Sunday, Kansas City will try to do something it hasn't done since September 9, 1984.",
-     "pubDate": "2026-12-11T23:58:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-havent-beaten-the-bengals-in-cincinnati-since-1984"
-    },
-    {
-     "title": "Cowboys LB coach Scott Symons will be Virginia Tech's defensive coordinator",
-     "summary": "The Cowboys haven't fired any coaches this season, but they are saying farewell to a couple of members of their coaching staff.",
-     "pubDate": "2026-12-11T23:44:23.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-lb-coach-scott-symons-leaving-to-become-virginia-techs-defensive-coordinator"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
+     "title": "Chapter Fifty-seven",
+     "summary": "Carolyn and Lawrence Bryan exited Pitt Stadium.",
+     "pubDate": "2026-12-12T02:18:28.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-fifty-seven"
+    },
+    {
+     "title": "Vikings TE Gavin Bartholomew has an MCL injury",
+     "summary": "The Vikings have lost another backup tight end, for an undetermined period of time.",
+     "pubDate": "2026-12-12T02:09:29.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-has-an-mcl-injury"
+    },
+    {
+     "title": "Chapter Fifty-six",
+     "summary": "The huddle broke.",
+     "pubDate": "2026-12-12T02:19:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-fifty-six"
+    },
+    {
      "title": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act",
      "summary": "The Protect College Sports Act is nearly dead.",
      "pubDate": "2026-12-12T01:00:56.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act"
-    },
-    {
-     "title": "Sean Payton doesn't have much to say about J.K. Dobbins's recent comments",
-     "summary": "On Thursday, new Jaguars running back J.K.",
-     "pubDate": "2026-12-12T00:43:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-doesnt-have-much-to-say-about-j-k-dobbinss-recent-comments"
-    },
-    {
-     "title": "Chiefs haven't beaten the Bengals in Cincinnati since 1984",
-     "summary": "When the Chiefs visit the Bengals on Sunday, Kansas City will try to do something it hasn't done since September 9, 1984.",
-     "pubDate": "2026-12-11T23:58:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-havent-beaten-the-bengals-in-cincinnati-since-1984"
-    },
-    {
-     "title": "Cowboys LB coach Scott Symons will be Virginia Tech's defensive coordinator",
-     "summary": "The Cowboys haven't fired any coaches this season, but they are saying farewell to a couple of members of their coaching staff.",
-     "pubDate": "2026-12-11T23:44:23.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-lb-coach-scott-symons-leaving-to-become-virginia-techs-defensive-coordinator"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Georgia Star Chris Cole Adds To Remarkable Awards Season With National Honor",
-     "summary": "Georgia linebacker Chris Cole continued his remarkable awards season Friday night, capturing the 2026 Chuck Bednarik Award during ESPN’s Home Depot College Football Awards Show. The award recognizes college football’s most outstanding defensive player. Cole defeated Texas defensive standout Colin Simmons and Notre Dame cornerback Leonard Moore to secure the prestigious honor. The nation’s defensi…",
-     "pubDate": "2026-12-12T01:00:47.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/georgia-star-chris-cole-adds-010047877.html"
+     "title": "Adam Silver says interim WNBA commissioner will be NBA deputy commissioner Mark Tatum",
+     "summary": "INDIANAPOLIS — NBA deputy commissioner and COO Mark Tatum will serve as interim WNBA commissioner beginning in the new year, NBA commissioner Adam Silver announced Friday. Speaking at the NBA Cup Championship, Silver said a replacement for current WNBA commissioner Cathy Engelbert is not expected to be hired before she retires at the end of the year, at which point Tatum would step in. Tatum has…",
+     "pubDate": "2026-12-12T02:46:05.000Z",
+     "link": "https://sports.yahoo.com/wnba/articles/adam-silver-says-interim-wnba-024605042.html"
     },
     {
-     "title": "No transfers: Nebraska volleyball builds 2026 NCAA contender through high school recruiting",
-     "summary": "Nebraska head coach Dani Busboom Kelly has built her 2026 team mainly through high school recruiting — an oddity in the age of the transfer portal.",
-     "pubDate": "2026-12-12T01:00:38.000Z",
-     "link": "https://sports.yahoo.com/college-sports/articles/no-transfers-nebraska-volleyball-builds-010038564.html"
+     "title": "Darian Mensah believes it would be ‘super dope’ to play for Jets alongside boyhood hero",
+     "summary": "Darian Mensah was an elementary school student growing up in California’s Central Coast, uncontrollably drawn to an explosive offense from Appalachia.",
+     "pubDate": "2026-12-12T02:42:34.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/darian-mensah-believes-super-dope-024234643.html"
     },
     {
-     "title": "Silver indicates that holding NBA Cup finals on college campuses could continue past this season",
-     "summary": "INDIANAPOLIS (AP) — Expect the NBA Cup championship games to remain at some of the country's most historic college arenas going forward.NBA Commissioner Adam Silver — who wanted an in-season tournament for years before it finally launched in 2023 — said Friday before the Cup final between San Antonio and Boston that he's “very encouraged” by the way the game was received at Butler University.",
-     "pubDate": "2026-12-12T01:00:19.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/silver-indicates-holding-nba-cup-010019283.html"
+     "title": "Jeremiah Smith All-America: Walter Camp first team again",
+     "summary": "Jeremiah Smith was named a Walter Camp first-team All-American Friday night, starting his chase for a second straight unanimous All-America season.",
+     "pubDate": "2026-12-12T02:42:11.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-america-walter-camp-024211802.html"
     },
     {
-     "title": "NFL mock draft: Arizona Cardinals miss out on top 2 QBs",
-     "summary": "The Cardinals get a receiver and not a quarterback in a new mock draft.",
-     "pubDate": "2026-12-12T01:00:12.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/nfl-mock-draft-arizona-cardinals-010012571.html"
+     "title": "Fans boo as Joshua-Fury superfight fails to deliver heading into later rounds",
+     "summary": "Follow live text commentary as Tyson Fury faces Anthony Joshua at the Principality Stadium, Cardiff.",
+     "pubDate": "2026-12-12T02:41:19.000Z",
+     "link": "https://sports.yahoo.com/boxing/articles/fury-v-joshua-countdown-british-223441544.html"
     },
     {
-     "title": "Emanuel Wilson should play in Week 14",
-     "summary": "Seahawks RB Emanuel Wilson a full participant at practice and should have a role in the offense this week",
-     "pubDate": "2026-12-12T00:58:49.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/emanuel-wilson-play-week-14-005849468.html"
+     "title": "Tyson Foerster has natural hat, Woll makes 33 saves in Flyers' 4-0 win over Flames",
+     "summary": "PHILADELPHIA (AP) — Tyson Foerster had a natural hat trick, Joseph Woll made 33 saves and the Philadelphia Flyers beat the Calgary Flames 4-0 on Friday night to end a five-game losing streak.Foerster had his first hat trick of the season and second in the NHL.",
+     "pubDate": "2026-12-12T02:40:54.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/tyson-foerster-natural-hat-woll-024054564.html"
     },
     {
-     "title": "2 minute report reveals Jusuf Nurkic committed violation on Matisse Thybulle inbound pass",
-     "summary": "The Los Angeles Lakers suffered a stunning loss to the Utah Jazz, 120-119, on Thursday night, after surrendering an 18-point lead in the second half. The ending of the game was not without controversy, as the Lakers believed Jazz big man Jusuf Nurkic made contact with the basketball, a violation, before Matisse Thybulle inbounded. And the NBA’s […] The post 2 minute report reveals Jusuf Nurkic co…",
-     "pubDate": "2026-12-12T00:58:15.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/2-minute-report-reveals-jusuf-005815250.html"
+     "title": "Patricia steps down at Ohio State; no buyout required",
+     "summary": "He is the third member of OSU’s coaching staff to leave this offseason, joining safeties coach Matt Guerrieri (Florida State) and special teams assistant Rob Keys (Lenoir-Rhyne).",
+     "pubDate": "2026-12-12T02:40:44.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/patricia-steps-down-ohio-state-152425209.html"
     }
    ]
   }
