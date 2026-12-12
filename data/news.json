@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T04:26:32.038Z",
+ "generatedAt": "2026-12-12T06:00:09.703Z",
  "feeds": [
   {
    "source": "ABC",
@@ -29,7 +29,7 @@
     {
      "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
      "summary": "The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.",
-     "pubDate": "2026-12-12T03:33:15.000Z",
+     "pubDate": "2026-12-12T05:48:10.000Z",
      "link": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
     },
     {
@@ -39,16 +39,16 @@
      "link": "https://abcnews.com/GMA/Food/31-million-nutribullet-blenders-voluntarily-recalled-potential-laceration/story?id=138843010"
     },
     {
-     "title": "WATCH: Tips for keeping your home germ-free this winter",
-     "summary": "ABC News contributor and pediatrician at Stanford Children's Health Dr. Alok Patel has more on the flu and a new study about food coloring and its impact on your heart.",
-     "pubDate": "2026-12-11T23:22:19.000Z",
-     "link": "https://abcnews.com/video/138860155/"
+     "title": "WATCH: Made in America: Wiffle balls still made by same company in Connecticut",
+     "summary": "In 1953, David Mullany invented the Wiffle ball. More than 70 years later, the same company still makes them in Connecticut. David Muir shares the home run gift.",
+     "pubDate": "2026-12-12T03:02:46.000Z",
+     "link": "https://abcnews.com/video/138863321/"
     },
     {
-     "title": "WATCH: Disney teases 'Frozen 3,' 'Zootopia 3' and 1st look at 'Hexed'",
-     "summary": "Will Ganss shares the buzziest stories of the day in \"GMA\" Pop News.",
-     "pubDate": "2026-12-11T20:23:13.000Z",
-     "link": "https://abcnews.com/video/138856930/"
+     "title": "WATCH: Punch the Monkey mourned around the world",
+     "summary": "The beloved monkey who captured the world’s heart when he clung to a stuffed orangutan at a zoo in Japan, has died at 16 months old. David Muir looks back at his story.",
+     "pubDate": "2026-12-12T02:58:13.000Z",
+     "link": "https://abcnews.com/video/138863639/"
     }
    ]
   },
@@ -66,16 +66,28 @@
    ],
    "items": [
     {
-     "title": "US stocks hold steadier as oil prices ease and AI stocks stop selling off, at least for now",
-     "summary": "The U.S. stock market is holding steadier following its sell-off from the day before",
-     "pubDate": "2026-12-11T16:34:28.000Z",
-     "link": "https://abcnews.com/US/wireStory/us-stocks-hold-steadier-oil-prices-ease-ai-138849144"
+     "title": "Hip-hop infuses every class at one of New York City's newest public high schools",
+     "summary": "The Bronx School of Hip Hop is a new public high school in New York City that incorporates elements of hip-hop into every class students take",
+     "pubDate": "2026-12-12T05:39:12.000Z",
+     "link": "https://abcnews.com/US/wireStory/hip-hop-infuses-class-new-york-citys-newest-138866819"
     },
     {
-     "title": "Supreme Court to weigh Trump bid to keep attorneys in power without Senate approval",
-     "summary": "The Supreme Court will consider how far the Trump administration can go to install top federal prosecutors without Senate confirmation",
-     "pubDate": "2026-12-11T21:26:15.000Z",
-     "link": "https://abcnews.com/US/wireStory/supreme-court-weigh-trump-bid-us-attorneys-power-138859405"
+     "title": "Federal judge halts HUD rule that would have stripped assistance from mixed-status families",
+     "summary": "A federal judge has halted a Trump administration rule that would have denied federal housing assistance to families if any household member lacks eligible citizenship or immigration status",
+     "pubDate": "2026-12-12T02:48:27.000Z",
+     "link": "https://abcnews.com/US/wireStory/federal-judge-halts-hud-rule-stripped-assistance-mixed-138865072"
+    },
+    {
+     "title": "Suspect in shooting of 2 girls fighting her daughter took concerns to police and school, lawyer says",
+     "summary": "A defense attorney says the woman charged in the fatal shooting of two girls fighting with her daughter at an Ohio school bus stop went to police and school officials last month with concerns about her daughter’s safety after a different fight back then",
+     "pubDate": "2026-12-12T02:48:30.000Z",
+     "link": "https://abcnews.com/US/wireStory/suspect-shooting-2-girls-fighting-daughter-concerns-police-138864885"
+    },
+    {
+     "title": "Cities are stepping up as a long-term solution to Colorado River crisis remains murky",
+     "summary": "Some cities are taking action to reduce their reliance on the river and ensure their residents continue to have reliable water sources as a long-term solution to manage a dwindling supply of Colorado River water remains murky",
+     "pubDate": "2026-12-12T05:40:12.000Z",
+     "link": "https://abcnews.com/US/wireStory/cities-stepping-long-term-solution-colorado-river-crisis-138866822"
     },
     {
      "title": "Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90",
@@ -84,22 +96,10 @@
      "link": "https://abcnews.com/US/wireStory/robert-singleton-freedom-rider-shaped-african-american-studies-138863932"
     },
     {
-     "title": "Judge halts enforcement of transgender sports ban passed by Colorado voters",
-     "summary": "A Colorado judge has temporarily blocked new restrictions on transgender athletes, just weeks before they were set to take effect",
-     "pubDate": "2026-12-11T04:11:26.000Z",
-     "link": "https://abcnews.com/US/wireStory/judge-halts-enforcement-transgender-sports-ban-passed-colorado-138834624"
-    },
-    {
-     "title": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
-     "summary": "Wisdom, a Laysan albatross believed to be the world's oldest wild bird, was spotted this week on a Hawaiian island where she will hopefully lay an egg",
-     "pubDate": "2026-12-11T22:59:46.000Z",
-     "link": "https://abcnews.com/US/wireStory/wisdom-believed-worlds-oldest-wild-bird-spotted-biologist-138862087"
-    },
-    {
-     "title": "Trump: Putin agreed to holiday ceasefires with Ukraine, finalized prisoner exchange",
-     "summary": "U.S. President Donald Trump says Russian President Vladimir Putin has agreed to two holiday ceasefires with Ukraine and completed arrangements for a prisoner exchange",
-     "pubDate": "2026-12-11T18:25:11.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-putin-agreed-2-holiday-ceasefires-ukraine-finalized-138851513"
+     "title": "Louisiana to decide final 2 midterm House seats in Saturday runoffs",
+     "summary": "Louisiana is set to decide the last congressional races of the midterms on Saturday",
+     "pubDate": "2026-12-12T05:28:48.000Z",
+     "link": "https://abcnews.com/US/wireStory/louisiana-decide-final-2-midterm-house-seats-saturday-138866592"
     }
    ]
   },
@@ -173,10 +173,16 @@
    ],
    "items": [
     {
-     "title": "Anthony Joshua defeats Tyson Fury but fans left unimpressed",
+     "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T02:54:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGRPOUh1dmhJd2ZMX20tUlh6Y29SSklsQjdZUnExLVNhWnl6UldrT3lTbElxMmFKYXJpUVNkazdfREE2aFVpckJrYjA2ODBKb3oxUVJjRTdSSXZ6eHhPZjE2cGRtNXotVjVDNkFJWnMwNGNoT20tSEYySlptREJlRF9iWWtKQzZOZjJEQVVlRE1ER0tZeHVCNnFB?oc=5"
+    },
+    {
+     "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T02:11:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPai12Rk9jc0dLVVJRVWhqZmNiMmdpUWRfakFJV3kzMFptaXJ5cVZKSFRiVmpocll1WXFVMkpPSVhmaC1fQzBUbE9KbTZ5SVAyLW15LUp1YmY4eEhtY0FmdVFoN3lQRnlTNGEtdjF4YUJIc2VBbFE2SFFoemNpc2s0OHJPUFA0OG1vLW5hV1VLU20tUW91SEdHNGducVVDcnpCN2dlSF83MmpuQWVL?oc=5"
     },
     {
      "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
@@ -185,28 +191,22 @@
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFh1RF9GeThodUpvLTlLSHo1amxhVFBaNUFseGZmeGpwTGRaNjhlYXpsMnpSQllJSkF0NGhzUFJyRGJqZlFGYVBXZTdNNVVSQW9OREl0dlVTTXd0bVRXRnBpbDBBWFF0SmFZZHNPVnAtUTd4WHFHMlczd0dkbUxJMEpZOWl2NGtESXhVY3lLQQ?oc=5"
     },
     {
-     "title": "Fury vs. Joshua: Deontay Wilder KO'd by Martin Bakole on undercard",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T01:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUZOekNQemdtb1FJUHJpLUdBUm1ZVEhrM21pYkxPT0I1OHppQWdMdHFFZ3N3TUdPbGtVTmo3UzZZR3N6Smk3S2NlX2tZRDVDS2kwQklGZ1JmT3UwTEhCYjNmM1BxSTNQUGdiMkt2cWltcFQwY0VULWltN0NPNGc2RkFYMTk5U2doeFlPQ2xDT3pIdw?oc=5"
-    },
-    {
      "title": "UMass, Frank Martin agree to part ways after leak of profanity-laced recording",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T01:56:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNE5NZW9tNmZ4cDQ0MnR0Um5qdHJvME5vQ0Fia2k0aExtMDd6aWdCcXNyRGNPTmxOU29DSmRCYmRaZGdPZjQxQ21EeVZJQjZ2V2p1Ml9LNHNPOElyRk45NUNYT2R2ejN4OFlKeDBrLXE4NWtxbE5GcFJVWjF5Tnp3cHczd0g2N09LQWVxLUVEYlJTVVhDRkpDeWctR2hvU25neTdUVEpNZ3VmNmpTbnJfdQ?oc=5"
     },
     {
-     "title": "Sources: Miami OL Jackson Cantwell plans to enter transfer portal",
+     "title": "Ohio State's Jeremiah Smith wins Maxwell, Biletnikoff on eve of Heisman ceremony",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T00:17:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEVvdGxZNEZNSUFjSkU0UHdhS0ZGQmdTNnFvbXVTVkxUdXlmS05WZFdwM1U4ajRLcDIwSnlZd1VWdEJMeGF1S1owOWg0QVoyTG9aYjNtYmdkRHQ1bG5uc3FPcndOS0dRUDN5V0V0aEV6Y0RGSTAyR195UmpXRklWSHZPTGQxTl9WanRYZUItdWRHMjd3Qk1xZnJCVGdEMkJBcjYxNTE0ZTdqeWZNTHVWWEN2Qzg3TnlGX1dfUm1naFdGVGtqY0VR?oc=5"
+     "pubDate": "2026-12-12T03:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWNwUktwQ2wycENiWlhLU1ZfOXRMeV9MSkxCNHY1X3JWZkNhRE5OZWYtd1VVOWc4SjNGTzA2UXk4V1Vvdy10TjJtQ0xRcGZpOGp0enVFU3BxNFNUaDFyd2tzV3ZLU3FsNng4MWVmSURjZFBrVFVrazA1a3oya2ZXSjFUb2tpWkdUV2NnS0dqbWZuRkVrZkFJX3MxZ3k0SVJIQ29sWXdyUkpRaENlSlB1NnFtLVpDdw?oc=5"
     },
     {
-     "title": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
+     "title": "What could be next for Joshua and Fury after their heavyweight showdown?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T23:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1NMM2h3ZUZNLXZRbTFKWUJxTHZYanhCMnZ1QWsyNGhjVldtb3ZkNTg4MEI1cHJ4MVo2Y0E0cGxUTnJ2ejE4YnJPUzJwWjZmUHBiZTltYTdqU0UtYzhuMFBKdHFkeDJqbU5sLXVtOUpzWUpLUnRlSTVHczBfc3RzdnExTTdzbG4zbWlSRw?oc=5"
+     "pubDate": "2026-12-12T04:35:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUozNDlRc21FMXVXeHM1OS15ZnZuSW41dEE4UGlEYkFRQUNwaFZKOGtpTG4zdmRGSEI1OUp0OG9Cci1BYkVMS2doZjgyWHQ4UFExcVFCNC12VWFISmt2WGVVQWxqZ3FnY2U5dE80RHhWZ0dKcUR6OXpmSV9EN0YzVVJJeUQ?oc=5"
     }
    ]
   },
@@ -333,7 +333,7 @@
     },
     {
      "title": "Video shows the moments gunshots are heard from inside Milwaukee Islamic center",
-     "summary": "New video shows the moments gunshots were head from those inside Milwaukee’s Islamic Da’wa Center during a shooting that killed one person and injured another. NBC News' Tom Winter has details on what is known about the alleged shooter.",
+     "summary": "New video shows the moments gunshots were heard from those inside Milwaukee’s Islamic Da’wa Center during a shooting that killed one person and injured another. NBC News' Tom Winter has details on what is known about the alleged shooter.",
      "pubDate": "2026-12-11T23:03:07.000Z",
      "link": "https://www.nbcnews.com/video/video-shows-the-moments-gunshots-are-heard-from-inside-milwaukee-islamic-center-275140165898"
     },
@@ -356,10 +356,10 @@
      "link": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735"
     },
     {
-     "title": "Pentagon cannot retaliate against Mark Kelly for urging troops to disobey illegal orders, appeals court says",
-     "summary": "An appeals court backed a federal judge who blocked Defense Secretary Pete Hegseth from retaliating against Sen. Mark Kelly for urging service members to “refuse illegal orders.”",
-     "pubDate": "2026-12-11T16:57:48.000Z",
-     "link": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075"
+     "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll",
+     "summary": "The CDC on Friday acknowledged all 17 measles deaths reported by states this year after months of disputing that several of the deaths were associated with the virus.",
+     "pubDate": "2026-12-11T19:30:09.000Z",
+     "link": "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113"
     }
    ]
   },
@@ -435,10 +435,16 @@
    ],
    "items": [
     {
-     "title": "Anthony Joshua defeats Tyson Fury but fans left unimpressed",
+     "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T02:54:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGRPOUh1dmhJd2ZMX20tUlh6Y29SSklsQjdZUnExLVNhWnl6UldrT3lTbElxMmFKYXJpUVNkazdfREE2aFVpckJrYjA2ODBKb3oxUVJjRTdSSXZ6eHhPZjE2cGRtNXotVjVDNkFJWnMwNGNoT20tSEYySlptREJlRF9iWWtKQzZOZjJEQVVlRE1ER0tZeHVCNnFB?oc=5"
+    },
+    {
+     "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T02:11:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPai12Rk9jc0dLVVJRVWhqZmNiMmdpUWRfakFJV3kzMFptaXJ5cVZKSFRiVmpocll1WXFVMkpPSVhmaC1fQzBUbE9KbTZ5SVAyLW15LUp1YmY4eEhtY0FmdVFoN3lQRnlTNGEtdjF4YUJIc2VBbFE2SFFoemNpc2s0OHJPUFA0OG1vLW5hV1VLU20tUW91SEdHNGducVVDcnpCN2dlSF83MmpuQWVL?oc=5"
     },
     {
      "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
@@ -447,28 +453,22 @@
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFh1RF9GeThodUpvLTlLSHo1amxhVFBaNUFseGZmeGpwTGRaNjhlYXpsMnpSQllJSkF0NGhzUFJyRGJqZlFGYVBXZTdNNVVSQW9OREl0dlVTTXd0bVRXRnBpbDBBWFF0SmFZZHNPVnAtUTd4WHFHMlczd0dkbUxJMEpZOWl2NGtESXhVY3lLQQ?oc=5"
     },
     {
-     "title": "Fury vs. Joshua: Deontay Wilder KO'd by Martin Bakole on undercard",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T01:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUZOekNQemdtb1FJUHJpLUdBUm1ZVEhrM21pYkxPT0I1OHppQWdMdHFFZ3N3TUdPbGtVTmo3UzZZR3N6Smk3S2NlX2tZRDVDS2kwQklGZ1JmT3UwTEhCYjNmM1BxSTNQUGdiMkt2cWltcFQwY0VULWltN0NPNGc2RkFYMTk5U2doeFlPQ2xDT3pIdw?oc=5"
-    },
-    {
      "title": "UMass, Frank Martin agree to part ways after leak of profanity-laced recording",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T01:56:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNE5NZW9tNmZ4cDQ0MnR0Um5qdHJvME5vQ0Fia2k0aExtMDd6aWdCcXNyRGNPTmxOU29DSmRCYmRaZGdPZjQxQ21EeVZJQjZ2V2p1Ml9LNHNPOElyRk45NUNYT2R2ejN4OFlKeDBrLXE4NWtxbE5GcFJVWjF5Tnp3cHczd0g2N09LQWVxLUVEYlJTVVhDRkpDeWctR2hvU25neTdUVEpNZ3VmNmpTbnJfdQ?oc=5"
     },
     {
-     "title": "Sources: Miami OL Jackson Cantwell plans to enter transfer portal",
+     "title": "Ohio State's Jeremiah Smith wins Maxwell, Biletnikoff on eve of Heisman ceremony",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T00:17:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEVvdGxZNEZNSUFjSkU0UHdhS0ZGQmdTNnFvbXVTVkxUdXlmS05WZFdwM1U4ajRLcDIwSnlZd1VWdEJMeGF1S1owOWg0QVoyTG9aYjNtYmdkRHQ1bG5uc3FPcndOS0dRUDN5V0V0aEV6Y0RGSTAyR195UmpXRklWSHZPTGQxTl9WanRYZUItdWRHMjd3Qk1xZnJCVGdEMkJBcjYxNTE0ZTdqeWZNTHVWWEN2Qzg3TnlGX1dfUm1naFdGVGtqY0VR?oc=5"
+     "pubDate": "2026-12-12T03:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWNwUktwQ2wycENiWlhLU1ZfOXRMeV9MSkxCNHY1X3JWZkNhRE5OZWYtd1VVOWc4SjNGTzA2UXk4V1Vvdy10TjJtQ0xRcGZpOGp0enVFU3BxNFNUaDFyd2tzV3ZLU3FsNng4MWVmSURjZFBrVFVrazA1a3oya2ZXSjFUb2tpWkdUV2NnS0dqbWZuRkVrZkFJX3MxZ3k0SVJIQ29sWXdyUkpRaENlSlB1NnFtLVpDdw?oc=5"
     },
     {
-     "title": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
+     "title": "What could be next for Joshua and Fury after their heavyweight showdown?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-11T23:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1NMM2h3ZUZNLXZRbTFKWUJxTHZYanhCMnZ1QWsyNGhjVldtb3ZkNTg4MEI1cHJ4MVo2Y0E0cGxUTnJ2ejE4YnJPUzJwWjZmUHBiZTltYTdqU0UtYzhuMFBKdHFkeDJqbU5sLXVtOUpzWUpLUnRlSTVHczBfc3RzdnExTTdzbG4zbWlSRw?oc=5"
+     "pubDate": "2026-12-12T04:35:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUozNDlRc21FMXVXeHM1OS15ZnZuSW41dEE4UGlEYkFRQUNwaFZKOGtpTG4zdmRGSEI1OUp0OG9Cci1BYkVMS2doZjgyWHQ4UFExcVFCNC12VWFISmt2WGVVQWxqZ3FnY2U5dE80RHhWZ0dKcUR6OXpmSV9EN0YzVVJJeUQ?oc=5"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Brock Vice's double-double helps Kansas State defeat Wichita State 75-69",
-     "summary": "(AP) — Timo Malovec scored 19 of his 21 points in the second half, Brock Vice had 18 points and 13 rebounds and Kansas State beat Wichita State 75-69 on Friday night to snap the Shockers' eight game winning streak. Kansas State twice trailed by 10 points in the first half before pulling even at 36-all on a Vice 3-pointer just before the break.",
-     "pubDate": "2026-12-12T04:20:49.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/brock-vices-double-double-helps-042049430.html"
+     "title": "Penny Hardaway understands why Memphis basketball has been struggling",
+     "summary": "The breaks were falling the Memphis basketball team’s way the first month of the season. But those tables have officially turned.",
+     "pubDate": "2026-12-12T05:48:52.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/penny-hardaway-understands-why-memphis-054852730.html"
     },
     {
-     "title": "Texas A&M's Tyler White wins Ray Guy Award as nation's best punter",
-     "summary": "Tyler White became the second A&M punter in the past nine seasons to win the Ray Guy Award.",
-     "pubDate": "2026-12-12T04:20:46.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/texas-ms-tyler-white-wins-042046195.html"
+     "title": "NBA Commissioner signals that expansion is on the horizon and Seattle remains a hot contender",
+     "summary": "Seattle and Las Vegas appear positioned to become home to the next NBA expansion franchises, after league leadership said the return of professional basketball to western Washington is moving closer to reality.",
+     "pubDate": "2026-12-12T05:44:55.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/nba-commissioner-signals-expansion-horizon-054455618.html"
     },
     {
-     "title": "How many people attended Tyson Fury vs. Anthony Joshua fight at Principality Stadium?",
-     "summary": "With the fans getting what they wanted, how many attended the Tyson Fury vs. Anthony Joshua fight?",
-     "pubDate": "2026-12-12T04:20:18.000Z",
-     "link": "https://sports.yahoo.com/boxing/articles/many-people-attended-tyson-fury-042018215.html"
+     "title": "See the full Boston Celtics NBA Cup Championship ceremony",
+     "summary": "Winning the NBA Cup means you have to stick around for the pomp and circumstance of the honor.",
+     "pubDate": "2026-12-12T05:42:52.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/see-full-boston-celtics-nba-054252055.html"
     },
     {
-     "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
-     "summary": "Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.",
-     "pubDate": "2026-12-12T04:20:02.000Z",
-     "link": "https://sports.yahoo.com/boxing/articles/joshua-outpoints-fury-anticlimactic-showdown-030034251.html"
+     "title": "Victor Wembanyama loses seventh ‘major final’ since 2019 as Boston Celtics win NBA Cup",
+     "summary": "After the San Antonio Spurs lost in the NBA Cup Final, one Victor Wembanyama statistic is becoming a bit difficult to ignore. Victor Wembanyama and the San Antonio Spurs have now played in consecutive NBA Cup Finals with an actual trip to the NBA Finals sandwiched in between.",
+     "pubDate": "2026-12-12T05:41:01.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/victor-wembanyama-loses-seventh-major-054101209.html"
     },
     {
-     "title": "Harper Murray NIL Worth: How much does Nebraska volleyball star make in endorsements",
-     "summary": "Harper Murray is the biggest star in NCAA women's volleyball.",
-     "pubDate": "2026-12-12T04:18:47.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/harper-murray-nil-worth-much-041847977.html"
+     "title": "Patricia steps down at Ohio State; no buyout required",
+     "summary": "He is the third member of OSU’s coaching staff to leave this offseason, joining safeties coach Matt Guerrieri (Florida State) and special teams assistant Rob Keys (Lenoir-Rhyne).",
+     "pubDate": "2026-12-12T05:40:36.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/patricia-steps-down-ohio-state-152425209.html"
     },
     {
-     "title": "The Lakers keep beating themselves. It's becoming a problem",
-     "summary": "The Lakers forced 25 turnovers against Utah but still lost. Their latest defeat highlights a recurring problem.",
-     "pubDate": "2026-12-12T04:17:59.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/lakers-keep-beating-themselves-becoming-041759896.html"
+     "title": "John Nicolson saves penalty kick and Oregon State beats SMU to reach College Cup final",
+     "summary": "(AP) — John Nicolson made a save in a penalty shootout, Milo Wray scored Oregon State's fifth PK, and the Beavers defeated SMU 5-3 after the teams played to a 1-1 draw on Friday night in the College Cup semifinals. Oregon State (14-4-5) advances to the program's first-ever national championship game on Monday against Marshall, which defeated Cornell 1-0 earlier Friday.",
+     "pubDate": "2026-12-12T05:38:45.000Z",
+     "link": "https://sports.yahoo.com/college-sports/articles/john-nicolson-saves-penalty-kick-053845636.html"
     }
    ]
   }
