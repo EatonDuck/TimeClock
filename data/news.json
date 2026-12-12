@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T16:23:28.601Z",
+ "generatedAt": "2026-12-12T17:30:42.421Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "Senate passes funding bill to avert shutdown, sending measure to Trump",
-     "summary": "The Senate on Friday night passed a stopgap government funding bill ahead of a midnight deadline to keep the government open through March 19.",
-     "pubDate": "2026-12-12T14:06:07.000Z",
-     "link": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+     "title": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
+     "summary": "The blast occurred at an explosives factory 18 miles southwest of the Serbian capital city of Belgrade.",
+     "pubDate": "2026-12-12T17:27:10.000Z",
+     "link": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
-     "summary": "The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.",
-     "pubDate": "2026-12-12T14:07:02.000Z",
-     "link": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+     "title": "Senate passes funding bill to avert shutdown, sending measure to Trump",
+     "summary": "The Senate on Friday night passed a stopgap government funding bill ahead of a midnight deadline to keep the government open through March 19.",
+     "pubDate": "2026-12-12T14:06:07.000Z",
+     "link": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
     },
     {
      "title": "Employees at several large companies shut out from 401(k) access amid provider outage",
@@ -41,7 +41,7 @@
     {
      "title": "WATCH: A sweet mall encounter between 2 strangers goes viral",
      "summary": "ABC News' Will Ganss shares how a chance encounter led a young girl to learn a powerful message about beauty.",
-     "pubDate": "2026-12-12T16:20:25.000Z",
+     "pubDate": "2026-12-12T17:05:50.000Z",
      "link": "https://abcnews.com/video/138870017/"
     },
     {
@@ -117,6 +117,24 @@
    ],
    "items": [
     {
+     "title": "This week on \"Sunday Morning\" (Dec. 13)",
+     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+     "pubDate": "2026-12-12T17:01:22.000Z",
+     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/"
+    },
+    {
+     "title": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+     "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+     "pubDate": "2026-12-12T16:45:52.000Z",
+     "link": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    },
+    {
+     "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
+     "summary": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart.",
+     "pubDate": "2026-12-12T16:34:15.000Z",
+     "link": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/"
+    },
+    {
      "title": "Chef brings Michelin star-winning Korean flavors to the public",
      "summary": "Chef Hooni Kim's Meju became the first Korean restaurant to earn a Michelin star. Since then, he has striven to tell \"the real story of Korean cuisine,\" and now, his Little Banchan Shop brings those tastes to the masses.",
      "pubDate": "2026-12-12T15:19:42.000Z",
@@ -133,24 +151,6 @@
      "summary": "This year's holiday movie season is full of excitement, drama and fun for the whole family. Here's what to know about upcoming blockbusters, including superhero flicks, awards darlings and more.",
      "pubDate": "2026-12-12T14:58:24.000Z",
      "link": "https://www.cbsnews.com/video/holiday-season-movies-new-releases/"
-    },
-    {
-     "title": "Gifting suggestions for readers",
-     "summary": "Amazon Books' editorial director Sarah Gelman offers suggestions and tips to find the perfect Christmas gifts for the bookworms in your life.",
-     "pubDate": "2026-12-12T14:49:34.000Z",
-     "link": "https://www.cbsnews.com/video/gifting-suggestions-for-readers/"
-    },
-    {
-     "title": "Jessica Lange visits the house that inspired \"Long Day's Journey Into Night\"",
-     "summary": "Jessica Lange takes \"CBS Sunday Morning\" to visit the home that served as the inspiration for the setting of the Eugene O'Neill play \"Long Day's Journey Into Night\" and talks starring in a film adaptation of the tragic piece.",
-     "pubDate": "2026-12-12T14:43:31.000Z",
-     "link": "https://www.cbsnews.com/video/jessica-lange-sunday-morning-long-days-journey-into-night/"
-    },
-    {
-     "title": "Exclusive discounts from CBS Mornings Deals",
-     "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
-     "pubDate": "2026-12-12T14:39:11.000Z",
-     "link": "https://www.cbsnews.com/video/exclusive-discounts-from-cbs-mornings-deals-189/"
     }
    ]
   },
@@ -185,28 +185,28 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUEQ2RGFJZUtqV1lQQ18wTjB4Qk9CaTBIUG5IRmxhSzF6QlJ3Mm91MUpiZV81eUJaM3VGTDR4cGFpWG9PWUwtVE1yTEtRQ2pzRG5KdnlHRnJvdzFyWnNkckhfaHVvdER6aHJEQWdaOUNVLThkOGw1S2daR0ZqYzU1THdaeUVpQTFRNHB3RUJSdjcwNkRxMXhUbHZlWlJPUGNqcTI2My1R?oc=5"
     },
     {
+     "title": "Bruins' Nikita Zadorov out at least two months with forearm fracture",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T15:47:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMzZvNThKRUZuSVR3UDY4MkxtWVA5NzlyTXhsQy1TZzhLVmpQNzNwNkw0aFViSDU1ekpfejRLdDhqdExMZVJCMHh6RW1Dd1JTLURZMjZQTHQ2R2VCN2FmV3RybHRyRnBDa1lDRlRSbTRoWTNNUlZHdHJhZGtMZDdBWXU4bXlYbEVwWGZKR1Q4dnp6M3VZNTJz?oc=5"
+    },
+    {
      "title": "Inter Milan drop Yann Bisseck from squad after reported car crash",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T14:21:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFFJaGROeExmM2pvRnlDdDc5Mm5VZUtWQUpYQ1RjMlpCd3lCUkFpQUJNVnFBOWJvRlRUcFJJTG9ubjlMbkJpVjYwODl4aEJMT2pMVHIzbExVM3NiTjhLYTFrOWZXelcyZ201S0QtQTRGRWI0cHdhbmh0YjdMSl9nYy1wbjJzVWhGSEE?oc=5"
     },
     {
+     "title": "WWE Wrestlepalooza 2026: Zayn retains; The 946 defeat Rollins and Punk",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T14:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUdYSHF0SzJNT29yNEtUVjZENGI2SjhYMzNRX2hYUkZhb0xpUkExMF9qNUhHVXJ2aXlYZmVwZkFVSlNvTlVHcGJ4NGh5cE9fTEl4b3JPTVgtSE4wZTE4ZVM5dXp4TFBSMUlxYW1tS0dvNFhlUFgxQmx3eE10U1c3RDNRQnNlYVpscGMzdmpSTEkxT1Mw?oc=5"
+    },
+    {
      "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T11:40:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSHg1NHpnWWtWcFA0WGxESzcxT0EwcWpWYjB6d203OWRNN2lZNWtjUWg5N2hTdTlrakNIYWc5VzRVVFFXNGQwV0Q0NVp4SjQtWnRGN3lEWjRXNUcxYUFDSTN3bEhRZDNDUEpIM2I3RlZqOUtaSUE5SnRneHlYQUFPRDdORnk1MzE1cjNJNWVVaS1vUmIxU2hhcDVlM2JvcU1q?oc=5"
-    },
-    {
-     "title": "Bowl season is here, and there are plenty of reasons to watch",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T12:30:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHpJSnVZYVVHX05ZNEtYc2JTYUZXeFdydGwyV1BPdHdnTG5Za2l0VXY2RnVTSHd0Q0k3OEU2RW92d1dvQm9pNjBfTWl3SnpUWDh5Um1tQ0IzSjJUeF91YnU1TVNkTFJDY3NYbU9Ma0JNR2pURGFuaXd0ZVpFRWVvMA?oc=5"
-    },
-    {
-     "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T12:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXdMSVBLalJXcGg2TEhSWnNJQlJSMTZYbmYtZGFqX2UzQUJwYjZCbTBVTTdwZDBuZDRMbGpna21MbHpOUm9lNVN1RUgxQW91a3B2c1pac1BHd1o5bHJTNXNpdk9fWUlRWWVGRzBVS2d3NFpaaFE1Smt2aEZ2UU92ZzZDSF9Udnp5UlZEcVJ4Z3p6Ti1TZklBcFd6Rk5VLWFRYUxv?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Florida's most lethal high school football team won a state title running an unstoppable offense from 1950",
-     "summary": "The DeLand Bulldogs crushed the Vero Beach Fighting Indians 54-34 for their first state title, running a vintage wing offense for a record 539 rushing yards.",
-     "pubDate": "2026-12-12T15:40:23.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/floridas-lethal-high-school-football-team-won-state-title-running-unstoppable-offense-1950"
+     "title": "FanDuel Sportsbook: How to Bet on UFC 335 and Claim $200 in Bonuses Win or Lose",
+     "summary": "How to bet on UFC 335 with FanDuel Sportsbook, plus how new users can bet $5 once and get $20 in bonus bets every day for 10 days, up to $200 total.",
+     "pubDate": "2026-12-12T17:21:12.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/fanduel-sportsbook-how-bet-ufc-335-claim-200-bonuses-win-lose"
     },
     {
-     "title": "Tiffany Stratton uses ace up her sleeve in form of Blake Monroe to retain women's title at Wrestlepalooza",
-     "summary": "Tiffany Stratton retained the WWE Women's Championship at Wrestlepalooza as Blake Monroe's interference cost Chelsea Green her epic revenge bid.",
-     "pubDate": "2026-12-12T15:33:44.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/tiffany-stratton-uses-ace-up-her-sleeve-blake-monroe-retain-womens-title-wrestlepalooza"
+     "title": "Army vs Navy Odds: How to Bet on Army-Navy and Claim Over $2000 in Bonuses",
+     "summary": "Army vs Navy odds and how to bet on the Army-Navy game, including the spread, total and more than $2,000 in sportsbook bonuses before kickoff on CBS.",
+     "pubDate": "2026-12-12T17:13:42.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/army-vs-navy-odds-how-bet-army-navy-claim-over-2000-bonuses"
     },
     {
-     "title": "Jamie Kennedy blasts Hollywood stars as ‘f---ing liars’ for turning on Trump after kissing up to him for years",
-     "summary": "Actor and comedian Jamie Kennedy called out Hollywood's \"hypocrisy\" on his podcast, saying celebrities loved Donald Trump until he ran for president.",
-     "pubDate": "2026-12-12T15:27:53.000Z",
-     "link": "https://www.foxnews.com/entertainment/jamie-kennedy-blasts-hollywood-stars-f-ing-liars-turning-trump-after-kissing-up-him-years"
+     "title": "Latest Bet365 Bonus Code Unlocks $200 in Time for UFC 335: Oliveira vs Lopes",
+     "summary": "The bet365 welcome offer gives new users $200 in bonus bets, win or lose, with a $10 bet on any UFC 335 fight, including Oliveira vs Lopes.",
+     "pubDate": "2026-12-12T17:00:31.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/latest-bet365-bonus-code-unlocks-200-time-ufc-335-oliveira-vs-lopes"
     },
     {
-     "title": "Michael Strahan on the 127th Army-Navy Game, his military family and how this rivalry is second to none",
-     "summary": "Michael Strahan revealed his standing Army-Navy Game dinner bet with a Naval Academy friend, recalling his father's 82nd Airborne service and USAA's role.",
-     "pubDate": "2026-12-12T15:05:50.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/michael-strahan-127th-army-navy-game-military-family-rivalry-second-none"
+     "title": "Jimmy Stewart nearly quit Hollywood after WWII until 'It's a Wonderful Life' co-star changed his mind",
+     "summary": "Jimmy Stewart nearly quit Hollywood after World War II combat missions until Lionel Barrymore's pointed question kept him filming \"It's a Wonderful Life\".",
+     "pubDate": "2026-12-12T17:00:29.000Z",
+     "link": "https://www.foxnews.com/media/jimmy-stewart-nearly-quit-hollywood-after-wwii-wonderful-life-co-star-changed-his-mind"
     },
     {
-     "title": "Cruise passengers erupt when entitled vacationer hoards prime poolside deck space",
-     "summary": "A national etiquette expert weighs in after a Norwegian Gem passenger reportedly turned lounge chairs on their sides to fence off pool space on a trip. The activity could be a safety hazard.",
-     "pubDate": "2026-12-12T15:04:53.000Z",
-     "link": "https://www.foxnews.com/travel/cruise-passengers-erupt-entitled-vacationer-hoards-prime-poolside-deck-space"
+     "title": "Alabama's Kalen DeBoer executes Hail Mary that may save his job while offering lifeline to another",
+     "summary": "Kalen DeBoer appears to have poached Charlie Weis Jr. from Lane Kiffin's LSU as Alabama football's new offensive coordinator, keeping QB Keelon Russell.",
+     "pubDate": "2026-12-12T16:52:39.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/alabamas-kalen-deboer-executes-hail-mary-save-job-lifeline-another"
     },
     {
-     "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
-     "summary": "Israel's new government is advancing President Donald Trump's Middle East agenda and reversing settler policies, but experts warn a reset takes more.",
-     "pubDate": "2026-12-12T15:00:33.000Z",
-     "link": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances"
+     "title": "Holiday market vendor exposed for using jarred Alfredo sauce in $21 cheese wheel pasta",
+     "summary": "Viral TikTok video exposes Cheese Wheel Pastas at Boston's Snowport Holiday Market for using jarred Ragu Alfredo sauce in its $21 fettuccine dish.",
+     "pubDate": "2026-12-12T16:51:57.000Z",
+     "link": "https://www.foxnews.com/food-drink/holiday-market-vendor-exposed-using-jarred-alfredo-sauce-21-cheese-wheel-pasta"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Federal prosecutors compare Mangione's murder to terrorism, call him 'profoundly dangerous'",
+     "summary": "Federal prosecutors compare Luigi Mangione's murder of UnitedHealthcare CEO Brian Thompson to terrorism, citing copycat murders and seeking life in prison.",
+     "pubDate": "2026-12-12T16:20:37.000Z",
+     "link": "https://www.foxnews.com/us/federal-prosecutors-compare-mangione-murder-terrorism-call-profoundly-dangerous"
+    },
     {
      "title": "Florida police officer accused of misusing Flock cameras hundreds of times to track women he dated",
      "summary": "Former Vero Beach police officer Chayse Allen Hatfield is accused of using Flock camera access to track women he dated, prompting criminal investigation.",
@@ -303,12 +309,6 @@
      "summary": "NYC restaurants, including Cote Flatiron and Shota Omakase, are hosting fundraiser lunches for the family of Chinese chef Jie Cai \"Jacky\" Liang.",
      "pubDate": "2026-12-12T00:55:25.000Z",
      "link": "https://www.foxnews.com/us/nyc-chefs-rally-raise-money-family-jie-cai-jacky-liang-chinese-chef-fatally-beaten-subway"
-    },
-    {
-     "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
-     "summary": "Jie Cai \"Jacky\" Liang's family arrived in New York City from China after Donald Trump approved their U.S. visas, Mayor Zohran Mamdani said Friday.",
-     "pubDate": "2026-12-12T00:10:13.000Z",
-     "link": "https://www.foxnews.com/us/family-slain-subway-victim-jacky-liang-arrives-nyc-trump-approves-visas-mamdani-says"
     }
    ]
   },
@@ -356,10 +356,10 @@
      "link": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735"
     },
     {
-     "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
-     "summary": "A lunch order sparks etiquette discussions, a former president receives an apology, and Israel holds a crucial vote.",
-     "pubDate": "2026-12-12T10:15:00.000Z",
-     "link": "https://www.nbcnews.com/news/news-quiz/2028-election-long-covid-news-quiz-rcna613931"
+     "title": "Massive explosions at Serbian defense facility kill 11, injure 1,600",
+     "summary": "A powerful explosion ripped through an ​area housing a chemical ‌industrial compound that includes an explosives factory in Belgrade ​early on Saturday, with ​the blast heard for ⁠kilometres around.",
+     "pubDate": "2026-12-12T07:16:52.000Z",
+     "link": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184"
     }
    ]
   },
@@ -447,28 +447,28 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUEQ2RGFJZUtqV1lQQ18wTjB4Qk9CaTBIUG5IRmxhSzF6QlJ3Mm91MUpiZV81eUJaM3VGTDR4cGFpWG9PWUwtVE1yTEtRQ2pzRG5KdnlHRnJvdzFyWnNkckhfaHVvdER6aHJEQWdaOUNVLThkOGw1S2daR0ZqYzU1THdaeUVpQTFRNHB3RUJSdjcwNkRxMXhUbHZlWlJPUGNqcTI2My1R?oc=5"
     },
     {
+     "title": "Bruins' Nikita Zadorov out at least two months with forearm fracture",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T15:47:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMzZvNThKRUZuSVR3UDY4MkxtWVA5NzlyTXhsQy1TZzhLVmpQNzNwNkw0aFViSDU1ekpfejRLdDhqdExMZVJCMHh6RW1Dd1JTLURZMjZQTHQ2R2VCN2FmV3RybHRyRnBDa1lDRlRSbTRoWTNNUlZHdHJhZGtMZDdBWXU4bXlYbEVwWGZKR1Q4dnp6M3VZNTJz?oc=5"
+    },
+    {
      "title": "Inter Milan drop Yann Bisseck from squad after reported car crash",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T14:21:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFFJaGROeExmM2pvRnlDdDc5Mm5VZUtWQUpYQ1RjMlpCd3lCUkFpQUJNVnFBOWJvRlRUcFJJTG9ubjlMbkJpVjYwODl4aEJMT2pMVHIzbExVM3NiTjhLYTFrOWZXelcyZ201S0QtQTRGRWI0cHdhbmh0YjdMSl9nYy1wbjJzVWhGSEE?oc=5"
     },
     {
+     "title": "WWE Wrestlepalooza 2026: Zayn retains; The 946 defeat Rollins and Punk",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T14:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUdYSHF0SzJNT29yNEtUVjZENGI2SjhYMzNRX2hYUkZhb0xpUkExMF9qNUhHVXJ2aXlYZmVwZkFVSlNvTlVHcGJ4NGh5cE9fTEl4b3JPTVgtSE4wZTE4ZVM5dXp4TFBSMUlxYW1tS0dvNFhlUFgxQmx3eE10U1c3RDNRQnNlYVpscGMzdmpSTEkxT1Mw?oc=5"
+    },
+    {
      "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T11:40:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSHg1NHpnWWtWcFA0WGxESzcxT0EwcWpWYjB6d203OWRNN2lZNWtjUWg5N2hTdTlrakNIYWc5VzRVVFFXNGQwV0Q0NVp4SjQtWnRGN3lEWjRXNUcxYUFDSTN3bEhRZDNDUEpIM2I3RlZqOUtaSUE5SnRneHlYQUFPRDdORnk1MzE1cjNJNWVVaS1vUmIxU2hhcDVlM2JvcU1q?oc=5"
-    },
-    {
-     "title": "Bowl season is here, and there are plenty of reasons to watch",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T12:30:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHpJSnVZYVVHX05ZNEtYc2JTYUZXeFdydGwyV1BPdHdnTG5Za2l0VXY2RnVTSHd0Q0k3OEU2RW92d1dvQm9pNjBfTWl3SnpUWDh5Um1tQ0IzSjJUeF91YnU1TVNkTFJDY3NYbU9Ma0JNR2pURGFuaXd0ZVpFRWVvMA?oc=5"
-    },
-    {
-     "title": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T12:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXdMSVBLalJXcGg2TEhSWnNJQlJSMTZYbmYtZGFqX2UzQUJwYjZCbTBVTTdwZDBuZDRMbGpna21MbHpOUm9lNVN1RUgxQW91a3B2c1pac1BHd1o5bHJTNXNpdk9fWUlRWWVGRzBVS2d3NFpaaFE1Smt2aEZ2UU92ZzZDSF9Udnp5UlZEcVJ4Z3p6Ti1TZklBcFd6Rk5VLWFRYUxv?oc=5"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Spurs fall to Celtics in NBA Cup final, miss out on bigger payday. See the photos",
-     "summary": "The Spurs fell to the Celtics in the NBA Cup final, losing out on a bigger payout and valuable momentum as Harper and Wembanyama fail to carry San Antonio to victory.",
-     "pubDate": "2026-12-12T16:17:54.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/spurs-fall-celtics-nba-cup-161754501.html"
+     "title": "Suwarso: ‘Como and Serie A enormous potential, look at Manchester United’",
+     "summary": "Como President Mirwan Suwarso explains why Serie A ought to be huge to avoid ‘the logical conclusion’ of a European Super League, compares their investment to Netflix and Manchester United.The Ind...",
+     "pubDate": "2026-12-12T17:24:00.000Z",
+     "link": "https://sports.yahoo.com/sports-business/articles/suwarso-como-serie-enormous-potential-172400371.html"
     },
     {
-     "title": "Málaga vs Barcelona, La Liga: TV & Streaming, Live Updates",
-     "summary": "Join us for another Barcelona La Liga adventure!",
-     "pubDate": "2026-12-12T16:16:39.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/m-laga-vs-barcelona-la-143000768.html"
+     "title": "Jim Nagy explains OU's approach to retention and the transfer portal",
+     "summary": "Jim Nagy says Oklahoma prioritizes retaining its players and building culture through high school recruiting.",
+     "pubDate": "2026-12-12T17:23:24.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/jim-nagy-explains-ous-approach-172324677.html"
     },
     {
-     "title": "“Can They Play For Us Tomorrow” – UConn Fans Delighted to See Paige Bueckers, Kaitlyn Chen in Practice Amid 7-4 Start",
-     "summary": "Paige Bueckers and Kaitlyn Chen returned to their former stomping grounds at UConn’s practice facility on Friday. Bueckers and Chen’s return gave the Huskies’ fans some peace amid their worst start since the 1991-92 season, at 7-4.",
-     "pubDate": "2026-12-12T16:16:27.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/play-us-tomorrow-uconn-fans-161627874.html"
+     "title": "Former NFL running back has CTE-like symptoms, wife reveals",
+     "summary": "Jenn Rainey posts message on social media.",
+     "pubDate": "2026-12-12T17:20:54.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/former-nfl-running-back-cte-030237987.html"
     },
     {
-     "title": "Confirmed Line-Ups: Manchester City vs Chelsea (Premier League)",
-     "summary": "Manchester City host Chelsea at the Etihad Stadium on Saturday evening in search of a response to Tuesday night's 2-1 Champions League defeat at Barcelona.Enzo Maresca's side were beaten at Spotify Ca...",
-     "pubDate": "2026-12-12T16:15:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/confirmed-line-ups-manchester-city-161500434.html"
+     "title": "Buffalo Bills Coach Gets Blasted Over Josh Allen Situation",
+     "summary": "Buffalo Bills quarterback Josh Allen is mired in one of his worst slumps in years, and no one seems to know what’s plaguing the reigning NFL MVP. Over his last six games, Allen has thrown seven touchdowns and eight interceptions, and he has completed under 60 percent of his passes in three of his last […] The post Buffalo Bills Coach Gets Blasted Over Josh Allen Situation appeared first on Gridir…",
+     "pubDate": "2026-12-12T17:20:49.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/buffalo-bills-coach-gets-blasted-172049287.html"
     },
     {
-     "title": "Bears Week 14 injury report vs. Dolphins: D’Andre Swift, Kyler Gordon both on injury report",
-     "summary": "The Chicago Bears received encouraging news on Wednesday: Kyler Gordon participated fully in practice after missing three games , and his progress is promising, but the final Week 14 injury report for Chicago brings a new concern: running back D’Andre Swift is still uncertain for the upcoming road game against the Miami Dolphins on Sunday. D’Andre […] The post Bears Week 14 injury report vs. Dolp…",
-     "pubDate": "2026-12-12T16:13:58.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/bears-week-14-injury-report-161358416.html"
+     "title": "Liverpool player ratings vs Leeds United: Florian Wirtz shows flashes but Reds frustrated in Anfield stalemate",
+     "summary": "Liverpool were held to a goalless draw by a resilient Leeds United side at Anfield, failing to capitalise on a significant advantage in expected goals. Despite 18 shots and the creative efforts of Florian Wirtz, the Reds could not find a way past an inspired James Trafford.",
+     "pubDate": "2026-12-12T17:19:03.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/liverpool-player-ratings-vs-leeds-171903126.html"
     },
     {
-     "title": "Wrestlepalooza: 6 big takeaways for CM Punk and Seth Rollins' unlikely alliance, 946's future and WWE's Gunther problem",
-     "summary": "The 946 closed out WWE Wrestlepalooza 2026 as big winners with a thunderous victory over CM Punk and Seth Rollins. Here's six big takeaways from a busy Saturday morning in Perth, Australia.",
-     "pubDate": "2026-12-12T16:13:54.000Z",
-     "link": "https://sports.yahoo.com/wrestling/article/wrestlepalooza-6-big-takeaways-for-cm-punk-and-seth-rollins-unlikely-alliance-946s-future-and-wwes-gunther-problem-161354908.html"
+     "title": "David Raum: Man United eyeing left-footed genius who captains RB Leipzig",
+     "summary": "RB Leipzig left-back David Raum was one of RB Leipzig’s standout players in their 1-1 draw against Manchester United.United were reportedly strongly linked with the German left-back last summer, but...",
+     "pubDate": "2026-12-12T17:19:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/david-raum-man-united-eyeing-171900863.html"
     }
    ]
   }
