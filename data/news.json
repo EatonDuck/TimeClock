@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:32:16.738Z",
+ "generatedAt": "2026-12-12T12:37:09.468Z",
  "feeds": [
   {
    "source": "ABC",
@@ -33,10 +33,10 @@
      "link": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
     },
     {
-     "title": "Over 700 hundred injured after huge blast reported at explosives factory in Serbia",
-     "summary": "An enormous explosion has been reported at an explosives factory some 18 miles southwest of the Serbian capital city of Belgrade.",
-     "pubDate": "2026-12-12T11:00:17.000Z",
-     "link": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+     "title": "Employees at several large companies shut out from 401(k) access amid provider outage",
+     "summary": "Employees at several large companies have been shut out from 401(k) access amid an outage at Principal Financial Group.",
+     "pubDate": "2026-12-12T01:38:54.000Z",
+     "link": "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185"
     },
     {
      "title": "WATCH: Made in America: Wiffle balls still made by same company in Connecticut",
@@ -74,7 +74,7 @@
     {
      "title": "Cities are stepping up as a long-term solution to Colorado River crisis remains murky",
      "summary": "Some cities are taking action to reduce their reliance on the river and ensure their residents continue to have reliable water sources as a long-term solution to manage a dwindling supply of Colorado River water remains murky",
-     "pubDate": "2026-12-12T06:10:21.000Z",
+     "pubDate": "2026-12-12T11:50:25.000Z",
      "link": "https://abcnews.com/US/wireStory/cities-stepping-long-term-solution-colorado-river-crisis-138866822"
     },
     {
@@ -117,6 +117,18 @@
    ],
    "items": [
     {
+     "title": "Federal prosecutors seek life sentence for Luigi Mangione",
+     "summary": "In a court filing, federal prosecutors called for a life sentence for the murder of UnitedHealthcare CEO Brian Thompson.",
+     "pubDate": "2026-12-12T12:26:26.000Z",
+     "link": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/"
+    },
+    {
+     "title": "We traced the path of a bootleg weight-loss drug. Here's where it led.",
+     "summary": "CBS News obtained vials of retatrutide to try to answer an elusive question: Where is it coming from?",
+     "pubDate": "2026-12-12T12:08:49.000Z",
+     "link": "https://www.cbsnews.com/news/weight-loss-drug-retatrutide-source-investigation/"
+    },
+    {
      "title": "Several killed, 700 injured in Serbian explosives factory blast",
      "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia.",
      "pubDate": "2026-12-12T10:48:08.000Z",
@@ -139,18 +151,6 @@
      "summary": "The Senate on Friday passed a House-approved government funding bill before the shutdown deadline. The legislation now goes to President Trump for signature. Caitlin Huey-Burns reports.",
      "pubDate": "2026-12-12T02:12:00.000Z",
      "link": "https://www.cbsnews.com/video/senate-passes-house-approved-spending-bill-to-avoid-government-shutdown/"
-    },
-    {
-     "title": "Punch, the internet's favorite baby monkey, dies in Japan zoo",
-     "summary": "Punch, a baby monkey that became a viral sensation, clutching a soft toy after he was abandoned by his mother, has died at a zoo in Japan, officials say.",
-     "pubDate": "2026-12-12T01:46:24.000Z",
-     "link": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/"
-    },
-    {
-     "title": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead",
-     "summary": "One person was killed and a second person wounded in a shooting Friday at an Islamic center in Milwaukee. The 19-year-old suspect, who was shot and killed by an armed bystander, according to police, was wearing white supremacist symbols, four current and former law enforcement officials told CBS News. Ian Lee reports.",
-     "pubDate": "2026-12-12T01:45:14.000Z",
-     "link": "https://www.cbsnews.com/video/at-least-1-killed-in-shooting-at-islamic-center-in-milwaukee-police-say-suspect-dead/"
     }
    ]
   },
@@ -173,6 +173,12 @@
    ],
    "items": [
     {
+     "title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T05:51:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHhsdlVFYjNSa0s0RVhWcFYwT1hGVzRnOVB0R2Q2Tmo1RjBhck1JTWMtQUUydFhPdWtqV3A0SGhYUWlHNU14N2Nib0s4N01ER1R1OUNUN2JaVWQ5eHZrTlQzR3FYZ0lZb1E2bHdQVW5ZaTgzUDRKb1FzMUNoM2hpTmVCNzFLV0lTbk1IUGw3ZHQ5cTVnTXItWjFfRENVdDQ?oc=5"
+    },
+    {
      "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T02:54:00.000Z",
@@ -181,7 +187,7 @@
     {
      "title": "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T09:21:00.000Z",
+     "pubDate": "2026-12-12T11:48:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmZqb3VfakJWalp2WFAtQ0RudDI5cnlLWFUzQy00cG1vRDNHb2ppSGVfRUZ0d0NxLUQzcE0wd2p6ZGFXYXo5M1Z3MXZlU0hJTWg4bGtldU9LcHNoMzhUOHZCRk51bFV6cWdnS1NXSG9SdG13TFpvWDMwb1REVlp3NDg0Vnozc3VEOG5WWXFPb2ZYSkdDaVBJbGJQVWZROVQ1TUlDVA?oc=5"
     },
     {
@@ -201,12 +207,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T02:11:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPai12Rk9jc0dLVVJRVWhqZmNiMmdpUWRfakFJV3kzMFptaXJ5cVZKSFRiVmpocll1WXFVMkpPSVhmaC1fQzBUbE9KbTZ5SVAyLW15LUp1YmY4eEhtY0FmdVFoN3lQRnlTNGEtdjF4YUJIc2VBbFE2SFFoemNpc2s0OHJPUFA0OG1vLW5hV1VLU20tUW91SEdHNGducVVDcnpCN2dlSF83MmpuQWVL?oc=5"
-    },
-    {
-     "title": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T03:18:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjJQel9wQVdXakE4ZnZWdWx2bF9kZDEyMWc2d0VpZzlIWjNCU3pwOVVnUGIwOTRQUXdNSUdJbWY1VzdyOU85QVNlS3JzZlpCQWhoU1dQSEhwZHNZa2FWbmVmR0cwVzFnWWhXUThsdWs1RVJlMnRJRE1IVkpmS2l6RU5OdzRSR0d1WmpKeHFWaU9ycGl6Rnk1TnFrMGVXQmhy?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
-     "summary": "Aleksandar Vučić warns the Russia-Ukraine war likely won't end soon despite Donald Trump's peace efforts, pointing to spring 2027 as potentially decisive.",
-     "pubDate": "2026-12-12T11:00:48.000Z",
-     "link": "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace"
+     "title": "Rob Gronkowski: Bill Belichick coaching the Cowboys would be 'absolutely electric'",
+     "summary": "Rob Gronkowski said Bill Belichick is meant for the NFL and would love to see him pair with Jerry Jones in Dallas if Brian Schottenheimer is let go.",
+     "pubDate": "2026-12-12T12:18:57.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/rob-gronkowski-bill-belichick-coaching-cowboys-absolutely-electric"
     },
     {
-     "title": "GLP-1 dining trend is 'quicker path' to processed food, restaurant owner warns",
-     "summary": "Kathy Fang, owner of Fang and House of Nanking, says GLP-1 weight-loss drugs are shrinking restaurant portion sizes and threatening family-style dining. She spoke to Fox News Digital.",
-     "pubDate": "2026-12-12T11:00:19.000Z",
-     "link": "https://www.foxnews.com/food-drink/glp-1-dining-trend-quicker-path-processed-food-restaurant-owner-warns"
+     "title": "No. 3 Texas Longhorns host No. 16 Miami Hurricanes in college basketball's marquee Saturday matchup",
+     "summary": "Miami Hurricanes bring a 9-2 record into a college basketball clash with the third-ranked Texas Longhorns, whose 10-0 start faces its toughest test yet.",
+     "pubDate": "2026-12-12T12:00:43.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/no-3-texas-longhorns-host-no-16-miami-hurricanes-college-basketball-marquee-saturday-matchup"
     },
     {
-     "title": "From decorated military career to accused murderer: Who is the husband charged in Arkansas socialite's death?",
-     "summary": "Garry Odom, 71, faces first-degree murder charges in Linda Beall's death after the couple attended a holiday charity gala in Garland County, Arkansas.",
-     "pubDate": "2026-12-12T11:00:09.000Z",
-     "link": "https://www.foxnews.com/us/decorated-military-career-accused-murderer-husband-charged-arkansas-socialite-death"
+     "title": "Kidnapping survivor Elizabeth Smart exposes predator 'red flags,' warns women to stop being polite to survive",
+     "summary": "Elizabeth Smart urges women to trust their gut instinct over politeness, warning that ignoring red flags could cost them their safety and their lives.",
+     "pubDate": "2026-12-12T12:00:42.000Z",
+     "link": "https://www.foxnews.com/us/kidnapping-survivor-elizabeth-smart-exposes-predator-red-flags-warns-women-stop-being-polite-survive"
     },
     {
-     "title": "Anti-white racism, rape allegation, residency questions cloud final two midterm races to decide House split",
-     "summary": "Gabe Firment's insurance deregulation record and Pat Moore's missed tax reform votes face scrutiny in Louisiana's 5th District runoff Saturday.",
-     "pubDate": "2026-12-12T11:00:09.000Z",
-     "link": "https://www.foxnews.com/politics/anti-white-racism-rape-allegation-residency-questions-cloud-final-two-midterm-races-decide-house-split"
+     "title": "Army vs. Navy Betting Preview: History, trends and picks for the 127th Army-Navy game",
+     "summary": "Army vs. Navy 2026 betting preview: series history, the famous under trend, line movement at MetLife Stadium and picks for the 127th Army-Navy Game.",
+     "pubDate": "2026-12-12T12:00:35.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/army-vs-navy-betting-preview-history-trends-picks-127th-army-navy-game"
     },
     {
-     "title": "Who goes next? Trump’s Cabinet faces exit pressure before Dem Senate takeover",
-     "summary": "Donald Trump is eyeing a replacement for Pete Hegseth as Venezuela strikes and prolonged Iran engagement raise questions about the Defense secretary.",
-     "pubDate": "2026-12-12T11:00:06.000Z",
-     "link": "https://www.foxnews.com/politics/trump-cabinet-faces-exit-pressure-dem-senate-takeover"
+     "title": "Andy Richter reveals how 'Elf' was almost a very different movie — and nearly wasn't made at all",
+     "summary": "Andy Richter's new book \"Elf Unwrapped\" reveals how close the Will Ferrell holiday classic came to never being made after seven years in limbo.",
+     "pubDate": "2026-12-12T12:00:33.000Z",
+     "link": "https://www.foxnews.com/media/andy-richter-reveals-elf-almost-very-different-movie-nearly-wasnt-made"
     },
     {
-     "title": "DEPROGRAMMED: She thought pro-lifers were ‘rabid, nasty, horrible, angry people.’ Then she became one",
-     "summary": "Retired OB/GYN Kathi Aultman says she once compared herself to serial killer Ted Bundy before her shift from pro-choice to pro-life advocate.",
-     "pubDate": "2026-12-12T11:00:01.000Z",
-     "link": "https://www.foxnews.com/media/deprogrammed-she-thought-pro-lifers-rabid-nasty-horrible-angry-people-then-she-became-one"
+     "title": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
+     "summary": "Progressive Rep. Ro Khanna backs a stock trading ban for officials while defending his family trust's trades flagged in a Georgetown University analysis.",
+     "pubDate": "2026-12-12T12:00:27.000Z",
+     "link": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Kidnapping survivor Elizabeth Smart exposes predator 'red flags,' warns women to stop being polite to survive",
+     "summary": "Elizabeth Smart urges women to trust their gut instinct over politeness, warning that ignoring red flags could cost them their safety and their lives.",
+     "pubDate": "2026-12-12T12:00:42.000Z",
+     "link": "https://www.foxnews.com/us/kidnapping-survivor-elizabeth-smart-exposes-predator-red-flags-warns-women-stop-being-polite-survive"
+    },
     {
      "title": "From decorated military career to accused murderer: Who is the husband charged in Arkansas socialite's death?",
      "summary": "Garry Odom, 71, faces first-degree murder charges in Linda Beall's death after the couple attended a holiday charity gala in Garland County, Arkansas.",
@@ -303,12 +309,6 @@
      "summary": "John Bolton may be isolated in a higher-security federal prison over fears Iran could target him after an alleged $300,000 IRGC murder-for-hire plot.",
      "pubDate": "2026-12-11T22:44:58.000Z",
      "link": "https://www.foxnews.com/us/iran-assassination-threats-soleimani-killing-land-bolton-high-security-prison"
-    },
-    {
-     "title": "Obama called out by Chinese social media users for silence on Jacky Liang's death",
-     "summary": "Barack Obama faces backlash on Chinese social media over his silence on Jacky Liang's fatal NYC subway beating, with posts drawing 50 million views.",
-     "pubDate": "2026-12-11T22:39:05.000Z",
-     "link": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
     }
    ]
   },
@@ -383,6 +383,12 @@
      "link": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164"
     },
     {
+     "title": "Federal prosecutors seek life sentence for Luigi Mangione",
+     "summary": "Federal prosecutors are urging a judge to sentence Luigi Mangione to life in prison over the killing of UnitedHealthcare CEO Brian Thompson.",
+     "pubDate": "2026-12-12T11:38:17.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190"
+    },
+    {
      "title": "Arizona bus driver accused of driving under the influence with kids on board",
      "summary": "An Arizona school bus driver is accused of driving under the influence with children on board after police received reports of reckless driving. The arrest comes amid calls for alcohol detection technology on school buses. NBC News' Dana Griffin reports.",
      "pubDate": "2026-12-12T01:50:50.000Z",
@@ -405,12 +411,6 @@
      "summary": "Prince Harry, Sam Altman, Angelina Jolie and a number of world leaders were among those whose passports were exposed online as a security researcher sought to identify flaws in the systems of several countries. NBC News’ Brian Cheung spoke to the hacker about what he did and why.",
      "pubDate": "2026-12-12T00:21:35.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/massive-international-hack-exposes-passports-of-world-leaders-275145285660"
-    },
-    {
-     "title": "The best gifts on Amazon come with fast, free shipping: Le Creuset, Breville, Ugg and more",
-     "summary": "This year, shop the best gifts on Amazon from brands like Apple, Lego, Carhartt and more.",
-     "pubDate": "2026-11-16T20:00:30.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/best-gifts-amazon-rcna609650"
     }
    ]
   }
@@ -435,6 +435,12 @@
    ],
    "items": [
     {
+     "title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T05:51:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHhsdlVFYjNSa0s0RVhWcFYwT1hGVzRnOVB0R2Q2Tmo1RjBhck1JTWMtQUUydFhPdWtqV3A0SGhYUWlHNU14N2Nib0s4N01ER1R1OUNUN2JaVWQ5eHZrTlQzR3FYZ0lZb1E2bHdQVW5ZaTgzUDRKb1FzMUNoM2hpTmVCNzFLV0lTbk1IUGw3ZHQ5cTVnTXItWjFfRENVdDQ?oc=5"
+    },
+    {
      "title": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T02:54:00.000Z",
@@ -443,7 +449,7 @@
     {
      "title": "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T09:21:00.000Z",
+     "pubDate": "2026-12-12T11:48:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmZqb3VfakJWalp2WFAtQ0RudDI5cnlLWFUzQy00cG1vRDNHb2ppSGVfRUZ0d0NxLUQzcE0wd2p6ZGFXYXo5M1Z3MXZlU0hJTWg4bGtldU9LcHNoMzhUOHZCRk51bFV6cWdnS1NXSG9SdG13TFpvWDMwb1REVlp3NDg0Vnozc3VEOG5WWXFPb2ZYSkdDaVBJbGJQVWZROVQ1TUlDVA?oc=5"
     },
     {
@@ -463,12 +469,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T02:11:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPai12Rk9jc0dLVVJRVWhqZmNiMmdpUWRfakFJV3kzMFptaXJ5cVZKSFRiVmpocll1WXFVMkpPSVhmaC1fQzBUbE9KbTZ5SVAyLW15LUp1YmY4eEhtY0FmdVFoN3lQRnlTNGEtdjF4YUJIc2VBbFE2SFFoemNpc2s0OHJPUFA0OG1vLW5hV1VLU20tUW91SEdHNGducVVDcnpCN2dlSF83MmpuQWVL?oc=5"
-    },
-    {
-     "title": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T03:18:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjJQel9wQVdXakE4ZnZWdWx2bF9kZDEyMWc2d0VpZzlIWjNCU3pwOVVnUGIwOTRQUXdNSUdJbWY1VzdyOU85QVNlS3JzZlpCQWhoU1dQSEhwZHNZa2FWbmVmR0cwVzFnWWhXUThsdWs1RVJlMnRJRE1IVkpmS2l6RU5OdzRSR0d1WmpKeHFWaU9ycGl6Rnk1TnFrMGVXQmhy?oc=5"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "'He just kept calling himself Roger Federer': Nathan Lyon on Virat Kohli's Adelaide masterclass",
-     "summary": "Nathan Lyon said Virat Kohli played him very well during that match and gave him several challenges to deal with. Kohli scored 115 and 141 in the Test, which was also his first match as India's Test captain. The 2014 Adelaide Test was Kohli's first match as India's Test captain.",
-     "pubDate": "2026-12-12T11:26:00.000Z",
-     "link": "https://sports.yahoo.com/cricket/articles/just-kept-calling-himself-roger-112600694.html"
-    },
-    {
      "title": "Patricia steps down at Ohio State; no buyout required",
      "summary": "He is the third member of OSU’s coaching staff to leave this offseason, joining safeties coach Matt Guerrieri (Florida State) and special teams assistant Rob Keys (Lenoir-Rhyne).",
-     "pubDate": "2026-12-12T11:20:53.000Z",
+     "pubDate": "2026-12-12T12:31:02.000Z",
      "link": "https://sports.yahoo.com/college-football/articles/patricia-steps-down-ohio-state-152425209.html"
     },
     {
-     "title": "Rachel Nichols shares NBA Commissioner Adam Silver’s SuperSonics assurances to Seattle",
-     "summary": "With Seattle reportedly set to get an NBA franchise again when the next expansion occurs, Adam Silver has said they will also get their SuperSonics back and more. The Seattle SuperSonics had one of the most passionate fanbases in the NBA.",
-     "pubDate": "2026-12-12T11:20:00.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/rachel-nichols-shares-nba-commissioner-112000415.html"
+     "title": "Jeremy Pruitt could return to SEC, play at Tennessee in 2027",
+     "summary": "Former Tennessee football head coach Jeremy Pruitt could return to the SEC in 2027.",
+     "pubDate": "2026-12-12T12:30:44.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/jeremy-pruitt-could-return-sec-123044857.html"
     },
     {
-     "title": "Mauricio Pochettino sends message to Man United fans ahead of Crystal Palace clash",
-     "summary": "Mauricio Pochettino Tells Manchester United to Win the Race to BelieveManchester United are in a mess, and Mauricio Pochettino is not pretending otherwise. Results say one thing, the table says anothe...",
-     "pubDate": "2026-12-12T11:20:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-sends-message-man-112000669.html"
+     "title": "Fadima Tall develops into leader for Princeton, both in production and in locker room",
+     "summary": "The 6-foot-1 senior is averaging 17.7 points and 9.5 rebounds a game for the 10-3 Tigers",
+     "pubDate": "2026-12-12T12:26:00.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/fadima-tall-develops-leader-princeton-122600530.html"
     },
     {
-     "title": "Unnamed Bundesliga sides linked with Barcelona gem Abdelkarim",
-     "summary": "As reported by 'Sport', FC Barcelona prodigy Hamza Abdelkarim has received numerous loan offers in recent weeks.According to the Spanish portal's report, German and French clubs were among those expre...",
-     "pubDate": "2026-12-12T11:19:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/unnamed-bundesliga-sides-linked-barcelona-111900477.html"
+     "title": "No. 20 UConn men’s basketball vs. No. 5 Kansas | 8:00 p.m., FOX",
+     "summary": "Kansas comes to Storrs for a battle of the blue bloods.",
+     "pubDate": "2026-12-12T12:26:00.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/no-20-uconn-men-basketball-122600183.html"
     },
     {
-     "title": "Bengals News: Tyler Boyd wants to continue NFL career",
-     "summary": "A former Bengals standout wide receiver doesn’t want to see his playing days over, yet.",
-     "pubDate": "2026-12-12T11:17:00.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/bengals-news-tyler-boyd-wants-111700408.html"
+     "title": "AFC Pro Bowl: Browns that have the best chance to earn a roster spot",
+     "summary": "Cleveland Browns fans can vote once a day for Harold Fannin, Denzel Ward, Andre Szmyt, and rest of the Pro Bowl roster",
+     "pubDate": "2026-12-12T12:24:30.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/afc-pro-bowl-browns-best-122430731.html"
+    },
+    {
+     "title": "Mao Shimada wins Grand Prix Final as Japan sweeps women's podium",
+     "summary": "Minerva Hase and Nikita Volodin won the pairs' event despite a big mistake.",
+     "pubDate": "2026-12-12T12:23:21.000Z",
+     "link": "https://sports.yahoo.com/olympics/articles/mao-shimada-wins-grand-prix-122321515.html"
     }
    ]
   }
