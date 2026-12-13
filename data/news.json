@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T01:25:54.379Z",
+ "generatedAt": "2026-12-13T03:16:23.589Z",
  "feeds": [
   {
    "source": "ABC",
@@ -33,10 +33,10 @@
      "link": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
     },
     {
-     "title": "Employees at several large companies shut out from 401(k) access amid provider outage",
-     "summary": "Employees at several large companies have been shut out from 401(k) access amid an outage at Principal Financial Group.",
-     "pubDate": "2026-12-12T01:38:54.000Z",
-     "link": "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185"
+     "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
+     "summary": "Jeremiah Smith won the Heisman Trophy as college football’s top player, a coronation of the Ohio State wide receiver’s season that is also expected to make him one of the top picks in the NFL draft next year",
+     "pubDate": "2026-12-13T01:09:22.000Z",
+     "link": "https://abcnews.com/Sports/wireStory/ohio-state-receiver-jeremiah-smith-prohibitive-favorite-win-138871876"
     },
     {
      "title": "WATCH: Bringing millennial nostalgia back to life",
@@ -117,6 +117,12 @@
    ],
    "items": [
     {
+     "title": "This week on \"Sunday Morning\" (Dec. 13)",
+     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+     "pubDate": "2026-12-13T02:36:07.000Z",
+     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/"
+    },
+    {
      "title": "Army outduels Navy in 27-24 thriller",
      "summary": "A crowd of 82,312 filled MetLife Stadium, with the game taking place outside New York City to commemorate the 25th anniversary of the Sept. 11 attacks.",
      "pubDate": "2026-12-13T00:55:05.000Z",
@@ -145,20 +151,14 @@
      "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month.",
      "pubDate": "2026-12-12T20:18:37.000Z",
      "link": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/"
-    },
-    {
-     "title": "Jacky Liang's family arrives in U.S. as supporters rally nationwide",
-     "summary": "More than 100 rallies were held across the U.S. Saturday in support of Jacky Liang, the organizing nonprofit said.",
-     "pubDate": "2026-12-12T19:55:04.000Z",
-     "link": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/"
     }
    ]
   },
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": true,
-   "via": "google-news",
+   "ok": false,
+   "via": "previous-run",
    "count": 6,
    "tried": [
     {
@@ -168,7 +168,8 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": true
+     "ok": false,
+     "error": "HTTP 429"
     }
    ],
    "items": [
@@ -224,40 +225,40 @@
    ],
    "items": [
     {
-     "title": "LAPD investigating after break-in at The Killers guitarist Dave Keuning's $17M Brentwood home",
-     "summary": "LAPD responded to a 911 call at Dave Keuning's Brentwood home as suspects fled in a burgundy Dodge Charger; the investigation remains ongoing.",
-     "pubDate": "2026-12-13T01:13:49.000Z",
-     "link": "https://www.foxnews.com/entertainment/lapd-investigating-break-in-at-the-killers-guitarist-dave-keunings-17m-brentwood-home"
+     "title": "Falcons elevate Daniel Jones to active roster due to injury to Michael Penix Jr",
+     "summary": "Daniel Jones is now backing up Andy Dalton with the Atlanta Falcons after Michael Penix Jr. landed on injured reserve, and the 29-year-old could see action soon.",
+     "pubDate": "2026-12-13T03:03:52.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/falcons-elevate-daniel-jones-active-roster-injury-michael-penix-jr"
     },
     {
-     "title": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
-     "summary": "Jeremiah Smith claimed the Heisman Trophy after a junior season with 94 catches, 1,572 receiving yards and 20 touchdowns for Ohio State football.",
-     "pubDate": "2026-12-13T01:02:06.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/ohio-state-superstar-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy"
+     "title": "Firefighters injured after fire trucks collide in New York City crash caught on camera",
+     "summary": "FDNY says 11 firefighters were hurt when two fire trucks collided in a Brooklyn intersection early Friday that was caught on surveillance video.",
+     "pubDate": "2026-12-13T02:58:18.000Z",
+     "link": "https://www.foxnews.com/us/firefighters-injured-fire-trucks-collide-new-york-city-crash-caught-camera"
     },
     {
-     "title": "Army defeats Navy 27-24 in thriller featuring Trump, Air Force One flyover and record field goal",
-     "summary": "The Army-Navy Game delivered a shootout at MetLife Stadium as Nolan Bartley nailed a record 53-yard field goal and Air Force One flew overhead.",
-     "pubDate": "2026-12-12T23:55:07.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/army-defeats-navy-27-24-thriller-featuring-trump-air-force-one-flyover-record-field-goal"
+     "title": "Mark Consuelos can't stop laughing after accidental sexual innuendo on 'Live with Kelly and Mark'",
+     "summary": "Mark Consuelos left Kelly Ripa laughing on \"Live with Kelly and Mark\" after an accidental sexual innuendo about heart rate and exercise left him in tears.",
+     "pubDate": "2026-12-13T02:55:17.000Z",
+     "link": "https://www.foxnews.com/entertainment/mark-consuelos-cant-stop-laughing-accidental-sexual-innuendo-live-kelly-mark"
     },
     {
-     "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
-     "summary": "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster.",
-     "pubDate": "2026-12-12T23:47:36.000Z",
-     "link": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return"
+     "title": "Jayson Tatum rejects NBA Cup banner, says Celtics rafters are for NBA titles",
+     "summary": "Jayson Tatum says the TD Garden rafters are reserved for NBA championships after he led the Boston Celtics past the San Antonio Spurs for the NBA Cup.",
+     "pubDate": "2026-12-13T02:47:51.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/jayson-tatum-rejects-nba-cup-banner-says-celtics-rafters-nba-titles"
     },
     {
-     "title": "Jennifer Lopez and her kids 'were sobbing' together after their emotions ‘exploded’ during Ben Affleck split",
-     "summary": "Jennifer Lopez opens up about an emotional sit-down with twins Max and Emme after her Ben Affleck divorce, with all three sobbing as feelings came out.",
-     "pubDate": "2026-12-12T23:31:06.000Z",
-     "link": "https://www.foxnews.com/entertainment/jennifer-lopez-kids-sobbing-emotions-exploded-ben-affleck-split"
+     "title": "Dude performs 'It's Raining Men' at halftime of high school hoops game in ruthless fantasy football punishment",
+     "summary": "A fantasy football punishment forced a last-place owner to sing \"It's Raining Men\" at the Norm Stewart Classic halftime, and a silent crowd made it brutal.",
+     "pubDate": "2026-12-13T02:10:08.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/dude-performs-its-raining-men-halftime-high-school-hoops-game-ruthless-fantasy-football-punishment"
     },
     {
-     "title": "Missing Texas mom may have been pushed off bridge after crash and eaten by alligators, prosecutor says",
-     "summary": "Louisiana district attorney says missing Texas mother Christin Munn-Holliday was likely eaten by alligators after her high-speed crash on the Atchafalaya Basin Bridge.",
-     "pubDate": "2026-12-12T23:25:06.000Z",
-     "link": "https://www.foxnews.com/us/missing-texas-mom-pushed-off-bridge-crash-eaten-alligators-prosecutor-says"
+     "title": "'Avengers: Doomsday' hero somehow finds a reason to dislike Raiders QB Fernando Mendoza",
+     "summary": "Danny Ramirez says his Marvel \"Avengers: Doomsday\" fame hasn't softened his high school football beef with Raiders quarterback Fernando Mendoza.",
+     "pubDate": "2026-12-13T01:45:11.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/avengers-doomsday-hero-finds-reason-dislike-raiders-qb-fernando-mendoza"
     }
    ]
   },
@@ -274,6 +275,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Firefighters injured after fire trucks collide in New York City crash caught on camera",
+     "summary": "FDNY says 11 firefighters were hurt when two fire trucks collided in a Brooklyn intersection early Friday that was caught on surveillance video.",
+     "pubDate": "2026-12-13T02:58:18.000Z",
+     "link": "https://www.foxnews.com/us/firefighters-injured-fire-trucks-collide-new-york-city-crash-caught-camera"
+    },
     {
      "title": "Missing Texas mom may have been pushed off bridge after crash and eaten by alligators, prosecutor says",
      "summary": "Louisiana district attorney says missing Texas mother Christin Munn-Holliday was likely eaten by alligators after her high-speed crash on the Atchafalaya Basin Bridge.",
@@ -303,12 +310,6 @@
      "summary": "Former Vero Beach police Officer Chayse Allen Hatfield is accused of using Flock camera access to track women he dated, prompting a criminal investigation.",
      "pubDate": "2026-12-12T13:00:19.000Z",
      "link": "https://www.foxnews.com/us/florida-police-officer-accused-misusing-flock-cameras-hundreds-times-track-women-he-dated"
-    },
-    {
-     "title": "Kidnapping survivor Elizabeth Smart exposes predator 'red flags,' warns women to stop being polite to survive",
-     "summary": "Elizabeth Smart urges women to trust their gut instinct over politeness, warning that ignoring red flags could cost them their safety and their lives.",
-     "pubDate": "2026-12-12T12:00:42.000Z",
-     "link": "https://www.foxnews.com/us/kidnapping-survivor-elizabeth-smart-exposes-predator-red-flags-warns-women-stop-being-polite-survive"
     }
    ]
   },
@@ -326,6 +327,12 @@
    ],
    "items": [
     {
+     "title": "Republicans win two House runoffs in Louisiana",
+     "summary": "Republicans won a pair of House runoffs in Louisiana Saturday, NBC News projects, flipping a seat they redrew earlier this year in redistricting and staving off any potential upset after a disappointing midterm cycle.",
+     "pubDate": "2026-12-13T02:53:32.000Z",
+     "link": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304"
+    },
+    {
      "title": "Volunteer security guard hailed as hero after deadly mosque attack",
      "summary": "A volunteer security guard is being hailed as a hero after he helped stop the gunman from Friday’s deadly shooting at a mosque in Milwaukee. NBC News’ Maggie Vespa reports.",
      "pubDate": "2026-12-13T00:13:42.000Z",
@@ -338,28 +345,22 @@
      "link": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252"
     },
     {
-     "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
-     "summary": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what caused the explosions. NBC News’ Hala Gorani reports.",
-     "pubDate": "2026-12-12T23:38:58.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
-    },
-    {
-     "title": "Congress avoids government shutdown",
-     "summary": "Congress avoids government shutdown",
-     "pubDate": "2026-12-12T14:26:45.000Z",
-     "link": "https://www.today.com/video/congress-avoids-government-shutdown-275166277894"
-    },
-    {
      "title": "Thousands march for chef who died after Brooklyn subway beating",
      "summary": "Thousands marched in cities across the nation on Saturday to remember Jacky Liang, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces. NBC News’ Valerie Castro reports.",
      "pubDate": "2026-12-12T23:45:11.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832"
     },
     {
-     "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
-     "summary": "A lunch order sparks etiquette discussions, a former president receives an apology, and Israel holds a crucial vote.",
-     "pubDate": "2026-12-12T10:15:00.000Z",
-     "link": "https://www.nbcnews.com/news/news-quiz/2028-election-long-covid-news-quiz-rcna613931"
+     "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+     "summary": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what caused the explosions. NBC News’ Hala Gorani reports.",
+     "pubDate": "2026-12-12T23:38:58.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
+    },
+    {
+     "title": "Pediatricians Advise Earlier Measles Vaccinations for Some Babies",
+     "summary": "The American Academy of Pediatrics announced new recommendations for families traveling with small children this holiday season, suggesting parents consider an early dose of the measles vaccines for some babies. NBC News medical contributor Dr. Natalie Azar joins TODAY to share the latest on the guidance as measles cases skyrocket across the country.",
+     "pubDate": "2026-12-10T13:20:05.000Z",
+     "link": "https://www.today.com/video/new-measles-guidance-suggests-earlier-vaccinations-for-babies-275020869748"
     }
    ]
   },
@@ -435,10 +436,28 @@
    ],
    "items": [
     {
-     "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+     "title": "Ohio State WR Jeremiah Smith adds Heisman Trophy to résumé",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T00:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzYtQjlVRUdXMnN6WmZBaHE1cXlBSHN5RUZzYi15LXJzMU8tZlBZQ3ZJS2ZTOWlFakFScTM3eVNGYXBvc2M4bFY4UG1PTk5NMmtMSUh2b0wwMXlsbHdmMnhYYzlfN3R2dnVCRTVTWU10Z1YzSmhhelEtTGhvTGg1NkFUVjBRWkNLX3lVVFNrYmZBRUtEVUltcHplYw?oc=5"
+     "pubDate": "2026-12-13T01:02:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlVjakZsN011MGRTNlloSnN0eVVDZFZOUU01VmFXbXlsSGJHVnZrNW9Hak16WmxqQ3Vxb0l0WEJZRTdhNUNHMHF5S21JRlRFUFhGZElvLXBMLWxPRWlTYlVaY2t0WFJndjFuN09ZZVpQS3ZMYTBOUTB3cUVpWC1wVlo1VzVzQlhuVU5tWVcxOFNpa0dqcnJRY0hHN05ESEhRbWxJRlV4OVNLZndFTlR5bmxSMA?oc=5"
+    },
+    {
+     "title": "New England Revolution beat Charlotte FC to reach 6th MLS Cup, seeks 1st title",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T01:41:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2dtVXBLZXVHUktjX09jd0MxdGZvZzF0QlZPRTdqeENSTmxEUVVaOEZsN1QwVm1ySkpsNlhNUUpTMk1YbndvVjl3RWE4ZGJpTEx0bk13V3hkQnpfdzFqV2FkYjJTZ3kxZ3BpQ2k0eE5NaUxNVllydmdZY3hGb2YzcG9tZ3lHZlhEX3FWWnBtYWsxRkhIYVF0WExfQ01hMjQxc0hLYk1zYzFpME1vdjFPbGVB?oc=5"
+    },
+    {
+     "title": "South Dakota vs. Tarleton State (Dec 12, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T01:01:27.000Z",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yRXpsRGUwTkJUVDlTYzNCSTQybWwxejBOQkVVYU9OYXRNQnBjbmJWNExNVTY2ZGo0NW40dVlKa0VSTGs1VFlMY2tXUFhXcmItRVRuYlRNRzdxWUJGX0dQbENHNFZhSWRsZHZv?oc=5"
+    },
+    {
+     "title": "Kansas vs. UConn (Dec 12, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T01:17:39.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rNVJBVUh1VU5TaEhoVGhPanpmZUR0MXFiRTdEWllYRUlPYkExdE8xQWd5RVpGUm9HdXhWeThWUGVRbjVpWGlEbTJpUUc2dGZ3M1YxN25nd1VjSWJSSmVkd19WR0l1UkhONWs1M3NybGtXMkRH?oc=5"
     },
     {
      "title": "Army 27-24 Navy (Dec 12, 2026) Game Recap",
@@ -447,28 +466,10 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45QW1JdzU0SHJTWUxoQzV2Z3I3ejVSM3piSmJtallSTlRWekpOR1VMNjlLOTVveHlPb1JTWW93NWZLSjlsRWFuNjVXa2VMcHdiaFdoZ2FDdlZKdlJmRktPakUzQVpVQ25kdkR6WQ?oc=5"
     },
     {
-     "title": "Reports: Michigan's Jake Dickert fires Kyle Whittingham's assistants",
+     "title": "Army beats Navy as teams combine for 5 TDs in offensive showcase",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T22:21:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUE0MFNvVFZTWEhoLVBmSzNxWlhIZ09veHZJTjFmQ2MzdmRrYWI0bGI2WE5iWXlWN0lSbzdaWERwbGlyYjI4U3RLNHdoMF9BMTZWcWFmVXhNTzF3aGZnRVgwdnBqQVBPYWsyRkY2RmplX0dfTWVmeUt2OFhsbmRVZFl1V2pPYUdCY2cwY0dkYXdvc0V6NmFvUGloUGs4S3dqUk45Z3c5V3VYaGNqUmFHWg?oc=5"
-    },
-    {
-     "title": "Darian Mensah's bow tie leads Heisman Trophy finalist fashion",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T23:30:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcnZTVjRkU3dsUGNqaXR6NVJwNUZXbjBPQkh1RnJxRnlaeVZYaGpXc2VzU01PWUpkS096NzJMM1NxQXM3dVg0U3lvNlNRM3dSeFlrRmJ0TWowUjR5aE4tMzRkS214eFVKZUdYb0gtR3cwSDQ0ZzNpWjlpTVdFb05ZNHREY1hlT2xMWE1SYU1fNWdERGtXQm9CQnJ2c3REYmJZZmc?oc=5"
-    },
-    {
-     "title": "Holt scores 40 points as No. 13 Arizona beats Tennessee Tech",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T21:49:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenk0OU1BWEVzSENSaWc4dWt6aXA5bGZoTmJqUWRDeE9YUTFSZXNycDhNWmpWSktzRlBRTEN3TU5fMUlqSWY1UTd4OTluMFJTUklsaFlUT05tQ21nNV9zX3RnamJET0k2eGpXQnEtLTF1VGtPemQzOUt0ejJQVjZld0lVX2pVMXBodWNEV0lOSlFEYnNTQzZycXdlTXp5NTJiN3U2Nmpnckpod2RoWmE5b2o5bVdnZS1uWXdBNGZB?oc=5"
-    },
-    {
-     "title": "Western Michigan hires ex-Notre Dame, LSU coach Brian Kelly",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T20:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWpuVlhQZTJuYl9zekwtZU51dTJKUG5zcnFUV2l0NFU1a1h0ZVJLdm1ZaDNmXzdTVnA0clB4aDV4TWdwbzc1RlZvV1hEd2x2OGFoQmVuYWZvbkkzWk91MHc5RUcyRVVjQThJQUI4Z0lKaldLLUlMbWhVTVlBYnl3SDJrZ01MTE5qck9pU3k2dGE2cU1iYUwtMmtsREpsV0dOV0xGc2xwVQ?oc=5"
+     "pubDate": "2026-12-12T23:31:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSWtpVENBVTdjdU1EcXZDa2hXRS02YTFnTGhjLV8xdHBwSHdKQTlEbjZrSTRJUHJGdGE3UXNValVqaGxEdzdiUFdYOEtONFBCX2h5aUpuY2tlVFp0UG5Md2dyLTlpZ2lEWmVyNmdiUUtBY1k0dHFRMVRVRW9BVTlXcTRSZEF0REI2dUtadEtfTjdNb1hnUjFPbVUwVlFpYnQtc2p1ag?oc=5"
     }
    ]
   },
@@ -486,28 +487,28 @@
    ],
    "items": [
     {
+     "title": "First two parts of Quarterback of the Future are up",
+     "summary": "For the 25th anniversary of the launch of PFT, I started posting a rewritten-for-the-hell-of-it version of Quarterback of the Future, my crappy football/sci-fi story that indirectly contributed to the detour into this world of covering the NFL every single day.",
+     "pubDate": "2026-12-13T02:13:28.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/first-two-parts-of-quarterback-of-the-future-are-up"
+    },
+    {
+     "title": "Chapter Sixty",
+     "summary": "Parker gathered the team on Monday morning in the classroom of the building by the practice field.",
+     "pubDate": "2026-12-13T01:58:35.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty"
+    },
+    {
+     "title": "Jeremiah Smith wins the 2026 Heisman Trophy",
+     "summary": "If he returns in 2027, Smith could match Archie Griffin as the only two-time winners.",
+     "pubDate": "2026-12-13T01:40:00.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy"
+    },
+    {
      "title": "Spencer Rattler is one the brink of being the fourth QB since 1950 to start 1-15",
      "summary": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft.",
      "pubDate": "2026-12-13T01:00:46.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15"
-    },
-    {
-     "title": "Eagles have a shot at a very specific scoring record",
-     "summary": "The Eagles have had a strange season — and a very strange couple of weeks.",
-     "pubDate": "2026-12-13T00:49:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-have-a-shot-at-a-very-specific-scoring-record"
-    },
-    {
-     "title": "NFC North teams are now 29-6 out of division, 36-13 overall",
-     "summary": "The four teams of the black-and-blue division continue to bruise and bloody the rest of the league.",
-     "pubDate": "2026-12-13T00:25:03.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-now-29-6-out-of-division-36-13-overall"
-    },
-    {
-     "title": "NFL Week 14 Injury Report: Jahmyr Gibbs, D'Andre Swift, Brock Bowers questionable for Week 14",
-     "summary": "Track the injuries to know around the NFL, all in one place.",
-     "pubDate": "2026-12-12T22:41:25.000Z",
-     "link": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring"
     }
    ]
   },
@@ -525,28 +526,28 @@
    ],
    "items": [
     {
+     "title": "First two parts of Quarterback of the Future are up",
+     "summary": "For the 25th anniversary of the launch of PFT, I started posting a rewritten-for-the-hell-of-it version of Quarterback of the Future, my crappy football/sci-fi story that indirectly contributed to the detour into this world of covering the NFL every single day.",
+     "pubDate": "2026-12-13T02:13:28.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/first-two-parts-of-quarterback-of-the-future-are-up"
+    },
+    {
+     "title": "Chapter Sixty",
+     "summary": "Parker gathered the team on Monday morning in the classroom of the building by the practice field.",
+     "pubDate": "2026-12-13T01:58:35.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty"
+    },
+    {
+     "title": "Jeremiah Smith wins the 2026 Heisman Trophy",
+     "summary": "If he returns in 2027, Smith could match Archie Griffin as the only two-time winners.",
+     "pubDate": "2026-12-13T01:40:00.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy"
+    },
+    {
      "title": "Spencer Rattler is one the brink of being the fourth QB since 1950 to start 1-15",
      "summary": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft.",
      "pubDate": "2026-12-13T01:00:46.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15"
-    },
-    {
-     "title": "Eagles have a shot at a very specific scoring record",
-     "summary": "The Eagles have had a strange season — and a very strange couple of weeks.",
-     "pubDate": "2026-12-13T00:49:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-have-a-shot-at-a-very-specific-scoring-record"
-    },
-    {
-     "title": "NFC North teams are now 29-6 out of division, 36-13 overall",
-     "summary": "The four teams of the black-and-blue division continue to bruise and bloody the rest of the league.",
-     "pubDate": "2026-12-13T00:25:03.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-now-29-6-out-of-division-36-13-overall"
-    },
-    {
-     "title": "Lions place LT Penei Sewell, LB Joe Bachie on injured reserve",
-     "summary": "The Lions placed left tackle Penei Sewell on injured reserve Saturday, the team announced.",
-     "pubDate": "2026-12-12T21:26:31.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-place-lt-penei-sewell-lb-joe-bachie-on-injured-reserve"
     }
    ]
   },
@@ -564,40 +565,40 @@
    ],
    "items": [
     {
-     "title": "Former Chiefs, Bengals player compares Zac Taylor to Andy Reid",
-     "summary": "A player who has worked under both compares Zac Taylor and Andy Reid.",
-     "pubDate": "2026-12-13T01:19:47.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/former-chiefs-bengals-player-compares-011947283.html"
+     "title": "Jeremiah Smith, Desmond Howard share moment after 2026 Heisman Trophy ceremony",
+     "summary": "As the celebration began after he won the Heisman Trophy, Ohio State wide receiver Jeremiah Smith shared a quick moment with Desmond Howard. The two shook hands shortly after the ceremony ended. Smith walked toward Howard and the two hugged, and Howard appeared to share a message with Smith. The Michigan great and ESPN analyst […]",
+     "pubDate": "2026-12-13T03:12:46.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-desmond-howard-share-031246865.html"
     },
     {
-     "title": "Miami signee Brysen Wright stuffs stat sheet in state final win",
-     "summary": "The future 'Cane doesn't report to Coral Gables for several weeks but had one of the biggest games of his career in Miami for final high school game.",
-     "pubDate": "2026-12-13T01:17:31.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/miami-signee-brysen-wright-stuffs-011731609.html"
+     "title": "Lundell scores only shootout goal as Panthers hang on to beat Red Wings 5-4",
+     "summary": "DETROIT (AP) — Anton Lundell scored in regulation and the shootout as the Florida Panthers won for the eighth time in 10 games, defeating the Detroit Red Wings 5-4 on Saturday night.Gustav Forsling had a goal and two assists for the Panthers.",
+     "pubDate": "2026-12-13T03:12:44.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/lundell-scores-only-shootout-goal-031244905.html"
     },
     {
-     "title": "Jeremiah Smith is Heisman winner. 4 moments that defined his season",
-     "summary": "Wide receiver Jeremiah Smith won the 2026 Heisman Trophy, becoming the third straight South Florida native to win it. These moments defined his season",
-     "pubDate": "2026-12-13T01:16:06.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-heisman-winner-4-011606405.html"
+     "title": "UFC 335 live blog: King Green vs. Jared Gordon 2",
+     "summary": "Follow UFC 335 live blog for King Green vs. Jared Gordon 2",
+     "pubDate": "2026-12-13T03:12:08.000Z",
+     "link": "https://sports.yahoo.com/mma/articles/ufc-335-live-blog-king-023652506.html"
     },
     {
-     "title": "Dan Orlovsky Breaks Silence on Tommy DeVito vs. Drake Maye ‘Debate’",
-     "summary": "Dan Orlovsky weighed in on the Patriots quarterback controversy.",
-     "pubDate": "2026-12-13T01:10:02.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/dan-orlovsky-breaks-silence-tommy-011002529.html"
+     "title": "Chivas Femenil's Apertura 2026 campaign comes to an end",
+     "summary": "Chivas Femenil put in a tremendous effort tonight at the Gigante de Acero, but fell by a single goal (2-1 on aggregate) to Rayadas de Monterrey in the second leg of the Apertura 2026 semifinals, bring...",
+     "pubDate": "2026-12-13T03:11:00.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/chivas-femenils-apertura-2026-campaign-031100872.html"
     },
     {
-     "title": "Jeremiah Smith wins Heisman Trophy",
-     "summary": "Ohio State wide receiver Jeremiah Smith won the 2026 Heisman Trophy on Saturday night. He defeated Utah quarterback Devon Dampier, Miami quarterback Darian Mensah and Wake Forest quarterback Gio Lopez for the award.",
-     "pubDate": "2026-12-13T01:09:07.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-wins-heisman-trophy-010907262.html"
+     "title": "Nugent-Hopkins scores in OT as Oilers beat Senators 1-0",
+     "summary": "Ryan Nugent-Hopkins scored at 1:07 of overtime to lift the Edmonton Oilers to a 1-0 win over the Ottawa Senators on Saturday night.Nugent-Hopkins took a shot off the back boards and beat Senators goalie Linus Ullmark shortside.",
+     "pubDate": "2026-12-13T03:10:58.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/nugent-hopkins-scores-ot-oilers-031058601.html"
     },
     {
-     "title": "Penguins find a way; goal breakdown and 3 stars",
-     "summary": "The Tampa Bay Lightning have been struggling without a handful of their top forwards and have gone eight straight games (now nine) without scoring more than two goals. The Pittsburgh Penguins did not have their best, but appeared to score a pair of power-play goals.",
-     "pubDate": "2026-12-13T01:09:02.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/penguins-way-goal-breakdown-3-010902532.html"
+     "title": "Player grades: Franz Wagner, Magic knock off Sixers in Philadelphia",
+     "summary": "Franz Wagner and the Orlando Magic knock off the Philadelphia 76ers as Philly suffered a third consecutive loss.",
+     "pubDate": "2026-12-13T03:09:39.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/player-grades-franz-wagner-magic-030939748.html"
     }
    ]
   }

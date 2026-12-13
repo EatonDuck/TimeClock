@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T01:25:50.172Z",
+ "generatedAt": "2026-12-13T03:16:19.310Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
@@ -8,6 +8,13 @@
    "title": "Washington State Defeats Runnin' Rebels 72-66 At Jack Jones Classic",
    "slug": "mens-basketball-washington-state-defeats-runnin-rebels-72-66-at-jack-jones-classic",
    "url": "https://unlvrebels.com/news/2026/12/12/mens-basketball-washington-state-defeats-runnin-rebels-72-66-at-jack-jones-classic",
+   "publishedAt": "2026-12-12T20:00:00.000Z",
+   "precise": false
+  },
+  {
+   "title": "Kacey Bingham Steps Down As UNLV Women's Soccer Coach",
+   "slug": "kacey-bingham-steps-down-as-unlv-womens-soccer-coach",
+   "url": "https://unlvrebels.com/news/2026/12/12/kacey-bingham-steps-down-as-unlv-womens-soccer-coach",
    "publishedAt": "2026-12-12T20:00:00.000Z",
    "precise": false
   },
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Runnin' Rebels Face Washington State In Jack Jones Classic Saturday",
+   "title": "Runnin' Rebels Face Washington State In Jack Jones Classic Saturday, published December 10, 2026",
    "slug": "mens-basketball-runnin-rebels-face-washington-state-in-jack-jones-classic-saturday",
    "url": "https://unlvrebels.com/news/2026/12/10/mens-basketball-runnin-rebels-face-washington-state-in-jack-jones-classic-saturday",
    "publishedAt": "2026-12-10T20:00:00.000Z",
