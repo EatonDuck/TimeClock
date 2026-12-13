@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T21:29:29.035Z",
+ "generatedAt": "2026-12-13T22:36:31.033Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Lee Majors, 'The Six Million Dollar Man' and 'The Fall Guy' star, dead at 87",
-     "summary": "Majors was known for TV shows including \"The Big Valley,\" \"The Six Million Dollar Man\" and \"The Fall Guy.\"",
-     "pubDate": "2026-12-13T21:28:25.000Z",
-     "link": "https://abcnews.com/GMA/Culture/lee-majors-star-tvs-million-dollar-man-fall/story?id=138883983"
+     "title": "Florida to get 1 to 3 inches of rain per hour as cross-country storm strikes",
+     "summary": "A powerful cross-country storm that started in the Pacific Northwest is prompting flash-flooding threats from Southeast Texas to the Florida panhandle.",
+     "pubDate": "2026-12-13T19:51:36.000Z",
+     "link": "https://abcnews.com/US/rain-flash-floods-strong-winds-slamming-south-heading/story?id=138884232"
     },
     {
      "title": "Family of skier killed in California avalanche files lawsuit against guides",
@@ -119,8 +119,20 @@
     {
      "title": "What to know as Trump prepares to host G20 summit at Doral resort",
      "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
-     "pubDate": "2026-12-13T20:53:50.000Z",
+     "pubDate": "2026-12-13T22:30:39.000Z",
      "link": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+    },
+    {
+     "title": "At least 14 dead, more than 1,700 injured in blasts at explosives factory",
+     "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+     "pubDate": "2026-12-13T22:23:37.000Z",
+     "link": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    },
+    {
+     "title": "Trump expected to meet with new Israeli prime minister, sources say",
+     "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+     "pubDate": "2026-12-13T22:07:45.000Z",
+     "link": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/"
     },
     {
      "title": "Judge orders D.C. golf course and park to remain open indefinitely",
@@ -139,18 +151,6 @@
      "summary": "The following is the transcript of the interview with Rep. Dan Crenshaw, Republican of Texas, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 13, 2026.",
      "pubDate": "2026-12-13T20:26:34.000Z",
      "link": "https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/"
-    },
-    {
-     "title": "Transcript: Sen. Tammy Duckworth on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-     "summary": "The following is the transcript of the interview with Sen. Tammy Duckworth, Democrat of Illinois, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 13, 2026.",
-     "pubDate": "2026-12-13T20:26:13.000Z",
-     "link": "https://www.cbsnews.com/news/tammy-duckworth-illinois-democrat-face-the-nation-transcript-12-13-2026/"
-    },
-    {
-     "title": "Transcript: Rep. Jim Himes on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-     "summary": "The following is the transcript of the interview with Rep. Jim Himes, Democrat of Connecticut, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 13, 2026.",
-     "pubDate": "2026-12-13T20:25:53.000Z",
-     "link": "https://www.cbsnews.com/news/jim-himes-connecticut-democrat-face-the-nation-transcript-12-13-2026/"
     }
    ]
   },
@@ -173,10 +173,10 @@
    ],
    "items": [
     {
-     "title": "Lions safety Chuck Clark ejected after throwing punches, then flips birds, chair",
+     "title": "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T19:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYUNLeWhJcWhxbzBoSHB5SVBBTUIxSHhqNlZYMEJ1Q3BlZHZrQWRuS1F3VmoyTm05Q3BFeUtjb3pBRWE4WWxpWFFPeGZRcGxBSHlxM2pHTDZQdVZab1hlWHR1OWVNNTZOZ1J6bDBDei1mdDNjRjNsX081WmFsSzZvTDBjVXRfRHpTb0h0ZXExUHVtZw?oc=5"
+     "pubDate": "2026-12-13T20:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSG1SYXpVazIwdHV4MWc4Tzh1ckNYdUlCc2l6WVUwUGFXS1EtU2x6MlM5dFZYWXlaMWpTaHFYd2xQSFZ3RTJOYkZrcU9QNnY1NjhLclVBRENvQnl4OHRVUXpPSmtIZWVmTkw1SW1HczF1UGNrakNpUjZVNTl2QmwxcEItamZEM1NUT0V1M0dWYlZzdw?oc=5"
     },
     {
      "title": "Italy taste rare World Cup success, beat Spain to win U17 title",
@@ -185,28 +185,28 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EUk05ekJNRWJfaHhkM3Z5akJqNGdjMTJmNHJQTTVuUTJaNWRrdFBYYUpxOGZFVXBCSW5OWjVncUpwZ1NzNENFWURtdXVlOUZpbW5ZR2hJYTQ3MGtqT08zSzFoRGprTmpyQzdfcHJMT2s4VUl2LThNaS1Ra2w?oc=5"
     },
     {
+     "title": "Maryland makes history, holds Mount St. Mary's scoreless in 1st half",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T18:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0MyamZxdjcyZ3ZXSTI1ZGhNU2VFWmNIMERJcVgwZlRRQ0FKVUt2bHBJcjVzRTQ0djU0RVdrdTNmbnhvRk94Zmg3X3FfdUl5YjNNYjBRZE1tYlh2dmtoS1ZDYVFrczg3RnhWS0dSNHotblVCN0VYSkpwRTJEMHQyS2lVM2c1c01RZjlCUUEyTXhjdzZROEotYWZoa3c0ZHM2akZLOTQxTGpfLVBqNTVsT3g4X0I5WFhHSzlj?oc=5"
+    },
+    {
+     "title": "Bears LB Devin Bush carted off field against Dolphins with knee injury",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T20:21:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmtyVG5GNEJNaE9EeEpSNmlDcE4tbld4VThaYVpQd21VVEFDREZBQWllMVUySzdUZFZHUEhYNEFuSHFNWVV6WFNYYkNiZWx0el9YX0xOQWJUbXpaeG5fWjlQRC1XWlFMeXEtcFBnd0pIbzRGc3pCLXV6RnA4MTBhNUh3aWFxaTRnQWZ1X3J3Z2hTQk0?oc=5"
+    },
+    {
      "title": "QB Julian Sayin to return to Ohio State on new deal",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T18:12:37.000Z",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOVJUWlBaaXpaT3YzTG91YkozdmFnNjg3OEQ1LWJQdDhzUlh4bU45ZG84Z040enhCSlRZOTVBQXREaHA5SlNaOGNzck4xTkJncDlVRUVwek1VejBqUkFqT0gxZWtyVzRnMGVzUGZ5RVQyRmZZS2t1cjZMbjU5U2tQTm1TaU1xRTR4YXZSZ1Rqenl0bEt4TVMzZ1BWaHJRcmRWYWNHc2VmamlPUGtj?oc=5"
     },
     {
-     "title": "Mikel Arteta: Arsenal players 'took ownership' for bad run as Bournemouth win stops the rot",
+     "title": "Arteta after Bournemouth win: Arsenal players 'took ownership' for bad run",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T17:40:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDNvUHFIRE1jQi12QmtBa2tycjhpSzJiY0hDNkh4WHE4WDZGaG9VTXJ4Y3pfd2lKY2RFNDgzMWxaeWtrMWRMT2NiNHZndW5ZV2hMNWl4d3h4V1VLWWYyeHFpWU12bE1mUURnSTBzYjllYThuQmNVejBKNnk0WmV6d1JYdy0xcG1qM3FJS3U5YTZmazhTeWV4Z2x3Zw?oc=5"
-    },
-    {
-     "title": "Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T20:03:17.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oS2F1cC1YeTg0QVRfbUE0bGdsOFUzREk5ZU10SzV2VHVVTGYtb0tIX20waDZBbnRpWVRENllSbDU0QXhiMm5aX05PVV95YzNFRnZIYm9VMl9OS0VLWE84NUFaYw?oc=5"
-    },
-    {
-     "title": "Sources: Patriots QB Tommy DeVito dealing with painful rib injury",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T16:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHd1djN4UktieGQzQ0ZLMXNYRlU1TTVWWXRNT012OUJkeUZUQmlRLUNqc0lSbm1sT0xxSTMtZk9qd2s3WS1CNEZCM2dKdnIwNFZHS25PN1dVYkdCUkhDWXFoZ3hHaVJGVkE0TzkzV1VKVVlhWFZpMTRORHpfeHRvQWRwdjZEcllENVBUeUFEbzhpRk85UlpwWEp2aGE?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
+     "title": "Nancy Pelosi says 'of course' she kept torn pieces of Trump's 2020 State of the Union speech",
+     "summary": "Former House Speaker Nancy Pelosi said she kept the torn pieces of President Donald Trump's 2020 State of the Union speech and will display them in the future.",
+     "pubDate": "2026-12-13T22:09:48.000Z",
+     "link": "https://www.foxnews.com/media/nancy-pelosi-says-course-kept-torn-pieces-trumps-2020-state-of-the-union-speech"
+    },
+    {
+     "title": "Bucks coach honors late Brandon Clarke by wearing his throwback Grizzlies jersey in emotional Memphis return",
+     "summary": "Taylor Jenkins returned to FedExForum in Brandon Clarke's Vancouver Grizzlies No. 15 jersey, telling reporters \"BC meant a lot to me\" on his first return.",
+     "pubDate": "2026-12-13T22:06:31.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/bucks-coach-honors-late-brandon-clarke-wearing-throwback-grizzlies-jersey-emotional-memphis-return"
+    },
+    {
+     "title": "Childhood sleep setup cuts prices for adults-only cruises, boutique hotels",
+     "summary": "Hotels, resorts and cruise ships are adding bunk beds as friend groups split one room to cut costs, with bachelorette parties fueling demand.",
+     "pubDate": "2026-12-13T21:49:42.000Z",
+     "link": "https://www.foxnews.com/travel/childhood-sleep-setup-cuts-prices-adults-only-cruises-boutique-hotels"
+    },
+    {
+     "title": "Travis Kelce scores crucial touchdown on Taylor Swift's birthday while pregnancy rumors persist",
+     "summary": "Did Travis Kelce show expecting dad energy? His twisting touchdown catch tied Rob Gronkowski's 107 receiving touchdowns, third all-time among tight ends.",
+     "pubDate": "2026-12-13T21:28:16.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/travis-kelce-scores-crucial-touchdown-taylor-swift-birthday-pregnancy-rumors-persist"
+    },
+    {
+     "title": "NBA's Trail Blazers promote drag queens alongside youth transition group for Pride Night game",
+     "summary": "The Portland Trail Blazers tapped New Avenues for Youth as Pride Night beneficiary, a group that offers chest binders and referrals for puberty blockers.",
+     "pubDate": "2026-12-13T21:24:00.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/nbas-trail-blazers-promote-drag-queens-alongside-youth-transition-group-pride-night-game"
+    },
+    {
      "title": "Maryland women go from losing by 42 to making NCAA history on the same court in less than 48 hours",
      "summary": "Maryland held Mount St. Mary's scoreless for an entire half, per ESPN Insights the first such Division I shutout, forcing 17 turnovers with 14 steals.",
      "pubDate": "2026-12-13T21:15:46.000Z",
      "link": "https://www.foxnews.com/outkick-sports/maryland-women-losing-42-making-ncaa-history-same-court-less-48-hours"
-    },
-    {
-     "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
-     "summary": "Russian President Vladimir Putin says the Sarmat missile system, dubbed Satan II, is on combat duty, claiming it can overcome all missile defense systems.",
-     "pubDate": "2026-12-13T21:15:05.000Z",
-     "link": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20"
-    },
-    {
-     "title": "NYC Mayor Zohran Mamdani calls out Republican Party's 'silence' after Milwaukee mosque shooting",
-     "summary": "NYC Mayor Zohran Mamdani blames normalized bigotry for the Milwaukee mosque shooting, saying GOP silence follows anti-Muslim rhetoric from officials.",
-     "pubDate": "2026-12-13T21:10:27.000Z",
-     "link": "https://www.foxnews.com/media/nyc-mayor-zohran-mamdani-calls-out-republican-party-silence-after-milwaukee-mosque-shooting"
-    },
-    {
-     "title": "College football might be trying to stop the biggest programs from stealing the best players",
-     "summary": "Power Four leaders are weighing a luxury tax modeled on Major League Baseball's system to penalize schools over the $21.6 million revenue-sharing cap.",
-     "pubDate": "2026-12-13T21:05:15.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/college-football-trying-stop-biggest-programs-stealing-best-players"
-    },
-    {
-     "title": "Lindsey Vonn undergoes surgery to remove cancer from eyelid, voices readiness to put 2026 behind her",
-     "summary": "Lindsey Vonn revealed bandages and a black eye on Instagram after surgery removed basal cell cancer cells from her eyelid, joking she lost a bar fight.",
-     "pubDate": "2026-12-13T20:55:58.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/lindsey-vonn-undergoes-surgery-remove-cancer-eyelid-voices-readiness-put-2026-behind-her"
-    },
-    {
-     "title": "DEA warns ‘pink cocaine’ can hide fentanyl as clubgoers gear up for New Year’s Eve celebrations",
-     "summary": "As New Year's Eve nears, the DEA warns \"pink cocaine,\" or \"tusi,\" often hides fentanyl, with Houston agents seizing 63 pounds worth nearly $500,000.",
-     "pubDate": "2026-12-13T20:27:55.000Z",
-     "link": "https://www.foxnews.com/us/dea-warns-pink-cocaine-can-hide-fentanyl-clubgoers-gear-up-new-years-eve-celebrations"
     }
    ]
   },
@@ -332,6 +332,12 @@
      "link": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767"
     },
     {
+     "title": "Trump set to meet with new Israeli PM Gadi Eisenkot",
+     "summary": "New Israeli Prime Minister Gadi Eisenkot is expected to meet with President Donald Trump at Mar-a-Lago next week, a senior White House official told NBC News.",
+     "pubDate": "2026-12-13T21:37:56.000Z",
+     "link": "https://www.nbcnews.com/politics/trump-administration/trump-set-meet-new-israeli-pm-gadi-eisenkot-rcna614366"
+    },
+    {
      "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
      "summary": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate animus” at this time.",
      "pubDate": "2026-12-13T14:00:06.000Z",
@@ -354,12 +360,6 @@
      "summary": "Rolling Stones frontman and rock legend Mick Jagger made a cameo appearance on “Saturday Night Live” for a holiday sketch in which he portrayed the Virgin Mary’s mother.",
      "pubDate": "2026-12-13T06:58:12.000Z",
      "link": "https://www.nbcnews.com/pop-culture/tv/mick-jagger-snl-appearance-virgin-mary-mother-robert-de-niro-rcna614287"
-    },
-    {
-     "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
-     "summary": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate animus” at this time.",
-     "pubDate": "2026-12-13T14:00:06.000Z",
-     "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682"
     }
    ]
   },
@@ -435,10 +435,10 @@
    ],
    "items": [
     {
-     "title": "Lions safety Chuck Clark ejected after throwing punches, then flips birds, chair",
+     "title": "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T19:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYUNLeWhJcWhxbzBoSHB5SVBBTUIxSHhqNlZYMEJ1Q3BlZHZrQWRuS1F3VmoyTm05Q3BFeUtjb3pBRWE4WWxpWFFPeGZRcGxBSHlxM2pHTDZQdVZab1hlWHR1OWVNNTZOZ1J6bDBDei1mdDNjRjNsX081WmFsSzZvTDBjVXRfRHpTb0h0ZXExUHVtZw?oc=5"
+     "pubDate": "2026-12-13T20:55:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSG1SYXpVazIwdHV4MWc4Tzh1ckNYdUlCc2l6WVUwUGFXS1EtU2x6MlM5dFZYWXlaMWpTaHFYd2xQSFZ3RTJOYkZrcU9QNnY1NjhLclVBRENvQnl4OHRVUXpPSmtIZWVmTkw1SW1HczF1UGNrakNpUjZVNTl2QmwxcEItamZEM1NUT0V1M0dWYlZzdw?oc=5"
     },
     {
      "title": "Italy taste rare World Cup success, beat Spain to win U17 title",
@@ -447,28 +447,28 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EUk05ekJNRWJfaHhkM3Z5akJqNGdjMTJmNHJQTTVuUTJaNWRrdFBYYUpxOGZFVXBCSW5OWjVncUpwZ1NzNENFWURtdXVlOUZpbW5ZR2hJYTQ3MGtqT08zSzFoRGprTmpyQzdfcHJMT2s4VUl2LThNaS1Ra2w?oc=5"
     },
     {
+     "title": "Maryland makes history, holds Mount St. Mary's scoreless in 1st half",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T18:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0MyamZxdjcyZ3ZXSTI1ZGhNU2VFWmNIMERJcVgwZlRRQ0FKVUt2bHBJcjVzRTQ0djU0RVdrdTNmbnhvRk94Zmg3X3FfdUl5YjNNYjBRZE1tYlh2dmtoS1ZDYVFrczg3RnhWS0dSNHotblVCN0VYSkpwRTJEMHQyS2lVM2c1c01RZjlCUUEyTXhjdzZROEotYWZoa3c0ZHM2akZLOTQxTGpfLVBqNTVsT3g4X0I5WFhHSzlj?oc=5"
+    },
+    {
+     "title": "Bears LB Devin Bush carted off field against Dolphins with knee injury",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T20:21:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmtyVG5GNEJNaE9EeEpSNmlDcE4tbld4VThaYVpQd21VVEFDREZBQWllMVUySzdUZFZHUEhYNEFuSHFNWVV6WFNYYkNiZWx0el9YX0xOQWJUbXpaeG5fWjlQRC1XWlFMeXEtcFBnd0pIbzRGc3pCLXV6RnA4MTBhNUh3aWFxaTRnQWZ1X3J3Z2hTQk0?oc=5"
+    },
+    {
      "title": "QB Julian Sayin to return to Ohio State on new deal",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T18:12:37.000Z",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOVJUWlBaaXpaT3YzTG91YkozdmFnNjg3OEQ1LWJQdDhzUlh4bU45ZG84Z040enhCSlRZOTVBQXREaHA5SlNaOGNzck4xTkJncDlVRUVwek1VejBqUkFqT0gxZWtyVzRnMGVzUGZ5RVQyRmZZS2t1cjZMbjU5U2tQTm1TaU1xRTR4YXZSZ1Rqenl0bEt4TVMzZ1BWaHJRcmRWYWNHc2VmamlPUGtj?oc=5"
     },
     {
-     "title": "Mikel Arteta: Arsenal players 'took ownership' for bad run as Bournemouth win stops the rot",
+     "title": "Arteta after Bournemouth win: Arsenal players 'took ownership' for bad run",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T17:40:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDNvUHFIRE1jQi12QmtBa2tycjhpSzJiY0hDNkh4WHE4WDZGaG9VTXJ4Y3pfd2lKY2RFNDgzMWxaeWtrMWRMT2NiNHZndW5ZV2hMNWl4d3h4V1VLWWYyeHFpWU12bE1mUURnSTBzYjllYThuQmNVejBKNnk0WmV6d1JYdy0xcG1qM3FJS3U5YTZmazhTeWV4Z2x3Zw?oc=5"
-    },
-    {
-     "title": "Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T20:03:17.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oS2F1cC1YeTg0QVRfbUE0bGdsOFUzREk5ZU10SzV2VHVVTGYtb0tIX20waDZBbnRpWVRENllSbDU0QXhiMm5aX05PVV95YzNFRnZIYm9VMl9OS0VLWE84NUFaYw?oc=5"
-    },
-    {
-     "title": "Sources: Patriots QB Tommy DeVito dealing with painful rib injury",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T16:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHd1djN4UktieGQzQ0ZLMXNYRlU1TTVWWXRNT012OUJkeUZUQmlRLUNqc0lSbm1sT0xxSTMtZk9qd2s3WS1CNEZCM2dKdnIwNFZHS25PN1dVYkdCUkhDWXFoZ3hHaVJGVkE0TzkzV1VKVVlhWFZpMTRORHpfeHRvQWRwdjZEcllENVBUeUFEbzhpRk85UlpwWEp2aGE?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Commanders rally for 22-19 overtime win over Texans",
-     "summary": "The Texans and Commanders entered Sunday's game with slim playoff hopes.",
-     "pubDate": "2026-12-13T21:23:52.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-rally-for-22-19-overtime-win-over-texans"
+     "title": "Saints have trailed in all 30 games coached by Kellen Moore, matching a record from 1943-45",
+     "summary": "Kellen Moore has coached 30 regular-season games with the Saints.",
+     "pubDate": "2026-12-13T22:23:45.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-have-trailed-in-all-30-games-coached-by-kellen-moore-matching-a-record-from-1943-45"
     },
     {
-     "title": "Lions improve to 10-3, beat Titans 31-24",
-     "summary": "Tennessee gave Detroit a little trouble, but the Lions were still able to come away with a 31-24 victory.",
-     "pubDate": "2026-12-13T21:18:43.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-improve-to-10-3-beat-titans-31-24"
+     "title": "Brock Purdy's second TD pass of the day gives 49ers 14-6 lead",
+     "summary": "The Rams and 49ers have each been in the red zone twice.",
+     "pubDate": "2026-12-13T22:18:35.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-second-td-pass-of-the-day-gives-49ers-14-6-lead"
     },
     {
-     "title": "Bengals survive the rain, beat the Chiefs 30-20",
-     "summary": "The Bengals ground out a win that moves them to 9-4 on the season.",
-     "pubDate": "2026-12-13T21:18:12.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-survive-the-rain-beat-the-chiefs-30-20"
+     "title": "Chuck Clark apologizes for his ejection, hopes his explanation prevents suspension",
+     "summary": "The Lions safety threw punches at Titans offensive lineman JC Latham in the second quarter.",
+     "pubDate": "2026-12-13T22:18:24.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuck-clark-apologizes-for-his-ejection-hopes-his-explanation-prevents-suspension"
     },
     {
-     "title": "Bears win in Miami to improve to 11-2, Dolphins fall to 1-12",
-     "summary": "The Dolphins were competitive, but the Bears did just enough to escape with a 29-23 win.",
-     "pubDate": "2026-12-13T21:13:06.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-win-in-miami-to-improve-to-11-2-dolphins-fall-to-1-12"
+     "title": "Bears LB Devin Bush on crutches after Sunday's win, S Cam Lewis in a boot",
+     "summary": "The Bears got a win on Sunday, but they have a couple of injuries to defensive starters to monitor as they head into Week 15.",
+     "pubDate": "2026-12-13T22:18:00.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-on-crutches-after-sundays-win-s-cam-lewis-in-a-boot"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Ravens blow another lead, Baker Mayfield leads Buccaneers to last-second win in Baltimore",
-     "summary": "Buccaneers quarterback Baker Mayfield threw four touchdown passes, including one on the last play of the game.",
-     "pubDate": "2026-12-13T21:27:18.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-blow-another-lead-baker-mayfield-leads-buccaneers-to-last-second-win-in-baltimore"
+     "title": "Saints have trailed in all 30 games coached by Kellen Moore, matching a record from 1943-45",
+     "summary": "Kellen Moore has coached 30 regular-season games with the Saints.",
+     "pubDate": "2026-12-13T22:23:45.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-have-trailed-in-all-30-games-coached-by-kellen-moore-matching-a-record-from-1943-45"
     },
     {
-     "title": "Commanders rally for 22-19 overtime win over Texans",
-     "summary": "The Texans and Commanders entered Sunday's game with slim playoff hopes.",
-     "pubDate": "2026-12-13T21:23:52.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-rally-for-22-19-overtime-win-over-texans"
+     "title": "Brock Purdy's second TD pass of the day gives 49ers 14-6 lead",
+     "summary": "The Rams and 49ers have each been in the red zone twice.",
+     "pubDate": "2026-12-13T22:18:35.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-second-td-pass-of-the-day-gives-49ers-14-6-lead"
     },
     {
-     "title": "Lions improve to 10-3, beat Titans 31-24",
-     "summary": "Tennessee gave Detroit a little trouble, but the Lions were still able to come away with a 31-24 victory.",
-     "pubDate": "2026-12-13T21:18:43.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-improve-to-10-3-beat-titans-31-24"
+     "title": "Chuck Clark apologizes for his ejection, hopes his explanation prevents suspension",
+     "summary": "The Lions safety threw punches at Titans offensive lineman JC Latham in the second quarter.",
+     "pubDate": "2026-12-13T22:18:24.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuck-clark-apologizes-for-his-ejection-hopes-his-explanation-prevents-suspension"
     },
     {
-     "title": "Bengals survive the rain, beat the Chiefs 30-20",
-     "summary": "The Bengals ground out a win that moves them to 9-4 on the season.",
-     "pubDate": "2026-12-13T21:18:12.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-survive-the-rain-beat-the-chiefs-30-20"
+     "title": "Bears LB Devin Bush on crutches after Sunday's win, S Cam Lewis in a boot",
+     "summary": "The Bears got a win on Sunday, but they have a couple of injuries to defensive starters to monitor as they head into Week 15.",
+     "pubDate": "2026-12-13T22:18:00.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-on-crutches-after-sundays-win-s-cam-lewis-in-a-boot"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Chargers score touchdown on first offensive drive after firing Mike McDaniel",
-     "summary": "The Chargers finally looked like the offense that was promised early in Week 14.",
-     "pubDate": "2026-12-13T21:23:34.000Z",
-     "link": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-score-touchdown-on-first-offensive-drive-after-firing-mike-mcdaniel-212334876.html"
+     "title": "How has Texas football fared in games against past Heisman Trophy winners?",
+     "summary": "Including bowl games, the Texas Longhorns are 7-13 all-time against Heisman Trophy winners in the year they won the award. What stats did they have vs. Texas?",
+     "pubDate": "2026-12-13T22:30:00.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/texas-football-fared-games-against-223000970.html"
     },
     {
-     "title": "Broncos vs. Jets: Week 14 Live Fan Discussion",
-     "summary": "Join Mile High Report to discuss the action from this Week 14 matchup between the Denver Broncos and New York Jets.",
-     "pubDate": "2026-12-13T21:22:27.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/broncos-vs-jets-week-14-174000608.html"
+     "title": "Texans report card: Grading Houston's performance in overtime loss to Washington Commanders",
+     "summary": "Grading the performance of the Texans' position groups and coaches in a loss to the Commanders that may deep-six any playoff hopes.",
+     "pubDate": "2026-12-13T22:27:18.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/texans-report-card-grading-houstons-222718619.html"
     },
     {
-     "title": "Instant analysis from the Dolphins' Week 14 loss to the Bears",
-     "summary": "The Miami Dolphins hosted the Chicago Bears on Sunday and lost. Here's what happened in this game.",
-     "pubDate": "2026-12-13T21:21:48.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/instant-analysis-dolphins-week-14-212148618.html"
+     "title": "What Merrimack HC Joe Gallo said about Michigan State following loss",
+     "summary": "Everything Merrimack head coach Joe Gallo had to say about Michigan State after the Spartans win on Saturday.",
+     "pubDate": "2026-12-13T22:26:30.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/merrimack-hc-joe-gallo-said-222630993.html"
     },
     {
-     "title": "Big run powers No. 7 LSU women to lopsided win over UH in Texas Children's Hoopfest",
-     "summary": "A dominant run to end the second quarter sent the seventh-ranked Tigers to a blowout win over the Cougars following a tight first quarter.",
-     "pubDate": "2026-12-13T21:21:21.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/big-run-powers-no-7-212121688.html"
+     "title": "😡 Allegri furious with DAZN, walks out of interview: what happened",
+     "summary": "Max Allegri refuses to give an interview to DAZN.The Livorno-born coach arrived at the post-match studio following Napoli-Milan, but as soon as he began speaking, he announced that he would not be ans...",
+     "pubDate": "2026-12-13T22:25:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/allegri-furious-dazn-walks-interview-222500392.html"
     },
     {
-     "title": "Shedeur Sanders shines as Browns spoil Stefanski's return to Cleveland with 27-13 win over Falcons",
-     "summary": "CLEVELAND (AP) — Shedeur Sanders set a franchise record by completing his first 16 passes, and the Cleveland Browns drilled the reeling Atlanta Falcons 27-13 on Sunday.During an improbable season marked by a series of late-game heroics, none was required this time by the Browns (8-5), who spoiled former head coach Kevin Stefanski's return to the place where he spent six seasons by taking control…",
-     "pubDate": "2026-12-13T21:20:47.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-shines-browns-spoil-212047818.html"
+     "title": "Game balls from the Saints 52-35 shootout loss at Panthers",
+     "summary": "A formerly lackluster New Orleans Saints passing game stepped up in a big way despite a playoff eliminating loss to the Carolina Panthers.",
+     "pubDate": "2026-12-13T22:24:48.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/game-balls-saints-52-35-222448053.html"
     },
     {
-     "title": "After firing Jim Mora Jr., Colorado State reportedly set to hire Montana State's Brent Vigen",
-     "summary": "Montana State is the defending FCS national champion and is a win away from a third straight national title game.",
-     "pubDate": "2026-12-13T21:20:45.000Z",
-     "link": "https://sports.yahoo.com/college-football/breaking-news/article/after-firing-jim-mora-jr-colorado-state-reportedly-set-to-hire-montana-states-brent-vigen-212045323.html"
+     "title": "Ohio State QB Julian Sayin to return for 2027 season, could face Oregon",
+     "summary": "Ohio State QB Julian Sayin announced that he will return to the Buckeyes for the 2027 season, which includes a showdown in Eugene against Oregon.",
+     "pubDate": "2026-12-13T22:24:24.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-julian-sayin-222424084.html"
     }
    ]
   }
