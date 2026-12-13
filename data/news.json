@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T07:28:59.005Z",
+ "generatedAt": "2026-12-13T09:18:04.638Z",
  "feeds": [
   {
    "source": "ABC",
@@ -66,28 +66,22 @@
    ],
    "items": [
     {
-     "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
-     "summary": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months",
-     "pubDate": "2026-12-13T05:35:02.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370"
+     "title": "Cities are stepping up as a long-term solution to Colorado River crisis remains murky",
+     "summary": "Some cities are taking action to reduce their reliance on the river and ensure their residents continue to have reliable water sources as a long-term solution to manage a dwindling supply of Colorado River water remains murky",
+     "pubDate": "2026-12-12T11:50:25.000Z",
+     "link": "https://abcnews.com/US/wireStory/cities-stepping-long-term-solution-colorado-river-crisis-138866822"
     },
     {
-     "title": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
-     "summary": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
-     "pubDate": "2026-12-13T05:04:56.000Z",
-     "link": "https://abcnews.com/US/wireStory/judge-blocks-trumps-dc-golf-redo-latest-setback-138881585"
+     "title": "Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90",
+     "summary": "Robert Singleton, an educator and civil rights activist who spearheaded the Freedom Rides as a University of California, Los Angeles student and later helped create the school’s Center for African American Studies, has died",
+     "pubDate": "2026-12-12T02:48:34.000Z",
+     "link": "https://abcnews.com/US/wireStory/robert-singleton-freedom-rider-shaped-african-american-studies-138863932"
     },
     {
-     "title": "Family of skier killed in California avalanche files lawsuit against guides",
-     "summary": "The family of one of nine backcountry skiers killed in an avalanche in California’s Sierra Nevada has filed a lawsuit alleging the guides failed to heed signs of unsafe conditions or concerns raised by members of the group",
-     "pubDate": "2026-12-13T04:25:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/family-backcountry-skier-killed-california-avalanche-files-lawsuit-138881305"
-    },
-    {
-     "title": "Off-duty border patrol officer fatally shot driver in San Francisco, police say",
-     "summary": "San Francisco police are investigating an event in which an off-duty Customs and Border Protection officer fatally shot a driver in the city Friday evening",
-     "pubDate": "2026-12-12T20:05:43.000Z",
-     "link": "https://abcnews.com/US/wireStory/off-duty-border-patrol-officer-fatally-shot-driver-138876101"
+     "title": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias",
+     "summary": "A federal judge has rejected Boston Marathon bomber Dzhokhar Tsarnaev’s bid to disqualify two jurors in his case, leaving his death sentence in place",
+     "pubDate": "2026-12-12T16:58:40.000Z",
+     "link": "https://abcnews.com/US/wireStory/boston-bombers-death-sentence-stands-after-judge-finds-138872463"
     },
     {
      "title": "Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack",
@@ -96,10 +90,16 @@
      "link": "https://abcnews.com/US/wireStory/milwaukee-mosque-urges-members-give-fear-opens-doors-138875304"
     },
     {
-     "title": "Nationwide rallies for NYC chef killed in brutal subway attack",
-     "summary": "Rallies, marches and vigils are being held across the country in honor of a Chinese immigrant who was brutally beaten to death by youths in the New York City subway, sparking global outrage",
-     "pubDate": "2026-12-12T19:06:24.000Z",
-     "link": "https://abcnews.com/US/wireStory/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-138873663"
+     "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+     "summary": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months",
+     "pubDate": "2026-12-13T05:35:02.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370"
+    },
+    {
+     "title": "Off-duty border patrol officer fatally shot driver in San Francisco, police say",
+     "summary": "San Francisco police are investigating an event in which an off-duty Customs and Border Protection officer fatally shot a driver in the city Friday evening",
+     "pubDate": "2026-12-12T20:05:43.000Z",
+     "link": "https://abcnews.com/US/wireStory/off-duty-border-patrol-officer-fatally-shot-driver-138876101"
     }
    ]
   },
@@ -157,8 +157,8 @@
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": false,
-   "via": "previous-run",
+   "ok": true,
+   "via": "google-news",
    "count": 6,
    "tried": [
     {
@@ -168,11 +168,22 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": false,
-     "error": "HTTP 503"
+     "ok": true
     }
    ],
    "items": [
+    {
+     "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T06:37:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWFER2ZsMGwzcE41VXBPaTlaOVZDMlRSMEt6bUVxMFdSdENOVHZiZC1idVNCNFB3blB4dUN1c1lhaDhTU2JfQ0hDY1pQMHBDUUZCbHhfdkxZSGZVVXNWZ2xBVXV3WnVzUi12ZHlLOVM2VHo3WlhpUVozdkNhZHJDa2lMdkd0MWVGQmcyOVJiVW14YkRZSVZ5VnBBSQ?oc=5"
+    },
+    {
+     "title": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T05:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjFjenczNjJQZHUwWXV1eUdpVEV5LTRnaGIyRUtZNkhuU3ZhZTByWXZSVlhRQV9GUnNkdlJaOUczcGFMNXkxb0U0RUYwSElpMUdlbVdKamViT1NleG5wRUs4eEpFdHBCRm53YjBncEVVX2pyMW9yckNpWV9JVFFZbVVuenhDdTFOWTdVMjM5YkpyNE8wYkpRRm1rRzZWUUhV?oc=5"
+    },
     {
      "title": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England",
      "summary": "Latest from ESPN",
@@ -180,34 +191,22 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGdBS2paOGFqWTJVUV9uaFZRallPMGRQNDI3QnY4cDhJaV9ndDQ2LXhEamJEWllQNUlGeVVXRjhaR2ctY2I3UDdSNHVzcDF2cVF2R0hIaHZCbXdfRDZiczNBRkZZMk5hQ0lIakNnMDRaQndhck1ydTluMmpLdlJIODd2QWJPZGk1WDlGR0wtZkpnZHRhRV9pV25BeWtTVVFWdW9ZaFZBdnd5ekhiWDZn?oc=5"
     },
     {
-     "title": "Alex Pereira KO's Sergei Pavlovich at UFC 335, back in heavyweight title hunt",
+     "title": "Sean Strickland to defend middleweight title vs. Nassourdine Imavov at UFC 337",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T04:55:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVh2NlllS2ZfZGsybEJHd25QWU5QaHd2bzZEZnlUS014SXZEamV6RzhzNUJSRThpX2ZrSEFvM0hkalQ3eGZwTVB2RFFqRW1kb2Vnc2JOa1NZeng5SGNGSTduZ1JzTW5wb1lvbXhZalpLTjJFeTNOSEEteHJJZ0JpZlY1VXMtbUVLNzlDdEJSeDN3bTVvTEtwQ0phcmo5RjA?oc=5"
+     "pubDate": "2026-12-13T04:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXJLWmlpQlpkODZiVk90aXV3STdWaDFaYWpRS0R0a2JaZTktWERTZ1RwZzVDU09YblZ1Q3RwdURLWDdUV1QwSlRJMHMyNGxKTHhxbDY2UEQ5enBhcFV2V3JlR2lxa1NVcmV2Nlo0c0I4dXpteUkwbTdOekpGb2N6OEp6X3VBRzVDVm9JTV9nVnZRNmR6X0ljNktKQ2I2V3hVUmVIRExn?oc=5"
     },
     {
-     "title": "Kentucky's Diallo hits 'dream' shot to beat rival Louisville",
+     "title": "Heat 104-98 Knicks (Dec 12, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T01:28:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVExQVpMLUVIeXU5ckVzbTU4Y0hxbDkxZ2JMeVlaSS05RC1BRm9SbGNsRHp3N1Vra3ljMHBMZnpadXhaeVBZT09XTFUzX3g1cEZCSFpUazctUFU1M3NrS1JERUstVW5SYXBYa2RJVkg0VkhKbW5CamZDSkJZc29XZUJvVjhUX2xmdDRORHFBSDRxaVJGdm9JZWJFOWhJdlhvRk1pMVpSMkVlaXhqSG15SDJiY1dOSnByQVE?oc=5"
+     "pubDate": "2026-12-13T04:18:51.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11MXBvOWl2eDVIeWpYUjlqYzZPdlZvc3NaeXl3RldIX1hqakd0Z2xaWV9ESlBZUURfc3lZVm5UeFhUSG1wQTZiRzY4ZHBzaXFhUTcxWnhOcnJER1k?oc=5"
     },
     {
-     "title": "Ohio State WR Jeremiah Smith adds Heisman Trophy to résumé",
+     "title": "Timberwolves 131-119 Suns (Dec 12, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T01:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlVjakZsN011MGRTNlloSnN0eVVDZFZOUU01VmFXbXlsSGJHVnZrNW9Hak16WmxqQ3Vxb0l0WEJZRTdhNUNHMHF5S21JRlRFUFhGZElvLXBMLWxPRWlTYlVaY2t0WFJndjFuN09ZZVpQS3ZMYTBOUTB3cUVpWC1wVlo1VzVzQlhuVU5tWVcxOFNpa0dqcnJRY0hHN05ESEhRbWxJRlV4OVNLZndFTlR5bmxSMA?oc=5"
-    },
-    {
-     "title": "South Dakota vs. Tarleton State (Dec 12, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T01:01:27.000Z",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yRXpsRGUwTkJUVDlTYzNCSTQybWwxejBOQkVVYU9OYXRNQnBjbmJWNExNVTY2ZGo0NW40dVlKa0VSTGs1VFlMY2tXUFhXcmItRVRuYlRNRzdxWUJGX0dQbENHNFZhSWRsZHZv?oc=5"
-    },
-    {
-     "title": "New England Revolution beat Charlotte FC to reach 6th MLS Cup, seeks 1st title",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T01:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2dtVXBLZXVHUktjX09jd0MxdGZvZzF0QlZPRTdqeENSTmxEUVVaOEZsN1QwVm1ySkpsNlhNUUpTMk1YbndvVjl3RWE4ZGJpTEx0bk13V3hkQnpfdzFqV2FkYjJTZ3kxZ3BpQ2k0eE5NaUxNVllydmdZY3hGb2YzcG9tZ3lHZlhEX3FWWnBtYWsxRkhIYVF0WExfQ01hMjQxc0hLYk1zYzFpME1vdjFPbGVB?oc=5"
+     "pubDate": "2026-12-13T04:46:55.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aV3hqcGllSkt5bUFVbUZqUGtYT254bnY4RnNjWjNhdF9wMFhya01FS3hBMF9iRVlzYjdWRHY2NHF6UU95T2tGbkk2RmhEcURpRFp3YWFydl8xLTg?oc=5"
     }
    ]
   },
@@ -224,6 +223,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Voting rights groups allege hidden motive in GOP bid to end noncitizen voting: ‘State-made artificial barrier’",
+     "summary": "Voting rights groups including Mi Familia Vota say the GOP targets Latino voters as the Supreme Court weighs Arizona's proof of citizenship laws.",
+     "pubDate": "2026-12-13T09:00:43.000Z",
+     "link": "https://www.foxnews.com/politics/voting-rights-groups-allege-hidden-motive-gop-bid-end-noncitizen-voting-state-made-artificial-barrier"
+    },
     {
      "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event",
      "summary": "Diego Lopes knocked out Charles Oliveira in just 58 seconds at UFC 335 in Las Vegas to claim the BMF belt, ending the year with a stunning finish.",
@@ -253,12 +258,6 @@
      "summary": "Drew Mestemaker is skipping Oklahoma State's Pop-Tarts Bowl against Clemson to enter the 2027 NFL draft, as scouts call him a consensus top-three pick.",
      "pubDate": "2026-12-13T03:25:34.000Z",
      "link": "https://www.foxnews.com/outkick-sports/major-domino-falls-highly-touted-qb-class-oklahoma-state-drew-mestemaker-officially-enters-nfl-draft"
-    },
-    {
-     "title": "Vance declares 'era of globalism is over,' challenges CEOs to put American workers first",
-     "summary": "JD Vance declared the \"era of globalism is over\" at the G20 summit, urging executives to bring manufacturing home and put American workers first.",
-     "pubDate": "2026-12-13T03:12:04.000Z",
-     "link": "https://www.foxnews.com/politics/vance-declares-era-globalism-over-challenges-ceos-put-american-workers-first"
     }
    ]
   },
@@ -420,8 +419,8 @@
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": false,
-   "via": "previous-run",
+   "ok": true,
+   "via": "google-news",
    "count": 6,
    "tried": [
     {
@@ -431,11 +430,22 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": false,
-     "error": "HTTP 503"
+     "ok": true
     }
    ],
    "items": [
+    {
+     "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T06:37:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWFER2ZsMGwzcE41VXBPaTlaOVZDMlRSMEt6bUVxMFdSdENOVHZiZC1idVNCNFB3blB4dUN1c1lhaDhTU2JfQ0hDY1pQMHBDUUZCbHhfdkxZSGZVVXNWZ2xBVXV3WnVzUi12ZHlLOVM2VHo3WlhpUVozdkNhZHJDa2lMdkd0MWVGQmcyOVJiVW14YkRZSVZ5VnBBSQ?oc=5"
+    },
+    {
+     "title": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T05:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjFjenczNjJQZHUwWXV1eUdpVEV5LTRnaGIyRUtZNkhuU3ZhZTByWXZSVlhRQV9GUnNkdlJaOUczcGFMNXkxb0U0RUYwSElpMUdlbVdKamViT1NleG5wRUs4eEpFdHBCRm53YjBncEVVX2pyMW9yckNpWV9JVFFZbVVuenhDdTFOWTdVMjM5YkpyNE8wYkpRRm1rRzZWUUhV?oc=5"
+    },
     {
      "title": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England",
      "summary": "Latest from ESPN",
@@ -443,34 +453,22 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGdBS2paOGFqWTJVUV9uaFZRallPMGRQNDI3QnY4cDhJaV9ndDQ2LXhEamJEWllQNUlGeVVXRjhaR2ctY2I3UDdSNHVzcDF2cVF2R0hIaHZCbXdfRDZiczNBRkZZMk5hQ0lIakNnMDRaQndhck1ydTluMmpLdlJIODd2QWJPZGk1WDlGR0wtZkpnZHRhRV9pV25BeWtTVVFWdW9ZaFZBdnd5ekhiWDZn?oc=5"
     },
     {
-     "title": "Alex Pereira KO's Sergei Pavlovich at UFC 335, back in heavyweight title hunt",
+     "title": "Sean Strickland to defend middleweight title vs. Nassourdine Imavov at UFC 337",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T04:55:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVh2NlllS2ZfZGsybEJHd25QWU5QaHd2bzZEZnlUS014SXZEamV6RzhzNUJSRThpX2ZrSEFvM0hkalQ3eGZwTVB2RFFqRW1kb2Vnc2JOa1NZeng5SGNGSTduZ1JzTW5wb1lvbXhZalpLTjJFeTNOSEEteHJJZ0JpZlY1VXMtbUVLNzlDdEJSeDN3bTVvTEtwQ0phcmo5RjA?oc=5"
+     "pubDate": "2026-12-13T04:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXJLWmlpQlpkODZiVk90aXV3STdWaDFaYWpRS0R0a2JaZTktWERTZ1RwZzVDU09YblZ1Q3RwdURLWDdUV1QwSlRJMHMyNGxKTHhxbDY2UEQ5enBhcFV2V3JlR2lxa1NVcmV2Nlo0c0I4dXpteUkwbTdOekpGb2N6OEp6X3VBRzVDVm9JTV9nVnZRNmR6X0ljNktKQ2I2V3hVUmVIRExn?oc=5"
     },
     {
-     "title": "Kentucky's Diallo hits 'dream' shot to beat rival Louisville",
+     "title": "Heat 104-98 Knicks (Dec 12, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T01:28:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVExQVpMLUVIeXU5ckVzbTU4Y0hxbDkxZ2JMeVlaSS05RC1BRm9SbGNsRHp3N1Vra3ljMHBMZnpadXhaeVBZT09XTFUzX3g1cEZCSFpUazctUFU1M3NrS1JERUstVW5SYXBYa2RJVkg0VkhKbW5CamZDSkJZc29XZUJvVjhUX2xmdDRORHFBSDRxaVJGdm9JZWJFOWhJdlhvRk1pMVpSMkVlaXhqSG15SDJiY1dOSnByQVE?oc=5"
+     "pubDate": "2026-12-13T04:18:51.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11MXBvOWl2eDVIeWpYUjlqYzZPdlZvc3NaeXl3RldIX1hqakd0Z2xaWV9ESlBZUURfc3lZVm5UeFhUSG1wQTZiRzY4ZHBzaXFhUTcxWnhOcnJER1k?oc=5"
     },
     {
-     "title": "Ohio State WR Jeremiah Smith adds Heisman Trophy to résumé",
+     "title": "Timberwolves 131-119 Suns (Dec 12, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T01:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlVjakZsN011MGRTNlloSnN0eVVDZFZOUU01VmFXbXlsSGJHVnZrNW9Hak16WmxqQ3Vxb0l0WEJZRTdhNUNHMHF5S21JRlRFUFhGZElvLXBMLWxPRWlTYlVaY2t0WFJndjFuN09ZZVpQS3ZMYTBOUTB3cUVpWC1wVlo1VzVzQlhuVU5tWVcxOFNpa0dqcnJRY0hHN05ESEhRbWxJRlV4OVNLZndFTlR5bmxSMA?oc=5"
-    },
-    {
-     "title": "South Dakota vs. Tarleton State (Dec 12, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T01:01:27.000Z",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yRXpsRGUwTkJUVDlTYzNCSTQybWwxejBOQkVVYU9OYXRNQnBjbmJWNExNVTY2ZGo0NW40dVlKa0VSTGs1VFlMY2tXUFhXcmItRVRuYlRNRzdxWUJGX0dQbENHNFZhSWRsZHZv?oc=5"
-    },
-    {
-     "title": "New England Revolution beat Charlotte FC to reach 6th MLS Cup, seeks 1st title",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T01:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2dtVXBLZXVHUktjX09jd0MxdGZvZzF0QlZPRTdqeENSTmxEUVVaOEZsN1QwVm1ySkpsNlhNUUpTMk1YbndvVjl3RWE4ZGJpTEx0bk13V3hkQnpfdzFqV2FkYjJTZ3kxZ3BpQ2k0eE5NaUxNVllydmdZY3hGb2YzcG9tZ3lHZlhEX3FWWnBtYWsxRkhIYVF0WExfQ01hMjQxc0hLYk1zYzFpME1vdjFPbGVB?oc=5"
+     "pubDate": "2026-12-13T04:46:55.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aV3hqcGllSkt5bUFVbUZqUGtYT254bnY4RnNjWjNhdF9wMFhya01FS3hBMF9iRVlzYjdWRHY2NHF6UU95T2tGbkk2RmhEcURpRFp3YWFydl8xLTg?oc=5"
     }
    ]
   },
@@ -566,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "De La Salle's hopes dashed by St. John Bosco's speed in state championship game",
-     "summary": "The De La Salle-Concord football team carried a 12-0 record and high hopes into the Open Division state championship game Saturday, but St. John Bosco-Bellflower proved too much, winning 69-28.",
-     "pubDate": "2026-12-13T07:22:53.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/la-salles-hopes-dashed-st-072253279.html"
+     "title": "Sri Lanka wins toss and bowls against India in first ODI",
+     "summary": "VISAKHAPATNAM, India (AP) — Sri Lanka Kusal Mendis won the coin toss and chose to bowl against India in the first cricket one-day international on Sunday.This is the first of a three-match series as both teams look to ramp up their preparations for the 2027 Cricket World Cup.",
+     "pubDate": "2026-12-13T09:10:43.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-bowls-091043420.html"
     },
     {
-     "title": "UFC 335 post-fight show: Reaction to Alex Pereira, Diego Lopes’ eye-opening knockouts",
-     "summary": "MMA Fighting reacts to the final UFC card of 2026",
-     "pubDate": "2026-12-13T07:21:34.000Z",
-     "link": "https://sports.yahoo.com/mma/articles/ufc-335-post-fight-show-072134684.html"
+     "title": "Sharks bring home winning streak into matchup with the Canucks",
+     "summary": "Vancouver Canucks (7-26-2, in the Pacific Division) vs. San Jose Sharks (15-18-3, in the Pacific Division)San Jose, California; Monday, 10 p.",
+     "pubDate": "2026-12-13T09:10:25.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/sharks-bring-home-winning-streak-091025881.html"
     },
     {
-     "title": "Gerard Martin’s masterclass, A bench rich in quality | Three takeaways from Malaga 0-6 Barcelona",
-     "summary": "With six goals past Malaga, Barcelona recorded the largest margin of their wins all season last night as Fermin Lopez, Karim Adeyemi, Gabriel Jesus and Raphinha all scored en route to the team’s mas...",
-     "pubDate": "2026-12-13T07:20:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/gerard-martin-masterclass-bench-rich-072000363.html"
+     "title": "Oilers take win streak into matchup with the Canadiens",
+     "summary": "Edmonton Oilers (24-7-4, in the Pacific Division) vs. Montreal Canadiens (16-12-6, in the Atlantic Division)Montreal, Quebec; Monday, 7:30 p.",
+     "pubDate": "2026-12-13T09:10:25.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/oilers-win-streak-matchup-canadiens-091025117.html"
     },
     {
-     "title": "Toni Martínez hat-trick rescues 10-man Alavés from 3-0 down in 3-3 draw at Levante",
-     "summary": "Toni Martínez completed his hat-trick from the spot deep in stoppage time, earning Alavés a 3-3 draw at Levante and cancelling out Petar Ratkov's treble. The result keeps Alavés unbeaten in seven g...",
-     "pubDate": "2026-12-13T07:18:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/toni-mart-nez-hat-trick-071800217.html"
+     "title": "Flyers take on the Panthers following Foerster's hat trick",
+     "summary": "Florida Panthers (20-10-3, in the Atlantic Division) vs. Philadelphia Flyers (11-17-6, in the Metropolitan Division)Philadelphia; Monday, 7 p.",
+     "pubDate": "2026-12-13T09:10:25.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/flyers-panthers-following-foersters-hat-091025445.html"
     },
     {
-     "title": "Quite a ‘bash’ on India debut: Ashton Turner stars as Big Bash lights up Chennai",
-     "summary": "Around 25,000 spectators, dressed in bright orange and red, created a festive atmosphere with bucket hats, colourful jerseys and boundary-side celebrations. Unlike an IPL night, the crowd had no fixed allegiance; Perth Scorchers and Melbourne Renegades were both applauded warmly, with boundaries and wickets drawing equal cheers.",
-     "pubDate": "2026-12-13T07:18:00.000Z",
-     "link": "https://sports.yahoo.com/cricket/articles/quite-bash-india-debut-ashton-071800000.html"
+     "title": "Maple Leafs in action against the Ducks after overtime win",
+     "summary": "Anaheim Ducks (15-16-3, in the Pacific Division) vs. Toronto Maple Leafs (12-16-5, in the Atlantic Division)Toronto; Sunday, 7 p.",
+     "pubDate": "2026-12-13T09:10:24.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/maple-leafs-action-against-ducks-091024148.html"
     },
     {
-     "title": "Buffalo vs North Texas Prediction: Frisco Football Classic",
-     "summary": "Buffalo and North Texas both rebuilt this year, and this is their reward, getting to play in the Frisco Football Classic. Here's the CFN preview and prediction.",
-     "pubDate": "2026-12-13T07:12:02.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/buffalo-vs-north-texas-prediction-071202182.html"
+     "title": "Mammoth visit the Avalanche after Crouse's 2-goal game",
+     "summary": "Utah Mammoth (18-13-3, in the Central Division) vs. Colorado Avalanche (20-9-3, in the Central Division)Denver; Monday, 9 p.",
+     "pubDate": "2026-12-13T09:10:24.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/mammoth-visit-avalanche-crouses-2-091024997.html"
     }
    ]
   }
