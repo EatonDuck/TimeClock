@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T05:35:36.227Z",
+ "generatedAt": "2026-12-13T07:28:59.005Z",
  "feeds": [
   {
    "source": "ABC",
@@ -66,6 +66,12 @@
    ],
    "items": [
     {
+     "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+     "summary": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months",
+     "pubDate": "2026-12-13T05:35:02.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370"
+    },
+    {
      "title": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
      "summary": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
      "pubDate": "2026-12-13T05:04:56.000Z",
@@ -94,12 +100,6 @@
      "summary": "Rallies, marches and vigils are being held across the country in honor of a Chinese immigrant who was brutally beaten to death by youths in the New York City subway, sparking global outrage",
      "pubDate": "2026-12-12T19:06:24.000Z",
      "link": "https://abcnews.com/US/wireStory/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-138873663"
-    },
-    {
-     "title": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias",
-     "summary": "A federal judge has rejected Boston Marathon bomber Dzhokhar Tsarnaev’s bid to disqualify two jurors in his case, leaving his death sentence in place",
-     "pubDate": "2026-12-12T16:58:40.000Z",
-     "link": "https://abcnews.com/US/wireStory/boston-bombers-death-sentence-stands-after-judge-finds-138872463"
     }
    ]
   },
@@ -117,6 +117,24 @@
    ],
    "items": [
     {
+     "title": "Police say man used a suitcase to conceal missing fiancée's body",
+     "summary": "After Laura Costa, a 22-year-old soldier from New Jersey disappeared during a holiday vacation in Hollywood, her fiancé Luis Akay said she'd gotten mad at him and walked off. Everything changed when police discovered a startling surveillance video that became key to the case.",
+     "pubDate": "2026-12-13T07:05:08.000Z",
+     "link": "https://www.cbsnews.com/news/laura-costa-luis-akay-nj-woman-vanishes-suitcase-to-conceal-body-48-hours/"
+    },
+    {
+     "title": "\"48 Hours\" show schedule",
+     "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+     "pubDate": "2026-12-13T07:05:07.000Z",
+     "link": "https://www.cbsnews.com/48-hours/episode-schedule/"
+    },
+    {
+     "title": "The Missing Fiancée",
+     "summary": "A newly engaged woman disappears on vacation. A shadowy figure dragging a suitcase becomes key to the case. \"48 Hours\" correspondent Natalie Morales reports.",
+     "pubDate": "2026-12-13T07:00:00.000Z",
+     "link": "https://www.cbsnews.com/video/121226-48-hours-the-missing-fiancee/"
+    },
+    {
      "title": "Judge orders D.C. golf course and park to remain open indefinitely",
      "summary": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
      "pubDate": "2026-12-13T05:25:57.000Z",
@@ -133,32 +151,14 @@
      "summary": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
      "pubDate": "2026-12-13T04:37:06.000Z",
      "link": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/"
-    },
-    {
-     "title": "\"48 Hours\" show schedule",
-     "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-     "pubDate": "2026-12-13T04:36:18.000Z",
-     "link": "https://www.cbsnews.com/48-hours/episode-schedule/"
-    },
-    {
-     "title": "L.A. home of The Killers guitarist hit by burglars while wife, baby were inside",
-     "summary": "The L.A. home of The Killers guitarist Dave Keuning was targeted by burglars late Friday night while his wife and infant child were inside.",
-     "pubDate": "2026-12-13T04:31:32.000Z",
-     "link": "https://www.cbsnews.com/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/"
-    },
-    {
-     "title": "Police say man used a suitcase to conceal missing fiancée's body",
-     "summary": "After Laura Costa, a 22-year-old soldier from New Jersey disappeared during a holiday vacation in Hollywood, her fiancé Luis Akay said she'd gotten mad at him and walked off. Everything changed when police discovered a startling surveillance video that became key to the case.",
-     "pubDate": "2026-12-13T04:20:00.000Z",
-     "link": "https://www.cbsnews.com/news/laura-costa-luis-akay-nj-woman-vanishes-suitcase-to-conceal-body-48-hours/"
     }
    ]
   },
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": true,
-   "via": "google-news",
+   "ok": false,
+   "via": "previous-run",
    "count": 6,
    "tried": [
     {
@@ -168,7 +168,8 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": true
+     "ok": false,
+     "error": "HTTP 503"
     }
    ],
    "items": [
@@ -224,6 +225,12 @@
    ],
    "items": [
     {
+     "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event",
+     "summary": "Diego Lopes knocked out Charles Oliveira in just 58 seconds at UFC 335 in Las Vegas to claim the BMF belt, ending the year with a stunning finish.",
+     "pubDate": "2026-12-13T05:35:03.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/diego-lopes-defeats-charles-oliveira-brutal-first-round-knockout-ufc-335-main-event"
+    },
+    {
      "title": "South Carolina's tallest player Alicia Tournebize dunks in rare women's college basketball feat",
      "summary": "Alicia Tournebize, a 6-foot-7 sophomore from France, threw down a two-handed dunk in South Carolina's 116-49 win over Wofford at Colonial Life Arena.",
      "pubDate": "2026-12-13T04:30:38.000Z",
@@ -252,12 +259,6 @@
      "summary": "JD Vance declared the \"era of globalism is over\" at the G20 summit, urging executives to bring manufacturing home and put American workers first.",
      "pubDate": "2026-12-13T03:12:04.000Z",
      "link": "https://www.foxnews.com/politics/vance-declares-era-globalism-over-challenges-ceos-put-american-workers-first"
-    },
-    {
-     "title": "Falcons elevate Daniel Jones to active roster due to injury to Michael Penix Jr",
-     "summary": "Daniel Jones is now backing up Andy Dalton with the Atlanta Falcons after Michael Penix Jr. landed on injured reserve, and the 29-year-old could see action soon.",
-     "pubDate": "2026-12-13T03:03:52.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/falcons-elevate-daniel-jones-active-roster-injury-michael-penix-jr"
     }
    ]
   },
@@ -339,7 +340,7 @@
     },
     {
      "title": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
-     "summary": "A federal judge in Washington issued a ruling Saturday night keeping East Potomac Park and its golf courses open indefinitely - putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf course.",
+     "summary": "A federal judge in Washington issued a ruling Saturday night keeping East Potomac Park and its golf courses open indefinitely — putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf course.",
      "pubDate": "2026-12-13T05:09:58.000Z",
      "link": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094"
     },
@@ -356,10 +357,10 @@
      "link": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832"
     },
     {
-     "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
-     "summary": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what caused the explosions. NBC News’ Hala Gorani reports.",
-     "pubDate": "2026-12-12T23:38:58.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
+     "title": "Mick Jagger makes surprise ‘SNL’ appearance as the Virgin Mary’s mother",
+     "summary": "Rolling Stones frontman and rock legend Mick Jagger made a cameo appearance on “Saturday Night Live” for a holiday sketch in which he portrayed the Virgin Mary’s mother.",
+     "pubDate": "2026-12-13T06:58:12.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/tv/mick-jagger-snl-appearance-virgin-mary-mother-robert-de-niro-rcna614287"
     }
    ]
   },
@@ -376,12 +377,6 @@
     }
    ],
    "items": [
-    {
-     "title": "What we know about the deadly Milwaukee Islamic Da’wa Center shooting",
-     "summary": "Local and federal authorities are investigating what is believed to be a targeted attack on the Muslim community in Milwaukee after a teenager opened fire outside of a mosque.",
-     "pubDate": "2026-12-12T01:57:09.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164"
-    },
     {
      "title": "Volunteer security guard hailed as hero after deadly mosque attack",
      "summary": "A volunteer security guard is being hailed as a hero after he helped stop the gunman from Friday’s deadly shooting at a mosque in Milwaukee. NBC News’ Maggie Vespa reports.",
@@ -411,6 +406,12 @@
      "summary": "Apple’s M5 MacBook Air is $300 off on Amazon, matching its Black Friday price. It’s lightweight, fast and lasts all day, a great gift to splurge on.",
      "pubDate": "2026-12-12T12:00:00.000Z",
      "link": "https://www.nbcnews.com/select/shopping/macbook-air-deal-of-the-day-rcna614176"
+    },
+    {
+     "title": "The best gifts on Amazon come with fast, free shipping: Le Creuset, Breville, Ugg and more",
+     "summary": "This year, shop the best gifts on Amazon from brands like Apple, Lego, Carhartt and more.",
+     "pubDate": "2026-11-16T20:00:30.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/best-gifts-amazon-rcna609650"
     }
    ]
   }
@@ -419,8 +420,8 @@
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": true,
-   "via": "google-news",
+   "ok": false,
+   "via": "previous-run",
    "count": 6,
    "tried": [
     {
@@ -430,7 +431,8 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": true
+     "ok": false,
+     "error": "HTTP 503"
     }
    ],
    "items": [
@@ -564,40 +566,40 @@
    ],
    "items": [
     {
-     "title": "Erislandy Lara vs Tim Tszyu: Live blog, round-by-round and results",
-     "summary": "Erislandy Lara and Tim Tszyu meet, plus Jermell Charlo returns in Australia!",
-     "pubDate": "2026-12-13T05:26:14.000Z",
-     "link": "https://sports.yahoo.com/boxing/articles/erislandy-lara-vs-tim-tszyu-100000337.html"
+     "title": "De La Salle's hopes dashed by St. John Bosco's speed in state championship game",
+     "summary": "The De La Salle-Concord football team carried a 12-0 record and high hopes into the Open Division state championship game Saturday, but St. John Bosco-Bellflower proved too much, winning 69-28.",
+     "pubDate": "2026-12-13T07:22:53.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/la-salles-hopes-dashed-st-072253279.html"
     },
     {
-     "title": "Recap: Avs shutout 2-0 by Capitals",
-     "summary": "First time shutout this season.",
-     "pubDate": "2026-12-13T05:25:00.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/recap-avs-shutout-2-0-052500516.html"
+     "title": "UFC 335 post-fight show: Reaction to Alex Pereira, Diego Lopes’ eye-opening knockouts",
+     "summary": "MMA Fighting reacts to the final UFC card of 2026",
+     "pubDate": "2026-12-13T07:21:34.000Z",
+     "link": "https://sports.yahoo.com/mma/articles/ufc-335-post-fight-show-072134684.html"
     },
     {
-     "title": "‘Just stop’: NBA fans are divided about LeBron James getting ‘dropped’ during 76ers vs Magic",
-     "summary": "LeBron James has once again made the headlines after the Philadelphia 76ers suffered their third consecutive defeat. After failing to beat the Atlanta Hawks and the Detroit Pistons, the Sixers fell to a 118-100 loss at home to the Orlando Magic.",
-     "pubDate": "2026-12-13T05:22:54.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/just-stop-nba-fans-divided-052254901.html"
+     "title": "Gerard Martin’s masterclass, A bench rich in quality | Three takeaways from Malaga 0-6 Barcelona",
+     "summary": "With six goals past Malaga, Barcelona recorded the largest margin of their wins all season last night as Fermin Lopez, Karim Adeyemi, Gabriel Jesus and Raphinha all scored en route to the team’s mas...",
+     "pubDate": "2026-12-13T07:20:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/gerard-martin-masterclass-bench-rich-072000363.html"
     },
     {
-     "title": "Murray scores 31 points and Nuggets race past Jazz after Adelman's ejection",
-     "summary": "SALT LAKE CITY (AP) — Jamal Murray scored 31 points to lead hot-shooting Denver to a 137-123 victory over the Utah Jazz on Saturday night after Nuggets coach David Adelman was ejected.Murray made five 3-pointers and the Nuggets shot 55% from the field and 43% from 3-point range to reverse their recent offensive struggles and claim their second victory in their last six games.",
-     "pubDate": "2026-12-13T05:20:43.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/murray-scores-31-points-nuggets-052043237.html"
+     "title": "Toni Martínez hat-trick rescues 10-man Alavés from 3-0 down in 3-3 draw at Levante",
+     "summary": "Toni Martínez completed his hat-trick from the spot deep in stoppage time, earning Alavés a 3-3 draw at Levante and cancelling out Petar Ratkov's treble. The result keeps Alavés unbeaten in seven g...",
+     "pubDate": "2026-12-13T07:18:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/toni-mart-nez-hat-trick-071800217.html"
     },
     {
-     "title": "What channel is the Bengals-Chiefs game on? Is Tee Higgins playing?",
-     "summary": "The highly anticipated matchup between the Cincinnati Bengals and Kansas City Chiefs kicks off this weekend, and a special guest may be in attendance.",
-     "pubDate": "2026-12-13T05:20:28.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/channel-bengals-chiefs-game-tee-052028447.html"
+     "title": "Quite a ‘bash’ on India debut: Ashton Turner stars as Big Bash lights up Chennai",
+     "summary": "Around 25,000 spectators, dressed in bright orange and red, created a festive atmosphere with bucket hats, colourful jerseys and boundary-side celebrations. Unlike an IPL night, the crowd had no fixed allegiance; Perth Scorchers and Melbourne Renegades were both applauded warmly, with boundaries and wickets drawing equal cheers.",
+     "pubDate": "2026-12-13T07:18:00.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/quite-bash-india-debut-ashton-071800000.html"
     },
     {
-     "title": "What channel is the Bengals-Chiefs game on? Is Tee Higgins playing?",
-     "summary": "The highly anticipated matchup between the Cincinnati Bengals and Kansas City Chiefs kicks off this weekend, and a special guest may be in attendance.",
-     "pubDate": "2026-12-13T05:20:28.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/channel-bengals-chiefs-game-tee-052028575.html"
+     "title": "Buffalo vs North Texas Prediction: Frisco Football Classic",
+     "summary": "Buffalo and North Texas both rebuilt this year, and this is their reward, getting to play in the Frisco Football Classic. Here's the CFN preview and prediction.",
+     "pubDate": "2026-12-13T07:12:02.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/buffalo-vs-north-texas-prediction-071202182.html"
     }
    ]
   }
