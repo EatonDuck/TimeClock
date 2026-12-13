@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:36:31.033Z",
+ "generatedAt": "2026-12-13T23:36:05.631Z",
  "feeds": [
   {
    "source": "ABC",
@@ -117,6 +117,12 @@
    ],
    "items": [
     {
+     "title": "Philadelphia will host 2028 Democratic National Convention",
+     "summary": "The Democratic National Committee has chosen Philadelphia to host the 2028 Democratic National Convention.",
+     "pubDate": "2026-12-13T23:32:31.000Z",
+     "link": "https://www.cbsnews.com/news/dnc-2028-philadelphia/"
+    },
+    {
      "title": "What to know as Trump prepares to host G20 summit at Doral resort",
      "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
      "pubDate": "2026-12-13T22:30:39.000Z",
@@ -145,12 +151,6 @@
      "summary": "The following is the transcript of the interview with Neel Kashkari, Minneapolis Fed president and CEO, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 13, 2026.",
      "pubDate": "2026-12-13T20:26:52.000Z",
      "link": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/"
-    },
-    {
-     "title": "Transcript: Rep. Dan Crenshaw on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-     "summary": "The following is the transcript of the interview with Rep. Dan Crenshaw, Republican of Texas, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 13, 2026.",
-     "pubDate": "2026-12-13T20:26:34.000Z",
-     "link": "https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/"
     }
    ]
   },
@@ -173,22 +173,28 @@
    ],
    "items": [
     {
+     "title": "Olympian Lindsey Vonn has cancer cells removed from eyelid",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T22:33:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVZLOFctR1hGYUVlV0F6QTY2QUEyUmdHRWZnZjRVM0JBaV90U1phNFVBZmltaWZnMDlOcnE1LTZfZXg2OHJxZVhYTHEzSG56RG8zXzBZd3l3RG5tWkdfUGpLT19udkpONlU2U1RrZERadzdxY3dYNmxEMjRXZERwcWE4S1J0OGdOckxkbWl4b2lDOUt5cUhQRUQwdUtCM21jQmNFajJOQ3MtQQ?oc=5"
+    },
+    {
+     "title": "Sources: Spurs' De'Aaron Fox to miss several weeks with hamstring strain",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T22:27:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVW5HdGlIN3NsSHJOdlp2ZWZzUmFsdnB1TzNFZDdCd1JQZFh0UkF4Z21WdXh6YVVCTWtpMlRpeE9velh5T2pFSThhbG5CTG5YWFFpbV9ZS1pMRFRZTnR0TjV3TUtraXdmT0V4R3hWM0lYcHNWRDdjTmFKX0djeS1LdW9xVzdjQ1hqaVhZem5XYzNtNmFFVk5fdnVMYnQ0dw?oc=5"
+    },
+    {
      "title": "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T20:55:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSG1SYXpVazIwdHV4MWc4Tzh1ckNYdUlCc2l6WVUwUGFXS1EtU2x6MlM5dFZYWXlaMWpTaHFYd2xQSFZ3RTJOYkZrcU9QNnY1NjhLclVBRENvQnl4OHRVUXpPSmtIZWVmTkw1SW1HczF1UGNrakNpUjZVNTl2QmwxcEItamZEM1NUT0V1M0dWYlZzdw?oc=5"
     },
     {
-     "title": "Italy taste rare World Cup success, beat Spain to win U17 title",
+     "title": "Napoli 1-1 Milan (Dec 13, 2026) Game Analysis",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T19:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EUk05ekJNRWJfaHhkM3Z5akJqNGdjMTJmNHJQTTVuUTJaNWRrdFBYYUpxOGZFVXBCSW5OWjVncUpwZ1NzNENFWURtdXVlOUZpbW5ZR2hJYTQ3MGtqT08zSzFoRGprTmpyQzdfcHJMT2s4VUl2LThNaS1Ra2w?oc=5"
-    },
-    {
-     "title": "Maryland makes history, holds Mount St. Mary's scoreless in 1st half",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T18:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0MyamZxdjcyZ3ZXSTI1ZGhNU2VFWmNIMERJcVgwZlRRQ0FKVUt2bHBJcjVzRTQ0djU0RVdrdTNmbnhvRk94Zmg3X3FfdUl5YjNNYjBRZE1tYlh2dmtoS1ZDYVFrczg3RnhWS0dSNHotblVCN0VYSkpwRTJEMHQyS2lVM2c1c01RZjlCUUEyTXhjdzZROEotYWZoa3c0ZHM2akZLOTQxTGpfLVBqNTVsT3g4X0I5WFhHSzlj?oc=5"
+     "pubDate": "2026-12-13T22:20:51.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMVZPdk94bTM0QmlmdmdHMDRTWF93SE5kU2p6MkltYk9aRVNaNmlnZk50OHFEODBYOXBhVkV2Ri1aNEw1dnN2UGdwZkRwSFJ1eXhlZm1fdFNKd2xSZnVqMzhOMA?oc=5"
     },
     {
      "title": "Bears LB Devin Bush carted off field against Dolphins with knee injury",
@@ -197,16 +203,10 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmtyVG5GNEJNaE9EeEpSNmlDcE4tbld4VThaYVpQd21VVEFDREZBQWllMVUySzdUZFZHUEhYNEFuSHFNWVV6WFNYYkNiZWx0el9YX0xOQWJUbXpaeG5fWjlQRC1XWlFMeXEtcFBnd0pIbzRGc3pCLXV6RnA4MTBhNUh3aWFxaTRnQWZ1X3J3Z2hTQk0?oc=5"
     },
     {
-     "title": "QB Julian Sayin to return to Ohio State on new deal",
+     "title": "Texas State vs. North Texas (Dec 13, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T18:12:37.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOVJUWlBaaXpaT3YzTG91YkozdmFnNjg3OEQ1LWJQdDhzUlh4bU45ZG84Z040enhCSlRZOTVBQXREaHA5SlNaOGNzck4xTkJncDlVRUVwek1VejBqUkFqT0gxZWtyVzRnMGVzUGZ5RVQyRmZZS2t1cjZMbjU5U2tQTm1TaU1xRTR4YXZSZ1Rqenl0bEt4TVMzZ1BWaHJRcmRWYWNHc2VmamlPUGtj?oc=5"
-    },
-    {
-     "title": "Arteta after Bournemouth win: Arsenal players 'took ownership' for bad run",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T17:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDNvUHFIRE1jQi12QmtBa2tycjhpSzJiY0hDNkh4WHE4WDZGaG9VTXJ4Y3pfd2lKY2RFNDgzMWxaeWtrMWRMT2NiNHZndW5ZV2hMNWl4d3h4V1VLWWYyeHFpWU12bE1mUURnSTBzYjllYThuQmNVejBKNnk0WmV6d1JYdy0xcG1qM3FJS3U5YTZmazhTeWV4Z2x3Zw?oc=5"
+     "pubDate": "2026-12-13T21:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxY3hrR3pmX2gzc1BrMkI2bUE1cHhyUXdwOEF4QUpRM3lOQWFobVN3dVdleDhjbGJ3MlE4aHMxaklfZGdrYWtBOVVFdk9INHU0d3ZKUjF3SjdrU0FCZHJSS1pKUkw0cUd2a20yWkhVV0FOS1NU?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
+     "title": "Texas teen and sister found shot and buried under concrete in Mexico after vanishing on ATV ride: officials",
+     "summary": "El Paso teen Karla Hernández Talavera and her sister Alexa were found dead under concrete in a Ciudad Juárez ditch after police arrested her boyfriend.",
+     "pubDate": "2026-12-13T23:17:31.000Z",
+     "link": "https://www.foxnews.com/world/texas-teen-sister-found-shot-buried-under-concrete-mexico-after-vanishing-atv-ride-officials"
+    },
+    {
+     "title": "The Bucs and Ravens just played the most entertaining NFL game that almost no one watched",
+     "summary": "Baker Mayfield threw four touchdowns as the Tampa Bay Buccaneers and Baltimore Ravens delivered a thriller most fans missed on FOX Sunday afternoon.",
+     "pubDate": "2026-12-13T22:59:18.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/bucs-ravens-most-entertaining-nfl-game-almost-no-one-watched"
+    },
+    {
+     "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
+     "summary": "Philadelphia will host the 2028 Democratic National Convention Aug. 7-10, putting battleground Pennsylvania at the center of the party's White House push.",
+     "pubDate": "2026-12-13T22:51:25.000Z",
+     "link": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight"
+    },
+    {
+     "title": "Active shooter reported at College Mall near Indiana University's Bloomington campus",
+     "summary": "Indiana University police issued an emergency alert warning of a reported active shooter at College Mall, urging the public to avoid the area and seek shelter.",
+     "pubDate": "2026-12-13T22:43:47.000Z",
+     "link": "https://www.foxnews.com/us/active-shooter-reported-college-mall-near-indiana-universitys-bloomington-campus"
+    },
+    {
+     "title": "5 cheap habits to ward off blood sugar spikes",
+     "summary": "Walking after meals, eating carbs last, and earlier dinners can help regulate blood sugar, as 8 in 10 adults with prediabetes don't know they have it.",
+     "pubDate": "2026-12-13T22:23:12.000Z",
+     "link": "https://www.foxnews.com/health/5-cheap-habits-ward-off-blood-sugar-spikes"
+    },
+    {
      "title": "Nancy Pelosi says 'of course' she kept torn pieces of Trump's 2020 State of the Union speech",
      "summary": "Former House Speaker Nancy Pelosi said she kept the torn pieces of President Donald Trump's 2020 State of the Union speech and will display them in the future.",
      "pubDate": "2026-12-13T22:09:48.000Z",
      "link": "https://www.foxnews.com/media/nancy-pelosi-says-course-kept-torn-pieces-trumps-2020-state-of-the-union-speech"
-    },
-    {
-     "title": "Bucks coach honors late Brandon Clarke by wearing his throwback Grizzlies jersey in emotional Memphis return",
-     "summary": "Taylor Jenkins returned to FedExForum in Brandon Clarke's Vancouver Grizzlies No. 15 jersey, telling reporters \"BC meant a lot to me\" on his first return.",
-     "pubDate": "2026-12-13T22:06:31.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/bucks-coach-honors-late-brandon-clarke-wearing-throwback-grizzlies-jersey-emotional-memphis-return"
-    },
-    {
-     "title": "Childhood sleep setup cuts prices for adults-only cruises, boutique hotels",
-     "summary": "Hotels, resorts and cruise ships are adding bunk beds as friend groups split one room to cut costs, with bachelorette parties fueling demand.",
-     "pubDate": "2026-12-13T21:49:42.000Z",
-     "link": "https://www.foxnews.com/travel/childhood-sleep-setup-cuts-prices-adults-only-cruises-boutique-hotels"
-    },
-    {
-     "title": "Travis Kelce scores crucial touchdown on Taylor Swift's birthday while pregnancy rumors persist",
-     "summary": "Did Travis Kelce show expecting dad energy? His twisting touchdown catch tied Rob Gronkowski's 107 receiving touchdowns, third all-time among tight ends.",
-     "pubDate": "2026-12-13T21:28:16.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/travis-kelce-scores-crucial-touchdown-taylor-swift-birthday-pregnancy-rumors-persist"
-    },
-    {
-     "title": "NBA's Trail Blazers promote drag queens alongside youth transition group for Pride Night game",
-     "summary": "The Portland Trail Blazers tapped New Avenues for Youth as Pride Night beneficiary, a group that offers chest binders and referrals for puberty blockers.",
-     "pubDate": "2026-12-13T21:24:00.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/nbas-trail-blazers-promote-drag-queens-alongside-youth-transition-group-pride-night-game"
-    },
-    {
-     "title": "Maryland women go from losing by 42 to making NCAA history on the same court in less than 48 hours",
-     "summary": "Maryland held Mount St. Mary's scoreless for an entire half, per ESPN Insights the first such Division I shutout, forcing 17 turnovers with 14 steals.",
-     "pubDate": "2026-12-13T21:15:46.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/maryland-women-losing-42-making-ncaa-history-same-court-less-48-hours"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Active shooter reported at College Mall near Indiana University's Bloomington campus",
+     "summary": "Indiana University police issued an emergency alert warning of a reported active shooter at College Mall, urging the public to avoid the area and seek shelter.",
+     "pubDate": "2026-12-13T22:43:47.000Z",
+     "link": "https://www.foxnews.com/us/active-shooter-reported-college-mall-near-indiana-universitys-bloomington-campus"
+    },
     {
      "title": "DEA warns ‘pink cocaine’ can hide fentanyl as clubgoers gear up for New Year’s Eve celebrations",
      "summary": "As New Year's Eve nears, the DEA warns \"pink cocaine,\" or \"tusi,\" often hides fentanyl, with Houston agents seizing 63 pounds worth nearly $500,000.",
@@ -303,12 +309,6 @@
      "summary": "Lawmakers across North America push for UAP records as Rep. Eric Burlison targets NASA and Raytheon over alleged \"exotic materials\" and human testing.",
      "pubDate": "2026-12-13T11:00:36.000Z",
      "link": "https://www.foxnews.com/us/lawmakers-launch-ufo-probe-demand-answers-egg-shaped-objects-levitating-materials-amid-pentagon-docs"
-    },
-    {
-     "title": "Retired FBI tactical head warns houses of worship can't 'outsource' security after Milwaukee attack",
-     "summary": "A retired FBI training head warns houses of worship can't rely on police alone after the deadly Milwaukee mosque shooting.",
-     "pubDate": "2026-12-13T11:00:17.000Z",
-     "link": "https://www.foxnews.com/us/retired-fbi-tactical-head-warns-houses-worship-cant-outsource-security-after-milwaukee-attack"
     }
    ]
   },
@@ -326,10 +326,22 @@
    ],
    "items": [
     {
+     "title": "Here’s the biggest news you missed this weekend",
+     "summary": "Americans want the new Congress to focus on change and a greater willingness to compromise, but disagree on what policies matter most, an NBC News Decision Desk Poll finds.",
+     "pubDate": "2026-12-13T23:00:00.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-13-rcna614090"
+    },
+    {
      "title": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
      "summary": "NBC News Chief Data Analyst Steve Kornacki joins Meet the Press to analyze NBC News’ latest Decision Desk poll and what voters have to say about the incoming Democratic-controlled Congress.",
      "pubDate": "2026-12-13T14:00:07.000Z",
      "link": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767"
+    },
+    {
+     "title": "Democrats choose Philadelphia to host 2028 national convention",
+     "summary": "The 2028 Democratic National Convention will take place in Philadelphia, the party announced Sunday.",
+     "pubDate": "2026-12-13T22:54:00.000Z",
+     "link": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390"
     },
     {
      "title": "Trump set to meet with new Israeli PM Gadi Eisenkot",
@@ -344,22 +356,10 @@
      "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682"
     },
     {
-     "title": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal",
-     "summary": "Sen. John Kennedy, R-La., said the Senate may plan to ask Secretary of State Marco Rubio and Treasury Secretary Scott Bessent to testify about the ongoing fallout from the scandal surrounding Nvidia CEO Jensen Huang.",
-     "pubDate": "2026-12-13T14:30:09.000Z",
-     "link": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201"
-    },
-    {
-     "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
-     "summary": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what caused the explosions. NBC News’ Hala Gorani reports.",
-     "pubDate": "2026-12-12T23:38:58.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
-    },
-    {
-     "title": "Mick Jagger makes surprise ‘SNL’ appearance as the Virgin Mary’s mother",
-     "summary": "Rolling Stones frontman and rock legend Mick Jagger made a cameo appearance on “Saturday Night Live” for a holiday sketch in which he portrayed the Virgin Mary’s mother.",
-     "pubDate": "2026-12-13T06:58:12.000Z",
-     "link": "https://www.nbcnews.com/pop-culture/tv/mick-jagger-snl-appearance-virgin-mary-mother-robert-de-niro-rcna614287"
+     "title": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
+     "summary": "Lee Majors, the action star who captivated television audiences in “The Six Million Dollar Man” and “The Fall Guy,” died Saturday at the age of 87, The Associated Press reported, citing a statement from his wife.",
+     "pubDate": "2026-12-13T22:15:01.000Z",
+     "link": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302"
     }
    ]
   },
@@ -435,22 +435,28 @@
    ],
    "items": [
     {
+     "title": "Olympian Lindsey Vonn has cancer cells removed from eyelid",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T22:33:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVZLOFctR1hGYUVlV0F6QTY2QUEyUmdHRWZnZjRVM0JBaV90U1phNFVBZmltaWZnMDlOcnE1LTZfZXg2OHJxZVhYTHEzSG56RG8zXzBZd3l3RG5tWkdfUGpLT19udkpONlU2U1RrZERadzdxY3dYNmxEMjRXZERwcWE4S1J0OGdOckxkbWl4b2lDOUt5cUhQRUQwdUtCM21jQmNFajJOQ3MtQQ?oc=5"
+    },
+    {
+     "title": "Sources: Spurs' De'Aaron Fox to miss several weeks with hamstring strain",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T22:27:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVW5HdGlIN3NsSHJOdlp2ZWZzUmFsdnB1TzNFZDdCd1JQZFh0UkF4Z21WdXh6YVVCTWtpMlRpeE9velh5T2pFSThhbG5CTG5YWFFpbV9ZS1pMRFRZTnR0TjV3TUtraXdmT0V4R3hWM0lYcHNWRDdjTmFKX0djeS1LdW9xVzdjQ1hqaVhZem5XYzNtNmFFVk5fdnVMYnQ0dw?oc=5"
+    },
+    {
      "title": "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T20:55:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSG1SYXpVazIwdHV4MWc4Tzh1ckNYdUlCc2l6WVUwUGFXS1EtU2x6MlM5dFZYWXlaMWpTaHFYd2xQSFZ3RTJOYkZrcU9QNnY1NjhLclVBRENvQnl4OHRVUXpPSmtIZWVmTkw1SW1HczF1UGNrakNpUjZVNTl2QmwxcEItamZEM1NUT0V1M0dWYlZzdw?oc=5"
     },
     {
-     "title": "Italy taste rare World Cup success, beat Spain to win U17 title",
+     "title": "Napoli 1-1 Milan (Dec 13, 2026) Game Analysis",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T19:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EUk05ekJNRWJfaHhkM3Z5akJqNGdjMTJmNHJQTTVuUTJaNWRrdFBYYUpxOGZFVXBCSW5OWjVncUpwZ1NzNENFWURtdXVlOUZpbW5ZR2hJYTQ3MGtqT08zSzFoRGprTmpyQzdfcHJMT2s4VUl2LThNaS1Ra2w?oc=5"
-    },
-    {
-     "title": "Maryland makes history, holds Mount St. Mary's scoreless in 1st half",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T18:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0MyamZxdjcyZ3ZXSTI1ZGhNU2VFWmNIMERJcVgwZlRRQ0FKVUt2bHBJcjVzRTQ0djU0RVdrdTNmbnhvRk94Zmg3X3FfdUl5YjNNYjBRZE1tYlh2dmtoS1ZDYVFrczg3RnhWS0dSNHotblVCN0VYSkpwRTJEMHQyS2lVM2c1c01RZjlCUUEyTXhjdzZROEotYWZoa3c0ZHM2akZLOTQxTGpfLVBqNTVsT3g4X0I5WFhHSzlj?oc=5"
+     "pubDate": "2026-12-13T22:20:51.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tMVZPdk94bTM0QmlmdmdHMDRTWF93SE5kU2p6MkltYk9aRVNaNmlnZk50OHFEODBYOXBhVkV2Ri1aNEw1dnN2UGdwZkRwSFJ1eXhlZm1fdFNKd2xSZnVqMzhOMA?oc=5"
     },
     {
      "title": "Bears LB Devin Bush carted off field against Dolphins with knee injury",
@@ -459,16 +465,10 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmtyVG5GNEJNaE9EeEpSNmlDcE4tbld4VThaYVpQd21VVEFDREZBQWllMVUySzdUZFZHUEhYNEFuSHFNWVV6WFNYYkNiZWx0el9YX0xOQWJUbXpaeG5fWjlQRC1XWlFMeXEtcFBnd0pIbzRGc3pCLXV6RnA4MTBhNUh3aWFxaTRnQWZ1X3J3Z2hTQk0?oc=5"
     },
     {
-     "title": "QB Julian Sayin to return to Ohio State on new deal",
+     "title": "Texas State vs. North Texas (Dec 13, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T18:12:37.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOVJUWlBaaXpaT3YzTG91YkozdmFnNjg3OEQ1LWJQdDhzUlh4bU45ZG84Z040enhCSlRZOTVBQXREaHA5SlNaOGNzck4xTkJncDlVRUVwek1VejBqUkFqT0gxZWtyVzRnMGVzUGZ5RVQyRmZZS2t1cjZMbjU5U2tQTm1TaU1xRTR4YXZSZ1Rqenl0bEt4TVMzZ1BWaHJRcmRWYWNHc2VmamlPUGtj?oc=5"
-    },
-    {
-     "title": "Arteta after Bournemouth win: Arsenal players 'took ownership' for bad run",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T17:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDNvUHFIRE1jQi12QmtBa2tycjhpSzJiY0hDNkh4WHE4WDZGaG9VTXJ4Y3pfd2lKY2RFNDgzMWxaeWtrMWRMT2NiNHZndW5ZV2hMNWl4d3h4V1VLWWYyeHFpWU12bE1mUURnSTBzYjllYThuQmNVejBKNnk0WmV6d1JYdy0xcG1qM3FJS3U5YTZmazhTeWV4Z2x3Zw?oc=5"
+     "pubDate": "2026-12-13T21:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxY3hrR3pmX2gzc1BrMkI2bUE1cHhyUXdwOEF4QUpRM3lOQWFobVN3dVdleDhjbGJ3MlE4aHMxaklfZGdrYWtBOVVFdk9INHU0d3ZKUjF3SjdrU0FCZHJSS1pKUkw0cUd2a20yWkhVV0FOS1NU?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Saints have trailed in all 30 games coached by Kellen Moore, matching a record from 1943-45",
-     "summary": "Kellen Moore has coached 30 regular-season games with the Saints.",
-     "pubDate": "2026-12-13T22:23:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-have-trailed-in-all-30-games-coached-by-kellen-moore-matching-a-record-from-1943-45"
+     "title": "Falcons plan to stick with Andy Dalton as QB in Week 15",
+     "summary": "The Falcons aren't planning another quarterback change in Week 15.",
+     "pubDate": "2026-12-13T23:32:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-plan-to-stick-with-andy-dalton-as-qb-in-week-15"
     },
     {
-     "title": "Brock Purdy's second TD pass of the day gives 49ers 14-6 lead",
-     "summary": "The Rams and 49ers have each been in the red zone twice.",
-     "pubDate": "2026-12-13T22:18:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-second-td-pass-of-the-day-gives-49ers-14-6-lead"
+     "title": "Patrick Mahomes does not expect to miss time with hamstring injury",
+     "summary": "The Chiefs quarterback injured his hamstring in the fourth quarter but didn't miss a snap.",
+     "pubDate": "2026-12-13T22:56:09.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-does-not-expect-to-miss-time-with-hamstring-injury"
     },
     {
-     "title": "Chuck Clark apologizes for his ejection, hopes his explanation prevents suspension",
-     "summary": "The Lions safety threw punches at Titans offensive lineman JC Latham in the second quarter.",
-     "pubDate": "2026-12-13T22:18:24.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuck-clark-apologizes-for-his-ejection-hopes-his-explanation-prevents-suspension"
+     "title": "Seahawks lead Giants 17-10 at halftime",
+     "summary": "Giants head coach John Harbaugh may be wishing he figured out a way to hire his nephew Jay as his team's special teams coach.",
+     "pubDate": "2026-12-13T22:53:23.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-lead-giants-17-10-at-halftime"
     },
     {
-     "title": "Bears LB Devin Bush on crutches after Sunday's win, S Cam Lewis in a boot",
-     "summary": "The Bears got a win on Sunday, but they have a couple of injuries to defensive starters to monitor as they head into Week 15.",
-     "pubDate": "2026-12-13T22:18:00.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-on-crutches-after-sundays-win-s-cam-lewis-in-a-boot"
+     "title": "49ers in control, lead Rams 17-6 at halftime",
+     "summary": "The 49ers have been in control of their matchup against the Rams, leading the contest 17-6 at halftime.",
+     "pubDate": "2026-12-13T22:45:11.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-in-control-lead-rams-17-6-at-halftime"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Saints have trailed in all 30 games coached by Kellen Moore, matching a record from 1943-45",
-     "summary": "Kellen Moore has coached 30 regular-season games with the Saints.",
-     "pubDate": "2026-12-13T22:23:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-have-trailed-in-all-30-games-coached-by-kellen-moore-matching-a-record-from-1943-45"
+     "title": "Patrick Mahomes does not expect to miss time with hamstring injury",
+     "summary": "The Chiefs quarterback injured his hamstring in the fourth quarter but didn't miss a snap.",
+     "pubDate": "2026-12-13T22:56:09.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-does-not-expect-to-miss-time-with-hamstring-injury"
     },
     {
-     "title": "Brock Purdy's second TD pass of the day gives 49ers 14-6 lead",
-     "summary": "The Rams and 49ers have each been in the red zone twice.",
-     "pubDate": "2026-12-13T22:18:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-second-td-pass-of-the-day-gives-49ers-14-6-lead"
+     "title": "Seahawks lead Giants 17-10 at halftime",
+     "summary": "Giants head coach John Harbaugh may be wishing he figured out a way to hire his nephew Jay as his team's special teams coach.",
+     "pubDate": "2026-12-13T22:53:23.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-lead-giants-17-10-at-halftime"
     },
     {
-     "title": "Chuck Clark apologizes for his ejection, hopes his explanation prevents suspension",
-     "summary": "The Lions safety threw punches at Titans offensive lineman JC Latham in the second quarter.",
-     "pubDate": "2026-12-13T22:18:24.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuck-clark-apologizes-for-his-ejection-hopes-his-explanation-prevents-suspension"
+     "title": "49ers in control, lead Rams 17-6 at halftime",
+     "summary": "The 49ers have been in control of their matchup against the Rams, leading the contest 17-6 at halftime.",
+     "pubDate": "2026-12-13T22:45:11.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-in-control-lead-rams-17-6-at-halftime"
     },
     {
-     "title": "Bears LB Devin Bush on crutches after Sunday's win, S Cam Lewis in a boot",
-     "summary": "The Bears got a win on Sunday, but they have a couple of injuries to defensive starters to monitor as they head into Week 15.",
-     "pubDate": "2026-12-13T22:18:00.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-on-crutches-after-sundays-win-s-cam-lewis-in-a-boot"
+     "title": "Justin Herbert accounts for three TDs as Chargers lead Raiders 21-6 at half",
+     "summary": "In his first game with Shane Day calling plays, Justin Herbert is having his best game of the season.",
+     "pubDate": "2026-12-13T22:38:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-accounts-for-three-tds-as-chargers-lead-raiders-21-6-at-half"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "How has Texas football fared in games against past Heisman Trophy winners?",
-     "summary": "Including bowl games, the Texas Longhorns are 7-13 all-time against Heisman Trophy winners in the year they won the award. What stats did they have vs. Texas?",
-     "pubDate": "2026-12-13T22:30:00.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/texas-football-fared-games-against-223000970.html"
+     "title": "LeBron James hits first career hole-in-one, erupts on tee box before sprinting to the green",
+     "summary": "LeBron James was playing with Grant Hill and Usher at Isleworth Country Club in Florida on Sunday between games against the Magic.",
+     "pubDate": "2026-12-13T23:30:07.000Z",
+     "link": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-hits-first-career-hole-in-one-erupts-on-tee-box-before-sprinting-to-the-green-233007209.html"
     },
     {
-     "title": "Texans report card: Grading Houston's performance in overtime loss to Washington Commanders",
-     "summary": "Grading the performance of the Texans' position groups and coaches in a loss to the Commanders that may deep-six any playoff hopes.",
-     "pubDate": "2026-12-13T22:27:18.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/texans-report-card-grading-houstons-222718619.html"
+     "title": "Thunder rally in the 4th quarter and beat the Raptors 116-110",
+     "summary": "OKLAHOMA CITY (AP) — Shai Gilgeous-Alexander scored 32 points, and the Oklahoma City Thunder rallied in the fourth quarter for a 116-110 win over the Toronto Raptors on Sunday.Jared McCain hit four 3-pointers and added 17 points, and rookie Aday Mara added 17 points, 12 rebounds and four blocks for Oklahoma City (13-12), which has won two straight.",
+     "pubDate": "2026-12-13T23:29:35.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/thunder-rally-4th-quarter-beat-232935356.html"
     },
     {
-     "title": "What Merrimack HC Joe Gallo said about Michigan State following loss",
-     "summary": "Everything Merrimack head coach Joe Gallo had to say about Michigan State after the Spartans win on Saturday.",
-     "pubDate": "2026-12-13T22:26:30.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/merrimack-hc-joe-gallo-said-222630993.html"
+     "title": "Lions' Chuck Clark apologies for fight vs. Titans: 'That's not me'",
+     "summary": "Detroit Lions safety Chuck Clark apologized and said he hopes the NFL sees his point of view regarding his fight with Titans O-lineman JC Latham.",
+     "pubDate": "2026-12-13T23:28:47.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/lions-chuck-clark-apologies-fight-232847373.html"
     },
     {
-     "title": "😡 Allegri furious with DAZN, walks out of interview: what happened",
-     "summary": "Max Allegri refuses to give an interview to DAZN.The Livorno-born coach arrived at the post-match studio following Napoli-Milan, but as soon as he began speaking, he announced that he would not be ans...",
-     "pubDate": "2026-12-13T22:25:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/allegri-furious-dazn-walks-interview-222500392.html"
+     "title": "Nets player grades after 115-105 loss to Jayson Tatum, Celtics",
+     "summary": "Here are the player grades for the Brooklyn Nets following Sunday's 115-105 loss to Jayson Tatum and the Boston Celtics.",
+     "pubDate": "2026-12-13T23:25:22.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/nets-player-grades-115-105-232522131.html"
     },
     {
-     "title": "Game balls from the Saints 52-35 shootout loss at Panthers",
-     "summary": "A formerly lackluster New Orleans Saints passing game stepped up in a big way despite a playoff eliminating loss to the Carolina Panthers.",
-     "pubDate": "2026-12-13T22:24:48.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/game-balls-saints-52-35-222448053.html"
+     "title": "Controversial LSU basketball dominates No. 1 Houston, stays undefeated",
+     "summary": "LSU basketball is showing its legit, especially after a 76-63 upset win over No. 1 Houston on Dec. 13.",
+     "pubDate": "2026-12-13T23:25:03.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/controversial-lsu-basketball-dominates-no-232503313.html"
     },
     {
-     "title": "Ohio State QB Julian Sayin to return for 2027 season, could face Oregon",
-     "summary": "Ohio State QB Julian Sayin announced that he will return to the Buckeyes for the 2027 season, which includes a showdown in Eugene against Oregon.",
-     "pubDate": "2026-12-13T22:24:24.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-julian-sayin-222424084.html"
+     "title": "Chiefs playoff picture: How loss to Bengals impacts AFC West race vs. Broncos in Week 14",
+     "summary": "Kansas City's loss to Cincinnati may prove very costly when it comes to AFC playoff time.",
+     "pubDate": "2026-12-13T23:24:15.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/chiefs-playoff-picture-loss-bengals-232415387.html"
     }
    ]
   }
