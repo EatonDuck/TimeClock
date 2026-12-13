@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:18:04.638Z",
+ "generatedAt": "2026-12-13T10:51:53.594Z",
  "feeds": [
   {
    "source": "ABC",
@@ -39,16 +39,16 @@
      "link": "https://abcnews.com/Sports/wireStory/ohio-state-receiver-jeremiah-smith-prohibitive-favorite-win-138871876"
     },
     {
-     "title": "WATCH: Bringing millennial nostalgia back to life",
-     "summary": "Digital content creator Melissa Kristin has used millennial nostalgia viral comedy sketches to rack up millions of views online.",
-     "pubDate": "2026-12-12T20:02:51.000Z",
-     "link": "https://abcnews.com/video/138873830/"
-    },
-    {
      "title": "WATCH: A sweet mall encounter between 2 strangers goes viral",
      "summary": "ABC News' Will Ganss shares how a chance encounter led a young girl to learn a powerful message about beauty.",
      "pubDate": "2026-12-12T17:05:50.000Z",
      "link": "https://abcnews.com/video/138870017/"
+    },
+    {
+     "title": "WATCH: Bringing millennial nostalgia back to life",
+     "summary": "Digital content creator Melissa Kristin has used millennial nostalgia viral comedy sketches to rack up millions of views online.",
+     "pubDate": "2026-12-12T20:02:51.000Z",
+     "link": "https://abcnews.com/video/138873830/"
     }
    ]
   },
@@ -66,22 +66,28 @@
    ],
    "items": [
     {
-     "title": "Cities are stepping up as a long-term solution to Colorado River crisis remains murky",
-     "summary": "Some cities are taking action to reduce their reliance on the river and ensure their residents continue to have reliable water sources as a long-term solution to manage a dwindling supply of Colorado River water remains murky",
-     "pubDate": "2026-12-12T11:50:25.000Z",
-     "link": "https://abcnews.com/US/wireStory/cities-stepping-long-term-solution-colorado-river-crisis-138866822"
+     "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+     "summary": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months",
+     "pubDate": "2026-12-13T05:35:02.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370"
     },
     {
-     "title": "Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90",
-     "summary": "Robert Singleton, an educator and civil rights activist who spearheaded the Freedom Rides as a University of California, Los Angeles student and later helped create the school’s Center for African American Studies, has died",
-     "pubDate": "2026-12-12T02:48:34.000Z",
-     "link": "https://abcnews.com/US/wireStory/robert-singleton-freedom-rider-shaped-african-american-studies-138863932"
+     "title": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+     "summary": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+     "pubDate": "2026-12-13T05:04:56.000Z",
+     "link": "https://abcnews.com/US/wireStory/judge-blocks-trumps-dc-golf-redo-latest-setback-138881585"
     },
     {
-     "title": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias",
-     "summary": "A federal judge has rejected Boston Marathon bomber Dzhokhar Tsarnaev’s bid to disqualify two jurors in his case, leaving his death sentence in place",
-     "pubDate": "2026-12-12T16:58:40.000Z",
-     "link": "https://abcnews.com/US/wireStory/boston-bombers-death-sentence-stands-after-judge-finds-138872463"
+     "title": "Family of skier killed in California avalanche files lawsuit against guides",
+     "summary": "The family of one of nine backcountry skiers killed in an avalanche in California’s Sierra Nevada has filed a lawsuit alleging the guides failed to heed signs of unsafe conditions or concerns raised by members of the group",
+     "pubDate": "2026-12-13T04:25:48.000Z",
+     "link": "https://abcnews.com/US/wireStory/family-backcountry-skier-killed-california-avalanche-files-lawsuit-138881305"
+    },
+    {
+     "title": "Off-duty border patrol officer fatally shot driver in San Francisco, police say",
+     "summary": "San Francisco police are investigating an event in which an off-duty Customs and Border Protection officer fatally shot a driver in the city Friday evening",
+     "pubDate": "2026-12-12T20:05:43.000Z",
+     "link": "https://abcnews.com/US/wireStory/off-duty-border-patrol-officer-fatally-shot-driver-138876101"
     },
     {
      "title": "Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack",
@@ -90,16 +96,10 @@
      "link": "https://abcnews.com/US/wireStory/milwaukee-mosque-urges-members-give-fear-opens-doors-138875304"
     },
     {
-     "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
-     "summary": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months",
-     "pubDate": "2026-12-13T05:35:02.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370"
-    },
-    {
-     "title": "Off-duty border patrol officer fatally shot driver in San Francisco, police say",
-     "summary": "San Francisco police are investigating an event in which an off-duty Customs and Border Protection officer fatally shot a driver in the city Friday evening",
-     "pubDate": "2026-12-12T20:05:43.000Z",
-     "link": "https://abcnews.com/US/wireStory/off-duty-border-patrol-officer-fatally-shot-driver-138876101"
+     "title": "Nationwide rallies for NYC chef killed in brutal subway attack",
+     "summary": "Rallies, marches and vigils are being held across the country in honor of a Chinese immigrant who was brutally beaten to death by youths in the New York City subway, sparking global outrage",
+     "pubDate": "2026-12-12T19:06:24.000Z",
+     "link": "https://abcnews.com/US/wireStory/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-138873663"
     }
    ]
   },
@@ -116,6 +116,12 @@
     }
    ],
    "items": [
+    {
+     "title": "At least 13 dead, more than 1,700 injured in blasts at explosives factory",
+     "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+     "pubDate": "2026-12-13T10:27:18.000Z",
+     "link": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    },
     {
      "title": "Police say man used a suitcase to conceal missing fiancée's body",
      "summary": "After Laura Costa, a 22-year-old soldier from New Jersey disappeared during a holiday vacation in Hollywood, her fiancé Luis Akay said she'd gotten mad at him and walked off. Everything changed when police discovered a startling surveillance video that became key to the case.",
@@ -145,12 +151,6 @@
      "summary": "Democrats will enter the new Congress in January with 260 seats, compared to 175 for Republicans.",
      "pubDate": "2026-12-13T04:47:00.000Z",
      "link": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
-    },
-    {
-     "title": "Democrats flipped 49 House seats. Here's the breakdown.",
-     "summary": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
-     "pubDate": "2026-12-13T04:37:06.000Z",
-     "link": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/"
     }
    ]
   },
@@ -173,12 +173,6 @@
    ],
    "items": [
     {
-     "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T06:37:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWFER2ZsMGwzcE41VXBPaTlaOVZDMlRSMEt6bUVxMFdSdENOVHZiZC1idVNCNFB3blB4dUN1c1lhaDhTU2JfQ0hDY1pQMHBDUUZCbHhfdkxZSGZVVXNWZ2xBVXV3WnVzUi12ZHlLOVM2VHo3WlhpUVozdkNhZHJDa2lMdkd0MWVGQmcyOVJiVW14YkRZSVZ5VnBBSQ?oc=5"
-    },
-    {
      "title": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T05:24:00.000Z",
@@ -195,6 +189,12 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T04:26:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXJLWmlpQlpkODZiVk90aXV3STdWaDFaYWpRS0R0a2JaZTktWERTZ1RwZzVDU09YblZ1Q3RwdURLWDdUV1QwSlRJMHMyNGxKTHhxbDY2UEQ5enBhcFV2V3JlR2lxa1NVcmV2Nlo0c0I4dXpteUkwbTdOekpGb2N6OEp6X3VBRzVDVm9JTV9nVnZRNmR6X0ljNktKQ2I2V3hVUmVIRExn?oc=5"
+    },
+    {
+     "title": "Transfer rumors, news: Man United eye Bart Verbruggen to replace Senne Lammens",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T09:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0p6aWkyR2h2b2hvRW1HekFBeDFkS1ZGZkZteWUtcVV6dEo5My15cFlfc3ZNbVM5V01rMmFOSUQwajVtbmJKU3d6b2xsY0lWUmR1R3NKZjNxRFdsSkJYeGNUWDhKUEtjWG82RzE5ZDRxQ3dhUUJzMEttVThvMTBmdnZHZDZ5Y0ZqM2pyRmZ3ekxGdDEtTm9PSHpGWHRkYWxxZkdsd2NsMjdUb0dYWWlyLTFuWmQ?oc=5"
     },
     {
      "title": "Heat 104-98 Knicks (Dec 12, 2026) Game Recap",
@@ -224,6 +224,30 @@
    ],
    "items": [
     {
+     "title": "American woman, 116, becomes world's oldest living person, credits God for longevity",
+     "summary": "Naomi Whitehead, born in 1910 Georgia and now living in Pennsylvania, credits God for her longevity as she becomes the world's oldest living person.",
+     "pubDate": "2026-12-13T10:30:16.000Z",
+     "link": "https://www.foxnews.com/lifestyle/american-woman-116-becomes-worlds-oldest-living-person-credits-god-longevity"
+    },
+    {
+     "title": "Alabama woman accused of dumping dead newborn baby in box at cemetery",
+     "summary": "Shelbe Monique Perryman, 31, faces abuse of a corpse and child abuse charges after allegedly leaving a newborn baby in a box at a Birmingham cemetery.",
+     "pubDate": "2026-12-13T10:11:36.000Z",
+     "link": "https://www.foxnews.com/us/alabama-woman-accused-dumping-dead-newborn-baby-box-cemetery"
+    },
+    {
+     "title": "American Culture Quiz: Test yourself on sober sips and holiday hustles",
+     "summary": "The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of sober sips, holiday hustles and more.",
+     "pubDate": "2026-12-13T10:00:58.000Z",
+     "link": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-sober-sips-holiday-hustles"
+    },
+    {
+     "title": "White farmers score under-the-radar discrimination win that could open doors for generations: 'Final straw'",
+     "summary": "America Up Close examines the federal court-approved Texas Farm Bureau settlement ending race- and sex-based USDA aid preferences in NAP and EQIP programs.",
+     "pubDate": "2026-12-13T10:00:23.000Z",
+     "link": "https://www.foxnews.com/politics/white-farmers-score-under-radar-discrimination-win-could-open-doors-generations-final-straw"
+    },
+    {
      "title": "Voting rights groups allege hidden motive in GOP bid to end noncitizen voting: ‘State-made artificial barrier’",
      "summary": "Voting rights groups including Mi Familia Vota say the GOP targets Latino voters as the Supreme Court weighs Arizona's proof of citizenship laws.",
      "pubDate": "2026-12-13T09:00:43.000Z",
@@ -234,30 +258,6 @@
      "summary": "Diego Lopes knocked out Charles Oliveira in just 58 seconds at UFC 335 in Las Vegas to claim the BMF belt, ending the year with a stunning finish.",
      "pubDate": "2026-12-13T05:35:03.000Z",
      "link": "https://www.foxnews.com/outkick-sports/diego-lopes-defeats-charles-oliveira-brutal-first-round-knockout-ufc-335-main-event"
-    },
-    {
-     "title": "South Carolina's tallest player Alicia Tournebize dunks in rare women's college basketball feat",
-     "summary": "Alicia Tournebize, a 6-foot-7 sophomore from France, threw down a two-handed dunk in South Carolina's 116-49 win over Wofford at Colonial Life Arena.",
-     "pubDate": "2026-12-13T04:30:38.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/south-carolina-tallest-player-alicia-tournebize-dunks-rare-womens-college-basketball-feat"
-    },
-    {
-     "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture",
-     "summary": "State Rep. Gabe Firment's projected win over state Rep. Pat Moore in Louisiana's 5th Congressional District hands Republicans a late boost ahead of the 2028 election.",
-     "pubDate": "2026-12-13T03:47:35.000Z",
-     "link": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture"
-    },
-    {
-     "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown",
-     "summary": "State Sen. Blake Miguez defeated Democrat Chauna Banks in Louisiana's 6th Congressional District runoff, boosting Republicans ahead of the House minority in January.",
-     "pubDate": "2026-12-13T03:36:44.000Z",
-     "link": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown"
-    },
-    {
-     "title": "Major domino falls in highly touted QB class as Oklahoma State's Drew Mestemaker officially enters NFL Draft",
-     "summary": "Drew Mestemaker is skipping Oklahoma State's Pop-Tarts Bowl against Clemson to enter the 2027 NFL draft, as scouts call him a consensus top-three pick.",
-     "pubDate": "2026-12-13T03:25:34.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/major-domino-falls-highly-touted-qb-class-oklahoma-state-drew-mestemaker-officially-enters-nfl-draft"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Alabama woman accused of dumping dead newborn baby in box at cemetery",
+     "summary": "Shelbe Monique Perryman, 31, faces abuse of a corpse and child abuse charges after allegedly leaving a newborn baby in a box at a Birmingham cemetery.",
+     "pubDate": "2026-12-13T10:11:36.000Z",
+     "link": "https://www.foxnews.com/us/alabama-woman-accused-dumping-dead-newborn-baby-box-cemetery"
+    },
     {
      "title": "Firefighters injured after fire trucks collide in New York City crash caught on camera",
      "summary": "FDNY says 11 firefighters were hurt when two fire trucks collided in a Brooklyn intersection early Friday that was caught on surveillance video.",
@@ -303,12 +309,6 @@
      "summary": "Federal prosecutors compared Luigi Mangione's murder of UnitedHealthcare CEO Brian Thompson to terrorism, citing copycat murders, and are seeking life in prison.",
      "pubDate": "2026-12-12T16:20:37.000Z",
      "link": "https://www.foxnews.com/us/federal-prosecutors-compare-mangione-murder-terrorism-call-profoundly-dangerous"
-    },
-    {
-     "title": "Florida police officer accused of misusing Flock cameras hundreds of times to track women he dated",
-     "summary": "Former Vero Beach police Officer Chayse Allen Hatfield is accused of using Flock camera access to track women he dated, prompting a criminal investigation.",
-     "pubDate": "2026-12-12T13:00:19.000Z",
-     "link": "https://www.foxnews.com/us/florida-police-officer-accused-misusing-flock-cameras-hundreds-times-track-women-he-dated"
     }
    ]
   },
@@ -435,12 +435,6 @@
    ],
    "items": [
     {
-     "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T06:37:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWFER2ZsMGwzcE41VXBPaTlaOVZDMlRSMEt6bUVxMFdSdENOVHZiZC1idVNCNFB3blB4dUN1c1lhaDhTU2JfQ0hDY1pQMHBDUUZCbHhfdkxZSGZVVXNWZ2xBVXV3WnVzUi12ZHlLOVM2VHo3WlhpUVozdkNhZHJDa2lMdkd0MWVGQmcyOVJiVW14YkRZSVZ5VnBBSQ?oc=5"
-    },
-    {
      "title": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T05:24:00.000Z",
@@ -457,6 +451,12 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T04:26:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXJLWmlpQlpkODZiVk90aXV3STdWaDFaYWpRS0R0a2JaZTktWERTZ1RwZzVDU09YblZ1Q3RwdURLWDdUV1QwSlRJMHMyNGxKTHhxbDY2UEQ5enBhcFV2V3JlR2lxa1NVcmV2Nlo0c0I4dXpteUkwbTdOekpGb2N6OEp6X3VBRzVDVm9JTV9nVnZRNmR6X0ljNktKQ2I2V3hVUmVIRExn?oc=5"
+    },
+    {
+     "title": "Transfer rumors, news: Man United eye Bart Verbruggen to replace Senne Lammens",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T09:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0p6aWkyR2h2b2hvRW1HekFBeDFkS1ZGZkZteWUtcVV6dEo5My15cFlfc3ZNbVM5V01rMmFOSUQwajVtbmJKU3d6b2xsY0lWUmR1R3NKZjNxRFdsSkJYeGNUWDhKUEtjWG82RzE5ZDRxQ3dhUUJzMEttVThvMTBmdnZHZDZ5Y0ZqM2pyRmZ3ekxGdDEtTm9PSHpGWHRkYWxxZkdsd2NsMjdUb0dYWWlyLTFuWmQ?oc=5"
     },
     {
      "title": "Heat 104-98 Knicks (Dec 12, 2026) Game Recap",
@@ -486,6 +486,18 @@
    ],
    "items": [
     {
+     "title": "What NFL games are on today: TV channels, live stream info, kickoff times for Week 14",
+     "summary": "Sunday Night Football heads to Lambeau Field tonight, featuring the Bills vs Packers at 7 PM ET.",
+     "pubDate": "2026-12-13T10:00:00.000Z",
+     "link": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-week-14"
+    },
+    {
+     "title": "Amon-Ra St. Brown can be the first player ever with 90 catches in his first six seasons",
+     "summary": "St. Brown had at least 90 catches in each of his first five seasons, and he now has 83 catches in Year 6.",
+     "pubDate": "2026-12-13T09:35:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-can-be-the-first-player-ever-with-90-catches-in-his-first-six-seasons"
+    },
+    {
      "title": "First two parts of Quarterback of the Future are up",
      "summary": "For the 25th anniversary of the launch of PFT, I started posting a rewritten-for-the-hell-of-it version of Quarterback of the Future, my crappy football/sci-fi story that indirectly contributed to the detour into this world of covering the NFL every single day.",
      "pubDate": "2026-12-13T02:13:28.000Z",
@@ -496,18 +508,6 @@
      "summary": "Parker gathered the team on Monday morning in the classroom of the building by the practice field.",
      "pubDate": "2026-12-13T01:58:35.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty"
-    },
-    {
-     "title": "Jeremiah Smith wins the 2026 Heisman Trophy",
-     "summary": "If he returns in 2027, Smith could match Archie Griffin as the only two-time winners.",
-     "pubDate": "2026-12-13T01:40:00.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy"
-    },
-    {
-     "title": "Spencer Rattler is on the brink of being the fourth QB since 1950 to start 1-15",
-     "summary": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft.",
-     "pubDate": "2026-12-13T04:04:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15"
     }
    ]
   },
@@ -525,6 +525,12 @@
    ],
    "items": [
     {
+     "title": "Amon-Ra St. Brown can be the first player ever with 90 catches in his first six seasons",
+     "summary": "St. Brown had at least 90 catches in each of his first five seasons, and he now has 83 catches in Year 6.",
+     "pubDate": "2026-12-13T09:35:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-can-be-the-first-player-ever-with-90-catches-in-his-first-six-seasons"
+    },
+    {
      "title": "First two parts of Quarterback of the Future are up",
      "summary": "For the 25th anniversary of the launch of PFT, I started posting a rewritten-for-the-hell-of-it version of Quarterback of the Future, my crappy football/sci-fi story that indirectly contributed to the detour into this world of covering the NFL every single day.",
      "pubDate": "2026-12-13T02:13:28.000Z",
@@ -541,12 +547,6 @@
      "summary": "If he returns in 2027, Smith could match Archie Griffin as the only two-time winners.",
      "pubDate": "2026-12-13T01:40:00.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy"
-    },
-    {
-     "title": "Spencer Rattler is on the brink of being the fourth QB since 1950 to start 1-15",
-     "summary": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft.",
-     "pubDate": "2026-12-13T04:04:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Sri Lanka wins toss and bowls against India in first ODI",
-     "summary": "VISAKHAPATNAM, India (AP) — Sri Lanka Kusal Mendis won the coin toss and chose to bowl against India in the first cricket one-day international on Sunday.This is the first of a three-match series as both teams look to ramp up their preparations for the 2027 Cricket World Cup.",
-     "pubDate": "2026-12-13T09:10:43.000Z",
-     "link": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-bowls-091043420.html"
+     "title": "Hasta El Final? | Dec 13th, 2026",
+     "summary": "Matchday Edition of the Daily Merengue",
+     "pubDate": "2026-12-13T10:43:55.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/hasta-el-final-dec-13th-104355461.html"
     },
     {
-     "title": "Sharks bring home winning streak into matchup with the Canucks",
-     "summary": "Vancouver Canucks (7-26-2, in the Pacific Division) vs. San Jose Sharks (15-18-3, in the Pacific Division)San Jose, California; Monday, 10 p.",
-     "pubDate": "2026-12-13T09:10:25.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/sharks-bring-home-winning-streak-091025881.html"
+     "title": "‘Roars of approval’ - Donald Trump’s reception at Army vs. Navy football game gets many fans talking",
+     "summary": "Donald Trump was in attendance at the traditional Army vs. Navy football game, and the reception he received became a major talking point.",
+     "pubDate": "2026-12-13T10:40:00.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/roars-approval-donald-trump-reception-104000187.html"
     },
     {
-     "title": "Oilers take win streak into matchup with the Canadiens",
-     "summary": "Edmonton Oilers (24-7-4, in the Pacific Division) vs. Montreal Canadiens (16-12-6, in the Atlantic Division)Montreal, Quebec; Monday, 7:30 p.",
-     "pubDate": "2026-12-13T09:10:25.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/oilers-win-streak-matchup-canadiens-091025117.html"
+     "title": "Bills vs. Packers weather: How cold will it be at Lambeau Field tonight?",
+     "summary": "Freezing temperatures in the upper 20s and low 30s are expected at Lambeau Field for Bills vs. Packers on Sunday night, Dec. 13, but light winds and dry skies favor Josh Allen. See the full forecast.",
+     "pubDate": "2026-12-13T10:33:30.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-weather-cold-103330775.html"
     },
     {
-     "title": "Flyers take on the Panthers following Foerster's hat trick",
-     "summary": "Florida Panthers (20-10-3, in the Atlantic Division) vs. Philadelphia Flyers (11-17-6, in the Metropolitan Division)Philadelphia; Monday, 7 p.",
-     "pubDate": "2026-12-13T09:10:25.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/flyers-panthers-following-foersters-hat-091025445.html"
+     "title": "‘They’re Making His Value Go Up,’ ‘It’s More Personal’ — FOX Sports Host Digs Into Why Troy Aikman-Joe Buck Beef Could Backfire on ESPN",
+     "summary": "Troy Aikman and Joe Buck are in their 25th season together and still have a Super Bowl left to call. But the way their partnership is ending has already become a debate of its own.",
+     "pubDate": "2026-12-13T10:32:20.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/making-value-more-personal-fox-103220458.html"
     },
     {
-     "title": "Maple Leafs in action against the Ducks after overtime win",
-     "summary": "Anaheim Ducks (15-16-3, in the Pacific Division) vs. Toronto Maple Leafs (12-16-5, in the Atlantic Division)Toronto; Sunday, 7 p.",
-     "pubDate": "2026-12-13T09:10:24.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/maple-leafs-action-against-ducks-091024148.html"
+     "title": "How to watch Chiefs vs. Bengals today: Time, TV channel for Week 14",
+     "summary": "Everything you need to know to watch the Kansas City Chiefs face the Cincinnati Bengals in Week 14 of the 2026 NFL regular season.",
+     "pubDate": "2026-12-13T10:30:48.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/watch-chiefs-vs-bengals-today-103048436.html"
     },
     {
-     "title": "Mammoth visit the Avalanche after Crouse's 2-goal game",
-     "summary": "Utah Mammoth (18-13-3, in the Central Division) vs. Colorado Avalanche (20-9-3, in the Central Division)Denver; Monday, 9 p.",
-     "pubDate": "2026-12-13T09:10:24.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/mammoth-visit-avalanche-crouses-2-091024997.html"
+     "title": "3 biggest takeaways for Sixers following loss to Magic at home",
+     "summary": "Here are the three biggest takeaways for the Philadelphia 76ers following their loss to the Orlando Magic at home on Saturday.",
+     "pubDate": "2026-12-13T10:30:39.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/3-biggest-takeaways-sixers-following-103039332.html"
     }
    ]
   }
