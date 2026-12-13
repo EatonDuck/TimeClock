@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T11:58:26.571Z",
+ "generatedAt": "2026-12-13T13:07:14.028Z",
  "feeds": [
   {
    "source": "ABC",
@@ -66,40 +66,40 @@
    ],
    "items": [
     {
-     "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
-     "summary": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months",
-     "pubDate": "2026-12-13T05:35:02.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370"
+     "title": "Cities are stepping up as a long-term solution to Colorado River crisis remains murky",
+     "summary": "Some cities are taking action to reduce their reliance on the river and ensure their residents continue to have reliable water sources as a long-term solution to manage a dwindling supply of Colorado River water remains murky",
+     "pubDate": "2026-12-12T11:50:25.000Z",
+     "link": "https://abcnews.com/US/wireStory/cities-stepping-long-term-solution-colorado-river-crisis-138866822"
     },
     {
-     "title": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
-     "summary": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
-     "pubDate": "2026-12-13T05:04:56.000Z",
-     "link": "https://abcnews.com/US/wireStory/judge-blocks-trumps-dc-golf-redo-latest-setback-138881585"
+     "title": "Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90",
+     "summary": "Robert Singleton, an educator and civil rights activist who spearheaded the Freedom Rides as a University of California, Los Angeles student and later helped create the school’s Center for African American Studies, has died",
+     "pubDate": "2026-12-12T02:48:34.000Z",
+     "link": "https://abcnews.com/US/wireStory/robert-singleton-freedom-rider-shaped-african-american-studies-138863932"
     },
     {
-     "title": "Family of skier killed in California avalanche files lawsuit against guides",
-     "summary": "The family of one of nine backcountry skiers killed in an avalanche in California’s Sierra Nevada has filed a lawsuit alleging the guides failed to heed signs of unsafe conditions or concerns raised by members of the group",
-     "pubDate": "2026-12-13T04:25:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/family-backcountry-skier-killed-california-avalanche-files-lawsuit-138881305"
-    },
-    {
-     "title": "The farm animal veterinarian shortage is becoming so dire some vets feel they can’t retire",
-     "summary": "Farm animal veterinarians play a crucial role in the nation's food system by keeping animals healthy and wholesome",
-     "pubDate": "2026-12-13T10:49:44.000Z",
-     "link": "https://abcnews.com/US/wireStory/farm-animal-veterinarian-shortage-becoming-dire-vets-feel-138883182"
-    },
-    {
-     "title": "Off-duty border patrol officer fatally shot driver in San Francisco, police say",
-     "summary": "San Francisco police are investigating an event in which an off-duty Customs and Border Protection officer fatally shot a driver in the city Friday evening",
-     "pubDate": "2026-12-12T20:05:43.000Z",
-     "link": "https://abcnews.com/US/wireStory/off-duty-border-patrol-officer-fatally-shot-driver-138876101"
+     "title": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias",
+     "summary": "A federal judge has rejected Boston Marathon bomber Dzhokhar Tsarnaev’s bid to disqualify two jurors in his case, leaving his death sentence in place",
+     "pubDate": "2026-12-12T16:58:40.000Z",
+     "link": "https://abcnews.com/US/wireStory/boston-bombers-death-sentence-stands-after-judge-finds-138872463"
     },
     {
      "title": "Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack",
      "summary": "In the wake of a Friday “targeted attack” by a gunman, leaders of a Milwaukee mosque opened their food bank and moved forward with daily prayers",
      "pubDate": "2026-12-12T19:48:30.000Z",
      "link": "https://abcnews.com/US/wireStory/milwaukee-mosque-urges-members-give-fear-opens-doors-138875304"
+    },
+    {
+     "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+     "summary": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months",
+     "pubDate": "2026-12-13T05:35:02.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370"
+    },
+    {
+     "title": "The farm animal veterinarian shortage is becoming so dire some vets feel they can’t retire",
+     "summary": "Farm animal veterinarians play a crucial role in the nation's food system by keeping animals healthy and wholesome",
+     "pubDate": "2026-12-13T10:49:44.000Z",
+     "link": "https://abcnews.com/US/wireStory/farm-animal-veterinarian-shortage-becoming-dire-vets-feel-138883182"
     }
    ]
   },
@@ -116,6 +116,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Did GOP efforts to redistrict the House turn into a dummymander?",
+     "summary": "Republicans undertook a historic effort to redraw several states' congressional districts mid-decade in an attempt to maintain control of the House.",
+     "pubDate": "2026-12-13T12:03:46.000Z",
+     "link": "https://www.cbsnews.com/news/dummymander-republican-redistricting-congress-trump/"
+    },
     {
      "title": "At least 13 dead, more than 1,700 injured in blasts at explosives factory",
      "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
@@ -145,12 +151,6 @@
      "summary": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
      "pubDate": "2026-12-13T05:25:57.000Z",
      "link": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/"
-    },
-    {
-     "title": "GOP win last 2 House seats of midterms in Louisiana runoffs, CBS News projects",
-     "summary": "Democrats will enter the new Congress in January with 260 seats, compared to 175 for Republicans.",
-     "pubDate": "2026-12-13T04:47:00.000Z",
-     "link": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
     }
    ]
   },
@@ -173,16 +173,28 @@
    ],
    "items": [
     {
+     "title": "Sources: Bears RB D'Andre Swift likely out vs. Dolphins",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1JpMXZlRVpUSmhkVjFoU2hzOEU1QXUtMFpyekdSeFZGSjBBd1BBTVMyRzhiYW94QzFGUzlMTlpvWVdkeDhDNDVQMkVPZkRXWUhmcW54T1hDczBBTDRURnJyVVY5U3dRTVJSOFdTQmZ0Z3JpeHRNczFPT2JFWEdUejcwVlNZSWs1dFBtMVJnSXBnNnE2QWN2LUJJajFJQQ?oc=5"
+    },
+    {
+     "title": "Sources: Lions RB Jahmyr Gibbs (ankle) unlikely to play vs. Titans",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VORXhRbnZyb0JPN09pUkFUSGtWMzExczdNMkpkN29VT2VXemhkSWZpclZJREIxektNZ1RHSUt5dFF3NnNiZGNueF9tOUhhVExvaWxjZGNncGZfYl9KSElIVC16WjAyeUltQlA4UlVmQUdiRzlpMGNVRW5SNVBBbEFCLXU4dnZsXzctc2FQaUQ4cEtfWEw2N2lCUUJlVUU?oc=5"
+    },
+    {
+     "title": "Patriots notebook: With Chiefs next, it's an uphill battle to secure playoff spot",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcGlaSFBaZ3FfZE5VVUU2TDVvTHFCMVBubEl6SzMzRlRFRjloVC14RmZneEgzMHdOcDFoS0lrR3M0RVZMZWt1WDV4ME8yTlJmSlhyTzR4RXh4bThTZ1BYSDlsMkNDWnJDcm4wWXh5cFZpZ1hfRTdaaWdTYkZsVkJzRnNXTzd2Z0IzYkR1UkpoMEU?oc=5"
+    },
+    {
      "title": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T05:24:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjFjenczNjJQZHUwWXV1eUdpVEV5LTRnaGIyRUtZNkhuU3ZhZTByWXZSVlhRQV9GUnNkdlJaOUczcGFMNXkxb0U0RUYwSElpMUdlbVdKamViT1NleG5wRUs4eEpFdHBCRm53YjBncEVVX2pyMW9yckNpWV9JVFFZbVVuenhDdTFOWTdVMjM5YkpyNE8wYkpRRm1rRzZWUUhV?oc=5"
-    },
-    {
-     "title": "Transfer rumors, news: Man United eye Bart Verbruggen to replace Senne Lammens",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T09:26:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0p6aWkyR2h2b2hvRW1HekFBeDFkS1ZGZkZteWUtcVV6dEo5My15cFlfc3ZNbVM5V01rMmFOSUQwajVtbmJKU3d6b2xsY0lWUmR1R3NKZjNxRFdsSkJYeGNUWDhKUEtjWG82RzE5ZDRxQ3dhUUJzMEttVThvMTBmdnZHZDZ5Y0ZqM2pyRmZ3ekxGdDEtTm9PSHpGWHRkYWxxZkdsd2NsMjdUb0dYWWlyLTFuWmQ?oc=5"
     },
     {
      "title": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England",
@@ -191,22 +203,10 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGdBS2paOGFqWTJVUV9uaFZRallPMGRQNDI3QnY4cDhJaV9ndDQ2LXhEamJEWllQNUlGeVVXRjhaR2ctY2I3UDdSNHVzcDF2cVF2R0hIaHZCbXdfRDZiczNBRkZZMk5hQ0lIakNnMDRaQndhck1ydTluMmpLdlJIODd2QWJPZGk1WDlGR0wtZkpnZHRhRV9pV25BeWtTVVFWdW9ZaFZBdnd5ekhiWDZn?oc=5"
     },
     {
-     "title": "Sean Strickland to defend middleweight title vs. Nassourdine Imavov at UFC 337",
+     "title": "Transfer rumors, news: Man United eye Bart Verbruggen to replace Senne Lammens",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T04:26:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXJLWmlpQlpkODZiVk90aXV3STdWaDFaYWpRS0R0a2JaZTktWERTZ1RwZzVDU09YblZ1Q3RwdURLWDdUV1QwSlRJMHMyNGxKTHhxbDY2UEQ5enBhcFV2V3JlR2lxa1NVcmV2Nlo0c0I4dXpteUkwbTdOekpGb2N6OEp6X3VBRzVDVm9JTV9nVnZRNmR6X0ljNktKQ2I2V3hVUmVIRExn?oc=5"
-    },
-    {
-     "title": "Heat 104-98 Knicks (Dec 12, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T04:18:51.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11MXBvOWl2eDVIeWpYUjlqYzZPdlZvc3NaeXl3RldIX1hqakd0Z2xaWV9ESlBZUURfc3lZVm5UeFhUSG1wQTZiRzY4ZHBzaXFhUTcxWnhOcnJER1k?oc=5"
-    },
-    {
-     "title": "Timberwolves 131-119 Suns (Dec 12, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T04:46:55.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aV3hqcGllSkt5bUFVbUZqUGtYT254bnY4RnNjWjNhdF9wMFhya01FS3hBMF9iRVlzYjdWRHY2NHF6UU95T2tGbkk2RmhEcURpRFp3YWFydl8xLTg?oc=5"
+     "pubDate": "2026-12-13T09:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0p6aWkyR2h2b2hvRW1HekFBeDFkS1ZGZkZteWUtcVV6dEo5My15cFlfc3ZNbVM5V01rMmFOSUQwajVtbmJKU3d6b2xsY0lWUmR1R3NKZjNxRFdsSkJYeGNUWDhKUEtjWG82RzE5ZDRxQ3dhUUJzMEttVThvMTBmdnZHZDZ5Y0ZqM2pyRmZ3ekxGdDEtTm9PSHpGWHRkYWxxZkdsd2NsMjdUb0dYWWlyLTFuWmQ?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Dietitians say store-bought sourdough can’t match the homemade loaf",
-     "summary": "Dietitians and nutritionists say sourdough's fermentation may make it easier to digest and support gut health, but store-bought loaves can hide preservatives and sugar.",
-     "pubDate": "2026-12-13T11:00:59.000Z",
-     "link": "https://www.foxnews.com/food-drink/dietitians-say-store-bought-sourdough-cant-match-homemade-loaf"
+     "title": "A second-grader’s manger of straw taught me the true joy of Advent",
+     "summary": "One writer recalls the Advent when golden straws of service softened a little manger for baby Jesus, bringing a joy no gift under the tree could match.",
+     "pubDate": "2026-12-13T12:50:51.000Z",
+     "link": "https://www.foxnews.com/opinion/second-grader-manger-straw-taught-true-joy-advent"
     },
     {
-     "title": "Trump’s G20 guest list leaves last year’s host out in the cold ahead of trade deadline",
-     "summary": "South Africa's exclusion from Donald Trump's Miami G20 summit lands just weeks before the Jan. 1 deadline to end its duty-free AGOA trade benefits.",
-     "pubDate": "2026-12-13T11:00:39.000Z",
-     "link": "https://www.foxnews.com/politics/trumps-g20-guest-list-leaves-last-years-host-cold-ahead-trade-deadline"
+     "title": "Trump and Xi Jingping to meet again after Nvidia scandal exposes tensions",
+     "summary": "Trump and Xi Jinping's G20 dinner comes as the U.S.-China trade truce nears January expiration, with Trump expected to raise Chinese espionage accusations.",
+     "pubDate": "2026-12-13T12:29:36.000Z",
+     "link": "https://www.foxnews.com/politics/trump-xi-jinping-meet-nvidia-scandal-exposes-tensions"
     },
     {
-     "title": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
-     "summary": "Lawmakers across North America push for UAP records as Rep. Eric Burlison targets NASA and Raytheon over alleged \"exotic materials\" and human testing.",
-     "pubDate": "2026-12-13T11:00:36.000Z",
-     "link": "https://www.foxnews.com/us/lawmakers-launch-ufo-probe-demand-answers-egg-shaped-objects-levitating-materials-amid-pentagon-docs"
+     "title": "Minnesota city faces legal fight after rejecting private Nativity display in public park",
+     "summary": "First Liberty Institute says Grand Rapids, Minnesota, rejected a Nativity scene in a public park, arguing the city violated the First Amendment.",
+     "pubDate": "2026-12-13T12:00:50.000Z",
+     "link": "https://www.foxnews.com/media/minnesota-city-faces-legal-fight-after-rejecting-private-nativity-display-public-park"
     },
     {
-     "title": "Retired FBI tactical head warns houses of worship can't 'outsource' security after Milwaukee attack",
-     "summary": "A retired FBI training head warns houses of worship can't rely on police alone after the deadly Milwaukee mosque shooting.",
-     "pubDate": "2026-12-13T11:00:17.000Z",
-     "link": "https://www.foxnews.com/us/retired-fbi-tactical-head-warns-houses-worship-cant-outsource-security-after-milwaukee-attack"
+     "title": "Chiefs defense looks to stifle struggling Bengals offense in rainy Week 14 AFC showdown",
+     "summary": "Kansas City Chiefs host the Cincinnati Bengals in Week 14 as rain threatens scoring, with the Chiefs defense surging and the under looking tempting.",
+     "pubDate": "2026-12-13T12:00:45.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/chiefs-defense-stifle-struggling-bengals-offense-rainy-week-14-afc-showdown"
     },
     {
-     "title": "Judge blocks Trump admin from closing historic DC public golf park amid legal fight over renovation projects",
-     "summary": "A judge has blocked the Trump administration from shutting down and overhauling D.C.’s historic East Potomac Park and its public golf courses while a lawsuit proceeds.",
-     "pubDate": "2026-12-13T10:49:33.000Z",
-     "link": "https://www.foxnews.com/politics/judge-blocks-trump-admin-closing-historic-dc-public-golf-park-amid-legal-fight-renovation-projects"
+     "title": "Florida HOA president stole $170K from residents and lost it in dating app scam, authorities say",
+     "summary": "Florida HOA president Mary Helen Anderson-Kokell was sentenced to 10 years in prison for grand theft after sending $170,000 to a Bumble romance scam.",
+     "pubDate": "2026-12-13T12:00:19.000Z",
+     "link": "https://www.foxnews.com/us/florida-hoa-president-stole-170k-residents-lost-dating-app-scam-authorities"
     },
     {
-     "title": "American woman, 116, becomes world's oldest living person, credits God for longevity",
-     "summary": "Naomi Whitehead, born in 1910 Georgia and now living in Pennsylvania, credits God for her longevity as she becomes the world's oldest living person.",
-     "pubDate": "2026-12-13T10:30:16.000Z",
-     "link": "https://www.foxnews.com/lifestyle/american-woman-116-becomes-worlds-oldest-living-person-credits-god-longevity"
+     "title": "Mamdani’s history of mourning inmates looms over his apology for delayed response to subway horror",
+     "summary": "Subway murders have more than doubled during New York City Mayor Zohran Mamdani's first year, with ten homicides per MTA data, a record high.",
+     "pubDate": "2026-12-13T12:00:15.000Z",
+     "link": "https://www.foxnews.com/politics/mamdani-history-mourning-inmates-looms-apology-delayed-response-subway-horror"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Florida HOA president stole $170K from residents and lost it in dating app scam, authorities say",
+     "summary": "Florida HOA president Mary Helen Anderson-Kokell was sentenced to 10 years in prison for grand theft after sending $170,000 to a Bumble romance scam.",
+     "pubDate": "2026-12-13T12:00:19.000Z",
+     "link": "https://www.foxnews.com/us/florida-hoa-president-stole-170k-residents-lost-dating-app-scam-authorities"
+    },
     {
      "title": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
      "summary": "Lawmakers across North America push for UAP records as Rep. Eric Burlison targets NASA and Raytheon over alleged \"exotic materials\" and human testing.",
@@ -303,12 +309,6 @@
      "summary": "Louisiana district attorney says missing Texas mother Christin Munn-Holliday was likely eaten by alligators after her high-speed crash on the Atchafalaya Basin Bridge.",
      "pubDate": "2026-12-12T23:25:06.000Z",
      "link": "https://www.foxnews.com/us/missing-texas-mom-pushed-off-bridge-crash-eaten-alligators-prosecutor-says"
-    },
-    {
-     "title": "Man allegedly confessed to Navy vet’s killing and walked free – until old recording caught up with him",
-     "summary": "Robert Larry Ray confessed to a fatal 1985 beating in Oviedo, Florida, then walked free. Police say his recorded admission led to a murder charge.",
-     "pubDate": "2026-12-12T19:00:23.000Z",
-     "link": "https://www.foxnews.com/us/man-allegedly-confessed-navy-vets-killing-walked-free-until-old-recording-caught-him"
     }
    ]
   },
@@ -332,6 +332,12 @@
      "link": "https://www.nbcnews.com/now/video/republicans-win-two-house-runoffs-in-louisiana-nbc-news-projects-275181637711"
     },
     {
+     "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+     "summary": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what caused the explosions. NBC News’ Hala Gorani reports.",
+     "pubDate": "2026-12-12T23:38:58.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
+    },
+    {
      "title": "Volunteer security guard hailed as hero after deadly mosque attack",
      "summary": "A volunteer security guard is being hailed as a hero after he helped stop the gunman from Friday’s deadly shooting at a mosque in Milwaukee. NBC News’ Maggie Vespa reports.",
      "pubDate": "2026-12-13T00:13:42.000Z",
@@ -342,12 +348,6 @@
      "summary": "A federal judge in Washington issued a ruling Saturday night keeping East Potomac Park and its golf courses open indefinitely — putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf course.",
      "pubDate": "2026-12-13T05:09:58.000Z",
      "link": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094"
-    },
-    {
-     "title": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
-     "summary": "Vice President JD Vance urged business leaders to do more to uplift working-class people during a G20 roundtable on Saturday, digging deeper into populist rhetoric he’s revived as speculation grows over a 2028 presidential bid.",
-     "pubDate": "2026-12-13T00:18:46.000Z",
-     "link": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252"
     },
     {
      "title": "Thousands march for chef who died after Brooklyn subway beating",
@@ -401,16 +401,16 @@
      "link": "https://www.nbcnews.com/nightly-news/video/gunman-kills-one-in-targeted-mosque-attack-275145797875"
     },
     {
+     "title": "This Lego set will keep your big kids busy and it’s 38% off",
+     "summary": "The Lego Christmas Table Decoration keeps big kids busy and doubles as a holiday centerpiece. It’s on sale for $25 on Amazon, so you can grab more than one.",
+     "pubDate": "2026-12-13T12:00:00.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/lego-christmas-table-decoration-deal-of-the-day-rcna614177"
+    },
+    {
      "title": "Still holiday shopping? The MacBook Air is $300 off right now",
      "summary": "Apple’s M5 MacBook Air is $300 off on Amazon, matching its Black Friday price. It’s lightweight, fast and lasts all day, a great gift to splurge on.",
      "pubDate": "2026-12-12T12:00:00.000Z",
      "link": "https://www.nbcnews.com/select/shopping/macbook-air-deal-of-the-day-rcna614176"
-    },
-    {
-     "title": "The best gifts on Amazon come with fast, free shipping: Le Creuset, Breville, Ugg and more",
-     "summary": "This year, shop the best gifts on Amazon from brands like Apple, Lego, Carhartt and more.",
-     "pubDate": "2026-11-16T20:00:30.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/best-gifts-amazon-rcna609650"
     }
    ]
   }
@@ -435,16 +435,28 @@
    ],
    "items": [
     {
+     "title": "Sources: Bears RB D'Andre Swift likely out vs. Dolphins",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1JpMXZlRVpUSmhkVjFoU2hzOEU1QXUtMFpyekdSeFZGSjBBd1BBTVMyRzhiYW94QzFGUzlMTlpvWVdkeDhDNDVQMkVPZkRXWUhmcW54T1hDczBBTDRURnJyVVY5U3dRTVJSOFdTQmZ0Z3JpeHRNczFPT2JFWEdUejcwVlNZSWs1dFBtMVJnSXBnNnE2QWN2LUJJajFJQQ?oc=5"
+    },
+    {
+     "title": "Sources: Lions RB Jahmyr Gibbs (ankle) unlikely to play vs. Titans",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VORXhRbnZyb0JPN09pUkFUSGtWMzExczdNMkpkN29VT2VXemhkSWZpclZJREIxektNZ1RHSUt5dFF3NnNiZGNueF9tOUhhVExvaWxjZGNncGZfYl9KSElIVC16WjAyeUltQlA4UlVmQUdiRzlpMGNVRW5SNVBBbEFCLXU4dnZsXzctc2FQaUQ4cEtfWEw2N2lCUUJlVUU?oc=5"
+    },
+    {
+     "title": "Patriots notebook: With Chiefs next, it's an uphill battle to secure playoff spot",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcGlaSFBaZ3FfZE5VVUU2TDVvTHFCMVBubEl6SzMzRlRFRjloVC14RmZneEgzMHdOcDFoS0lrR3M0RVZMZWt1WDV4ME8yTlJmSlhyTzR4RXh4bThTZ1BYSDlsMkNDWnJDcm4wWXh5cFZpZ1hfRTdaaWdTYkZsVkJzRnNXTzd2Z0IzYkR1UkpoMEU?oc=5"
+    },
+    {
      "title": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-13T05:24:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjFjenczNjJQZHUwWXV1eUdpVEV5LTRnaGIyRUtZNkhuU3ZhZTByWXZSVlhRQV9GUnNkdlJaOUczcGFMNXkxb0U0RUYwSElpMUdlbVdKamViT1NleG5wRUs4eEpFdHBCRm53YjBncEVVX2pyMW9yckNpWV9JVFFZbVVuenhDdTFOWTdVMjM5YkpyNE8wYkpRRm1rRzZWUUhV?oc=5"
-    },
-    {
-     "title": "Transfer rumors, news: Man United eye Bart Verbruggen to replace Senne Lammens",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T09:26:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0p6aWkyR2h2b2hvRW1HekFBeDFkS1ZGZkZteWUtcVV6dEo5My15cFlfc3ZNbVM5V01rMmFOSUQwajVtbmJKU3d6b2xsY0lWUmR1R3NKZjNxRFdsSkJYeGNUWDhKUEtjWG82RzE5ZDRxQ3dhUUJzMEttVThvMTBmdnZHZDZ5Y0ZqM2pyRmZ3ekxGdDEtTm9PSHpGWHRkYWxxZkdsd2NsMjdUb0dYWWlyLTFuWmQ?oc=5"
     },
     {
      "title": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England",
@@ -453,22 +465,10 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGdBS2paOGFqWTJVUV9uaFZRallPMGRQNDI3QnY4cDhJaV9ndDQ2LXhEamJEWllQNUlGeVVXRjhaR2ctY2I3UDdSNHVzcDF2cVF2R0hIaHZCbXdfRDZiczNBRkZZMk5hQ0lIakNnMDRaQndhck1ydTluMmpLdlJIODd2QWJPZGk1WDlGR0wtZkpnZHRhRV9pV25BeWtTVVFWdW9ZaFZBdnd5ekhiWDZn?oc=5"
     },
     {
-     "title": "Sean Strickland to defend middleweight title vs. Nassourdine Imavov at UFC 337",
+     "title": "Transfer rumors, news: Man United eye Bart Verbruggen to replace Senne Lammens",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T04:26:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXJLWmlpQlpkODZiVk90aXV3STdWaDFaYWpRS0R0a2JaZTktWERTZ1RwZzVDU09YblZ1Q3RwdURLWDdUV1QwSlRJMHMyNGxKTHhxbDY2UEQ5enBhcFV2V3JlR2lxa1NVcmV2Nlo0c0I4dXpteUkwbTdOekpGb2N6OEp6X3VBRzVDVm9JTV9nVnZRNmR6X0ljNktKQ2I2V3hVUmVIRExn?oc=5"
-    },
-    {
-     "title": "Heat 104-98 Knicks (Dec 12, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T04:18:51.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11MXBvOWl2eDVIeWpYUjlqYzZPdlZvc3NaeXl3RldIX1hqakd0Z2xaWV9ESlBZUURfc3lZVm5UeFhUSG1wQTZiRzY4ZHBzaXFhUTcxWnhOcnJER1k?oc=5"
-    },
-    {
-     "title": "Timberwolves 131-119 Suns (Dec 12, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T04:46:55.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aV3hqcGllSkt5bUFVbUZqUGtYT254bnY4RnNjWjNhdF9wMFhya01FS3hBMF9iRVlzYjdWRHY2NHF6UU95T2tGbkk2RmhEcURpRFp3YWFydl8xLTg?oc=5"
+     "pubDate": "2026-12-13T09:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0p6aWkyR2h2b2hvRW1HekFBeDFkS1ZGZkZteWUtcVV6dEo5My15cFlfc3ZNbVM5V01rMmFOSUQwajVtbmJKU3d6b2xsY0lWUmR1R3NKZjNxRFdsSkJYeGNUWDhKUEtjWG82RzE5ZDRxQ3dhUUJzMEttVThvMTBmdnZHZDZ5Y0ZqM2pyRmZ3ekxGdDEtTm9PSHpGWHRkYWxxZkdsd2NsMjdUb0dYWWlyLTFuWmQ?oc=5"
     }
    ]
   },
@@ -486,6 +486,12 @@
    ],
    "items": [
     {
+     "title": "Report: Matthew Stafford is playing through a UCL sprain, may need surgery after season",
+     "summary": "Stafford has been listed on the injury report with a right elbow injury but has not missed any time.",
+     "pubDate": "2026-12-13T12:31:22.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-matthew-stafford-is-playing-through-a-ucl-sprain-may-need-surgery-after-season"
+    },
+    {
      "title": "What NFL games are on today: TV channels, live stream info, kickoff times for Week 14",
      "summary": "Sunday Night Football heads to Lambeau Field tonight, featuring the Bills vs Packers at 7 PM ET.",
      "pubDate": "2026-12-13T10:00:00.000Z",
@@ -502,12 +508,6 @@
      "summary": "For the 25th anniversary of the launch of PFT, I started posting a rewritten-for-the-hell-of-it version of Quarterback of the Future, my crappy football/sci-fi story that indirectly contributed to the detour into this world of covering the NFL every single day.",
      "pubDate": "2026-12-13T02:13:28.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/first-two-parts-of-quarterback-of-the-future-are-up"
-    },
-    {
-     "title": "Chapter Sixty",
-     "summary": "Parker gathered the team on Monday morning in the classroom of the building by the practice field.",
-     "pubDate": "2026-12-13T01:58:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty"
     }
    ]
   },
@@ -525,6 +525,12 @@
    ],
    "items": [
     {
+     "title": "Report: Matthew Stafford is playing through a UCL sprain, may need surgery after season",
+     "summary": "Stafford has been listed on the injury report with a right elbow injury but has not missed any time.",
+     "pubDate": "2026-12-13T12:31:22.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-matthew-stafford-is-playing-through-a-ucl-sprain-may-need-surgery-after-season"
+    },
+    {
      "title": "Amon-Ra St. Brown can be the first player ever with 90 catches in his first six seasons",
      "summary": "St. Brown had at least 90 catches in each of his first five seasons, and he now has 83 catches in Year 6.",
      "pubDate": "2026-12-13T09:35:30.000Z",
@@ -541,12 +547,6 @@
      "summary": "Parker gathered the team on Monday morning in the classroom of the building by the practice field.",
      "pubDate": "2026-12-13T01:58:35.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty"
-    },
-    {
-     "title": "Jeremiah Smith wins the 2026 Heisman Trophy",
-     "summary": "If he returns in 2027, Smith could match Archie Griffin as the only two-time winners.",
-     "pubDate": "2026-12-13T01:40:00.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Julius Randle says Michael Porter Jr. caught Nets players ‘off guard’ with his trade to New Orleans",
-     "summary": "The Brooklyn Nets and the New Orleans Pelicans sealed a trade just hours after they faced each other. Michael Porter Jr.",
-     "pubDate": "2026-12-13T11:50:00.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/julius-randle-says-michael-porter-115000264.html"
+     "title": "Oregon State men's basketball off to historically hot start",
+     "summary": "Oregon State men's basketball defeated Lamar by scoring a program-record 117 points. The Beavers are 11-0 and rolling through the early season.",
+     "pubDate": "2026-12-13T13:01:21.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/oregon-state-mens-basketball-off-130121551.html"
     },
     {
-     "title": "NCAA volleyball tournament bracket 2026: Updated schedule, TV channels, scores for college regional games",
-     "summary": "Here's everything you need to know about the 2026 NCAA volleyball tournament, including bracket, TV channel and streaming options for regional matches and beyond.",
-     "pubDate": "2026-12-13T11:47:01.000Z",
-     "link": "https://sports.yahoo.com/college-sports/articles/ncaa-volleyball-tournament-bracket-2026-093001633.html"
+     "title": "How to watch the 2026 Texas high school football state championships",
+     "summary": "All 12 UIL Texas high school football state championship games will be available for free under a new broadcast agreement. Here's what to know about TV channels, streaming options and the schedule.",
+     "pubDate": "2026-12-13T13:00:00.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/watch-2026-texas-high-school-130000760.html"
     },
     {
-     "title": "Jets' Aaron Glenn tops list for NFL head coach hot seat ranking",
-     "summary": "Aaron Glenn tops FOX Sports' NFL coaching hot-seat rankings, but reported support inside the Jets organization complicates the picture.",
-     "pubDate": "2026-12-13T11:45:31.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/jets-aaron-glenn-tops-list-114531957.html"
+     "title": "Why TV money and franchise values explain the owners' lockout of MLB players",
+     "summary": "Baseball is doomed to remain locked out by team owners, perhaps until MLB's national TV profits are at risk. But another factor looms: franchise valuation envy among billionaires across sports.",
+     "pubDate": "2026-12-13T13:00:00.000Z",
+     "link": "https://sports.yahoo.com/sports-business/articles/why-tv-money-franchise-values-130000689.html"
     },
     {
-     "title": "Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap",
-     "summary": "The McLaren driver congratulated his successor while Antonelli thanked him for being a great rival and friend",
-     "pubDate": "2026-12-13T11:45:02.000Z",
-     "link": "https://sports.yahoo.com/f1/articles/lando-norris-writes-heartfelt-message-114502411.html"
+     "title": "Alex Pereira dismisses Josh Hokit fight, reveals heavyweight title talks with UFC brass after UFC 335",
+     "summary": "Six months after his heavyweight debut raised doubts about his ability to compete in the division, \"Poatan\" has renewed hope of making UFC history — and unfinished business with Ciryl Gane.",
+     "pubDate": "2026-12-13T13:00:00.000Z",
+     "link": "https://sports.yahoo.com/mma/article/alex-pereira-dismisses-josh-hokit-fight-reveals-heavyweight-title-talks-with-ufc-brass-after-ufc-335-130000899.html"
     },
     {
-     "title": "'He's a hindrance!' - Ex-Liverpool star slams Dominik Szoboszlai and suggests shock positional change for Hungarian midfielder",
-     "summary": "Dominik Szoboszlai has faced a scathing assessment of his current performances, with a former Liverpool player suggesting the midfielder is now a liability to the team. Despite being the club's reigning player of the season, the Hungarian international has struggled to maintain consistency during a difficult period for the Reds.",
-     "pubDate": "2026-12-13T11:42:58.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/hes-hindrance-ex-liverpool-star-114258681.html"
+     "title": "Jeff Ekhator has made his case for more Juventus minutes, but will Spalletti listen?",
+     "summary": "Yesterday turned out to be a scintillating night away in Romania for Juventus, whose 5–1 win over Israeli side Hapoel Beer Sheva helped them reach the top of the Europa League table.The game also ha...",
+     "pubDate": "2026-12-13T13:00:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/jeff-ekhator-made-case-more-130000560.html"
     },
     {
-     "title": "Kentucky Wildcats News: Cats Beat Cards, and Wisconsin Volleyball Gameday",
-     "summary": "UK Basketball gets a big win over Louisville, and UK Volleyball has a chance to advance to the Final Four.",
-     "pubDate": "2026-12-13T11:40:00.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/kentucky-wildcats-news-cats-beat-114000141.html"
+     "title": "Truck Purdy? 49ers superfan turns vintage pickup into a rolling tribute",
+     "summary": "By this 49ers superfan's telling, he never had plans to turn his immaculate 1955 Chevy pickup truck into the vehicular embodiment of Brock Purdy. \"My wife was dead set against it.\"",
+     "pubDate": "2026-12-13T13:00:00.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/truck-purdy-49ers-superfan-turns-130000620.html"
     }
    ]
   }
