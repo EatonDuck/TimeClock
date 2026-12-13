@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-13T15:45:09.879Z",
+ "generatedAt": "2026-12-13T20:16:36.757Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Rebels Set To Host UNLV Invitational",
+   "slug": "swimming-diving-rebels-set-to-host-unlv-invitational",
+   "url": "https://unlvrebels.com/news/2026/12/13/swimming-diving-rebels-set-to-host-unlv-invitational",
+   "publishedAt": "2026-12-13T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Washington State Defeats Runnin' Rebels 72-66 At Jack Jones Classic",
    "slug": "mens-basketball-washington-state-defeats-runnin-rebels-72-66-at-jack-jones-classic",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Local Standout Sophia Medlin Signs With Women's Golf Program",
+   "title": "Local Standout Sophia Medlin Signs With Women's Golf Program, published December 11, 2026",
    "slug": "womens-golf-local-standout-sophia-medlin-signs-with-rebel-program",
    "url": "https://unlvrebels.com/news/2026/12/11/womens-golf-local-standout-sophia-medlin-signs-with-rebel-program",
    "publishedAt": "2026-12-11T20:00:00.000Z",
