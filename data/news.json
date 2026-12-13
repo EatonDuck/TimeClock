@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T23:57:06.281Z",
+ "generatedAt": "2026-12-13T01:25:54.379Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "'No shutdown': Trump signs funding bill to keep government open",
-     "summary": "The Senate on Friday night passed a stopgap government funding bill ahead of a midnight deadline to keep the government open through March 19.",
-     "pubDate": "2026-12-12T19:37:59.000Z",
-     "link": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+     "title": "Community honors volunteer security guard killed in attack at Islamic center",
+     "summary": "The family of the man killed Friday during a shooting at a Milwaukee Islamic center and the city's Muslim community came together to honor Dawud Alston's sacrifice.",
+     "pubDate": "2026-12-13T00:24:14.000Z",
+     "link": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -29,7 +29,7 @@
     {
      "title": "11 dead, over 1,700 injured in blast at Serbian explosives factory",
      "summary": "The blast occurred at an explosives factory 18 miles southwest of the Serbian capital city of Belgrade.",
-     "pubDate": "2026-12-12T21:00:36.000Z",
+     "pubDate": "2026-12-13T00:09:10.000Z",
      "link": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
     },
     {
@@ -117,16 +117,22 @@
    ],
    "items": [
     {
-     "title": "L.A. home of The Killers guitarist hit by burglars while wife, baby were inside",
-     "summary": "The L.A. home of The Killers guitarist Dave Keuning was targeted by burglars late Friday night while his wife and infant child were inside.",
-     "pubDate": "2026-12-12T23:50:09.000Z",
-     "link": "https://www.cbsnews.com/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/"
+     "title": "Army outduels Navy in 27-24 thriller",
+     "summary": "A crowd of 82,312 filled MetLife Stadium, with the game taking place outside New York City to commemorate the 25th anniversary of the Sept. 11 attacks.",
+     "pubDate": "2026-12-13T00:55:05.000Z",
+     "link": "https://www.cbsnews.com/news/army-defeats-navy-in-127th-annual-edition-of-rivalry/"
     },
     {
      "title": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
      "summary": "The deal comes just two years after the two countries expelled each other's diplomats over allegations of killings and intimidation on Canadian soil.",
-     "pubDate": "2026-12-12T22:53:44.000Z",
+     "pubDate": "2026-12-13T00:12:32.000Z",
      "link": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
+    },
+    {
+     "title": "L.A. home of The Killers guitarist hit by burglars while wife, baby were inside",
+     "summary": "The L.A. home of The Killers guitarist Dave Keuning was targeted by burglars late Friday night while his wife and infant child were inside.",
+     "pubDate": "2026-12-12T23:50:09.000Z",
+     "link": "https://www.cbsnews.com/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/"
     },
     {
      "title": "Milwaukee Islamic center comes together after targeted shooting",
@@ -145,12 +151,6 @@
      "summary": "More than 100 rallies were held across the U.S. Saturday in support of Jacky Liang, the organizing nonprofit said.",
      "pubDate": "2026-12-12T19:55:04.000Z",
      "link": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/"
-    },
-    {
-     "title": "Government shutdown averted as Trump signs short-term funding bill",
-     "summary": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown.",
-     "pubDate": "2026-12-12T19:21:21.000Z",
-     "link": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
+     "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T00:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzYtQjlVRUdXMnN6WmZBaHE1cXlBSHN5RUZzYi15LXJzMU8tZlBZQ3ZJS2ZTOWlFakFScTM3eVNGYXBvc2M4bFY4UG1PTk5NMmtMSUh2b0wwMXlsbHdmMnhYYzlfN3R2dnVCRTVTWU10Z1YzSmhhelEtTGhvTGg1NkFUVjBRWkNLX3lVVFNrYmZBRUtEVUltcHplYw?oc=5"
+    },
+    {
+     "title": "Army 27-24 Navy (Dec 12, 2026) Game Recap",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T23:37:13.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45QW1JdzU0SHJTWUxoQzV2Z3I3ejVSM3piSmJtallSTlRWekpOR1VMNjlLOTVveHlPb1JTWW93NWZLSjlsRWFuNjVXa2VMcHdiaFdoZ2FDdlZKdlJmRktPakUzQVpVQ25kdkR6WQ?oc=5"
+    },
+    {
      "title": "Reports: Michigan's Jake Dickert fires Kyle Whittingham's assistants",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T22:21:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUE0MFNvVFZTWEhoLVBmSzNxWlhIZ09veHZJTjFmQ2MzdmRrYWI0bGI2WE5iWXlWN0lSbzdaWERwbGlyYjI4U3RLNHdoMF9BMTZWcWFmVXhNTzF3aGZnRVgwdnBqQVBPYWsyRkY2RmplX0dfTWVmeUt2OFhsbmRVZFl1V2pPYUdCY2cwY0dkYXdvc0V6NmFvUGloUGs4S3dqUk45Z3c5V3VYaGNqUmFHWg?oc=5"
     },
     {
+     "title": "Darian Mensah's bow tie leads Heisman Trophy finalist fashion",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T23:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcnZTVjRkU3dsUGNqaXR6NVJwNUZXbjBPQkh1RnJxRnlaeVZYaGpXc2VzU01PWUpkS096NzJMM1NxQXM3dVg0U3lvNlNRM3dSeFlrRmJ0TWowUjR5aE4tMzRkS214eFVKZUdYb0gtR3cwSDQ0ZzNpWjlpTVdFb05ZNHREY1hlT2xMWE1SYU1fNWdERGtXQm9CQnJ2c3REYmJZZmc?oc=5"
+    },
+    {
+     "title": "Holt scores 40 points as No. 13 Arizona beats Tennessee Tech",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T21:49:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenk0OU1BWEVzSENSaWc4dWt6aXA5bGZoTmJqUWRDeE9YUTFSZXNycDhNWmpWSktzRlBRTEN3TU5fMUlqSWY1UTd4OTluMFJTUklsaFlUT05tQ21nNV9zX3RnamJET0k2eGpXQnEtLTF1VGtPemQzOUt0ejJQVjZld0lVX2pVMXBodWNEV0lOSlFEYnNTQzZycXdlTXp5NTJiN3U2Nmpnckpod2RoWmE5b2o5bVdnZS1uWXdBNGZB?oc=5"
+    },
+    {
      "title": "Western Michigan hires ex-Notre Dame, LSU coach Brian Kelly",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T20:24:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWpuVlhQZTJuYl9zekwtZU51dTJKUG5zcnFUV2l0NFU1a1h0ZVJLdm1ZaDNmXzdTVnA0clB4aDV4TWdwbzc1RlZvV1hEd2x2OGFoQmVuYWZvbkkzWk91MHc5RUcyRVVjQThJQUI4Z0lKaldLLUlMbWhVTVlBYnl3SDJrZ01MTE5qck9pU3k2dGE2cU1iYUwtMmtsREpsV0dOV0xGc2xwVQ?oc=5"
-    },
-    {
-     "title": "Man City, Chelsea play out six-goal draw featuring VAR drama and bizarre own goal",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T20:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0Y2elpUNjR4b2tUQlMtbjM0a2JoUDdwcXQ4a19vZ1JHNUVkZk9rMU5Ga2VoS3c0TldXZUd4ZUxGS2RTaW4zdzEwb0w1cUJOSGo5R2dLNWQ1QTJGUVNmQ1laZXFSRVVTQ3k1VHJMMnRJUnBONjVqVlJWVGI2dG9TLTlDWlZQZw?oc=5"
-    },
-    {
-     "title": "South Carolina's Alicia Tournebize dunks, joins Watkins in college hoops feat",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T19:22:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPelY0WU92aHZ5SEotbjBWV1BOMGkzRzdvS2hLOF92RnNOWGRGUjNGREw3bC04SnFQbTloU3JRd3pxSEk4d1ZjMklyYW0tM3dFRW1Zd2dqMFNNeUtzbkpHZ1JSQmZ5U1p2OEFja2hPZXZIaklBaDlfbmtxc2UyQnM2RkJGcl9RN3NyZDFTbUhQZXR0NmtiVWNDVnVTUVJPYmZrTmpJczBEZmMxV0pEWjRDbEo3bw?oc=5"
-    },
-    {
-     "title": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T21:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzVZTXY2V0FGZlhaR28tNXF4cWZQMHFod0tIcjJaV0E1NjZfc2paWDQ4MlViazF5LUxpNjFhWDA3UHJpc1hQV21Bb3BiTnYyNHpUTWM5bExDVms0cGFnQ0hfR3JjTGFLZ1V2VW1BYmVLNHYybjFOaWVCQndLUHcwd193VnZjYzM1ZElOMGdyeUFxdVFpNWc?oc=5"
-    },
-    {
-     "title": "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T18:21:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOG44MWppa0ZrbFB0WE40RnpoZVo3VEt6SVZCLVI0cnk1ajRmc3p2c0NKaFh2SUJSZkVfUHZQUThMZnVjaUZJR3Y4M2ZJakhhZnlNZ1VwRG5WQzhlLVFYVklzTVkwcWd6TDFMNmd0eEc4M3NRRWg1cUZFYnVNTm9FWnlPU25IRkVESF9GN3gyMjVSTzJYOHRoVA?oc=5"
     }
    ]
   },
@@ -224,6 +224,24 @@
    ],
    "items": [
     {
+     "title": "LAPD investigating after break-in at The Killers guitarist Dave Keuning's $17M Brentwood home",
+     "summary": "LAPD responded to a 911 call at Dave Keuning's Brentwood home as suspects fled in a burgundy Dodge Charger; the investigation remains ongoing.",
+     "pubDate": "2026-12-13T01:13:49.000Z",
+     "link": "https://www.foxnews.com/entertainment/lapd-investigating-break-in-at-the-killers-guitarist-dave-keunings-17m-brentwood-home"
+    },
+    {
+     "title": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
+     "summary": "Jeremiah Smith claimed the Heisman Trophy after a junior season with 94 catches, 1,572 receiving yards and 20 touchdowns for Ohio State football.",
+     "pubDate": "2026-12-13T01:02:06.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/ohio-state-superstar-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy"
+    },
+    {
+     "title": "Army defeats Navy 27-24 in thriller featuring Trump, Air Force One flyover and record field goal",
+     "summary": "The Army-Navy Game delivered a shootout at MetLife Stadium as Nolan Bartley nailed a record 53-yard field goal and Air Force One flew overhead.",
+     "pubDate": "2026-12-12T23:55:07.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/army-defeats-navy-27-24-thriller-featuring-trump-air-force-one-flyover-record-field-goal"
+    },
+    {
      "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
      "summary": "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster.",
      "pubDate": "2026-12-12T23:47:36.000Z",
@@ -240,24 +258,6 @@
      "summary": "Louisiana district attorney says missing Texas mother Christin Munn-Holliday was likely eaten by alligators after her high-speed crash on the Atchafalaya Basin Bridge.",
      "pubDate": "2026-12-12T23:25:06.000Z",
      "link": "https://www.foxnews.com/us/missing-texas-mom-pushed-off-bridge-crash-eaten-alligators-prosecutor-says"
-    },
-    {
-     "title": "Elizabeth Hurley stuns in new bikini photos on Instagram from her recent 'little beach escape'",
-     "summary": "Elizabeth Hurley's new beach vacation photos on Instagram drew a loving comment from Billy Ray Cyrus as fans gushed over her string bikini look.",
-     "pubDate": "2026-12-12T23:18:53.000Z",
-     "link": "https://www.foxnews.com/entertainment/elizabeth-hurley-stuns-new-bikini-photos-instagram-little-beach-escape"
-    },
-    {
-     "title": "'If you can play, they will find you': Veteran recruiting analyst talks changes, similarities in industry",
-     "summary": "Recruiting analyst Josh Newberg says NIL deals now lock in 75% of blue-chip recruits before summer, leaving National Signing Day without its old fireworks.",
-     "pubDate": "2026-12-12T23:10:11.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/if-you-can-play-they-will-find-you-veteran-recruiting-analyst-talks-changes-similarities-industry"
-    },
-    {
-     "title": "Luka Doncic plays Santa Claus by dishing out an absurd number of high-end coffee machines",
-     "summary": "Luka Doncic handed out more than 140 Breville espresso machines to his Los Angeles Lakers teammates and staffers, and the Lakers shared video of it.",
-     "pubDate": "2026-12-12T22:40:29.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/luka-doncic-plays-santa-claus-dishing-absurd-number-high-end-coffee-machines"
     }
    ]
   },
@@ -294,7 +294,7 @@
     },
     {
      "title": "Federal prosecutors compare Mangione's murder to terrorism, call him 'profoundly dangerous'",
-     "summary": "Federal prosecutors compare Luigi Mangione's murder of UnitedHealthcare CEO Brian Thompson to terrorism, citing copycat murders and seeking life in prison.",
+     "summary": "Federal prosecutors compared Luigi Mangione's murder of UnitedHealthcare CEO Brian Thompson to terrorism, citing copycat murders, and are seeking life in prison.",
      "pubDate": "2026-12-12T16:20:37.000Z",
      "link": "https://www.foxnews.com/us/federal-prosecutors-compare-mangione-murder-terrorism-call-profoundly-dangerous"
     },
@@ -326,16 +326,28 @@
    ],
    "items": [
     {
-     "title": "Congress avoids government shutdown",
-     "summary": "Congress avoids government shutdown",
-     "pubDate": "2026-12-12T14:26:45.000Z",
-     "link": "https://www.today.com/video/congress-avoids-government-shutdown-275166277894"
+     "title": "Volunteer security guard hailed as hero after deadly mosque attack",
+     "summary": "A volunteer security guard is being hailed as a hero after he helped stop the gunman from Friday’s deadly shooting at a mosque in Milwaukee. NBC News’ Maggie Vespa reports.",
+     "pubDate": "2026-12-13T00:13:42.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708"
+    },
+    {
+     "title": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+     "summary": "Vice President JD Vance urged business leaders to do more to uplift working-class people during a G20 roundtable on Saturday, digging deeper into populist rhetoric he’s revived as speculation grows over a 2028 presidential bid.",
+     "pubDate": "2026-12-13T00:18:46.000Z",
+     "link": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252"
     },
     {
      "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
      "summary": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what caused the explosions. NBC News’ Hala Gorani reports.",
      "pubDate": "2026-12-12T23:38:58.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
+    },
+    {
+     "title": "Congress avoids government shutdown",
+     "summary": "Congress avoids government shutdown",
+     "pubDate": "2026-12-12T14:26:45.000Z",
+     "link": "https://www.today.com/video/congress-avoids-government-shutdown-275166277894"
     },
     {
      "title": "Thousands march for chef who died after Brooklyn subway beating",
@@ -348,18 +360,6 @@
      "summary": "A lunch order sparks etiquette discussions, a former president receives an apology, and Israel holds a crucial vote.",
      "pubDate": "2026-12-12T10:15:00.000Z",
      "link": "https://www.nbcnews.com/news/news-quiz/2028-election-long-covid-news-quiz-rcna613931"
-    },
-    {
-     "title": "Pediatricians Advise Earlier Measles Vaccinations for Some Babies",
-     "summary": "The American Academy of Pediatrics announced new recommendations for families traveling with small children this holiday season, suggesting parents consider an early dose of the measles vaccines for some babies. NBC News medical contributor Dr. Natalie Azar joins TODAY to share the latest on the guidance as measles cases skyrocket across the country.",
-     "pubDate": "2026-12-10T13:20:05.000Z",
-     "link": "https://www.today.com/video/new-measles-guidance-suggests-earlier-vaccinations-for-babies-275020869748"
-    },
-    {
-     "title": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
-     "summary": "Thousands marched in cities across the nation on Saturday to remember Liang Jie Cai, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces.",
-     "pubDate": "2026-12-12T17:37:38.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198"
     }
    ]
   },
@@ -383,6 +383,18 @@
      "link": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164"
     },
     {
+     "title": "Volunteer security guard hailed as hero after deadly mosque attack",
+     "summary": "A volunteer security guard is being hailed as a hero after he helped stop the gunman from Friday’s deadly shooting at a mosque in Milwaukee. NBC News’ Maggie Vespa reports.",
+     "pubDate": "2026-12-13T00:13:42.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708"
+    },
+    {
+     "title": "Masked thieves burglarize LA mansions",
+     "summary": "In southern California, police are investigating back-to-back home burglaries at mansions in the Los Angeles area after masked thieves made off with thousands of dollars' worth of jewelry. NBC News' Dana Griffin reports.",
+     "pubDate": "2026-12-12T23:58:40.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/masked-thieves-burglarize-la-mansions-275176005833"
+    },
+    {
      "title": "Arizona bus driver accused of driving under the influence with kids on board",
      "summary": "An Arizona school bus driver is accused of driving under the influence with children on board after police received reports of reckless driving. The arrest comes amid calls for alcohol detection technology on school buses. NBC News' Dana Griffin reports.",
      "pubDate": "2026-12-12T01:50:50.000Z",
@@ -393,18 +405,6 @@
      "summary": "In Wisconsin, a terrifying attack on a Milwaukee mosque. Authorities say a 19-year-old man shot two people outside the Islamic Dawah Center, killing one of them. NBC News’ Maggie Vespa reports.",
      "pubDate": "2026-12-12T00:40:42.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/gunman-kills-one-in-targeted-mosque-attack-275145797875"
-    },
-    {
-     "title": "President Trump works phones for holiday ceasefire in Ukraine",
-     "summary": "The President spoke today with the leaders of both Russia and Ukraine about a ceasefire around the upcoming holidays, even as the violence in Ukraine today killed dozens. NBC News’ Chief Foreign Correspondent Richard Engel reports.",
-     "pubDate": "2026-12-12T00:26:43.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/president-trump-works-phones-for-holiday-ceasefire-in-ukraine-275145797603"
-    },
-    {
-     "title": "Massive international hack exposes passports of world leaders",
-     "summary": "Prince Harry, Sam Altman, Angelina Jolie and a number of world leaders were among those whose passports were exposed online as a security researcher sought to identify flaws in the systems of several countries. NBC News’ Brian Cheung spoke to the hacker about what he did and why.",
-     "pubDate": "2026-12-12T00:21:35.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/massive-international-hack-exposes-passports-of-world-leaders-275145285660"
     },
     {
      "title": "Still holiday shopping? The MacBook Air is $300 off right now",
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
+     "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-13T00:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzYtQjlVRUdXMnN6WmZBaHE1cXlBSHN5RUZzYi15LXJzMU8tZlBZQ3ZJS2ZTOWlFakFScTM3eVNGYXBvc2M4bFY4UG1PTk5NMmtMSUh2b0wwMXlsbHdmMnhYYzlfN3R2dnVCRTVTWU10Z1YzSmhhelEtTGhvTGg1NkFUVjBRWkNLX3lVVFNrYmZBRUtEVUltcHplYw?oc=5"
+    },
+    {
+     "title": "Army 27-24 Navy (Dec 12, 2026) Game Recap",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T23:37:13.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45QW1JdzU0SHJTWUxoQzV2Z3I3ejVSM3piSmJtallSTlRWekpOR1VMNjlLOTVveHlPb1JTWW93NWZLSjlsRWFuNjVXa2VMcHdiaFdoZ2FDdlZKdlJmRktPakUzQVpVQ25kdkR6WQ?oc=5"
+    },
+    {
      "title": "Reports: Michigan's Jake Dickert fires Kyle Whittingham's assistants",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T22:21:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUE0MFNvVFZTWEhoLVBmSzNxWlhIZ09veHZJTjFmQ2MzdmRrYWI0bGI2WE5iWXlWN0lSbzdaWERwbGlyYjI4U3RLNHdoMF9BMTZWcWFmVXhNTzF3aGZnRVgwdnBqQVBPYWsyRkY2RmplX0dfTWVmeUt2OFhsbmRVZFl1V2pPYUdCY2cwY0dkYXdvc0V6NmFvUGloUGs4S3dqUk45Z3c5V3VYaGNqUmFHWg?oc=5"
     },
     {
+     "title": "Darian Mensah's bow tie leads Heisman Trophy finalist fashion",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T23:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcnZTVjRkU3dsUGNqaXR6NVJwNUZXbjBPQkh1RnJxRnlaeVZYaGpXc2VzU01PWUpkS096NzJMM1NxQXM3dVg0U3lvNlNRM3dSeFlrRmJ0TWowUjR5aE4tMzRkS214eFVKZUdYb0gtR3cwSDQ0ZzNpWjlpTVdFb05ZNHREY1hlT2xMWE1SYU1fNWdERGtXQm9CQnJ2c3REYmJZZmc?oc=5"
+    },
+    {
+     "title": "Holt scores 40 points as No. 13 Arizona beats Tennessee Tech",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-12T21:49:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenk0OU1BWEVzSENSaWc4dWt6aXA5bGZoTmJqUWRDeE9YUTFSZXNycDhNWmpWSktzRlBRTEN3TU5fMUlqSWY1UTd4OTluMFJTUklsaFlUT05tQ21nNV9zX3RnamJET0k2eGpXQnEtLTF1VGtPemQzOUt0ejJQVjZld0lVX2pVMXBodWNEV0lOSlFEYnNTQzZycXdlTXp5NTJiN3U2Nmpnckpod2RoWmE5b2o5bVdnZS1uWXdBNGZB?oc=5"
+    },
+    {
      "title": "Western Michigan hires ex-Notre Dame, LSU coach Brian Kelly",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-12T20:24:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWpuVlhQZTJuYl9zekwtZU51dTJKUG5zcnFUV2l0NFU1a1h0ZVJLdm1ZaDNmXzdTVnA0clB4aDV4TWdwbzc1RlZvV1hEd2x2OGFoQmVuYWZvbkkzWk91MHc5RUcyRVVjQThJQUI4Z0lKaldLLUlMbWhVTVlBYnl3SDJrZ01MTE5qck9pU3k2dGE2cU1iYUwtMmtsREpsV0dOV0xGc2xwVQ?oc=5"
-    },
-    {
-     "title": "Man City, Chelsea play out six-goal draw featuring VAR drama and bizarre own goal",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T20:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0Y2elpUNjR4b2tUQlMtbjM0a2JoUDdwcXQ4a19vZ1JHNUVkZk9rMU5Ga2VoS3c0TldXZUd4ZUxGS2RTaW4zdzEwb0w1cUJOSGo5R2dLNWQ1QTJGUVNmQ1laZXFSRVVTQ3k1VHJMMnRJUnBONjVqVlJWVGI2dG9TLTlDWlZQZw?oc=5"
-    },
-    {
-     "title": "South Carolina's Alicia Tournebize dunks, joins Watkins in college hoops feat",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T19:22:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPelY0WU92aHZ5SEotbjBWV1BOMGkzRzdvS2hLOF92RnNOWGRGUjNGREw3bC04SnFQbTloU3JRd3pxSEk4d1ZjMklyYW0tM3dFRW1Zd2dqMFNNeUtzbkpHZ1JSQmZ5U1p2OEFja2hPZXZIaklBaDlfbmtxc2UyQnM2RkJGcl9RN3NyZDFTbUhQZXR0NmtiVWNDVnVTUVJPYmZrTmpJczBEZmMxV0pEWjRDbEo3bw?oc=5"
-    },
-    {
-     "title": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T21:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzVZTXY2V0FGZlhaR28tNXF4cWZQMHFod0tIcjJaV0E1NjZfc2paWDQ4MlViazF5LUxpNjFhWDA3UHJpc1hQV21Bb3BiTnYyNHpUTWM5bExDVms0cGFnQ0hfR3JjTGFLZ1V2VW1BYmVLNHYybjFOaWVCQndLUHcwd193VnZjYzM1ZElOMGdyeUFxdVFpNWc?oc=5"
-    },
-    {
-     "title": "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-12T18:21:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOG44MWppa0ZrbFB0WE40RnpoZVo3VEt6SVZCLVI0cnk1ajRmc3p2c0NKaFh2SUJSZkVfUHZQUThMZnVjaUZJR3Y4M2ZJakhhZnlNZ1VwRG5WQzhlLVFYVklzTVkwcWd6TDFMNmd0eEc4M3NRRWg1cUZFYnVNTm9FWnlPU25IRkVESF9GN3gyMjVSTzJYOHRoVA?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
+     "title": "Spencer Rattler is one the brink of being the fourth QB since 1950 to start 1-15",
+     "summary": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft.",
+     "pubDate": "2026-12-13T01:00:46.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15"
+    },
+    {
+     "title": "Eagles have a shot at a very specific scoring record",
+     "summary": "The Eagles have had a strange season — and a very strange couple of weeks.",
+     "pubDate": "2026-12-13T00:49:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-have-a-shot-at-a-very-specific-scoring-record"
+    },
+    {
+     "title": "NFC North teams are now 29-6 out of division, 36-13 overall",
+     "summary": "The four teams of the black-and-blue division continue to bruise and bloody the rest of the league.",
+     "pubDate": "2026-12-13T00:25:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-now-29-6-out-of-division-36-13-overall"
+    },
+    {
      "title": "NFL Week 14 Injury Report: Jahmyr Gibbs, D'Andre Swift, Brock Bowers questionable for Week 14",
      "summary": "Track the injuries to know around the NFL, all in one place.",
      "pubDate": "2026-12-12T22:41:25.000Z",
      "link": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring"
-    },
-    {
-     "title": "Lions place LT Penei Sewell, LB Joe Bachie on injured reserve",
-     "summary": "The Lions placed left tackle Penei Sewell on injured reserve Saturday, the team announced.",
-     "pubDate": "2026-12-12T21:26:31.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-place-lt-penei-sewell-lb-joe-bachie-on-injured-reserve"
-    },
-    {
-     "title": "Commanders put WR Luke McCaffrey on injured reserve",
-     "summary": "The Commanders did not elevate wide receiver Brandon Aiyuk from the practice squad for Sunday's game against the Texans, but they did make a couple of roster moves involving wideouts.",
-     "pubDate": "2026-12-12T21:09:18.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-wr-luke-mccaffrey-on-injured-reserve"
-    },
-    {
-     "title": "Bears elevate TE Qadir Ismail from the practice squad",
-     "summary": "The Bears promoted tight end Qadir Ismail from the practice squad to the active roster for Sunday's game against the Dolphins, the team announced.",
-     "pubDate": "2026-12-12T21:08:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
+     "title": "Spencer Rattler is one the brink of being the fourth QB since 1950 to start 1-15",
+     "summary": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft.",
+     "pubDate": "2026-12-13T01:00:46.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15"
+    },
+    {
+     "title": "Eagles have a shot at a very specific scoring record",
+     "summary": "The Eagles have had a strange season — and a very strange couple of weeks.",
+     "pubDate": "2026-12-13T00:49:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-have-a-shot-at-a-very-specific-scoring-record"
+    },
+    {
+     "title": "NFC North teams are now 29-6 out of division, 36-13 overall",
+     "summary": "The four teams of the black-and-blue division continue to bruise and bloody the rest of the league.",
+     "pubDate": "2026-12-13T00:25:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-now-29-6-out-of-division-36-13-overall"
+    },
+    {
      "title": "Lions place LT Penei Sewell, LB Joe Bachie on injured reserve",
      "summary": "The Lions placed left tackle Penei Sewell on injured reserve Saturday, the team announced.",
      "pubDate": "2026-12-12T21:26:31.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-place-lt-penei-sewell-lb-joe-bachie-on-injured-reserve"
-    },
-    {
-     "title": "Commanders put WR Luke McCaffrey on injured reserve",
-     "summary": "The Commanders did not elevate wide receiver Brandon Aiyuk from the practice squad for Sunday's game against the Texans, but they did make a couple of roster moves involving wideouts.",
-     "pubDate": "2026-12-12T21:09:18.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-wr-luke-mccaffrey-on-injured-reserve"
-    },
-    {
-     "title": "Bears elevate TE Qadir Ismail from the practice squad",
-     "summary": "The Bears promoted tight end Qadir Ismail from the practice squad to the active roster for Sunday's game against the Dolphins, the team announced.",
-     "pubDate": "2026-12-12T21:08:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad"
-    },
-    {
-     "title": "Jaguars rule Parker Washington out for Monday night",
-     "summary": "Jaguars wide receiver Parker Washington returned to practice this week, but his return to game action will have to wait a little longer.",
-     "pubDate": "2026-12-12T21:02:58.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-rule-parker-washington-out-for-monday-night"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Yanic Konan Niederhäuser will be with the San Diego …",
-     "summary": "Yanic Konan Niederhäuser will be with the San Diego …",
-     "pubDate": "2026-12-12T23:50:57.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/yanic-konan-niederh-user-san-235057969.html"
+     "title": "Former Chiefs, Bengals player compares Zac Taylor to Andy Reid",
+     "summary": "A player who has worked under both compares Zac Taylor and Andy Reid.",
+     "pubDate": "2026-12-13T01:19:47.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/former-chiefs-bengals-player-compares-011947283.html"
     },
     {
-     "title": "Former NFL running back has CTE-like symptoms, wife reveals",
-     "summary": "Jenn Rainey posts message on social media.",
-     "pubDate": "2026-12-12T23:50:57.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/former-nfl-running-back-cte-030237987.html"
+     "title": "Miami signee Brysen Wright stuffs stat sheet in state final win",
+     "summary": "The future 'Cane doesn't report to Coral Gables for several weeks but had one of the biggest games of his career in Miami for final high school game.",
+     "pubDate": "2026-12-13T01:17:31.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/miami-signee-brysen-wright-stuffs-011731609.html"
     },
     {
-     "title": "De'Aaron Fox (hamstring) is out against Clippers. …",
-     "summary": "De'Aaron Fox (hamstring) is out against Clippers. …",
-     "pubDate": "2026-12-12T23:50:56.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/deaaron-fox-hamstring-against-clippers-235056514.html"
+     "title": "Jeremiah Smith is Heisman winner. 4 moments that defined his season",
+     "summary": "Wide receiver Jeremiah Smith won the 2026 Heisman Trophy, becoming the third straight South Florida native to win it. These moments defined his season",
+     "pubDate": "2026-12-13T01:16:06.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-heisman-winner-4-011606405.html"
     },
     {
-     "title": "Alex Morales (left thumb sprain) was downgraded from …",
-     "summary": "Alex Morales (left thumb sprain) was downgraded from …",
-     "pubDate": "2026-12-12T23:50:54.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/alex-morales-left-thumb-sprain-235054878.html"
+     "title": "Dan Orlovsky Breaks Silence on Tommy DeVito vs. Drake Maye ‘Debate’",
+     "summary": "Dan Orlovsky weighed in on the Patriots quarterback controversy.",
+     "pubDate": "2026-12-13T01:10:02.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/dan-orlovsky-breaks-silence-tommy-011002529.html"
     },
     {
-     "title": "Kohler has 20 points and 15 rebounds as No. 19 BYU beats Cal State Fullerton 98-57",
-     "summary": "PROVO, Utah (AP) — Jaxon Kohler had 20 points and 15 rebounds for his first double-double of the season, and No. 19 BYU rolled to a 98-57 win over Cal State Fullerton on Saturday.",
-     "pubDate": "2026-12-12T23:47:36.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/kohler-20-points-15-rebounds-234736322.html"
+     "title": "Jeremiah Smith wins Heisman Trophy",
+     "summary": "Ohio State wide receiver Jeremiah Smith won the 2026 Heisman Trophy on Saturday night. He defeated Utah quarterback Devon Dampier, Miami quarterback Darian Mensah and Wake Forest quarterback Gio Lopez for the award.",
+     "pubDate": "2026-12-13T01:09:07.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-wins-heisman-trophy-010907262.html"
     },
     {
-     "title": "Kell scores 28 as Furman beats N.C. A&T 91-76",
-     "summary": "(AP) — Marcus Kell had 28 points in Furman's 91-76 victory over N.Kell shot 9 of 12 from the field, including 4 for 5 from 3-point range, and went 6 for 8 from the line for the Paladins (10-2, 1-0 Southern Conference).",
-     "pubDate": "2026-12-12T23:47:14.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/kell-scores-28-furman-beats-234714162.html"
+     "title": "Penguins find a way; goal breakdown and 3 stars",
+     "summary": "The Tampa Bay Lightning have been struggling without a handful of their top forwards and have gone eight straight games (now nine) without scoring more than two goals. The Pittsburgh Penguins did not have their best, but appeared to score a pair of power-play goals.",
+     "pubDate": "2026-12-13T01:09:02.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/penguins-way-goal-breakdown-3-010902532.html"
     }
    ]
   }
