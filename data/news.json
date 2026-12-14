@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T04:26:01.630Z",
+ "generatedAt": "2026-12-14T06:29:16.925Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "New Israeli PM Gadi Eisenkot to meet with President Trump next week, officials say",
-     "summary": "Eisenkot ousted Benjamin Netanyahu as prime minister last week.",
-     "pubDate": "2026-12-13T19:51:23.000Z",
-     "link": "https://abcnews.com/Politics/new-israeli-pm-gadi-eisenkot-meet-president-trump/story?id=138889333"
+     "title": "Strong earthquake in China leaves at least 37 dead, 88 injured: State media",
+     "summary": "A strong earthquake in China's northwest Gansu Province left at least 37 people dead, over 80 injured and dozens trapped, according to Chinese state media.",
+     "pubDate": "2026-12-14T04:08:56.000Z",
+     "link": "https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Strong earthquake in China leaves at least 37 dead, 88 injured: State media",
-     "summary": "A strong earthquake in China's northwest Gansu Province left at least 37 people dead, over 80 injured and dozens trapped, according to Chinese state media.",
-     "pubDate": "2026-12-14T04:08:56.000Z",
-     "link": "https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237"
+     "title": "Florida to get 1 to 3 inches of rain per hour as cross-country storm strikes",
+     "summary": "A powerful cross-country storm that started in the Pacific Northwest is prompting flash-flooding threats from Southeast Texas to the Florida panhandle.",
+     "pubDate": "2026-12-13T19:51:36.000Z",
+     "link": "https://abcnews.com/US/rain-flash-floods-strong-winds-slamming-south-heading/story?id=138884232"
     },
     {
      "title": "Family of skier killed in California avalanche files lawsuit against guides",
@@ -66,16 +66,28 @@
    ],
    "items": [
     {
-     "title": "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress",
-     "summary": "Outgoing House Speaker Mike Johnson says he's assessing whether he may have “a bigger influence” from outside Congress or within as he considers leaving Capitol Hill before serving his full two-year term under Democratic control",
-     "pubDate": "2026-12-13T17:41:55.000Z",
-     "link": "https://abcnews.com/US/wireStory/johnson-assessing-bigger-influence-things-congress-138888287"
+     "title": "Merriam-Webster declares 'agency' its word of the year",
+     "summary": "Merriam-Webster has chosen “agency” as its 2026 word of the year",
+     "pubDate": "2026-12-14T06:01:52.000Z",
+     "link": "https://abcnews.com/US/wireStory/merriam-webster-declares-agency-word-year-138898038"
+    },
+    {
+     "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+     "summary": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+     "pubDate": "2026-12-14T04:26:57.000Z",
+     "link": "https://abcnews.com/US/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896584"
     },
     {
      "title": "Strong earthquake in northwest China has killed at least 37 and injured 88",
      "summary": "Strong earthquake in northwest China has killed at least 37 and injured 88",
      "pubDate": "2026-12-14T03:25:49.000Z",
      "link": "https://abcnews.com/US/wireStory/strong-earthquake-northwest-china-killed-37-injured-88-138895296"
+    },
+    {
+     "title": "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress",
+     "summary": "Outgoing House Speaker Mike Johnson says he's assessing whether he may have “a bigger influence” from outside Congress or within as he considers leaving Capitol Hill before serving his full two-year term under Democratic control",
+     "pubDate": "2026-12-13T17:41:55.000Z",
+     "link": "https://abcnews.com/US/wireStory/johnson-assessing-bigger-influence-things-congress-138888287"
     },
     {
      "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
@@ -88,18 +100,6 @@
      "summary": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
      "pubDate": "2026-12-13T05:04:56.000Z",
      "link": "https://abcnews.com/US/wireStory/judge-blocks-trumps-dc-golf-redo-latest-setback-138881585"
-    },
-    {
-     "title": "Family of skier killed in California avalanche files lawsuit against guides",
-     "summary": "The family of one of nine backcountry skiers killed in an avalanche in California’s Sierra Nevada has filed a lawsuit alleging the guides failed to heed signs of unsafe conditions or concerns raised by members of the group",
-     "pubDate": "2026-12-13T04:25:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/family-backcountry-skier-killed-california-avalanche-files-lawsuit-138881305"
-    },
-    {
-     "title": "Boston Celtics win the NBA Cup, beating the San Antonio Spurs 94-84",
-     "summary": "Boston Celtics win the NBA Cup, beating the San Antonio Spurs 94-84",
-     "pubDate": "2026-12-12T05:29:00.000Z",
-     "link": "https://abcnews.com/US/wireStory/boston-celtics-win-nba-cup-beating-san-antonio-138865937"
     }
    ]
   },
@@ -117,16 +117,16 @@
    ],
    "items": [
     {
+     "title": "At least 61 killed in strong earthquake in China",
+     "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province.",
+     "pubDate": "2026-12-14T05:52:11.000Z",
+     "link": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+    },
+    {
      "title": "14 dead, more than 1,700 injured at explosives factory in Serbia",
      "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
      "pubDate": "2026-12-14T03:39:08.000Z",
      "link": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
-    },
-    {
-     "title": "Earthquake in northwestern China kills more than 3 dozen people",
-     "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province.",
-     "pubDate": "2026-12-14T03:17:51.000Z",
-     "link": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
     },
     {
      "title": "What to know as Trump prepares to host G20 summit at Doral resort",
@@ -173,16 +173,22 @@
    ],
    "items": [
     {
+     "title": "Porter leads Pelicans with 28 points in winning debut",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-14T04:50:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQWxJZWdldlhBUklESW1PaU1sQmdZUXJKZGdHMFQ5WEpNNGRzV1FqVFF5c0E5djlOWEZKbVBqbHotQXRmWXdFbmhPekJKYVpMd0RGNDBlY01mWGpOUkVuWENjSEZHSGk2LWkydmNaREpDNFBiQVJ6T0FEQjF3SE9BbkpuQWozYkpvbkxLUkNZU3lmSXlScDBWWQ?oc=5"
+    },
+    {
      "title": "Duke beats Vandy in OT to win school's first women's College Cup",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-14T03:08:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLW85WVA2Znozb2NQQ3BiRlZmcHhCYW9VVFVjMEc5UGZsNUhzQVlSWlJzVjFpVlBGMHBsVFNhZmIzY3BIYjBub3c4MWlFaktEOTNka0FQVWNkakk1WGN5ejlaa2U2RS1lRTN4NjVBZjdzSkpDeEhvR2YxZmxjWHprZFJkVmF0UUd0a0U0Ukl2TlUwdw?oc=5"
     },
     {
-     "title": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
+     "title": "Sam Darnold breaks out with 5 TDs as Seahawks tout 'remarkable' display by QB",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T02:28:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2NBNEx5cGdtRlh1cFdyUks4UzF6YUVCSjg1clR6c0NLLTdwN20zMnVHZldQbXVqTTRob3lPMk9VMW15QXBhWUpFUEFjcjNzbEFSLUFqZTZuR0xla2NWOWJBbHkxRWJjbTZyUWtJa002RFZFMDhKTEVDV2VyUEV0SVMwa2Fab2NJazFMMDZ2dTlIbm53OUp6bg?oc=5"
+     "pubDate": "2026-12-14T04:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHZMd3dPc0o0SVlTSlBrMVhmVW1FNTV4LWFtQnBySHB0aDRtdlJ2TGFPV1czdzJYYlV5aWJxTy01b3J6M2hSMTY3Y1F5alp5YlFPb3RoWU9mZVNIaEF3SzhPWXFJSVNwZmtsUndvUTZUVGN4OHp2UnA5UlRXeTRaUng5eGFuNXY5LXpROGFtaV9mQQ?oc=5"
     },
     {
      "title": "U.S. legend Ream retires from game as 'dream comes to an end'",
@@ -191,22 +197,16 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZGR3b2tVVExRRVREUFR5am5iSHcwdkVHTUdTZjZPeVlFa3pnSDZRaUNLNGFOYlpOSE4yN2tTNFJQcnZFd1NoVC1Tc2V5Z0s4N0Zwb2VLUkhWNlNTMFp6YTlYN3BPX2ViWUtCRjV2d1c2cWdwSmtZNjBZWm9zQ3R6bTRMdWhoT1loMC1PMi1n?oc=5"
     },
     {
-     "title": "LSU topples No. 1 Houston as Wade touts Tigers' title aspirations",
+     "title": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T23:39:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTWtqdFlabGVfTHUzaFl6aEpvR2NDMUl6Z1llUnBITk14TDJHa0tiN2JKSW1fRVNTYm02aDRRN1FSNWhLMVh2VkxxelFSTVJMVnNmczZMaUNxb0pmSExUb1dXb3NjaTU1ZlRaSF9od05FakM1QkRwRWhScnJOWTUwcHdFTW5TeC1sbnhPZFhJVkE1azNJdGFVVHhwN283SUNGWWRlOHZqaWhXVloybDZtZkZGQ0s2OWdoVGc?oc=5"
+     "pubDate": "2026-12-14T02:28:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2NBNEx5cGdtRlh1cFdyUks4UzF6YUVCSjg1clR6c0NLLTdwN20zMnVHZldQbXVqTTRob3lPMk9VMW15QXBhWUpFUEFjcjNzbEFSLUFqZTZuR0xla2NWOWJBbHkxRWJjbTZyUWtJa002RFZFMDhKTEVDV2VyUEV0SVMwa2Fab2NJazFMMDZ2dTlIbm53OUp6bg?oc=5"
     },
     {
-     "title": "Kansas State QB Avery Johnson to enter transfer portal",
+     "title": "Anthony Richardson Sr. reflects on journey after emotional win leading Colts",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T03:17:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUNFQXJsMlU5dWRZVGxUdGFyY3lwUGhjS1djU0c5ZFJkRWxGSVN1blZwbG9pQmhQM3hIX3RmWUsxMlZqTV95UFVvSGFDU0VoeWI5elNuNl9lNW1zdHhyN05aRGtQQ1JEVTRNUVh1dHlPOFNNY1lDLWxfU0M5R1A2WmpfZG9vcFhUbWF5SE1wUkZGWl9PclNoRnB3OHlEUVBaVE1idDNZb3ZoOW1IWHc?oc=5"
-    },
-    {
-     "title": "Baker Mayfield stuns Ravens, throws 1st walk-off TD pass in Buccaneers' history",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T00:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0xodzQwcXdnUXc1SElkdHRHWWJMdHpsQ2hxWHRZNUNWRmpLWjFaSThLNWlNTnllVVVfbzNTYkVLUlBXU1d4MS1Tdk5RUjFIQndWTnVWWkpfZVlkVXhqNHo3TTNycUM4WUg0ejFpSnd2V0Q0elB3R1I2TmNoU0RzempEZV9HRVZZSkYxbmItekVQRHNtcURKcGxWTkE?oc=5"
+     "pubDate": "2026-12-14T00:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeHdDOEF4dERoRWtGMDJyanpwZUxpbUtBbmdqZXlySXVKRC1fZ3BGZmpjTDRmcjJEamsyT0pwRjBDczlVNkNtWWM1eDI4bG04Z3A0ZnZqelVkR1VrZm1MMmhZWlltS29vd0xDR2tlSDJhM2kwWGNreDJSMFBEWXFncGhjNk5WTnJSVGNzTXVOMVo4aURYc3BMXw?oc=5"
     }
    ]
   },
@@ -224,6 +224,24 @@
    ],
    "items": [
     {
+     "title": "Runaway kangaroo leads Texas deputies on late-night chase hopping through suburban neighborhood",
+     "summary": "Jack the kangaroo led Harris County Precinct 4 deputies on a late-night pursuit through Spring, Texas after escaping while his owner hung Christmas lights.",
+     "pubDate": "2026-12-14T06:01:20.000Z",
+     "link": "https://www.foxnews.com/us/runaway-kangaroo-leads-texas-deputies-late-night-chase-hopping-suburban-neighborhood"
+    },
+    {
+     "title": "Josh Allen leads Bills past Packers in fourth-quarter thriller after erasing a 17-point hole at Lambeau",
+     "summary": "Josh Allen's late touchdown capped a 17-point comeback as the Bills kept control of the AFC's top seed despite two missed Tyler Bass extra points.",
+     "pubDate": "2026-12-14T05:06:26.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/josh-allen-leads-bills-past-packers-fourth-quarter-thriller-erasing-17-point-hole-lambeau"
+    },
+    {
+     "title": "Robert Pattinson says fiancée Suki Waterhouse told him 'be a man' before landing James Bond role",
+     "summary": "Robert Pattinson admitted a boiler mishap at his London home sparked a \"masculinity crisis,\" as the next James Bond turned to ChatGPT for help.",
+     "pubDate": "2026-12-14T04:41:16.000Z",
+     "link": "https://www.foxnews.com/entertainment/robert-pattinson-fiancee-suki-waterhouse-told-him-be-man-landing-james-bond-role"
+    },
+    {
      "title": "Georgia mayor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
      "summary": "Jonesboro Mayor Donya Sartor was escorted out of a City Council meeting after refusing to yield the gavel as members moved to adopt formal removal charges.",
      "pubDate": "2026-12-14T03:28:15.000Z",
@@ -240,24 +258,6 @@
      "summary": "President Donald Trump says he hopes Saudi Arabia will soon join the Abraham Accords, warned the Houthis over their attacks and called Iran a failing nation.",
      "pubDate": "2026-12-14T03:09:24.000Z",
      "link": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes"
-    },
-    {
-     "title": "Tim Walz to join Harvard’s Institute of Politics as spring resident fellow alongside wife",
-     "summary": "Gov. Tim Walz and Maine Gov. Janet Mills will reportedly join Harvard's Institute of Politics as spring resident fellows, according to the Harvard Crimson.",
-     "pubDate": "2026-12-14T02:57:32.000Z",
-     "link": "https://www.foxnews.com/media/tim-walz-join-harvards-institute-politics-spring-resident-fellow-alongside-wife"
-    },
-    {
-     "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
-     "summary": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely.",
-     "pubDate": "2026-12-14T02:56:14.000Z",
-     "link": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom"
-    },
-    {
-     "title": "Lori Loughlin says a 'good doctor' helps maintain her youthful appearance: 'Just want to be transparent'",
-     "summary": "Lori Loughlin credits \"a good doctor\" for her youthful appearance at 62 along with lifelong skincare habits, facials and sunblock.",
-     "pubDate": "2026-12-14T02:49:10.000Z",
-     "link": "https://www.foxnews.com/entertainment/lori-loughlin-good-doctor-helps-maintain-youthful-appearance-transparent"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Runaway kangaroo leads Texas deputies on late-night chase hopping through suburban neighborhood",
+     "summary": "Jack the kangaroo led Harris County Precinct 4 deputies on a late-night pursuit through Spring, Texas after escaping while his owner hung Christmas lights.",
+     "pubDate": "2026-12-14T06:01:20.000Z",
+     "link": "https://www.foxnews.com/us/runaway-kangaroo-leads-texas-deputies-late-night-chase-hopping-suburban-neighborhood"
+    },
     {
      "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
      "summary": "Bloomington police are investigating a deadly shooting at College Mall in Indiana that left a 19-year-old man dead and prompted a massive law enforcement response.",
@@ -303,12 +309,6 @@
      "summary": "Florida HOA president Mary Helen Anderson-Kokell was sentenced to 10 years in prison for grand theft after sending $170,000 to a Bumble romance scam.",
      "pubDate": "2026-12-13T12:00:19.000Z",
      "link": "https://www.foxnews.com/us/florida-hoa-president-stole-170k-residents-lost-dating-app-scam-authorities"
-    },
-    {
-     "title": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
-     "summary": "Lawmakers across North America push for UAP records as Rep. Eric Burlison targets NASA and Raytheon over alleged \"exotic materials\" and human testing.",
-     "pubDate": "2026-12-13T11:00:36.000Z",
-     "link": "https://www.foxnews.com/us/lawmakers-launch-ufo-probe-demand-answers-egg-shaped-objects-levitating-materials-amid-pentagon-docs"
     }
    ]
   },
@@ -344,12 +344,6 @@
      "link": "https://www.nbcnews.com/nightly-news/video/jake-reiner-speaks-out-1-year-after-rob-and-michele-reiner-s-deaths-275213381553"
     },
     {
-     "title": "Here’s the biggest news you missed this weekend",
-     "summary": "Americans want the new Congress to focus on change and a greater willingness to compromise, but disagree on what policies matter most, an NBC News Decision Desk Poll finds.",
-     "pubDate": "2026-12-13T23:00:00.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-13-rcna614090"
-    },
-    {
      "title": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
      "summary": "NBC News Chief Data Analyst Steve Kornacki joins Meet the Press to analyze NBC News’ latest Decision Desk poll and what voters have to say about the incoming Democratic-controlled Congress.",
      "pubDate": "2026-12-13T14:00:07.000Z",
@@ -360,6 +354,12 @@
      "summary": "Lee Majors, the action star who captivated television audiences in “The Six Million Dollar Man” and “The Fall Guy,” died Saturday at the age of 87, The Associated Press reported, citing a statement from his wife.",
      "pubDate": "2026-12-13T22:15:01.000Z",
      "link": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302"
+    },
+    {
+     "title": "Bodycam video captures officer tasing 70-year-old woman at traffic stop",
+     "summary": "Bodycam video captured an Oklahoma officer pepper spraying and tasing a 70-year-old woman during a traffic stop. The incident prompted the entire police force in the town to resign, according to town officials. NBC News’ Dana Griffin reports.",
+     "pubDate": "2026-12-13T23:53:49.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/bodycam-video-captures-officer-tasing-70-year-old-woman-at-traffic-stop-275203653914"
     }
    ]
   },
@@ -377,10 +377,10 @@
    ],
    "items": [
     {
-     "title": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
-     "summary": "Lee Majors, the action star who captivated television audiences in “The Six Million Dollar Man” and “The Fall Guy,” died Saturday at the age of 87, The Associated Press reported, citing a statement from his wife.",
-     "pubDate": "2026-12-13T22:15:01.000Z",
-     "link": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302"
+     "title": "San Francisco woman fatally shot by off-duty CBP officer",
+     "summary": "A family member has identified 50-year-old Olivia Kim Quinn as the woman who San Francisco police say was shot and killed by an off-duty U.S. Customs and Border Protection officer in a “road rage incident.” SFPD said the CBP officer is not an immigration agent and was not conducting enforcement action at the time.",
+     "pubDate": "2026-12-14T04:19:39.000Z",
+     "link": "https://www.nbcnews.com/video/san-francisco-woman-fatally-shot-by-off-duty-cbp-officer-275214405559"
     },
     {
      "title": "Nithya Raman sworn in as L.A. mayor, urges Angelenos to raise expectations",
@@ -401,16 +401,16 @@
      "link": "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708"
     },
     {
-     "title": "Masked thieves burglarize LA mansions",
-     "summary": "In southern California, police are investigating back-to-back home burglaries at mansions in the Los Angeles area after masked thieves made off with thousands of dollars' worth of jewelry. NBC News' Dana Griffin reports.",
-     "pubDate": "2026-12-12T23:58:40.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/masked-thieves-burglarize-la-mansions-275176005833"
-    },
-    {
      "title": "This Lego set will keep your big kids busy and it’s 38% off",
      "summary": "The Lego Christmas Table Decoration keeps big kids busy and doubles as a holiday centerpiece. It’s on sale for $25 on Amazon, so you can grab more than one.",
      "pubDate": "2026-12-13T12:00:00.000Z",
      "link": "https://www.nbcnews.com/select/shopping/lego-christmas-table-decoration-deal-of-the-day-rcna614177"
+    },
+    {
+     "title": "Still holiday shopping? The MacBook Air is $300 off right now",
+     "summary": "Apple’s M5 MacBook Air is $300 off on Amazon, matching its Black Friday price. It’s lightweight, fast and lasts all day, a great gift to splurge on.",
+     "pubDate": "2026-12-12T12:00:00.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/macbook-air-deal-of-the-day-rcna614176"
     }
    ]
   }
@@ -435,16 +435,22 @@
    ],
    "items": [
     {
+     "title": "Porter leads Pelicans with 28 points in winning debut",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-14T04:50:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQWxJZWdldlhBUklESW1PaU1sQmdZUXJKZGdHMFQ5WEpNNGRzV1FqVFF5c0E5djlOWEZKbVBqbHotQXRmWXdFbmhPekJKYVpMd0RGNDBlY01mWGpOUkVuWENjSEZHSGk2LWkydmNaREpDNFBiQVJ6T0FEQjF3SE9BbkpuQWozYkpvbkxLUkNZU3lmSXlScDBWWQ?oc=5"
+    },
+    {
      "title": "Duke beats Vandy in OT to win school's first women's College Cup",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-14T03:08:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLW85WVA2Znozb2NQQ3BiRlZmcHhCYW9VVFVjMEc5UGZsNUhzQVlSWlJzVjFpVlBGMHBsVFNhZmIzY3BIYjBub3c4MWlFaktEOTNka0FQVWNkakk1WGN5ejlaa2U2RS1lRTN4NjVBZjdzSkpDeEhvR2YxZmxjWHprZFJkVmF0UUd0a0U0Ukl2TlUwdw?oc=5"
     },
     {
-     "title": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
+     "title": "Sam Darnold breaks out with 5 TDs as Seahawks tout 'remarkable' display by QB",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T02:28:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2NBNEx5cGdtRlh1cFdyUks4UzF6YUVCSjg1clR6c0NLLTdwN20zMnVHZldQbXVqTTRob3lPMk9VMW15QXBhWUpFUEFjcjNzbEFSLUFqZTZuR0xla2NWOWJBbHkxRWJjbTZyUWtJa002RFZFMDhKTEVDV2VyUEV0SVMwa2Fab2NJazFMMDZ2dTlIbm53OUp6bg?oc=5"
+     "pubDate": "2026-12-14T04:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHZMd3dPc0o0SVlTSlBrMVhmVW1FNTV4LWFtQnBySHB0aDRtdlJ2TGFPV1czdzJYYlV5aWJxTy01b3J6M2hSMTY3Y1F5alp5YlFPb3RoWU9mZVNIaEF3SzhPWXFJSVNwZmtsUndvUTZUVGN4OHp2UnA5UlRXeTRaUng5eGFuNXY5LXpROGFtaV9mQQ?oc=5"
     },
     {
      "title": "U.S. legend Ream retires from game as 'dream comes to an end'",
@@ -453,22 +459,16 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZGR3b2tVVExRRVREUFR5am5iSHcwdkVHTUdTZjZPeVlFa3pnSDZRaUNLNGFOYlpOSE4yN2tTNFJQcnZFd1NoVC1Tc2V5Z0s4N0Zwb2VLUkhWNlNTMFp6YTlYN3BPX2ViWUtCRjV2d1c2cWdwSmtZNjBZWm9zQ3R6bTRMdWhoT1loMC1PMi1n?oc=5"
     },
     {
-     "title": "LSU topples No. 1 Houston as Wade touts Tigers' title aspirations",
+     "title": "Packers' Tucker Kraft carted off with knee injury vs. Bills",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-13T23:39:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTWtqdFlabGVfTHUzaFl6aEpvR2NDMUl6Z1llUnBITk14TDJHa0tiN2JKSW1fRVNTYm02aDRRN1FSNWhLMVh2VkxxelFSTVJMVnNmczZMaUNxb0pmSExUb1dXb3NjaTU1ZlRaSF9od05FakM1QkRwRWhScnJOWTUwcHdFTW5TeC1sbnhPZFhJVkE1azNJdGFVVHhwN283SUNGWWRlOHZqaWhXVloybDZtZkZGQ0s2OWdoVGc?oc=5"
+     "pubDate": "2026-12-14T02:28:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2NBNEx5cGdtRlh1cFdyUks4UzF6YUVCSjg1clR6c0NLLTdwN20zMnVHZldQbXVqTTRob3lPMk9VMW15QXBhWUpFUEFjcjNzbEFSLUFqZTZuR0xla2NWOWJBbHkxRWJjbTZyUWtJa002RFZFMDhKTEVDV2VyUEV0SVMwa2Fab2NJazFMMDZ2dTlIbm53OUp6bg?oc=5"
     },
     {
-     "title": "Kansas State QB Avery Johnson to enter transfer portal",
+     "title": "Anthony Richardson Sr. reflects on journey after emotional win leading Colts",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T03:17:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUNFQXJsMlU5dWRZVGxUdGFyY3lwUGhjS1djU0c5ZFJkRWxGSVN1blZwbG9pQmhQM3hIX3RmWUsxMlZqTV95UFVvSGFDU0VoeWI5elNuNl9lNW1zdHhyN05aRGtQQ1JEVTRNUVh1dHlPOFNNY1lDLWxfU0M5R1A2WmpfZG9vcFhUbWF5SE1wUkZGWl9PclNoRnB3OHlEUVBaVE1idDNZb3ZoOW1IWHc?oc=5"
-    },
-    {
-     "title": "Baker Mayfield stuns Ravens, throws 1st walk-off TD pass in Buccaneers' history",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T00:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0xodzQwcXdnUXc1SElkdHRHWWJMdHpsQ2hxWHRZNUNWRmpLWjFaSThLNWlNTnllVVVfbzNTYkVLUlBXU1d4MS1Tdk5RUjFIQndWTnVWWkpfZVlkVXhqNHo3TTNycUM4WUg0ejFpSnd2V0Q0elB3R1I2TmNoU0RzempEZV9HRVZZSkYxbmItekVQRHNtcURKcGxWTkE?oc=5"
+     "pubDate": "2026-12-14T00:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeHdDOEF4dERoRWtGMDJyanpwZUxpbUtBbmdqZXlySXVKRC1fZ3BGZmpjTDRmcjJEamsyT0pwRjBDczlVNkNtWWM1eDI4bG04Z3A0ZnZqelVkR1VrZm1MMmhZWlltS29vd0xDR2tlSDJhM2kwWGNreDJSMFBEWXFncGhjNk5WTnJSVGNzTXVOMVo4aURYc3BMXw?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Jordan Love throws third TD pass, Packers lead Bills 37-27",
-     "summary": "Matthew Golden caught his second touchdown of the game to put Green Bay up by 10 in the fourth quarter.",
-     "pubDate": "2026-12-14T04:08:51.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-throws-third-td-pass-packers-lead-bills-37-27"
+     "title": "Is Matt LaFleur on the hot seat as Packers fight to make playoffs?",
+     "summary": "Devin McCourty, Jason Garrett and Jac Collinsworth discuss Matt LaFleur's future after the Packers' loss to the Bills, questioning if the Green Bay head coach is on the hot seat at 7-6.",
+     "pubDate": "2026-12-14T06:25:03.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/snf/is-matt-lafleur-on-the-hot-seat-as-packers-fight-to-make-playoffs"
     },
     {
-     "title": "NFL playoff picture: Steve Kornacki breaks down NFC East, AFC North, more",
-     "summary": "Steve Kornacki hits the big board to break down the NFL playoff picture in multiple divisions, diving into the NFC East, NFC North, AFC West, AFC North and more.",
-     "pubDate": "2026-12-14T04:25:03.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/snf/nfl-playoff-picture-steve-kornacki-breaks-down-nfc-east-afc-north-more"
+     "title": "Dion Dawkins breaks down Bills’ confidence in comeback win vs. Packers",
+     "summary": "Dion Dawkins discusses the Bills' comeback win over the Packers, why he loves playing alongside Josh Allen and his passion for the city of Buffalo.",
+     "pubDate": "2026-12-14T06:25:04.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/snf/dion-dawkins-breaks-down-bills-confidence-in-comeback-win-vs-packers"
     },
     {
-     "title": "James Cook ties NFL record with rushing TD, Bills down 30-27 at start of fourth quarter",
-     "summary": "Don’t look now, Packers fans.",
-     "pubDate": "2026-12-14T03:55:02.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-ties-nfl-record-with-rushing-td-bills-down-30-27-at-start-of-fourth-quarter"
+     "title": "Matt LaFleur: \"I wish we would have punted the football\"",
+     "summary": "Of all the decisions for which Packers coach Matt LaFleur can be criticized after a 40-37 loss to the Bills that included a blown 17-point lead, his decision to ask kicker Trey Smack to try a 59-yard field goal with 3:20 left in the third quarter will draw the most scrutiny.",
+     "pubDate": "2026-12-14T05:18:34.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football"
     },
     {
-     "title": "Eagles players express support for Nick Sirianni",
-     "summary": "The Eagles failed to show up for Sunday's game against the Colts, resulting in a 27-0 shutout loss at home to a team that entered the game with a 3-9 record.",
-     "pubDate": "2026-12-14T03:44:41.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-players-express-support-for-nick-sirianni"
+     "title": "Kansas City Chiefs plagued by penalties, Bengals display run game in win",
+     "summary": "Mike Tirico, Mike Tomlin and Chris Collinsworth discuss the AFC Playoff picture after Week 14 with the Cincinnati Bengals defeating the Kansas City Chiefs and the Cleveland Browns notching another win.",
+     "pubDate": "2026-12-14T05:50:01.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/kansas-city-chiefs-plagued-by-penalties-bengals-display-run-game-in-win"
     }
    ]
   },
@@ -525,6 +525,18 @@
    ],
    "items": [
     {
+     "title": "Matt LaFleur: \"I wish we would have punted the football\"",
+     "summary": "Of all the decisions for which Packers coach Matt LaFleur can be criticized after a 40-37 loss to the Bills that included a blown 17-point lead, his decision to ask kicker Trey Smack to try a 59-yard field goal with 3:20 left in the third quarter will draw the most scrutiny.",
+     "pubDate": "2026-12-14T05:18:34.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football"
+    },
+    {
+     "title": "Sunday Night Football: Bills storm back to defeat Packers, 40-37",
+     "summary": "The Bills scored touchdowns on each of their final five possessions to defeat the Packers and keep hold of the AFC's No. 1 seed.",
+     "pubDate": "2026-12-14T05:03:10.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37"
+    },
+    {
      "title": "Jordan Love throws third TD pass, Packers lead Bills 37-27",
      "summary": "Matthew Golden caught his second touchdown of the game to put Green Bay up by 10 in the fourth quarter.",
      "pubDate": "2026-12-14T04:08:51.000Z",
@@ -535,18 +547,6 @@
      "summary": "Don’t look now, Packers fans.",
      "pubDate": "2026-12-14T03:55:02.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-ties-nfl-record-with-rushing-td-bills-down-30-27-at-start-of-fourth-quarter"
-    },
-    {
-     "title": "Eagles players express support for Nick Sirianni",
-     "summary": "The Eagles failed to show up for Sunday's game against the Colts, resulting in a 27-0 shutout loss at home to a team that entered the game with a 3-9 record.",
-     "pubDate": "2026-12-14T03:44:41.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-players-express-support-for-nick-sirianni"
-    },
-    {
-     "title": "Jordan Love TD pass gives Packers 30-13 lead in third quarter",
-     "summary": "Green Bay's offense is putting it on Buffalo.",
-     "pubDate": "2026-12-14T03:28:42.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-td-pass-gives-packers-30-13-lead-in-third-quarter"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Anthony Richardson overcome with emotion after his best NFL start: 'I never really gave up'",
-     "summary": "It's been a disastrous season for the Indianapolis Colts. With that disaster has come opportunity for Richardson, who has one last chance with the Colts to make his case as a starting NFL quarterback.",
-     "pubDate": "2026-12-14T04:16:34.000Z",
-     "link": "https://sports.yahoo.com/nfl/article/anthony-richardson-overcome-with-emotion-after-his-best-nfl-start-i-never-really-gave-up-041634103.html"
+     "title": "Manchester City need to do the work and not rely on luck turning in their favour",
+     "summary": "You could say that Manchester City have been unlucky in a host of matches throughout their run of two wins in twelve games. VAR decisions, unfortunate deflections, the woodwork and more have conspired...",
+     "pubDate": "2026-12-14T06:20:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/manchester-city-not-rely-luck-062000645.html"
     },
     {
-     "title": "WATCH: Golden has second TD vs Bills on SNF to extend Packers’ lead",
-     "summary": "The Packers have extended their lead back to 10 points against the Bills after Matthew Golden had his second touchdown of the game.",
-     "pubDate": "2026-12-14T04:16:06.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/watch-golden-second-td-vs-041606412.html"
+     "title": "Packers' LaFleur says he shouldn't have called for long field goal try in 40-37 loss to Bills",
+     "summary": "(AP) — Green Bay Packers coach Matt LaFleur acknowledged he made a mistake by changing his mind and calling for a long field goal attempt rather than punting late in the third quarter Sunday night.The move backfired and helped shift the momentum for good as the Packers blew a 17-point, second-half lead in a 40-37 loss to the Buffalo Bills.",
+     "pubDate": "2026-12-14T06:18:15.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/packers-lafleur-says-shouldnt-called-061815192.html"
     },
     {
-     "title": "49ers clinch division they were never supposed to win, but there's no partying: ‘Far from finished'",
-     "summary": "Though the San Francisco 49ers' celebration after routing the Rams was low-key, and winning the NFC West is only the first of their ambitious goals, the accomplishment was significant.",
-     "pubDate": "2026-12-14T04:13:49.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/49ers-clinch-division-were-never-041349799.html"
+     "title": "Packers do not suspect Tucker Kraft of having an ACL tear",
+     "summary": "Most likely, Kraft dislocated his kneecap against the Buffalo Bills",
+     "pubDate": "2026-12-14T06:16:13.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/packers-not-suspect-tucker-kraft-061613012.html"
     },
     {
-     "title": "Ranking the top 10 waiver wire targets for Week 15",
-     "summary": "Week 14 is done, and Week 15 is quickly approaching. Who are some of the top waiver targets for Week 15?",
-     "pubDate": "2026-12-14T04:12:26.000Z",
-     "link": "https://sports.yahoo.com/fantasy/articles/ranking-top-10-waiver-wire-041226074.html"
+     "title": "Matt LaFleur regrets kicking long field goal, a miss that sparked the Bills' comeback win over the Packers: 'It's a bad decision'",
+     "summary": "Trey Smack missed a key 59-yard field goal in the second half of the Packers' 40-37 loss to the Bills on Sunday night.",
+     "pubDate": "2026-12-14T06:15:08.000Z",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/matt-lafleur-regrets-kicking-long-field-goal-a-miss-that-sparked-the-bills-comeback-win-over-the-packers-its-a-bad-decision-061508884.html"
     },
     {
-     "title": "Joe Burrow runs for TD in Week 14 win",
-     "summary": "Cincinnati Bengals QB Joe Burrow throws for 217 yards in Week 14",
-     "pubDate": "2026-12-14T04:11:19.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/joe-burrow-runs-td-week-041119381.html"
+     "title": "Colts hold Saquon Barkley to 43 yards on the ground in Week 14 laugher",
+     "summary": "Saquon Barkley flashed some of his vintage form in Week 13 but was rendered mostly ineffective in Week 14, finishing with 51 scoreless yards.",
+     "pubDate": "2026-12-14T06:13:59.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/colts-hold-saquon-barkley-43-061359106.html"
     },
     {
-     "title": "Five takeaways from No. 12 UCLA's defeating the Washington Huskies",
-     "summary": "Five takeaways from the No. 12 UCLA Bruins men's basketball team's 91-78 win against the Washington Huskies at the Alaska Airlines Arena on Sunday.",
-     "pubDate": "2026-12-14T04:11:16.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/five-takeaways-no-12-uclas-041116555.html"
+     "title": "Joe Milton highly ineffective in Week 14 as Eagles get shut out",
+     "summary": "Joe Milton's Thanksgiving Day performance already seems like a distant memory, as he mustered only 81 total yards before getting benched in Week 14.",
+     "pubDate": "2026-12-14T06:12:53.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/joe-milton-highly-ineffective-week-061253983.html"
     }
    ]
   }
