@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:15:22.850Z",
+ "generatedAt": "2026-12-14T20:46:01.745Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,9 +15,9 @@
    ],
    "items": [
     {
-     "title": "Trump hosting leaders, including Xi Jinping, for G20 summit at his Florida resort",
-     "summary": "President Trump is welcoming global leaders -- including Chinese President Xi Jinping -- to his luxury resort in Miami on Tuesday for the G20 Leaders’ Summit.",
-     "pubDate": "2026-12-14T16:35:29.000Z",
+     "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
+     "summary": "Putin delivered remarks virtually.",
+     "pubDate": "2026-12-14T19:32:58.000Z",
      "link": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
     },
     {
@@ -35,14 +35,14 @@
     {
      "title": "Massachusetts court blocks Kalshi from offering sports betting in the state",
      "summary": "Massachusetts' highest court has blocked Kalshi from offering sports betting in the state, deciding the prediction market is skirting regulations.",
-     "pubDate": "2026-12-14T18:06:24.000Z",
+     "pubDate": "2026-12-14T19:57:38.000Z",
      "link": "https://abcnews.com/US/massachusetts-court-blocks-kalshi-offering-sports-betting-state/story?id=138913306"
     },
     {
-     "title": "WATCH: Town's entire police force resigns amid traffic stop backlash",
-     "summary": "The entire police department in Howe, Oklahoma, resigned after the police chief stepped down amid intense scrutiny over a viral traffic stop.",
-     "pubDate": "2026-12-14T11:41:28.000Z",
-     "link": "https://abcnews.com/video/138900580/"
+     "title": "WATCH: Legal analyst on use of force in Oklahoma traffic stop",
+     "summary": "ABC News legal contributor Bernarda Villalona breaks down the possible charges officers could face in cases of excessive use of force.",
+     "pubDate": "2026-12-14T18:51:04.000Z",
+     "link": "https://abcnews.com/video/138915015/"
     },
     {
      "title": "WATCH: Small plane flips over during emergency beach landing",
@@ -66,28 +66,10 @@
    ],
    "items": [
     {
-     "title": "Supreme Court to weigh Calif. governor's move to change hundreds of death sentences",
-     "summary": "California’s Supreme Court will hear arguments on Gov. Gavin Newsom’s request to change hundreds of death sentences in the state to life in prison without the possibility of parole",
-     "pubDate": "2026-12-14T18:20:05.000Z",
-     "link": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807"
-    },
-    {
-     "title": "Melania Trump, IAEA teach students worldwide about peaceful nuclear technology uses",
-     "summary": "First lady Melania Trump is announcing a partnership with the International Atomic Energy Agency to teach students around the world about peaceful uses for nuclear technology",
-     "pubDate": "2026-12-14T17:44:28.000Z",
-     "link": "https://abcnews.com/US/wireStory/melania-trump-iaea-unite-teach-students-worldwide-peaceful-138912938"
-    },
-    {
-     "title": "Merriam-Webster declares 'agency' its word of the year",
-     "summary": "Merriam-Webster has chosen “agency” as its 2026 word of the year",
-     "pubDate": "2026-12-14T11:22:27.000Z",
-     "link": "https://abcnews.com/US/wireStory/merriam-webster-declares-agency-word-year-138898038"
-    },
-    {
-     "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
-     "summary": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
-     "pubDate": "2026-12-14T08:50:21.000Z",
-     "link": "https://abcnews.com/US/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896584"
+     "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+     "summary": "Nithya Raman is the 44th mayor of Los Angeles",
+     "pubDate": "2026-12-14T11:22:24.000Z",
+     "link": "https://abcnews.com/US/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889519"
     },
     {
      "title": "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
@@ -96,10 +78,28 @@
      "link": "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403"
     },
     {
+     "title": "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress",
+     "summary": "Outgoing House Speaker Mike Johnson says he's assessing whether he may have “a bigger influence” from outside Congress or within as he considers leaving Capitol Hill before serving his full two-year term under Democratic control",
+     "pubDate": "2026-12-13T17:41:55.000Z",
+     "link": "https://abcnews.com/US/wireStory/johnson-assessing-bigger-influence-things-congress-138888287"
+    },
+    {
      "title": "Strong earthquake in northwest China has killed at least 37 and injured 88",
      "summary": "Death toll rises to 61 in earthquake that struck China’s Gansu province",
      "pubDate": "2026-12-14T05:14:48.000Z",
      "link": "https://abcnews.com/US/wireStory/strong-earthquake-northwest-china-killed-37-injured-88-138895296"
+    },
+    {
+     "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+     "summary": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months",
+     "pubDate": "2026-12-13T05:35:02.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370"
+    },
+    {
+     "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+     "summary": "Police are searching for a suspect after a 19-year-old man was shot and killed inside a Foot Locker store at a mall in Bloomington, Indiana, prompting evacuations at the mall and a lockdown at nearby Indiana University",
+     "pubDate": "2026-12-14T06:42:57.000Z",
+     "link": "https://abcnews.com/US/wireStory/man-killed-suspect-flees-after-shooting-indiana-shopping-138892631"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Entire police force resigns after bodycam shows woman's arrest",
-     "summary": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
-     "pubDate": "2026-12-14T18:56:43.000Z",
-     "link": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/"
+     "title": "Europeans challenge Putin on Ukraine invasion during G20 summit",
+     "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
+     "pubDate": "2026-12-14T20:43:59.000Z",
+     "link": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
     },
     {
-     "title": "What we know about Trump and Xi's agenda at the G20 summit",
-     "summary": "President Trump is hosting world leaders in Florida this week for a G20 summit. CBS News' Ed O'Keefe has the latest.",
-     "pubDate": "2026-12-14T18:50:46.000Z",
-     "link": "https://www.cbsnews.com/video/what-we-know-about-trump-and-xis-agenda-at-the-g20-summit/"
+     "title": "Principal 401(k) users can access accounts again after disruption",
+     "summary": "Principal Financial's CEO said the company is restoring its systems after shutting them down earlier this month due to \"suspicious activity.\"",
+     "pubDate": "2026-12-14T20:40:38.000Z",
+     "link": "https://www.cbsnews.com/news/principal-financial-group-account-access-restored-ceo/"
     },
     {
-     "title": "What to know as G20 summit kicks off at Trump's Doral resort",
-     "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
-     "pubDate": "2026-12-14T18:35:36.000Z",
-     "link": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+     "title": "Maps and charts show record number of measles cases in U.S. this year",
+     "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
+     "pubDate": "2026-12-14T19:57:05.000Z",
+     "link": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/"
     },
     {
-     "title": "Canadian pilot who dropped leaflets in Cuba arrested on unrelated charges",
-     "summary": "The Canadian pilot who dropped leaflets in Cuba promoting free speech and free elections was arrested in South Florida on unrelated charges. CBS News' Jared Ochacher has more.",
-     "pubDate": "2026-12-14T18:33:45.000Z",
-     "link": "https://www.cbsnews.com/video/canadian-pilot-who-dropped-leaflets-in-cuba-arrested/"
+     "title": "What the new hemp ban means for THC-infused products",
+     "summary": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+     "pubDate": "2026-12-14T19:30:56.000Z",
+     "link": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/"
     },
     {
-     "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know.",
-     "summary": "SpaceX shares gifted by SpaceX executive Gwynne Shotwell are starting to hit kids' Trump Accounts. Here's when the other two shares will arrive.",
-     "pubDate": "2026-12-14T18:19:17.000Z",
-     "link": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/"
+     "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
+     "summary": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict.",
+     "pubDate": "2026-12-14T19:22:26.000Z",
+     "link": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/"
     },
     {
-     "title": "Notable Deaths in 2026",
-     "summary": "A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.",
-     "pubDate": "2026-12-14T18:15:00.000Z",
-     "link": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/"
+     "title": "Russia confirms 3 holiday ceasefires in Ukraine",
+     "summary": "Russia has declared a ceasefire in its war with Ukraine for the Christmas and New Year holidays. CBS News' Aidan Stretch has more.",
+     "pubDate": "2026-12-14T19:19:28.000Z",
+     "link": "https://www.cbsnews.com/video/russia-confirms-3-holiday-ceasefires-in-ukraine/"
     }
    ]
   },
@@ -173,10 +173,28 @@
    ],
    "items": [
     {
-     "title": "Sources: Packers TE Tucker Kraft has significant MCL tear",
+     "title": "Fever fire coach Stephanie White in pivot for franchise",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T18:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeThRTEZlUG93clJPNlhFWnFaS1locVZiWVJ3LWIyVjNsQmM1NXg0eURMdmpVOGEwWWNQLWs2dllUTWUyejNBLWF0c0Vub21pRlZxM25oRmNDY0h0MFJMVERiNG5kU0xmN3gwc1o1ZHhrZzRET3M5UGZvMjNPclcyMXdpdS1rdWwxQVk3cUpPcHdxTEk?oc=5"
+     "pubDate": "2026-12-14T18:54:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHd2UklEa0pSZU1PVlA5ZHFGMF9qeTk0SVR2M3JNSV8tbkJfVjRadWlzWmdVM0pNZHBpbE5CLVh4cGMzVHJRS0JwQ2Q0al9Qak5OcDBzV05QTlFKdkVWM0pUYVJyM0QzNWFxcFFHVjdCWk5SSkdkdjZSb3NGVnRianREbkFWRnZjUWVSX2FQNmtpY1NLRDZIdGZ3?oc=5"
+    },
+    {
+     "title": "Sources: Patriots, DT Christian Barmore reach mutual decision on his release",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-14T18:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTWdQTWwxZ09pa0tkYTdGamhoOFRNek1KdXRxR09IM1VLM3lCOFR3aTNmcTR3OGJyd3JOR1d0V2MxZmRLU0poY0RpOHduZmFVYnFLRXJ2UlIteUl1TEdTLS1rRDVZRFc3bG8wRm1kbVMxeXdEN282Ty1VR0VCTVFLLXh6UDI0SnB0bUNuTUVCT1BEV3dFVm83WUExWi0zV3ZO?oc=5"
+    },
+    {
+     "title": "Sources -- QB Sellers to return to South Carolina for fifth year",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-14T18:43:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlByek9HcHVVY0VVNHNHYmdlY1JNZnBydkZ0aHlfdG5uYmZ3LWNiTWV5RWIwR1dSWjFPTmhjOS1uODduemxjMFgycU9oTUVnZTM0UGpIV3JSX0U2Y3RGa2tjekhtZ24tcXJxZ0haU1RCbXVLRU9RLVhiRHpRNnRTY295Wk9NMC1QT2JCSWV6aFpUd0RtQWRvVEU1ZUw0UUY0SnZsSnBjYlJBeFAxYmc?oc=5"
+    },
+    {
+     "title": "Alabama star WR Ryan Coleman-Williams to forgo eligibility, enter 2027 NFL draft",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-14T18:47:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0swUzFNNGpLTFhaTmU5ZW95TmVBWDctcnZMV1pqTlZHSjY0Sjl6M2l5SzJ4YlhMQzZLa2VxazlUX0RaR19Rc1d5akdRdUpJMXpYUVlfX2FObmdkcHVUTDNDSWU5RXlIUEFDYlcxV1NWWUs5dEFJR1ZJTkRoZGZ5TTlBZms1NDlqdkE5RE4yNHpvVFZKQVljVFNHUE05LU5WUFg2WjhUYkZHa1hua0hnRQ?oc=5"
     },
     {
      "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 6",
@@ -185,28 +203,10 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU0QtcGhVa3V5WU54d0w3YlpjXzBYYmpBWlZLTmhMZVhDQ1BmY0g0eDhhYkQzakYtM05TWEtZZV9qcG1BdVROb0JFTE56ZkRuc3hZSXR2dExOYkVlVDRxMDZnRWNaRWVjSXVGdXpSeXJobTlaMERlekRvc0tqTU5UQl9BUFRGU3B4d2NweU83alJOOEcwMTREMExCZG1admRycmc?oc=5"
     },
     {
-     "title": "ACC puts record 7 players on AP All-America first team",
+     "title": "Source: Packers TE Tucker Kraft has torn MCL, likely out rest of season",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T17:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlNBTUpzVGlSeTEtMlR2VG1wQjBEUVJIdklxdnZwVGxnVWo5N3pUVDZvNGVyblY3UEZZVlBoYU1iUVFEemJTa25sa3NXOWhnYVpzLXJ2UVNfRHN0S215VGNRNEtJZTEteC1GeXZGOUVHVzI4VTJXOW9WZU9pc0tSMHdQZ0RQYWVRblc5MmpqSWJRX0V2c2JZcHVvRmhMcmZWQk9xaFBmOFdROE5Zd3c?oc=5"
-    },
-    {
-     "title": "Source: LB Devin Bush, Bears' second-leading tackler, has torn ACL",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T16:30:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSU9XN1pXT0hWSGoyT1BreWVnMmgzYjUxdWdrZTRnSkFrT3h4Uk5UTmh2UEtlNGplaEhmOEFmVUZJb21BbGYzTDhWT05CZFo2bDE1cWdvdF9za2ZuamlDY0lQMzhLdmJ3MTBIWmVVa3BUZHA5TzhWTmNMSWdZY2xZcXQtblNGaFE?oc=5"
-    },
-    {
-     "title": "Sources: NFL investigating leaguewide coaches' headset outage from Sunday slate",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T15:37:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVhQc3l4andMOWcwbTBiMkQ3eW5ld01abURqV1ZJN0RIb1h1OWh0ZkFib1ZWZzFGVFFMdGFEUG5WNjlpOE5HYVV4NmdsbFdPcTZnOGNEdmxRYUt3R1FaMm5tUlpNd1RRMHZaS0pYNklZMHZBa0dzOWZhWDlBTWQtYVp3TUNOMXZGM0EzcFRuY2doTzhCMWs0YjItVFhRb3hjLXVGWg?oc=5"
-    },
-    {
-     "title": "Where does men's college soccer fit in a landscape dominated by MLS academies?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T17:22:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwSExFZzhqeEpHRV8tVWpOX1JSZDVtbHpIcGlkQnQ0cVFCdUVoa1c0TURXdGlZalY5QjRodUpPX3lRYURSMDI1N1M0QzRpS216X05EdXJrOHZXblI5eHhRNXNUWWRMZkc1STMzdUdHSndmVjJaWTM5N2R5X09nZlk?oc=5"
+     "pubDate": "2026-12-14T18:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeThRTEZlUG93clJPNlhFWnFaS1locVZiWVJ3LWIyVjNsQmM1NXg0eURMdmpVOGEwWWNQLWs2dllUTWUyejNBLWF0c0Vub21pRlZxM25oRmNDY0h0MFJMVERiNG5kU0xmN3gwc1o1ZHhrZzRET3M5UGZvMjNPclcyMXdpdS1rdWwxQVk3cUpPcHdxTEk?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Reporter’s Notebook: Congress faces year-end scramble after averting government shutdown",
-     "summary": "Congress averted a government shutdown, but the NDAA, FISA Section 702 and a college sports bill all face a January 3 deadline before the new Congress.",
-     "pubDate": "2026-12-14T18:59:04.000Z",
-     "link": "https://www.foxnews.com/politics/reporters-notebook-congress-faces-year-end-scramble-averting-government-shutdown"
+     "title": "Sophie Cunningham tunes out the haters in her poolside bikini, Army-Navy was perfect & Jordon scrubs Bill",
+     "summary": "Sophie Cunningham unwinds with a bikini and wine by the pool as bowl season kicks off and the final full work week of 2026 gets underway at last.",
+     "pubDate": "2026-12-14T20:39:18.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/sophie-cunningham-tunes-out-haters-poolside-bikini-army-navy-perfect-jordon-scrubs-bill"
     },
     {
-     "title": "Christian social worker speaks out on death threats, job struggles after UK court win",
-     "summary": "Felix Ngole says he has faced death threats and job struggles since his Bible-based views cost him a role at Touchstone Leeds, even after his court win.",
-     "pubDate": "2026-12-14T18:55:59.000Z",
-     "link": "https://www.foxnews.com/media/christian-social-worker-speaks-death-threats-job-struggles-after-uk-court-win"
+     "title": "Could new tech put an end to used car scams?",
+     "summary": "TAMM Marketplace verifies used car listings with Abu Dhabi police and government records, and its technology is now available for U.S. cities to license.",
+     "pubDate": "2026-12-14T20:30:50.000Z",
+     "link": "https://www.foxnews.com/tech/new-tech-end-used-car-scams"
     },
     {
-     "title": "Louvre is moving 'Mona Lisa' to secure area following devastating $102M jewel heist",
-     "summary": "To ease congestion, Louvre director Christophe Leribault says crowd management is what's driving the \"Mona Lisa\" move to a new underground wing by 2032.",
-     "pubDate": "2026-12-14T18:44:43.000Z",
-     "link": "https://www.foxnews.com/travel/louvre-moving-mona-lisa-secure-area-following-devastating-102m-jewel-heist"
+     "title": "Bill Maher tells Kid Rock to pass apology along to Trump after dinner fallout, says he would do it again",
+     "summary": "Bill Maher asks Kid Rock to pass an apology to Donald Trump after the president's social media attack, following Maher's sit down with the president.",
+     "pubDate": "2026-12-14T20:28:31.000Z",
+     "link": "https://www.foxnews.com/media/bill-maher-tells-kid-rock-pass-apology-trump-after-dinner-fallout-says-would-do-again"
     },
     {
-     "title": "African refugees in Burlington, Vermont face possible deportation over charges involving girls as young as 12",
-     "summary": "DHS and USCIS are probing how five men accused of sexual assaults on Vermont girls were vetted before entering the United States as refugee children.",
-     "pubDate": "2026-12-14T18:37:04.000Z",
-     "link": "https://www.foxnews.com/us/african-refugees-burlington-vermont-face-possible-deportation-charges-involving-girls-young-12"
+     "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+     "summary": "The United Kingdom blamed Russia's FSB for its first known state-sponsored cyberattack on its energy sector, as PM Andy Burnham vowed a robust response.",
+     "pubDate": "2026-12-14T20:25:31.000Z",
+     "link": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
     },
     {
-     "title": "EXCLUSIVE: Inside the push to win Trump’s backing for the next UN chief",
-     "summary": "Sources say Rebeca Grynspan's backers are taking her United Nations secretary-general bid straight to President Donald Trump at his Miami G20 summit.",
-     "pubDate": "2026-12-14T18:28:56.000Z",
-     "link": "https://www.foxnews.com/world/exclusive-inside-push-win-trumps-backing-next-un-chief"
+     "title": "DOJ moves to deport Iraqi refugee in Kentucky accused of leading al Qaeda attacks on US troops",
+     "summary": "The Justice Department seeks to deport an Iraqi refugee in Louisville, Kentucky, accused of leading al Qaeda terror attacks on U.S. troops in Iraq.",
+     "pubDate": "2026-12-14T20:19:27.000Z",
+     "link": "https://www.foxnews.com/us/doj-moves-deport-iraqi-refugee-kentucky-accused-leading-al-qaeda-attacks-us-troops"
     },
     {
-     "title": "Two bucks tear up golf course in what has been labeled the best buck fight of the year",
-     "summary": "The \"Best Buck Fight of 2026\" nominee shows two bucks cracking antlers in a full-blown brawl on a golf course in Buffalo, New York, tearing up the turf.",
-     "pubDate": "2026-12-14T18:26:29.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/two-bucks-tear-up-golf-course-best-buck-fight-year"
+     "title": "With Stephanie White out, Caitlin Clark’s next coach could be the most important hire in WNBA history",
+     "summary": "Caitlin Clark will have her third head coach before she wins her second playoff game, and the Indiana Fever might be making the most important WNBA hire",
+     "pubDate": "2026-12-14T20:00:14.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/stephanie-white-out-caitlin-clark-next-coach-most-important-hire-wnba-history"
     }
    ]
   },
@@ -274,6 +274,18 @@
     }
    ],
    "items": [
+    {
+     "title": "DOJ moves to deport Iraqi refugee in Kentucky accused of leading al Qaeda attacks on US troops",
+     "summary": "The Justice Department seeks to deport an Iraqi refugee in Louisville, Kentucky, accused of leading al Qaeda terror attacks on U.S. troops in Iraq.",
+     "pubDate": "2026-12-14T20:19:27.000Z",
+     "link": "https://www.foxnews.com/us/doj-moves-deport-iraqi-refugee-kentucky-accused-leading-al-qaeda-attacks-us-troops"
+    },
+    {
+     "title": "Oklahoma police department folds after officer faces charges for tasing woman, 70, unconscious",
+     "summary": "The Howe Police Department resigned after Officer Logan Ester was charged with tasing 70-year-old Linda Mattox in a traffic stop, as the FBI probes.",
+     "pubDate": "2026-12-14T19:13:09.000Z",
+     "link": "https://www.foxnews.com/us/oklahoma-police-department-folds-officer-faces-charges-tasing-woman-70-unconscious"
+    },
     {
      "title": "African refugees in Burlington, Vermont face possible deportation over charges involving girls as young as 12",
      "summary": "DHS and USCIS are probing how five men accused of sexual assaults on Vermont girls were vetted before entering the United States as refugee children.",
@@ -297,18 +309,6 @@
      "summary": "Liberty Alderman Connie Martin, 66, was found stabbed about 30 times days after a heated board meeting, her daughter says, as the TBI investigates.",
      "pubDate": "2026-12-14T16:32:18.000Z",
      "link": "https://www.foxnews.com/us/newly-elected-official-stabbed-30-times-home-days-after-clashing-town-board-meeting-daughter"
-    },
-    {
-     "title": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang",
-     "summary": "The 17-year-old suspect in chef Jacky Liang's subway killing was arraigned on Monday in Kings County Supreme Court.",
-     "pubDate": "2026-12-14T15:51:05.000Z",
-     "link": "https://www.foxnews.com/us/nyc-teen-enters-plea-murder-charge-deadly-subway-beating-chinese-chef-jacky-liang"
-    },
-    {
-     "title": "ASRA NOMANI: Anatomy of an anti-Israel 'student protest' where radical grownups pulled the strings",
-     "summary": "Berkeley High School adviser Amanda Marini sued state regulators, alleging retaliation after she refused to censor student journalists over a photo.",
-     "pubDate": "2026-12-14T14:18:58.000Z",
-     "link": "https://www.foxnews.com/us/asra-nomani-anatomy-anti-israel-student-protest-where-radical-grownups-pulled-strings"
     }
    ]
   },
@@ -326,10 +326,10 @@
    ],
    "items": [
     {
-     "title": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
-     "summary": "President Donald Trump is hosting this year’s gathering of leaders from the world’s largest economies at his own properties in South Florida. Included in the G20 summit is Xi Jinping amid questions over China’s role in the Nvidia scandal, and Russian President Vladimir Putin who will join via video call. NBC’s Garrett Haake reports for TODAY.",
-     "pubDate": "2026-12-14T13:14:18.000Z",
-     "link": "https://www.today.com/video/trump-hosts-g20-summit-in-florida-who-s-invited-and-who-s-not-275222597605"
+     "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
+     "summary": "The mood in Miami took a frosty turn Monday when Russian President Vladimir Putin dialed in to the G20 summit, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
+     "pubDate": "2026-12-14T11:23:53.000Z",
+     "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467"
     },
     {
      "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
@@ -338,10 +338,10 @@
      "link": "https://www.nbcnews.com/now/video/teen-defendant-in-deadly-new-york-subway-beating-to-be-tried-as-an-adult-275238981613"
     },
     {
-     "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
-     "summary": "The Supreme Court declined to hear challenges to laws in Texas and Louisiana requiring public schools to display the Ten Commandments in classrooms.",
-     "pubDate": "2026-12-14T16:00:47.000Z",
-     "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
+     "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+     "summary": "The Supreme Court allowed laws requiring public schools to display the Ten Commandments in classrooms in Texas and Louisiana to stay in place. Groups of families had challenged them in court, arguing the measures violate the First Amendment. NBC News' Gary Grumbach reports on how the incoming Democratic governor in Texas may handle the new law.",
+     "pubDate": "2026-12-14T19:44:00.000Z",
+     "link": "https://www.nbcnews.com/now/video/supreme-court-rejects-challenge-to-ten-commandments-laws-in-texas-and-louisiana-275244613984"
     },
     {
      "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
@@ -350,16 +350,16 @@
      "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682"
     },
     {
+     "title": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
+     "summary": "In letters calling for a federal judge to sentence Luigi Mangione to life in prison, the widow and sons of the slain UnitedHealthcare CEO Brian Thompson described him as an affectionate and thoughtful father who would always show up for his children before he was ripped away from his family.",
+     "pubDate": "2026-12-14T20:25:07.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494"
+    },
+    {
      "title": "Deen Castronovo, drummer for Journey, dies at 62",
      "summary": "Deen Castronovo, the longtime drummer and sometime singer for Journey, died in an Arizona hospital just days after he announced he was leaving the classic rock group to “focus on myself and my family,” the band has confirmed.",
      "pubDate": "2026-12-14T17:33:51.000Z",
      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/deen-castronovo-drummer-journey-dies-62-rcna614505"
-    },
-    {
-     "title": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court",
-     "summary": "Spectators wept in court as prosecutors showed footage of Liang Jie Cai’s fatal beating before a Brooklyn judge decided the oldest suspect will be tried as an adult.",
-     "pubDate": "2026-12-14T16:46:37.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099"
     }
    ]
   },
@@ -383,6 +383,12 @@
      "link": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099"
     },
     {
+     "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+     "summary": "The Supreme Court allowed laws requiring public schools to display the Ten Commandments in classrooms in Texas and Louisiana to stay in place. Groups of families had challenged them in court, arguing the measures violate the First Amendment. NBC News' Gary Grumbach reports on how the incoming Democratic governor in Texas may handle the new law.",
+     "pubDate": "2026-12-14T19:44:00.000Z",
+     "link": "https://www.nbcnews.com/now/video/supreme-court-rejects-challenge-to-ten-commandments-laws-in-texas-and-louisiana-275244613984"
+    },
+    {
      "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
      "summary": "A Brooklyn judge has decided that the oldest suspect in Jackie Liang's fatal beating will be tried as an adult. The 17-year-old entered a not guilty plea. NBC News' Steven Romo reports on the courtroom scene.",
      "pubDate": "2026-12-14T17:24:13.000Z",
@@ -401,16 +407,10 @@
      "link": "https://www.nbcnews.com/video/nithya-raman-sworn-in-as-l-a-mayor-urges-angelenos-to-raise-expectations-275210309999"
     },
     {
-     "title": "Bodycam video captures officer tasing 70-year-old woman at traffic stop",
-     "summary": "Bodycam video captured an Oklahoma officer pepper spraying and tasing a 70-year-old woman during a traffic stop. The incident prompted the entire police force in the town to resign, according to town officials. NBC News’ Dana Griffin reports.",
-     "pubDate": "2026-12-13T23:53:49.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/bodycam-video-captures-officer-tasing-70-year-old-woman-at-traffic-stop-275203653914"
-    },
-    {
-     "title": "Save up to 50% on gifts from Sony, JBL, Bose and more at Amazon",
-     "summary": "Save up to 50% on tech gifts on Amazon like headphones, e-readers, speakers and more from Sony, JBL, Bose and more.",
-     "pubDate": "2026-12-14T18:41:44.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/amazon-giftable-tech-sale-of-the-week-2026-rcna614542"
+     "title": "The 29+ best holiday gifts for sober-curious people",
+     "summary": "Shop gifts for sober-curious people, including nonalcoholic spirits, mocktail kits, cozy sleep upgrades and Swedish candy.",
+     "pubDate": "2026-11-23T16:45:42.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/gifts-for-sober-curious-people-rcna610883"
     }
    ]
   }
@@ -435,10 +435,28 @@
    ],
    "items": [
     {
-     "title": "Sources: Packers TE Tucker Kraft has significant MCL tear",
+     "title": "Fever fire coach Stephanie White in pivot for franchise",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T18:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeThRTEZlUG93clJPNlhFWnFaS1locVZiWVJ3LWIyVjNsQmM1NXg0eURMdmpVOGEwWWNQLWs2dllUTWUyejNBLWF0c0Vub21pRlZxM25oRmNDY0h0MFJMVERiNG5kU0xmN3gwc1o1ZHhrZzRET3M5UGZvMjNPclcyMXdpdS1rdWwxQVk3cUpPcHdxTEk?oc=5"
+     "pubDate": "2026-12-14T18:54:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHd2UklEa0pSZU1PVlA5ZHFGMF9qeTk0SVR2M3JNSV8tbkJfVjRadWlzWmdVM0pNZHBpbE5CLVh4cGMzVHJRS0JwQ2Q0al9Qak5OcDBzV05QTlFKdkVWM0pUYVJyM0QzNWFxcFFHVjdCWk5SSkdkdjZSb3NGVnRianREbkFWRnZjUWVSX2FQNmtpY1NLRDZIdGZ3?oc=5"
+    },
+    {
+     "title": "Sources: Patriots, DT Christian Barmore reach mutual decision on his release",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-14T18:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTWdQTWwxZ09pa0tkYTdGamhoOFRNek1KdXRxR09IM1VLM3lCOFR3aTNmcTR3OGJyd3JOR1d0V2MxZmRLU0poY0RpOHduZmFVYnFLRXJ2UlIteUl1TEdTLS1rRDVZRFc3bG8wRm1kbVMxeXdEN282Ty1VR0VCTVFLLXh6UDI0SnB0bUNuTUVCT1BEV3dFVm83WUExWi0zV3ZO?oc=5"
+    },
+    {
+     "title": "Sources -- QB Sellers to return to South Carolina for fifth year",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-14T18:43:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlByek9HcHVVY0VVNHNHYmdlY1JNZnBydkZ0aHlfdG5uYmZ3LWNiTWV5RWIwR1dSWjFPTmhjOS1uODduemxjMFgycU9oTUVnZTM0UGpIV3JSX0U2Y3RGa2tjekhtZ24tcXJxZ0haU1RCbXVLRU9RLVhiRHpRNnRTY295Wk9NMC1QT2JCSWV6aFpUd0RtQWRvVEU1ZUw0UUY0SnZsSnBjYlJBeFAxYmc?oc=5"
+    },
+    {
+     "title": "Alabama star WR Ryan Coleman-Williams to forgo eligibility, enter 2027 NFL draft",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-14T18:47:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0swUzFNNGpLTFhaTmU5ZW95TmVBWDctcnZMV1pqTlZHSjY0Sjl6M2l5SzJ4YlhMQzZLa2VxazlUX0RaR19Rc1d5akdRdUpJMXpYUVlfX2FObmdkcHVUTDNDSWU5RXlIUEFDYlcxV1NWWUs5dEFJR1ZJTkRoZGZ5TTlBZms1NDlqdkE5RE4yNHpvVFZKQVljVFNHUE05LU5WUFg2WjhUYkZHa1hua0hnRQ?oc=5"
     },
     {
      "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 6",
@@ -447,28 +465,10 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU0QtcGhVa3V5WU54d0w3YlpjXzBYYmpBWlZLTmhMZVhDQ1BmY0g0eDhhYkQzakYtM05TWEtZZV9qcG1BdVROb0JFTE56ZkRuc3hZSXR2dExOYkVlVDRxMDZnRWNaRWVjSXVGdXpSeXJobTlaMERlekRvc0tqTU5UQl9BUFRGU3B4d2NweU83alJOOEcwMTREMExCZG1admRycmc?oc=5"
     },
     {
-     "title": "ACC puts record 7 players on AP All-America first team",
+     "title": "Source: Packers TE Tucker Kraft has torn MCL, likely out rest of season",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T17:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlNBTUpzVGlSeTEtMlR2VG1wQjBEUVJIdklxdnZwVGxnVWo5N3pUVDZvNGVyblY3UEZZVlBoYU1iUVFEemJTa25sa3NXOWhnYVpzLXJ2UVNfRHN0S215VGNRNEtJZTEteC1GeXZGOUVHVzI4VTJXOW9WZU9pc0tSMHdQZ0RQYWVRblc5MmpqSWJRX0V2c2JZcHVvRmhMcmZWQk9xaFBmOFdROE5Zd3c?oc=5"
-    },
-    {
-     "title": "Source: LB Devin Bush, Bears' second-leading tackler, has torn ACL",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T16:30:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSU9XN1pXT0hWSGoyT1BreWVnMmgzYjUxdWdrZTRnSkFrT3h4Uk5UTmh2UEtlNGplaEhmOEFmVUZJb21BbGYzTDhWT05CZFo2bDE1cWdvdF9za2ZuamlDY0lQMzhLdmJ3MTBIWmVVa3BUZHA5TzhWTmNMSWdZY2xZcXQtblNGaFE?oc=5"
-    },
-    {
-     "title": "Sources: NFL investigating leaguewide coaches' headset outage from Sunday slate",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T15:37:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVhQc3l4andMOWcwbTBiMkQ3eW5ld01abURqV1ZJN0RIb1h1OWh0ZkFib1ZWZzFGVFFMdGFEUG5WNjlpOE5HYVV4NmdsbFdPcTZnOGNEdmxRYUt3R1FaMm5tUlpNd1RRMHZaS0pYNklZMHZBa0dzOWZhWDlBTWQtYVp3TUNOMXZGM0EzcFRuY2doTzhCMWs0YjItVFhRb3hjLXVGWg?oc=5"
-    },
-    {
-     "title": "Where does men's college soccer fit in a landscape dominated by MLS academies?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T17:22:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwSExFZzhqeEpHRV8tVWpOX1JSZDVtbHpIcGlkQnQ0cVFCdUVoa1c0TURXdGlZalY5QjRodUpPX3lRYURSMDI1N1M0QzRpS216X05EdXJrOHZXblI5eHhRNXNUWWRMZkc1STMzdUdHSndmVjJaWTM5N2R5X09nZlk?oc=5"
+     "pubDate": "2026-12-14T18:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeThRTEZlUG93clJPNlhFWnFaS1locVZiWVJ3LWIyVjNsQmM1NXg0eURMdmpVOGEwWWNQLWs2dllUTWUyejNBLWF0c0Vub21pRlZxM25oRmNDY0h0MFJMVERiNG5kU0xmN3gwc1o1ZHhrZzRET3M5UGZvMjNPclcyMXdpdS1rdWwxQVk3cUpPcHdxTEk?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "LaNorris Sellers will not declare for 2027 draft, agrees to return to South Carolina",
-     "summary": "One of the potential QB prospects in the 2027 draft is electing to stay at the collegiate level for 2027.",
-     "pubDate": "2026-12-14T18:59:06.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina"
+     "title": "Lions S Chuck Clark suspended one game",
+     "summary": "Clark was ejected from Sunday's game against the Titans after punching JC Latham.",
+     "pubDate": "2026-12-14T20:43:44.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-s-chuck-clark-suspended-one-game"
     },
     {
-     "title": "Jaycee Horn will return to practice for Panthers",
-     "summary": "The Panthers will get a key defensive player back on the practice field this week.",
-     "pubDate": "2026-12-14T18:57:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaycee-horn-will-return-to-practice-for-panthers"
+     "title": "Panthers LB Devin Lloyd won't play in Week 15",
+     "summary": "The Panthers will be without linebacker Devin Lloyd when they face the Bengals in Week 15.",
+     "pubDate": "2026-12-14T20:23:37.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-lb-devin-lloyd-wont-play-in-week-15"
     },
     {
-     "title": "New Jeffrey Epstein report elaborates on his relationship with Steve Tisch",
-     "summary": "New York Times provides more details as to Epstein's effort to arrange dates for Giants Chairman of the Board.",
-     "pubDate": "2026-12-14T18:50:51.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/new-jeffrey-epstein-report-elaborates-on-his-relationship-with-steve-tisch"
+     "title": "Lions right tackle Blake Miller out about six weeks",
+     "summary": "The Lions will be without both of their starting offensive tackles for the rest of the regular season.",
+     "pubDate": "2026-12-14T20:00:44.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-right-tackle-blake-miller-out-about-six-weeks"
     },
     {
-     "title": "Patriots to waive DL Christian Barmore",
-     "summary": "The Patriots are moving on from a longtime member of their defensive line.",
-     "pubDate": "2026-12-14T18:31:21.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore"
+     "title": "Justin Herbert delivers season-best performance in win over Raiders",
+     "summary": "Patrick Daugherty and Kyle Dvorchak break down Chargers QB Justin Herbert's season-best performance against the Raiders following Mike McDaniel's firing and assess his renewed fantasy relevance heading into the playoffs.",
+     "pubDate": "2026-12-14T20:35:05.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/justin-herbert-delivers-season-best-performance-in-win-over-raiders"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "LaNorris Sellers will not declare for 2027 draft, agrees to return to South Carolina",
-     "summary": "One of the potential QB prospects in the 2027 draft is electing to stay at the collegiate level for 2027.",
-     "pubDate": "2026-12-14T18:59:06.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina"
+     "title": "Panthers LB Devin Lloyd won't play in Week 15",
+     "summary": "The Panthers will be without linebacker Devin Lloyd when they face the Bengals in Week 15.",
+     "pubDate": "2026-12-14T20:23:37.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-lb-devin-lloyd-wont-play-in-week-15"
     },
     {
-     "title": "Jaycee Horn will return to practice for Panthers",
-     "summary": "The Panthers will get a key defensive player back on the practice field this week.",
-     "pubDate": "2026-12-14T18:57:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaycee-horn-will-return-to-practice-for-panthers"
+     "title": "Lions right tackle Blake Miller out about six weeks",
+     "summary": "The Lions will be without both of their starting offensive tackles for the rest of the regular season.",
+     "pubDate": "2026-12-14T20:00:44.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-right-tackle-blake-miller-out-about-six-weeks"
     },
     {
-     "title": "New Jeffrey Epstein report elaborates on his relationship with Steve Tisch",
-     "summary": "New York Times provides more details as to Epstein's effort to arrange dates for Giants Chairman of the Board.",
-     "pubDate": "2026-12-14T18:50:51.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/new-jeffrey-epstein-report-elaborates-on-his-relationship-with-steve-tisch"
+     "title": "Report: Dyami Brown to miss time with knee injury",
+     "summary": "Wide receiver Dyami Brown returned to the Commanders lineup for the last couple of games, but he's reportedly set to miss more time.",
+     "pubDate": "2026-12-14T19:58:45.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-dyami-brown-to-miss-time-with-knee-injury"
     },
     {
-     "title": "Patriots to waive DL Christian Barmore",
-     "summary": "The Patriots are moving on from a longtime member of their defensive line.",
-     "pubDate": "2026-12-14T18:31:21.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore"
+     "title": "Chapter Sixty-three",
+     "summary": "Jack put his hands on his face to check the damage from Layne’s kick.",
+     "pubDate": "2026-12-14T19:55:28.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty-three"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Rookie takeover, phony contenders & rise of Wolves with Antonio Daniels + Shedeur Sanders’ breakout & Bill Belichick’s future with Jori Epstein",
-     "summary": "KOC reacts to last weekend in the NBA with Antonio Daniels and recaps NFL Week 14 with Jori Epstein.",
-     "pubDate": "2026-12-14T19:10:49.000Z",
-     "link": "https://sports.yahoo.com/nba/article/rookie-takeover-phony-contenders--rise-of-wolves-with-antonio-daniels--shedeur-sanders-breakout--bill-belichicks-future-with-jori-epstein-191049648.html"
+     "title": "Agbaosi's 17 help Mercyhurst beat Mount Aloysius 87-51",
+     "summary": "(AP) — Deraje Agbaosi had 17 points in Mercyhurst's 87-51 win against Mount Aloysius on Monday.Agbaosi also contributed 12 rebounds and three steals for the Lakers (7-7).",
+     "pubDate": "2026-12-14T20:37:33.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/agbaosis-17-help-mercyhurst-beat-203733003.html"
     },
     {
-     "title": "Browns' offensive line is finally hitting its stride",
-     "summary": "The Browns rushed for 175 yards against the Falcons as Cleveland's rebuilt offensive line continues to gel at a crucial point in the season.",
-     "pubDate": "2026-12-14T19:10:45.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/browns-offensive-line-finally-hitting-020322533.html"
+     "title": "Minnesota’s PJ Fleck nabs Jason Eck’s former OC as new play caller",
+     "summary": "After getting off to a hot start to begin the season, the Minnesota Golden Gophers fell flat in the back end of the schedule. Offense was a major issue, as the team scored 20 or fewer points in nine of their 12 games. After letting go of Greg Harbaugh Jr. as offensive coordinator, it looks like PJ Fleck found his new play-caller from Jason Eck’s […] The post Minnesota’s PJ Fleck nabs Jason Eck’s…",
+     "pubDate": "2026-12-14T20:35:27.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/minnesota-pj-fleck-nabs-jason-203527995.html"
     },
     {
-     "title": "What to Watch: Gordon vs Jayton in 1A DI UIL State Championship game",
-     "summary": "Here's what to watch when the Gordon Longhorns take the field against the Jayton Jaybirds in the 1A DI UIL football state championship on Wednesday.",
-     "pubDate": "2026-12-14T19:08:25.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/watch-gordon-vs-jayton-1a-190825977.html"
+     "title": "NFL Suspends Detroit Lions Captain Chuck Clark",
+     "summary": "Adam Schefter reports that Detroit Lions captain Chuck Clark has received a one-game suspension following Sunday's altercation against Tennessee.",
+     "pubDate": "2026-12-14T20:35:10.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/nfl-suspends-detroit-lions-captain-203510024.html"
     },
     {
-     "title": "Ex-USMNT captain and Premier League star announces retirement as tributes pour in for ‘legend’",
-     "summary": "Longtime U.S. Men's National Team and Premier League star Tim Ream has announced his retirement from soccer in a touching post on Instagram, prompting a flurry of tributes",
-     "pubDate": "2026-12-14T19:08:03.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/ex-usmnt-captain-premier-league-190803613.html"
+     "title": "Adam Schefter sounds like a Browns’ Shedeur Sanders believer after another impressive outing",
+     "summary": "As quarterback Shedeur Sanders has been on a hot streak with the Cleveland Browns since taking over as the starter after Deshaun Watson’s season-ending knee injury. With Sanders leading the way in the Browns’ 27-13 win over the Atlanta Falcons , this NFL insider would send praise his way. In the win against Atlanta, Sanders would complete 30 of his […] The post Adam Schefter sounds like a Browns’…",
+     "pubDate": "2026-12-14T20:34:55.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/adam-schefter-sounds-browns-shedeur-203455368.html"
     },
     {
-     "title": "Fans up in arms after Ime Udoka’s Kevin Durant change is followed by appalling Bulls loss",
-     "summary": "The Houston Rockets, who have been one of the best teams in the Western Conference to start the 2026-27 season, suffered a disappointing 115-107 loss to the lowly Chicago Bulls on Sunday. And the loss was proceeded by a conversation between Rockets head coach Ime Udoka and star forward Kevin Durant, to which fans on social media didn’t quite take […] The post Fans up in arms after Ime Udoka’s Kev…",
-     "pubDate": "2026-12-14T19:06:54.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/fans-arms-ime-udoka-kevin-190654732.html"
+     "title": "Lions fans insist Chuck Clark punched JC Latham because of spit after video analysis",
+     "summary": "A majority of NFL fans probably did not expect Sunday’s matchup between the playoff-seeking Detroit Lions and last-place Tennessee Titans to generate much buzz, but Chuck Clark exhibited one of the more shocking tirades in recent memory . The veteran safety got into a heated exchange with offensive lineman JC Latham and punched him in the face. […] The post Lions fans insist Chuck Clark punched J…",
+     "pubDate": "2026-12-14T20:34:38.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/lions-fans-insist-chuck-clark-203438786.html"
     },
     {
-     "title": "First it was Paul George, now Celtics’ Jayson Tatum gets his night of rest after NBA Cup heroics",
-     "summary": "On Sunday afternoon, the Boston Celtics overcame a sluggish start to knock off the Brooklyn Nets on the road, thanks to a big game from Jayson Tatum . The Celtics played this one without Paul George , who was given the day off after taking over down the stretch in the NBA Cup Final against the San Antonio Spurs the previous week. Now, the Celtics […] The post First it was Paul George, now Celtics…",
-     "pubDate": "2026-12-14T19:06:48.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/first-paul-george-now-celtics-190648126.html"
+     "title": "Jahmyr Gibbs injury update: Detroit Lions RB could return vs Vikings",
+     "summary": "Dan Campbell said the Lions held Jahmyr Gibbs out of the Titans game with the goal 'to get him ready for Minnesota'",
+     "pubDate": "2026-12-14T20:34:30.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-injury-detroit-lions-203430844.html"
     }
    ]
   }
