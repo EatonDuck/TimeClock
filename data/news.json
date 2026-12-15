@@ -1,16 +1,22 @@
 {
- "generatedAt": "2026-12-15T00:18:55.766Z",
+ "generatedAt": "2026-12-15T02:11:07.923Z",
  "feeds": [
   {
    "source": "ABC",
    "label": "ABC Top Stories",
-   "ok": true,
-   "via": "direct",
+   "ok": false,
+   "via": "previous-run",
    "count": 6,
    "tried": [
     {
      "url": "https://abcnews.go.com/abcnews/topstories",
-     "ok": true
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    {
+     "url": "https://news.google.com/rss/search?q=site%3Aabcnews.go.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+     "ok": false,
+     "error": "HTTP 429"
     }
    ],
    "items": [
@@ -55,13 +61,19 @@
   {
    "source": "ABC",
    "label": "ABC U.S. Headlines",
-   "ok": true,
-   "via": "direct",
+   "ok": false,
+   "via": "previous-run",
    "count": 6,
    "tried": [
     {
      "url": "https://feeds.abcnews.com/abcnews/usheadlines",
-     "ok": true
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    {
+     "url": "https://news.google.com/rss/search?q=site%3Aabcnews.go.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+     "ok": false,
+     "error": "no stories found in response"
     }
    ],
    "items": [
@@ -117,48 +129,48 @@
    ],
    "items": [
     {
-     "title": "Speculation grows over potential Vance and Rubio 2028 presidential bids",
-     "summary": "Speculation is growing that Vice President JD Vance and Secretary of State Marco Rubio are exploring 2028 presidential bids. CBS News chief Washington analyst Robert Costa has more.",
-     "pubDate": "2026-12-15T00:06:14.000Z",
-     "link": "https://www.cbsnews.com/video/speculation-grows-vance-rubio-planning-2028-presidential-bids/"
+     "title": "Judge dismisses DOJ's latest attempt to charge James Comey",
+     "summary": "A federal judge on Monday dismissed the Justice Department's latest attempt to charge former FBI Director James Comey, after his defense lawyers had argued that the statute of limitations had long since passed.",
+     "pubDate": "2026-12-15T01:51:16.000Z",
+     "link": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/"
     },
     {
-     "title": "Judge dismisses DOJ's third attempt to charge former FBI Director Comey",
-     "summary": "A federal judge has dismissed the Justice Department's latest attempt to charge former FBI Director James Comey. This time, it concerned Comey allegedly leaking information to a news outlet in 2016. CBS News senior Justice Department reporter Sarah Lynch has more.",
-     "pubDate": "2026-12-14T23:52:02.000Z",
-     "link": "https://www.cbsnews.com/video/judge-dismisses-dojs-third-attempt-charge-former-fbi-director-comey/"
+     "title": "Vance calls for businesses to give workers a stake in companies as potential 2028 field takes shape",
+     "summary": "Vice President JD Vance during a G20 speech called for businesses to share their wealth by giving workers a company stake. Politico national politics reporter Jason Beeferman joins CBS News to discuss.",
+     "pubDate": "2026-12-15T01:26:47.000Z",
+     "link": "https://www.cbsnews.com/video/vance-calls-for-businesses-to-give-workers-a-stake-in-companies/"
     },
     {
-     "title": "What to expect from Trump's meeting with China's Xi at G20 summit",
-     "summary": "President Trump rolled out the red carpet for this week's G20 summit, which is held at his golf course in Doral, Florida. CBS News intelligence and national security reporter Olivia Gazis has more details.",
-     "pubDate": "2026-12-14T23:45:59.000Z",
-     "link": "https://www.cbsnews.com/video/trump-sits-chinas-xi-g20-summit/"
-    },
-    {
-     "title": "Philadelphia will host 2028 Democratic National Convention",
-     "summary": "The Democratic National Committee has chosen Philadelphia to host the 2028 Democratic National Convention.",
-     "pubDate": "2026-12-14T23:44:00.000Z",
-     "link": "https://www.cbsnews.com/news/dnc-2028-philadelphia/"
+     "title": "Australia marks 1 year since deadly Bondi Beach shooting",
+     "summary": "On December 14, 2025, two gunmen opened fire as crowds gathered to celebrate the first night of Hanukkah at Bondi Beach in Sydney. Fifteen were killed and dozens more were injured in the attack. Authorities declared it a terrorist incident driven by anti-semitism. Sharri Markson, co-author of \"Bondi Terror: The Tragedy, the Courage, the Aftermath,\" joined CBS News to discuss the attack.",
+     "pubDate": "2026-12-15T01:12:19.000Z",
+     "link": "https://www.cbsnews.com/video/australia-marks-1-year-since-deadly-bondi-beach-shooting/"
     },
     {
      "title": "17-year-old accused of killing Jacky Liang pleads not guilty",
      "summary": "The 17-year-old suspect accused of murdering Brooklyn chef Jacky Liang pleaded not guilty as a judge ruled that he will be tried as an adult.",
-     "pubDate": "2026-12-14T23:43:33.000Z",
+     "pubDate": "2026-12-15T01:00:50.000Z",
      "link": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/"
     },
     {
-     "title": "Theaters prepare for \"Dunesday\" as \"Dune: Part 3\" and \"Avengers: Doomsday\" open",
-     "summary": "With \"Avengers: Doomsday\" and \"Dune: Part 3\" both coming out this week, movie theaters are preparing for an onslaught of fans so big that managers are calling the simultaneous release \"Dunesday.\" Entertainment journalist Brian Balthazar joins CBS News to discuss.",
-     "pubDate": "2026-12-14T23:29:59.000Z",
-     "link": "https://www.cbsnews.com/video/theaters-prepare-for-dunesday-as-dune-part-3-and-avengers-doomsday-open/"
+     "title": "Hawley moves to stop chips from being diverted to China",
+     "summary": "Sen. Josh Hawley is introducing a new bill aimed at preventing advanced American technology, like chips, from going to China. CBS News' Taurean Small has more.",
+     "pubDate": "2026-12-15T00:55:00.000Z",
+     "link": "https://www.cbsnews.com/video/hawley-moves-to-stop-chips-from-being-diverted-to-china/"
+    },
+    {
+     "title": "New video shown in fatal NYC subway beating of Jacky Liang",
+     "summary": "A 17-year-old pleaded not guilty Monday to charges including second-degree murder and manslaughter in the death of chef Jacky Liang on a New York City subway platform. The youngest suspect, now 13, is facing charges as a juvenile. The 15-year-old female suspect was also in court Monday, but she is not being charged in Liang's death. CBS News' Shanelle Kaul has more.",
+     "pubDate": "2026-12-15T00:51:00.000Z",
+     "link": "https://www.cbsnews.com/video/latest-on-court-proceedings-in-fatal-nyc-subway-beating-of-1/"
     }
    ]
   },
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": true,
-   "via": "google-news",
+   "ok": false,
+   "via": "previous-run",
    "count": 6,
    "tried": [
     {
@@ -168,7 +180,8 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": true
+     "ok": false,
+     "error": "HTTP 429"
     }
    ],
    "items": [
@@ -224,40 +237,40 @@
    ],
    "items": [
     {
-     "title": "Michael Strahan says John Harbaugh has made Giants 'expect to win' – and it needs to show in the next 4 games",
-     "summary": "Michael Strahan says he never expected the New York Giants to own the NFC East lead under John Harbaugh, but the final four games will test their resolve.",
-     "pubDate": "2026-12-15T00:09:47.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/michael-strahan-john-harbaugh-made-giants-expect-win-needs-show-next-4-games"
+     "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
+     "summary": "New surveillance video shows three teens surrounding Jacky Liang on a New York City subway moments before the Brooklyn chef was fatally beaten.",
+     "pubDate": "2026-12-15T02:06:35.000Z",
+     "link": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating"
     },
     {
-     "title": "49ers fan wouldn't stop fighting until he left in handcuffs after Rams fan set off parking lot brawl",
-     "summary": "A parking lot brawl erupted outside Levi's Stadium after the 49ers clinched the NFC West title, with cops watching before one fan landed in handcuffs.",
-     "pubDate": "2026-12-14T23:49:48.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/49ers-fan-wouldnt-stop-fighting-until-left-handcuffs-after-rams-fan-set-off-parking-lot-brawl"
+     "title": "Oregon Ducks star quarterback Dante Moore makes shocking announcement about NFL future",
+     "summary": "Dante Moore stunned college football on Monday by returning to the Oregon Ducks for 2027, passing on the NFL draft again and setting himself up as a Heisman favorite.",
+     "pubDate": "2026-12-15T01:53:01.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/oregon-ducks-star-quarterback-dante-moore-shocking-announcement-nfl-future"
     },
     {
-     "title": "Popular weight-loss medication could offer relief for millions with chronic illness",
-     "summary": "Novo Nordisk and NIH launch the Tame LC trial testing semaglutide, the drug in Ozempic and Wegovy, against long COVID symptoms like brain fog and fatigue.",
-     "pubDate": "2026-12-14T23:41:06.000Z",
-     "link": "https://www.foxnews.com/health/popular-weight-loss-medication-offer-relief-millions-chronic-illness"
+     "title": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
+     "summary": "Merriam-Webster names \"agency\" its 2026 word of the year as AI agents raise questions about human control, with \"prompt\" and \"alignment\" also surging.",
+     "pubDate": "2026-12-15T01:30:31.000Z",
+     "link": "https://www.foxnews.com/us/merriam-webster-crowns-agency-word-year-ai-stirs-fears-over-whos-control"
     },
     {
-     "title": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
-     "summary": "Agioi Fanendes, stalled for weeks off New York with Russian diesel, is rerouting to Brazil's Port of Paranaguá as U.S. firms balk at legal risks.",
-     "pubDate": "2026-12-14T23:25:13.000Z",
-     "link": "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles"
+     "title": "Guardian Angles' Curtis Sliwa criticizes NYC subway security strategy following fatal beating of Jacky Liang",
+     "summary": "Curtis Sliwa says 100 new cops assigned to platforms and turnstiles won't stop NYC subway violence as anger grows over Jacky Liang's fatal beating.",
+     "pubDate": "2026-12-15T01:27:47.000Z",
+     "link": "https://www.foxnews.com/us/guardian-angels-curtis-sliwa-criticizes-nyc-subway-security-strategy-following-fatal-beating-jacky-liang"
     },
     {
-     "title": "Popular chip brand announces new 'protein-maxxing' flavor that has customers conflicted",
-     "summary": "A recent review finds Doritos' Protein Spicy Sweet Chili chips crunchier but less spicy than the original, as mixed reactions greet the protein-maxxing craze.",
-     "pubDate": "2026-12-14T23:09:28.000Z",
-     "link": "https://www.foxnews.com/food-drink/popular-chip-brand-announces-new-protein-maxxing-flavor-has-customers-conflicted"
+     "title": "Frankie Valli, 92, remains in intensive care unit as health concerns continue",
+     "summary": "Frankie Valli's reps say the 92-year-old Four Seasons legend remains in intensive care at Cedars-Sinai after health concerns canceled his farewell tour.",
+     "pubDate": "2026-12-15T01:12:05.000Z",
+     "link": "https://www.foxnews.com/entertainment/frankie-valli-92-remains-intensive-care-unit-health-concerns-continue"
     },
     {
-     "title": "'Odyssey' director Christopher Nolan says movies should not be a 'disguise for political discourse'",
-     "summary": "Christopher Nolan said he doesn't put political messages in his films, telling Rolling Stone that drama must come from a sincere place of storytelling.",
-     "pubDate": "2026-12-14T22:54:12.000Z",
-     "link": "https://www.foxnews.com/media/odyssey-director-christopher-nolan-says-movies-should-not-be-disguise-political-discourse"
+     "title": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report",
+     "summary": "Spectrum SportsNet told the Los Angeles Lakers it will stop paying the $200 million annual rights fee, creating a huge financial question for new owners.",
+     "pubDate": "2026-12-15T01:07:42.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/lakers-local-tv-partner-stop-paying-200m-annual-rights-fee-closing-shop-report"
     }
    ]
   },
@@ -275,6 +288,24 @@
    ],
    "items": [
     {
+     "title": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
+     "summary": "Merriam-Webster names \"agency\" its 2026 word of the year as AI agents raise questions about human control, with \"prompt\" and \"alignment\" also surging.",
+     "pubDate": "2026-12-15T01:30:31.000Z",
+     "link": "https://www.foxnews.com/us/merriam-webster-crowns-agency-word-year-ai-stirs-fears-over-whos-control"
+    },
+    {
+     "title": "Guardian Angles' Curtis Sliwa criticizes NYC subway security strategy following fatal beating of Jacky Liang",
+     "summary": "Curtis Sliwa says 100 new cops assigned to platforms and turnstiles won't stop NYC subway violence as anger grows over Jacky Liang's fatal beating.",
+     "pubDate": "2026-12-15T01:27:47.000Z",
+     "link": "https://www.foxnews.com/us/guardian-angels-curtis-sliwa-criticizes-nyc-subway-security-strategy-following-fatal-beating-jacky-liang"
+    },
+    {
+     "title": "DOJ slams 'despicable' Minnesota fraudsters, sentenced to prison in $250M Feeding Our Future scam",
+     "summary": "Four Minnesota defendants got a combined 143 months in prison and over $10.2 million in restitution for the $250 million Feeding Our Future fraud scheme.",
+     "pubDate": "2026-12-15T01:00:42.000Z",
+     "link": "https://www.foxnews.com/us/doj-slams-despicable-minnesota-fraudsters-sentenced-prison-250m-feeding-our-future-scam"
+    },
+    {
      "title": "Tren de Aragua-linked suspects accused of luring girls with fake jobs in Texas sex trafficking case",
      "summary": "Federal prosecutors say girls as young as 14 were held at Texas motels until paying off a $2,000 debt in an alleged Tren de Aragua trafficking ring.",
      "pubDate": "2026-12-14T21:53:04.000Z",
@@ -291,24 +322,6 @@
      "summary": "The Howe Police Department resigned amid Officer Logan Ester being investigated for tasing 70-year-old Linda Mattox in a traffic stop.",
      "pubDate": "2026-12-14T19:13:09.000Z",
      "link": "https://www.foxnews.com/us/oklahoma-police-department-folds-officer-faces-charges-tasing-woman-70-unconscious"
-    },
-    {
-     "title": "African refugees in Burlington, Vermont face possible deportation over charges involving girls as young as 12",
-     "summary": "DHS and USCIS are probing how five men accused of sexual assaults on Vermont girls were vetted before entering the United States as refugee children.",
-     "pubDate": "2026-12-14T18:37:04.000Z",
-     "link": "https://www.foxnews.com/us/african-refugees-burlington-vermont-face-possible-deportation-charges-involving-girls-young-12"
-    },
-    {
-     "title": "MICHAEL RUIZ: Luigi Mangione followed CEO night before assassination, prosecutors say",
-     "summary": "Prosecutors say Luigi Mangione stalked UnitedHealthcare CEO Brian Thompson the night before the ambush, urging a judge to sentence him to life in prison.",
-     "pubDate": "2026-12-14T16:59:54.000Z",
-     "link": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-followed-ceo-night-before-assassination-prosecutors-say"
-    },
-    {
-     "title": "College wrestler charged with assaulting Turning Point USA leader, leaving her with broken teeth",
-     "summary": "Utah Tech wrestler Leila Esera, 19, faces assault charges after a campus fight allegedly left a Turning Point USA president with two broken teeth.",
-     "pubDate": "2026-12-14T16:46:06.000Z",
-     "link": "https://www.foxnews.com/us/college-wrestler-charged-assaulting-turning-point-usa-leader-leaving-broken-teeth"
     }
    ]
   },
@@ -389,28 +402,28 @@
      "link": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494"
     },
     {
-     "title": "Powerful storm system on the move across U.S.",
-     "summary": "A sprawling storm system is bringing whiteout conditions and heavy snow to the Ozarks and Midwest, while Florida faces heavy rain, flooding and possible tornadoes. NBC News’ George Solis reports.",
-     "pubDate": "2026-12-14T23:47:10.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-on-the-move-across-u-s-275260485805"
+     "title": "New Jersey town faces $3.3 million loss after cyber scam",
+     "summary": "A New Jersey borough is grappling with a $3.3 million loss after cybercriminals allegedly used fake emails to divert a payment intended for its school district. Now taxpayers could face higher property taxes as officials confront growing cybersecurity threats. NBC News' Andres Gutierrez reports.",
+     "pubDate": "2026-12-15T01:35:27.000Z",
+     "link": "https://www.nbcnews.com/video/new-jersey-town-faces-3-3-million-loss-after-cyber-scam-275275845512"
     },
     {
-     "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
-     "summary": "The Supreme Court allowed laws requiring public schools to display the Ten Commandments in classrooms in Texas and Louisiana to stay in place. Groups of families had challenged them in court, arguing the measures violate the First Amendment. NBC News' Gary Grumbach reports on how the incoming Democratic governor in Texas may handle the new law.",
-     "pubDate": "2026-12-14T19:44:00.000Z",
-     "link": "https://www.nbcnews.com/now/video/supreme-court-rejects-challenge-to-ten-commandments-laws-in-texas-and-louisiana-275244613984"
+     "title": "New video of New York subway attack",
+     "summary": "Chilling new video shows the teens charged with Jackie Liang’s brutal murder. The suspects appeared in court today. A judge ruled that the 17-year-old will be tried for murder as an adult. NBC News’ Sam Brock has the story.",
+     "pubDate": "2026-12-15T00:07:50.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/new-video-of-new-york-subway-attack-275263557505"
     },
     {
-     "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
-     "summary": "A Brooklyn judge has decided that the oldest suspect in Jackie Liang's fatal beating will be tried as an adult. The 17-year-old entered a not guilty plea. NBC News' Steven Romo reports on the courtroom scene.",
-     "pubDate": "2026-12-14T17:24:13.000Z",
-     "link": "https://www.nbcnews.com/now/video/teen-defendant-in-deadly-new-york-subway-beating-to-be-tried-as-an-adult-275238981613"
+     "title": "Parents speak out on hero security guard in Milwaukee mosque shooting",
+     "summary": "The volunteer security guard who confronted a shooter Friday afternoon at a mosque in Milwaukee is being hailed as a hero for his actions including by his parents. NBC News’ Shaquille Brewster reports.",
+     "pubDate": "2026-12-15T00:04:27.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting-275263045624"
     },
     {
-     "title": "San Francisco woman fatally shot by off-duty CBP officer",
-     "summary": "A family member has identified 50-year-old Olivia Kim Quinn as the woman who San Francisco police say was shot and killed by an off-duty U.S. Customs and Border Protection officer in a “road rage incident.” SFPD said the CBP officer is not an immigration agent and was not conducting enforcement action at the time.",
-     "pubDate": "2026-12-14T04:19:39.000Z",
-     "link": "https://www.nbcnews.com/video/san-francisco-woman-fatally-shot-by-off-duty-cbp-officer-275214405559"
+     "title": "Entire police force resigns after 70-year-old woman is tasered",
+     "summary": "Body camera video shows a Howe, Oklahoma, police officer repeatedly tasing and pepper-spraying 70-year-old Linda Mattox during a traffic stop. NBC News’ Dana Griffin reports.",
+     "pubDate": "2026-12-14T23:56:35.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/entire-police-force-resigns-after-70-year-old-woman-is-tasered-275262533924"
     }
    ]
   }
@@ -419,8 +432,8 @@
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": true,
-   "via": "google-news",
+   "ok": false,
+   "via": "previous-run",
    "count": 6,
    "tried": [
     {
@@ -430,7 +443,8 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": true
+     "ok": false,
+     "error": "HTTP 429"
     }
    ],
    "items": [
@@ -486,6 +500,12 @@
    ],
    "items": [
     {
+     "title": "2027 NFL Playoff Schedule: Dates, times, how it works",
+     "summary": "With the AFC and NFC playoff pictures coming into focus as the regular season enters the final stretch, look ahead to this year’s NFL playoff schedule.",
+     "pubDate": "2026-12-15T01:16:32.000Z",
+     "link": "https://www.nbcsports.com/nfl/news/2027-nfl-playoff-schedule-dates-times-how-it-works"
+    },
+    {
      "title": "Dante Moore will return to Oregon in 2027",
      "summary": "Moore missed most of the 2026 season with a head injury.",
      "pubDate": "2026-12-15T00:12:46.000Z",
@@ -502,12 +522,6 @@
      "summary": "The Bills worked out offensive lineman Mekhi Becton on Monday, according to the NFL's transactions report.",
      "pubDate": "2026-12-14T23:43:13.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-work-out-ol-mekhi-becton"
-    },
-    {
-     "title": "USC OT Elijah Paige declares for NFL draft",
-     "summary": "USC offensive tackle Elijah Paige has declared for the 2027 NFL draft.",
-     "pubDate": "2026-12-14T23:21:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/usc-ot-elijah-paige-declares-for-nfl-draft"
     }
    ]
   },
@@ -564,40 +578,40 @@
    ],
    "items": [
     {
-     "title": "Burrow, Bengals look to continue momentum from win over Chiefs during late-season stretch run",
-     "summary": "CINCINNATI (AP) — Joe Burrow and the Cincinnati Bengals showed for at least one game they were able to withstand the weather conditions and get a big-time win against one of the top teams in the AFC.Whether they can use the momentum from Sunday's 30-20 win over Kansas City to get back to the playoffs and win the AFC North for the first time in four years remains to be seen.",
-     "pubDate": "2026-12-15T00:13:01.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/burrow-bengals-look-continue-momentum-001301513.html"
+     "title": "Every player from Connecticut to play for the Brooklyn Nets - John Bagley",
+     "summary": "Our focus in this article is John Bagley.",
+     "pubDate": "2026-12-15T02:00:43.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/every-player-connecticut-play-brooklyn-020043940.html"
     },
     {
-     "title": "Iowa football updates injury front, rules out duo in CFP vs. Tennessee",
-     "summary": "Kirk Ferentz shared several Iowa football injury updates ahead of the Hawkeyes' CFP date at Tennessee.",
-     "pubDate": "2026-12-15T00:10:36.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/iowa-football-updates-injury-front-001036298.html"
+     "title": "Texas high school playoffs: State football title-game pairings, schedule and results",
+     "summary": "The 2026 Texas high school football state championship games will be held from Dec. 16-19 at AT&T Stadium in Arlington.",
+     "pubDate": "2026-12-15T02:00:00.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/texas-high-school-playoffs-state-020000193.html"
     },
     {
-     "title": "Seahawks veteran safety picks up first INT since 2023 in Week 14",
-     "summary": "Rodney Thomas got his first interception in over two seasons in the Seahawks' Week 14 win over the Giants.",
-     "pubDate": "2026-12-15T00:10:30.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/seahawks-veteran-safety-picks-first-001030730.html"
+     "title": "Mike Florio says any QB other than Patrick Mahomes would have sparked ‘get that guy off the field’ calls",
+     "summary": "Patrick Mahomes’ play in the Kansas City Chiefs’ loss to the Cincinnati Bengals is under the spotlight. It is rare that a quarterback of Patrick Mahomes’ stature plays a bad game.",
+     "pubDate": "2026-12-15T02:00:00.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/mike-florio-says-qb-other-020000500.html"
     },
     {
-     "title": "Members of Wisconsin's men's hockey team subdue, detain home intruder",
-     "summary": "Hours after scoring a shootout win over Omaha at the Kohl Center, members of the Badgers hockey team caught an intruder in their home.",
-     "pubDate": "2026-12-15T00:09:16.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/members-wisconsins-mens-hockey-team-000916132.html"
+     "title": "Why Alex Eala should have won the WTA Most Improved Player Award ahead of Marta Kostyuk",
+     "summary": "The 2026 WTA Players’ Award winners were announced on Monday. Elena Rybakina was named Player of the Year, and Qinwen Zheng won the Comeback Player...",
+     "pubDate": "2026-12-15T02:00:00.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/why-alex-eala-won-wta-020000144.html"
     },
     {
-     "title": "Jalen Johnson out 10-to-14 days due to left ankle sprain",
-     "summary": "Michael Scotto: Atlanta Hawks say Jalen Johnson (left ankle sprain) will be re-evaluated in approximately 10-to-14 days.",
-     "pubDate": "2026-12-15T00:08:51.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/jalen-johnson-10-14-days-000851304.html"
+     "title": "Aryna Sabalenka states who she thinks has a better return out of herself and Iga Swiatek",
+     "summary": "Aryna Sabalenka and Iga Swiatek are among the WTA stars set to take part in The Six exhibition in Seoul later this month. Preparations for...",
+     "pubDate": "2026-12-15T02:00:00.000Z",
+     "link": "https://sports.yahoo.com/tennis/articles/aryna-sabalenka-states-she-thinks-020000039.html"
     },
     {
-     "title": "Commanders Rally Past Texans in Overtime",
-     "summary": "LANDOVER, Md. — Jayden Daniels broke off a 29-yard run in overtime to set up Drew Stevens’ game-winning 35-yard field goal as the Washington Commanders edged the Houston Texans 22-19 on Sunday at Northwest Stadium. The win improved Washington to 6-6-1 and kept its NFC East hopes alive. The Commanders leaned on the ground game…",
-     "pubDate": "2026-12-15T00:08:17.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/commanders-rally-past-texans-overtime-000817983.html"
+     "title": "Greenfield-Central hires football coach with successful background in Class 3A, 2A",
+     "summary": "Greenfield-Central hires new football coach at school board meeting on Monday night.",
+     "pubDate": "2026-12-15T01:59:31.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/greenfield-central-hires-football-coach-015931685.html"
     }
    ]
   }
