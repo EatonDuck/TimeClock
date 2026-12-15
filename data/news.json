@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T12:39:50.620Z",
+ "generatedAt": "2026-12-15T14:33:29.908Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "Some advocates step up as guardians for children of deported parents",
-     "summary": "Across the country, community members and other advocates are becoming legal or temporary guardians of children left behind following their parents' deportation.",
-     "pubDate": "2026-12-15T10:10:31.000Z",
-     "link": "https://abcnews.com/US/immigration-crackdown-advocates-step-guardians-children-deported-parents/story?id=138914148"
+     "title": "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say",
+     "summary": "\"The airport is operating normally,\" the Port Authority said.",
+     "pubDate": "2026-12-15T13:27:02.000Z",
+     "link": "https://abcnews.com/US/2-planes-collide-jfk-tarmac-resulting-3-injuries/story?id=138933105"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,28 +27,28 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "'Arbitrary limitations' placed on psychologists' access Christa Pike, attorneys say",
-     "summary": "Attorneys for Christa Pike are asking a judge to lift restrictions placed on mental health professionals who seek to evaluate Pike after she survived a botched execution.",
-     "pubDate": "2026-12-15T11:05:17.000Z",
-     "link": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690"
+     "title": "House Oversight Democrats vow to continue Epstein probe in new Congress",
+     "summary": "As control of Congress shifts, Democrats on the House Oversight Committee are vowing to continue the panel's investigation into convicted sex offender Jeffrey Epstein.",
+     "pubDate": "2026-12-15T13:03:03.000Z",
+     "link": "https://abcnews.com/US/house-oversight-democrats-vow-continue-epstein-probe-new/story?id=138922073"
     },
     {
      "title": "Pope calls for ban on autonomous weapons and binding global rules on AI",
      "summary": "Pope Leo XIV has called for a ban on all lethal autonomous weapons and for binding, verifiable international rules to govern artificial intelligence",
-     "pubDate": "2026-12-15T11:36:24.000Z",
+     "pubDate": "2026-12-15T12:50:27.000Z",
      "link": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914"
+    },
+    {
+     "title": "WATCH: Chris Evans, Chris Hemsworth and more talk 'Avengers: Doomsday'",
+     "summary": "The Marvel stars, joined by Paul Rudd, Pedro Pascal and Anthony Mackie, discuss the highly anticipated film ahead of its Dec. 18 theatrical release.",
+     "pubDate": "2026-12-15T13:43:44.000Z",
+     "link": "https://abcnews.com/video/138937572/"
     },
     {
      "title": "WATCH: Man and his robot make music together",
      "summary": "ABC News' Danny New talks to an electrical engineer whose real-life robot has turned into quite the crooner.",
      "pubDate": "2026-12-15T12:31:47.000Z",
      "link": "https://abcnews.com/video/138934190/"
-    },
-    {
-     "title": "WATCH: Avengers: Doomsday' world premiere in Los Angeles",
-     "summary": "Theaters are bracing for the highly-anticipated release of 'Avengers: Doomsday.' It's already become Disney's most-watched movie trailer in 24 hours with more than 563 million views.",
-     "pubDate": "2026-12-15T02:01:58.000Z",
-     "link": "https://abcnews.com/video/138922427/"
     }
    ]
   },
@@ -66,28 +66,16 @@
    ],
    "items": [
     {
-     "title": "ICE officers testify Bay Area detentions greenlit with heart emoji not arrest order",
-     "summary": "U.S. Immigration and Customs Enforcement officers have testified in federal court that they made immigration arrests in the San Francisco Bay Area before receiving arrest orders",
-     "pubDate": "2026-12-15T01:41:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504"
+     "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+     "summary": "Global leaders have opened the annual Group of 20 summit by displaying a world divided over the governance of artificial intelligence, trade and the war in Ukraine",
+     "pubDate": "2026-12-15T08:58:13.000Z",
+     "link": "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403"
     },
     {
      "title": "Ex-missionary from Ohio who admitted abuse in Haiti faces sentencing in federal court",
-     "summary": "A former missionary faces a prison sentence that could exceed three decades in prison for sexually abusing boys in Haiti",
-     "pubDate": "2026-12-15T12:16:39.000Z",
+     "summary": "A former missionary faces a sentence that could exceed three decades in prison for sexually abusing boys in Haiti",
+     "pubDate": "2026-12-15T13:06:30.000Z",
      "link": "https://abcnews.com/US/wireStory/missionary-ohio-admitted-abusing-30-boys-haiti-faces-138935234"
-    },
-    {
-     "title": "Christa Pike's attorneys want an independent test of the execution drugs used on her",
-     "summary": "Attorneys for Christa Pike want Tennessee to preserve and allow for independent testing of the execution drugs used in her failed execution",
-     "pubDate": "2026-12-15T07:33:52.000Z",
-     "link": "https://abcnews.com/US/wireStory/christa-pikes-attorneys-independent-test-execution-drugs-138931510"
-    },
-    {
-     "title": "Putin tells the G20 that Russia is open to peace with Ukraine",
-     "summary": "Russia’s President Vladimir Putin has told the world’s top economies that Moscow is open to a peaceful settlement with Ukraine",
-     "pubDate": "2026-12-15T09:54:20.000Z",
-     "link": "https://abcnews.com/US/wireStory/putin-tells-g20-russia-open-peace-ukraine-european-138917730"
     },
     {
      "title": "Storm system brings rain, wind and higher temperatures along the East Coast",
@@ -96,10 +84,22 @@
      "link": "https://abcnews.com/US/wireStory/storm-system-brings-rain-wind-higher-temperatures-east-138915634"
     },
     {
-     "title": "Supreme Court to weigh Calif. governor's move to change hundreds of death sentences",
-     "summary": "California’s Supreme Court has indicated that Gov. Gavin Newsom is one vote short in his clemency bid",
-     "pubDate": "2026-12-15T03:22:25.000Z",
-     "link": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807"
+     "title": "Ohio Democrat Sherrod Brown being sworn into office, cutting GOP's Senate majority",
+     "summary": "Democrat Sherrod Brown of Ohio is returning to the Senate two years after suffering defeat",
+     "pubDate": "2026-12-15T13:38:25.000Z",
+     "link": "https://abcnews.com/US/wireStory/ohio-democrat-sherrod-brown-sworn-office-cutting-gops-138937324"
+    },
+    {
+     "title": "Strong earthquake in northwest China has killed at least 37 and injured 88",
+     "summary": "Death toll rises to 61 in earthquake that struck China’s Gansu province",
+     "pubDate": "2026-12-14T05:14:48.000Z",
+     "link": "https://abcnews.com/US/wireStory/strong-earthquake-northwest-china-killed-37-injured-88-138895296"
+    },
+    {
+     "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+     "summary": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+     "pubDate": "2026-12-14T08:50:21.000Z",
+     "link": "https://abcnews.com/US/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896584"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "What to know about the G20 summit at Trump's Doral resort",
-     "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
-     "pubDate": "2026-12-15T12:37:55.000Z",
-     "link": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
-    },
-    {
-     "title": "Raccoon kills baby at Florida daycare; 2 charged, including deputy",
-     "summary": "Cynthia and Robert Roe are both charged with aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
-     "pubDate": "2026-12-15T12:24:04.000Z",
-     "link": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/"
-    },
-    {
-     "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
-     "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
-     "pubDate": "2026-12-15T11:43:19.000Z",
+     "title": "3 injured after 2 planes collide at John F. Kennedy airport",
+     "summary": "Three injuries were reported after two plane tails made contact with each other on a taxiway at John F. Kennedy Airport, police said.",
+     "pubDate": "2026-12-15T14:20:29.000Z",
      "link": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/"
     },
     {
-     "title": "Social media influencer shot and killed during livestream",
-     "summary": "Carlos Aguilar León was showcasing hats during a Facebook livestream from his shop when he was shot multiple times and collapsed.",
-     "pubDate": "2026-12-15T11:17:52.000Z",
-     "link": "https://www.cbsnews.com/news/social-media-personality-killed-livestream-mexico/"
+     "title": "Russia's hybrid warfare attacks could intensify, British military head warns",
+     "summary": "Britain's top military official warned that Russia could intensify hybrid warfare attacks against Europe. Former Defense Counterintelligence and Security Agency Director David Cattler reacts.",
+     "pubDate": "2026-12-15T14:13:05.000Z",
+     "link": "https://www.cbsnews.com/video/russias-hybrid-warfare-attacks-could-intensify-british-military-head-warns/"
     },
     {
-     "title": "Banned Nvidia chips now powering some Chinese defense projects",
-     "summary": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
-     "pubDate": "2026-12-15T11:14:05.000Z",
-     "link": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/"
+     "title": "Chiptole faces backlash over use of nonstick equipment",
+     "summary": "Chiptole announced it's removing nonstick equipment from its kitchens after facing online backlash for how it changed the way the food tasted. Kelly O'Grady reports.",
+     "pubDate": "2026-12-15T14:12:47.000Z",
+     "link": "https://www.cbsnews.com/video/chiptole-faces-backlash-over-use-of-nonstick-equipment/"
     },
     {
-     "title": "North Korea vows to bolster nuclear forces",
-     "summary": "North Korea says it is facing growing hostilities from the United States and its allies.",
-     "pubDate": "2026-12-15T10:56:03.000Z",
-     "link": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/"
+     "title": "Senators press airlines over refunds for canceled flights",
+     "summary": "Some senators are pressing airlines for information amid rising flight disruptions and customer complaints that they don't always receive prompt refunds.",
+     "pubDate": "2026-12-15T14:11:18.000Z",
+     "link": "https://www.cbsnews.com/news/airlines-automatic-flight-refunds-warren/"
+    },
+    {
+     "title": "Judge dismisses DOJ's latest attempt to charge James Comey",
+     "summary": "A federal judge on Monday dismissed the Justice Department's latest attempt to charge former FBI Director James Comey, after his defense lawyers had argued that the statute of limitations had long since passed.",
+     "pubDate": "2026-12-15T14:08:45.000Z",
+     "link": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/"
+    },
+    {
+     "title": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
+     "summary": "Cynthia and Robert Roe are both charged with aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
+     "pubDate": "2026-12-15T14:08:20.000Z",
+     "link": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Cedric Coward's 44-point breakout game fuels Grizzlies, impresses Warriors",
+     "title": "2026 postseason college football All-America team",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T06:11:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzZUcHFJcjdySERLUjA4aFM2bVNESkRGZmZZbFNVTnRDV3VmcGtTOUt2aV9ORVlKNW9rS3N0TmxuYWFVMGFxVXdQbUJZR19CVERtRmN5UmJCU0V4VGM1MHZMdVlQbldhaGpCTy1ndURwUkItRVNHaVhhQkxGd09XWGVfbHRqeXVuNW1pc0hGWmxFR29vaHF2NGFGc084U1I4MzNjOVdvLW5vM0d2QlZV?oc=5"
+     "pubDate": "2026-12-15T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTm1vYmIwZkw2YmRGTGRtU1cxdzJlOG0xeW9KaVZXWlVUTGUwclB2MkNnWW5OOVlrUVRSZFI3TG9ESlZpbDZhNVFaVF9KVFFSbllrbW1adXZOYm42bmdjdWxVWUNZZTZHSXl3NzIxamRyTEtPLW9UY0VmYU1tRjVPMDY0Mmo5YlBqVjNxNG92RkJlODFVeDN0dmgyaTFMMWE3SUxEek43T1JsYTA?oc=5"
     },
     {
-     "title": "Rollins, Washington ejected after altercation in Bucks-Mavs",
+     "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T05:53:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPenRNZGZMMUNhOGxHcjBnaGFVWElqbmhWYkdxdVBCSU5lWkVHOVRBVVZrOExlS3NhVjhKUzdZeHI5OXZPNjI0SmFvMlVES2dmZW9PV3UzNXVOa3BoUmxFQmxQMTM4cThGaTJDS2tyYV9rZGRjMlIzMDFKWE5zUmI0M1ZjeG84Yl9PLU9fUzhvNHpOMXp1N0N6dmtB?oc=5"
+     "pubDate": "2026-12-15T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHNxLUNoaEFXVkN0N2cydFZicDRvdGJZV2Q5M0xIQzRwR0NTMldzMkdNVW1GVGJJaktWb2MzODRvSTNudnFIR1FDY1NyZTJicTI2Yk04T3BYLW5rYkpzbDNqcVplVzk5NDVqZHdrY1ZkV25Fd0JmVWNFUVVkXzdWaDVobmpvMlZ1bE9sb0RNNA?oc=5"
     },
     {
-     "title": "Boston native AJ Dybantsa makes return to TD Garden as pro",
+     "title": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:32:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjJFejFBOU5uT0lkV01nMkpVU0RjX2NXZ2ZGT21nOFZkbjVGMDkwN21FeXctOVlkQkpEZTM5Y0FqM3d1SlUyOE1UV2VTZXlCZTYwSHFaMXlkM20yOG9CbGRuXzQzR05US0RaMTZUWTQxWDFqdDd3MElhLUtUSW1aMmthX3ZtemhVNERoWTRtY0xIVndXTG1EZQ?oc=5"
+     "pubDate": "2026-12-15T11:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVUhnODBPZWgzeW0yV0tVUGRMQnVMV3NYTlZnWVZuVXdOeTR5eFZZX3FUUks3MUxGeXlSMDJOTTdYbnlvRjBhOE43XzJCUkZLQjJIS1Nid2hwa3QwQTRmMnJfUjJiOU5KZF95cGxRVXFpUFdVRHppX1dLMVJ4RmlnNzgtRUhfaDNPcEZQd3pNdl8?oc=5"
     },
     {
-     "title": "Sources -- Ohio State working toward deal with LSU DC Baker",
+     "title": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:16:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
+     "pubDate": "2026-12-15T11:20:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcU1Cdmp4ZnY0YzI5LXp4ZndhTlZ6UmFIQlFSaUVBSGJQWVJEYkdiVGQ4N2lzclhYdEx6SkNuc1NsZ1VReDhLY2FjLWh3bXJwN0NBby05U2E4Y0hFWXExNUI3Wk5iSW54eGwwNEdCRTNGTXh0Tzc5bmxpa3hObEM4bllMUmx1cG13RjVCRjNhYjhuZTkwNW1nUXZXU1hyRHc1Vmc?oc=5"
     },
     {
-     "title": "LaMelo Ball paces Wolves with 29 in return from ankle sprain",
+     "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOExyRmt6VFlEdlV1SmhpTzRQMkgycnVPckx1TmlfemZ0QnpwcDd3dHNEMTZjS1ZmMTFaazZPNkxIYXBrYncwbWF0Vi1Xa1M4dEljVW53NWtuWlZRLXJSVUNnS2Jpd2M0Y0dBNUdsNzB3eF9zV3BkV0hRQ0NCdkpsd0czVDV4dVNCWFBtS0dZdXlZRTA0Zm9j?oc=5"
+     "pubDate": "2026-12-15T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONzJfUGpsN2NLc2o2aUctSW53UkN3bHJQdE5JUjFrRjZtZy1pYjFLeFlPYWFfTHoya3ZxUk5yd2tSMFZpN09uS3F2MHV1Zl9RdGpEN3h4OXpZak9lOGV2d25iTS1sNGRQeVJCU25WYVZJUW5LYVpZcE5aUlYxVHNURTA3ejZyM1RBeVQxQXBpcw?oc=5"
     },
     {
-     "title": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
+     "title": "Why Hull players wore Jamie O'Hara masks -- and why their manager isn't happy",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T06:54:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWpCM185MnBwbGJZM0NPUC1uUDBrMFVmQmREMzV6c2hkVlZzaXNpM3RXZjBhQjhLbVpLbDJpQXVGb1ZVZkY1TGJlZjZBcDRaU1laSW5TSDAtdXNyUDE3UHZkUm5kRFFMZkg0ZVdmYWhHSnZINXJubGwxUlBIQlV4NG5aUGtkeFpqYVR0MWdWcjZVVThWTTBlUDYzbHg?oc=5"
+     "pubDate": "2026-12-15T07:29:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlVpeWo2VWlfWHV1MVNlSThXazE3UWMwbDk2OUNvenhfeFhqV210SzBERGdQem5WR2FUTXF2M2otczVIX25xdDVOVHlYMlFlUUZtV2RUbEtNMzhidXFEX192NFFKRXFaNmZVZnJkUVJyYjN3QWpnekZrWmhNM1VPNDRGUGpjVGU2N2hUTFZqUlpLUDlrMlFj?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Newly released video appears to show teens harass Jacky Liang before fatal beating and more top headlines",
-     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-     "pubDate": "2026-12-15T12:27:24.000Z",
-     "link": "https://www.foxnews.com/us/newly-released-video-appears-show-teens-harass-jacky-liang-before-fatal-beating-more-top-headlines"
+     "title": "Giants QB Jaxson Dart's girlfriend Marissa Ayers details his wild years-long effort to win her over",
+     "summary": "Screencaps, America's Best Daily Column, digs into Giants QB Jaxson Dart's two failed DM attempts before his manager landed a date with Marissa Ayers.",
+     "pubDate": "2026-12-15T14:12:57.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/giants-qb-jaxson-dart-girlfriend-marissa-ayers-details-wild-years-long-effort-win-her-over"
     },
     {
-     "title": "Packers fans are fed up with Matt LaFleur after coaching gaffe helps Bills erase a 17-point deficit",
-     "summary": "Some Packers fans might object to the idea that Matt LaFleur went from genius to idiot in record time against the Bills, especially the part about him being a genius.",
-     "pubDate": "2026-12-15T12:23:43.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/packers-fans-fed-up-matt-lafleur-coaching-gaffe-helps-bills-erase-17-point-deficit"
+     "title": "WWE legend Torrie Wilson still No 1 in fans' hearts as she makes appearance at John Cena Classic",
+     "summary": "Torrie Wilson, the 2018 WWE Hall of Fame inductee, agreed \"WWE kids were lucky in 2006\" at the John Cena Classic, with Lita and Kelly Kelly there.",
+     "pubDate": "2026-12-15T14:07:47.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/wwe-legend-torrie-wilson-no-1-fans-hearts-appearance-john-cena-classic"
     },
     {
-     "title": "John Cena Classic winners, match rankings and more",
-     "summary": "Kelani Jordan and Zilla Fatu won fan voting at the John Cena Classic, but Liv Morgan, Cody Rhodes and Kevin Owens made NXT stars earn every second.",
-     "pubDate": "2026-12-15T12:21:58.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/john-cena-classic-winners-match-rankings"
+     "title": "EXCLUSIVE: Hawley invokes America's founding with push for national day of prayer and fasting",
+     "summary": "Sen. Josh Hawley's new resolution revives the Continental Congress's 1775 call to prayer and fasting, citing a national crisis of hopelessness.",
+     "pubDate": "2026-12-15T14:00:32.000Z",
+     "link": "https://www.foxnews.com/media/exclusive-hawley-invokes-americas-founding-push-national-day-prayer-fasting"
     },
     {
-     "title": "Former President George W Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'",
-     "summary": "Former President George W. Bush paid tribute to outgoing Rep. Nancy Pelosi, saying he was \"pleased to celebrate\" her \"lifetime of public service.\"",
-     "pubDate": "2026-12-15T12:20:12.000Z",
-     "link": "https://www.foxnews.com/politics/former-president-george-w-bush-credits-pelosi-patriotism-faith-compassion"
+     "title": "Isabel May shares how she got Tim McGraw to shatter during emotional '1883' death scene",
+     "summary": "Isabel May asked Tim McGraw about his favorite thing about his daughter Gracie to trigger his raw reaction as Elsa dies in his arms in \"1883.\"",
+     "pubDate": "2026-12-15T13:47:01.000Z",
+     "link": "https://www.foxnews.com/outkick-culture/isabel-may-shares-how-she-got-tim-mcgraw-shatter-emotional-1883-death-scene"
     },
     {
-     "title": "Eagles doc coincidentally takes leave amid Hurts investigation; Bills' Superman returns; Browns' big chance",
-     "summary": "Eagles chief medical officer Dr. Arsh Dhanota is on personal leave as the NFL and NFLPA probe Jalen Hurts' blood clot care, raising fall guy questions.",
-     "pubDate": "2026-12-15T12:06:12.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/eagles-doc-coincidentally-takes-leave-amid-hurts-investigation-bills-superman-returns-browns-big-chance"
+     "title": "WHAT DO YOU THINK? George W Bush praises Nancy Pelosi",
+     "summary": "Comment here on former President George W. Bush's video message praising former House Speaker Nancy Pelosi as the longtime congresswoman retires.",
+     "pubDate": "2026-12-15T13:46:13.000Z",
+     "link": "https://www.foxnews.com/politics/what-do-you-think-george-w-bush-praises-nancy-pelosi"
     },
     {
-     "title": "From high school track to the Trail Blazers, transgender activism grips Portland's sports scene",
-     "summary": "The Portland Trail Blazers promoted New Avenues for Youth, whose LGBT program links kids as young as 13 to binders, trans tape and hormone therapy care.",
-     "pubDate": "2026-12-15T12:03:02.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/high-school-track-trail-blazers-transgender-activism-grips-portlands-sports-scene"
+     "title": "Man arrested after 2 strangers hit in head with hammer by Midtown Manhattan subway station",
+     "summary": "A suspect allegedly struck two strangers with a hammer in back-to-back Midtown Manhattan attacks, including one at the Rockefeller Center subway station.",
+     "pubDate": "2026-12-15T13:36:26.000Z",
+     "link": "https://www.foxnews.com/us/man-arrested-after-2-strangers-hit-head-hammer-midtown-manhattan-subway-station"
     }
    ]
   },
@@ -274,6 +274,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Man arrested after 2 strangers hit in head with hammer by Midtown Manhattan subway station",
+     "summary": "A suspect allegedly struck two strangers with a hammer in back-to-back Midtown Manhattan attacks, including one at the Rockefeller Center subway station.",
+     "pubDate": "2026-12-15T13:36:26.000Z",
+     "link": "https://www.foxnews.com/us/man-arrested-after-2-strangers-hit-head-hammer-midtown-manhattan-subway-station"
+    },
+    {
+     "title": "Brave New York City subway riders form human shield around teen being yelled at by unstable man",
+     "summary": "Footage filmed on a Queens-bound R train at the 23rd Street station captures straphangers stepping between a disheveled passenger and a 13-year-old girl before her mother confronts the man.",
+     "pubDate": "2026-12-15T13:27:09.000Z",
+     "link": "https://www.foxnews.com/us/brave-new-york-city-subway-riders-form-human-shield-around-teen-being-yelled-unstable-man"
+    },
     {
      "title": "Lawyer for 15-year-old suspect claims Jacky Liang escalated deadly subway clash before beating death",
      "summary": "Defense attorney Robert Marinelli claims Jacky Liang escalated the fatal Brooklyn subway attack, as new surveillance video shows three teens taunting him.",
@@ -297,18 +309,6 @@
      "summary": "A newly released George W. Bush Library email claims a retired federal agent guarded an alleged alien body from a downed flying saucer near Minot.",
      "pubDate": "2026-12-15T11:00:51.000Z",
      "link": "https://www.foxnews.com/us/ufo-file-includes-2006-email-white-house-official-claiming-us-recovered-alien-body-near-canadian-border"
-    },
-    {
-     "title": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
-     "summary": "FDNY says 46 units and 141 Fire and EMS personnel responded to a ground collision between two aircraft at John F. Kennedy International Airport Tuesday.",
-     "pubDate": "2026-12-15T07:43:15.000Z",
-     "link": "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported"
-    },
-    {
-     "title": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
-     "summary": "Warren Buffett's will gives Berkshire Hathaway employees at least $100,000 each, with $3 million for longtime assistant Debbie Bosanek in Omaha.",
-     "pubDate": "2026-12-15T02:53:03.000Z",
-     "link": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers"
     }
    ]
   },
@@ -326,40 +326,40 @@
    ],
    "items": [
     {
-     "title": "European leaders ‘obviously’ critical of Putin as he virtually addressed G20: Foreign policy expert",
-     "summary": "President Trump hosts the G20 summit at his resort in Doral, Florida where European leaders blasted Russian President Putin and the ongoing war in Ukraine. NBC News’ Monica Alba and Dan De Luce report on the summit. Richard Haass, president emeritus at the Council on Foreign Relations discusses the ongoing war in Ukraine and Trump’s expected meeting with Chinese President Xi.",
-     "pubDate": "2026-12-14T21:39:38.000Z",
-     "link": "https://www.nbcnews.com/meet-the-press/video/european-leaders-obviously-critical-of-putin-as-he-virtually-addressed-g20-foreign-policy-expert-275253317640"
+     "title": "Putin’s Controversial Return to G20 Summit Fuels Tensions",
+     "summary": "President Donald Trump will meet with Western political and tech leaders Tuesday for the final day of the G20 Summit after facing criticism from allies for inviting Russian President Vladimir Putin to speak via video call Monday amid the ongoing war with Ukraine. Tuesday’s program is set to focus primarily on energy and innovation and will conclude with a dinner for Chinese President Xi Jinping t…",
+     "pubDate": "2026-12-15T12:29:07.000Z",
+     "link": "https://www.today.com/video/russia-s-putin-makes-speech-via-videoconference-at-g20-275292229518"
     },
     {
-     "title": "What happened to the ‘golden era’ lame-duck session promised by Republicans?",
-     "summary": "Lawmakers face a packed agenda in the final week of the 119th Congress before handing over control to Democrats. NBC News’ Sahil Kapur analyzes their remaining priorities ahead of a major shift in power in January.",
-     "pubDate": "2026-12-14T21:30:49.000Z",
-     "link": "https://www.nbcnews.com/meet-the-press/video/what-happened-to-the-golden-era-lame-duck-session-promised-by-republicans-275250757824"
-    },
-    {
-     "title": "Two planes collide on JFK airport tarmac, minor injuries reported",
+     "title": "Three passengers injured after planes collide on JFK airport tarmac",
      "summary": "Two planes collided on a runway at New ‌York City’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
      "pubDate": "2026-12-15T09:05:43.000Z",
      "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664"
     },
     {
-     "title": "The year in culture: From Taylor Swift’s wedding to a Hollywood megadeal",
+     "title": "What the world watched, celebrated and mourned in 2026",
      "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
-     "pubDate": "2026-12-15T11:00:00.000Z",
+     "pubDate": "2026-12-15T11:00:40.000Z",
      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
     },
     {
-     "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
-     "summary": "Ohio reported its first measles-related death in decades this weekend, as the state approaches 500 cases, the highest count since 1990.",
-     "pubDate": "2026-12-14T22:07:39.000Z",
-     "link": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607"
+     "title": "House Democrats release a road map of how they’ll continue the Epstein investigation",
+     "summary": "House Oversight Democrats released a roadmap of how they will continue the Jeffrey Epstein investigation when they take control of Congress.",
+     "pubDate": "2026-12-15T13:00:40.000Z",
+     "link": "https://www.nbcnews.com/politics/congress/house-democrats-roadmap-investigate-jeffrey-epstein-congress-rcna614635"
     },
     {
      "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
      "summary": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate animus” at this time.",
      "pubDate": "2026-12-13T14:00:06.000Z",
      "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682"
+    },
+    {
+     "title": "House Democrats release a road map of how they’ll continue the Epstein investigation",
+     "summary": "House Oversight Democrats released a roadmap of how they will continue the Jeffrey Epstein investigation when they take control of Congress.",
+     "pubDate": "2026-12-15T13:00:40.000Z",
+     "link": "https://www.nbcnews.com/politics/congress/house-democrats-roadmap-investigate-jeffrey-epstein-congress-rcna614635"
     }
    ]
   },
@@ -377,7 +377,7 @@
    ],
    "items": [
     {
-     "title": "Two planes collide on JFK airport tarmac, minor injuries reported",
+     "title": "Three passengers injured after planes collide on JFK airport tarmac",
      "summary": "Two planes collided on a runway at New ‌York City’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
      "pubDate": "2026-12-15T09:05:43.000Z",
      "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664"
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Cedric Coward's 44-point breakout game fuels Grizzlies, impresses Warriors",
+     "title": "2026 postseason college football All-America team",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T06:11:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzZUcHFJcjdySERLUjA4aFM2bVNESkRGZmZZbFNVTnRDV3VmcGtTOUt2aV9ORVlKNW9rS3N0TmxuYWFVMGFxVXdQbUJZR19CVERtRmN5UmJCU0V4VGM1MHZMdVlQbldhaGpCTy1ndURwUkItRVNHaVhhQkxGd09XWGVfbHRqeXVuNW1pc0hGWmxFR29vaHF2NGFGc084U1I4MzNjOVdvLW5vM0d2QlZV?oc=5"
+     "pubDate": "2026-12-15T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTm1vYmIwZkw2YmRGTGRtU1cxdzJlOG0xeW9KaVZXWlVUTGUwclB2MkNnWW5OOVlrUVRSZFI3TG9ESlZpbDZhNVFaVF9KVFFSbllrbW1adXZOYm42bmdjdWxVWUNZZTZHSXl3NzIxamRyTEtPLW9UY0VmYU1tRjVPMDY0Mmo5YlBqVjNxNG92RkJlODFVeDN0dmgyaTFMMWE3SUxEek43T1JsYTA?oc=5"
     },
     {
-     "title": "Rollins, Washington ejected after altercation in Bucks-Mavs",
+     "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T05:53:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPenRNZGZMMUNhOGxHcjBnaGFVWElqbmhWYkdxdVBCSU5lWkVHOVRBVVZrOExlS3NhVjhKUzdZeHI5OXZPNjI0SmFvMlVES2dmZW9PV3UzNXVOa3BoUmxFQmxQMTM4cThGaTJDS2tyYV9rZGRjMlIzMDFKWE5zUmI0M1ZjeG84Yl9PLU9fUzhvNHpOMXp1N0N6dmtB?oc=5"
+     "pubDate": "2026-12-15T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHNxLUNoaEFXVkN0N2cydFZicDRvdGJZV2Q5M0xIQzRwR0NTMldzMkdNVW1GVGJJaktWb2MzODRvSTNudnFIR1FDY1NyZTJicTI2Yk04T3BYLW5rYkpzbDNqcVplVzk5NDVqZHdrY1ZkV25Fd0JmVWNFUVVkXzdWaDVobmpvMlZ1bE9sb0RNNA?oc=5"
     },
     {
-     "title": "Boston native AJ Dybantsa makes return to TD Garden as pro",
+     "title": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:32:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjJFejFBOU5uT0lkV01nMkpVU0RjX2NXZ2ZGT21nOFZkbjVGMDkwN21FeXctOVlkQkpEZTM5Y0FqM3d1SlUyOE1UV2VTZXlCZTYwSHFaMXlkM20yOG9CbGRuXzQzR05US0RaMTZUWTQxWDFqdDd3MElhLUtUSW1aMmthX3ZtemhVNERoWTRtY0xIVndXTG1EZQ?oc=5"
+     "pubDate": "2026-12-15T11:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVUhnODBPZWgzeW0yV0tVUGRMQnVMV3NYTlZnWVZuVXdOeTR5eFZZX3FUUks3MUxGeXlSMDJOTTdYbnlvRjBhOE43XzJCUkZLQjJIS1Nid2hwa3QwQTRmMnJfUjJiOU5KZF95cGxRVXFpUFdVRHppX1dLMVJ4RmlnNzgtRUhfaDNPcEZQd3pNdl8?oc=5"
     },
     {
-     "title": "Sources -- Ohio State working toward deal with LSU DC Baker",
+     "title": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:16:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
+     "pubDate": "2026-12-15T11:20:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcU1Cdmp4ZnY0YzI5LXp4ZndhTlZ6UmFIQlFSaUVBSGJQWVJEYkdiVGQ4N2lzclhYdEx6SkNuc1NsZ1VReDhLY2FjLWh3bXJwN0NBby05U2E4Y0hFWXExNUI3Wk5iSW54eGwwNEdCRTNGTXh0Tzc5bmxpa3hObEM4bllMUmx1cG13RjVCRjNhYjhuZTkwNW1nUXZXU1hyRHc1Vmc?oc=5"
     },
     {
-     "title": "LaMelo Ball paces Wolves with 29 in return from ankle sprain",
+     "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOExyRmt6VFlEdlV1SmhpTzRQMkgycnVPckx1TmlfemZ0QnpwcDd3dHNEMTZjS1ZmMTFaazZPNkxIYXBrYncwbWF0Vi1Xa1M4dEljVW53NWtuWlZRLXJSVUNnS2Jpd2M0Y0dBNUdsNzB3eF9zV3BkV0hRQ0NCdkpsd0czVDV4dVNCWFBtS0dZdXlZRTA0Zm9j?oc=5"
+     "pubDate": "2026-12-15T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONzJfUGpsN2NLc2o2aUctSW53UkN3bHJQdE5JUjFrRjZtZy1pYjFLeFlPYWFfTHoya3ZxUk5yd2tSMFZpN09uS3F2MHV1Zl9RdGpEN3h4OXpZak9lOGV2d25iTS1sNGRQeVJCU25WYVZJUW5LYVpZcE5aUlYxVHNURTA3ejZyM1RBeVQxQXBpcw?oc=5"
     },
     {
-     "title": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
+     "title": "Why Hull players wore Jamie O'Hara masks -- and why their manager isn't happy",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T06:54:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWpCM185MnBwbGJZM0NPUC1uUDBrMFVmQmREMzV6c2hkVlZzaXNpM3RXZjBhQjhLbVpLbDJpQXVGb1ZVZkY1TGJlZjZBcDRaU1laSW5TSDAtdXNyUDE3UHZkUm5kRFFMZkg0ZVdmYWhHSnZINXJubGwxUlBIQlV4NG5aUGtkeFpqYVR0MWdWcjZVVThWTTBlUDYzbHg?oc=5"
+     "pubDate": "2026-12-15T07:29:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlVpeWo2VWlfWHV1MVNlSThXazE3UWMwbDk2OUNvenhfeFhqV210SzBERGdQem5WR2FUTXF2M2otczVIX25xdDVOVHlYMlFlUUZtV2RUbEtNMzhidXFEX192NFFKRXFaNmZVZnJkUVJyYjN3QWpnekZrWmhNM1VPNDRGUGpjVGU2N2hUTFZqUlpLUDlrMlFj?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "J.K. Dobbins: Monday night showed I was \"done dirty\" by the Broncos",
-     "summary": "Running back J.K.",
-     "pubDate": "2026-12-15T12:06:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-monday-night-showed-i-was-done-dirty-by-the-broncos"
+     "title": "Ravens haven't ruled out Lamar Jackson return this season",
+     "summary": "Quarterback Lamar Jackson was on the Ravens' sideline during Sunday's 33-32 home loss to the Buccaneers and head coach Jesse Minter said on Monday that the team hasn't closed the door on his return to the field this season.",
+     "pubDate": "2026-12-15T14:25:16.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-havent-ruled-out-lamar-jackson-return-this-season"
     },
     {
-     "title": "Texans made several costly decisions in Sunday's overtime loss",
-     "summary": "Texans' coach DeMeco Ryans accepted the blame after his team's overtime loss to the Commanders, but he didn't explain his several questionable decisions, in which he coached as if he couldn't decide whether his team's six-point lead was safe, or whether to stay aggressive and keep throwing the ball.",
-     "pubDate": "2026-12-15T11:46:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-made-several-costly-decisions-in-sundays-overtime-loss"
+     "title": "Blake Cashman \"frustrated\" by lack of contract extension",
+     "summary": "Vikings linebacker Blake Cashman is in the final year of his contract and his agent used last Thursday's win over the Patriots as a springboard for a social media post about his client's desire to sign an extension in Minnesoa.",
+     "pubDate": "2026-12-15T14:15:27.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/blake-cashman-frustrated-by-lack-of-contract-extension"
     },
     {
-     "title": "Travis Hunter and DK Metcalf scuffled during the game, exchanged words after the game",
-     "summary": "\"Ask him,\" Hunter said about Metcalf. \"He probably was upset about how the game went. I'm just out there having fun, playing football.\"",
-     "pubDate": "2026-12-15T09:25:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game"
+     "title": "PFT's Week 15 2026 NFL power rankings",
+     "summary": "The Niners continue their run at the top.",
+     "pubDate": "2026-12-15T14:11:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
     },
     {
-     "title": "Trevor Lawrence enters the concussion protocol after Monday night's win",
-     "summary": "Team announced the development following the game.",
-     "pubDate": "2026-12-15T11:59:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win"
+     "title": "Matthew Stafford's elbow injury continues to raise questions around Rams",
+     "summary": "Chris Simms and Mike Florio discuss Matthew Stafford's elbow injury and examine what the quarterback's UCL sprain means for his career and the Los Angeles Rams moving forward.",
+     "pubDate": "2026-12-15T14:25:05.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/matthew-staffords-elbow-injury-continues-to-raise-questions-around-rams"
     }
    ]
   },
@@ -516,7 +516,7 @@
    "label": "NBC Sports NFL",
    "ok": true,
    "via": "direct",
-   "count": 4,
+   "count": 3,
    "tried": [
     {
      "url": "https://www.nbcsports.com/nfl.atom",
@@ -525,28 +525,22 @@
    ],
    "items": [
     {
-     "title": "J.K. Dobbins: Monday night showed I was \"done dirty\" by the Broncos",
-     "summary": "Running back J.K.",
-     "pubDate": "2026-12-15T12:06:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-monday-night-showed-i-was-done-dirty-by-the-broncos"
+     "title": "Ravens haven't ruled out Lamar Jackson return this season",
+     "summary": "Quarterback Lamar Jackson was on the Ravens' sideline during Sunday's 33-32 home loss to the Buccaneers and head coach Jesse Minter said on Monday that the team hasn't closed the door on his return to the field this season.",
+     "pubDate": "2026-12-15T14:25:16.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-havent-ruled-out-lamar-jackson-return-this-season"
     },
     {
-     "title": "Texans made several costly decisions in Sunday's overtime loss",
-     "summary": "Texans' coach DeMeco Ryans accepted the blame after his team's overtime loss to the Commanders, but he didn't explain his several questionable decisions, in which he coached as if he couldn't decide whether his team's six-point lead was safe, or whether to stay aggressive and keep throwing the ball.",
-     "pubDate": "2026-12-15T11:46:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-made-several-costly-decisions-in-sundays-overtime-loss"
+     "title": "Blake Cashman \"frustrated\" by lack of contract extension",
+     "summary": "Vikings linebacker Blake Cashman is in the final year of his contract and his agent used last Thursday's win over the Patriots as a springboard for a social media post about his client's desire to sign an extension in Minnesoa.",
+     "pubDate": "2026-12-15T14:15:27.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/blake-cashman-frustrated-by-lack-of-contract-extension"
     },
     {
-     "title": "Travis Hunter and DK Metcalf scuffled during the game, exchanged words after the game",
-     "summary": "\"Ask him,\" Hunter said about Metcalf. \"He probably was upset about how the game went. I'm just out there having fun, playing football.\"",
-     "pubDate": "2026-12-15T09:25:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game"
-    },
-    {
-     "title": "Trevor Lawrence enters the concussion protocol after Monday night's win",
-     "summary": "Team announced the development following the game.",
-     "pubDate": "2026-12-15T11:59:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win"
+     "title": "PFT's Week 15 2026 NFL power rankings",
+     "summary": "The Niners continue their run at the top.",
+     "pubDate": "2026-12-15T14:11:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings"
     }
    ]
   },
@@ -564,40 +558,40 @@
    ],
    "items": [
     {
-     "title": "Browns' offensive line is finally hitting its stride",
-     "summary": "The Browns rushed for 175 yards against the Falcons as Cleveland's rebuilt offensive line continues to gel at a crucial point in the season.",
-     "pubDate": "2026-12-15T12:30:57.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/browns-offensive-line-finally-hitting-020322533.html"
+     "title": "Pat Surtain’s dad reacts to Bo Nix’s 4th-quarter heroics: ‘It’s unbelievable’",
+     "summary": "Broncos QB Bo Nix pulled off another late-game miracle against the Jets. Pat Surtain's dad responded by praising Nix's fourth-quarter heroics.",
+     "pubDate": "2026-12-15T14:30:30.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/pat-surtain-dad-reacts-bo-143030177.html"
     },
     {
-     "title": "Should the Cavs ‘blow it up?’ What would that even look like? — Chris Fedor",
-     "summary": "The Cavs, struggling at 10-15, face difficult decisions when it comes to potential roster changes as internal fixes have failed to stop a skid marked by poor chemistry and underperforming stars.",
-     "pubDate": "2026-12-15T12:30:56.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/cavs-blow-even-look-chris-155618870.html"
+     "title": "Brian Flores Is Changing the Vikings Conversation—But So Is J.J. McCarthy",
+     "summary": "Flores changes the defensive equation as Forness and Stefano unpack McCarthy, O’Connell, and Vikings playoff priorities.",
+     "pubDate": "2026-12-15T14:30:06.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/brian-flores-changing-vikings-conversation-143006881.html"
     },
     {
-     "title": "How Shedeur Sanders, Raheim Sanders, and the rest of the Browns offense graded vs. the Falcons",
-     "summary": "How the Browns offense graded according to Pro Football Focus.",
-     "pubDate": "2026-12-15T12:30:56.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-raheim-sanders-rest-153604320.html"
+     "title": "49ers vs. Chargers odds: There is no track game with the No. 1 seed on the line",
+     "summary": "A look at the odds between the 49ers and Chargers",
+     "pubDate": "2026-12-15T14:30:00.000Z",
+     "link": "https://sports.yahoo.com/betting/articles/49ers-vs-chargers-odds-no-143000527.html"
     },
     {
-     "title": "Former Falcons quarterback signs with UFL's Louisville Kings",
-     "summary": "Ex-Falcons QB Desmond Ridder heads to UFL to play for hometown team",
-     "pubDate": "2026-12-15T12:30:37.000Z",
-     "link": "https://sports.yahoo.com/ufl/articles/former-falcons-quarterback-signs-ufls-123037846.html"
+     "title": "Good Morning San Diego: Looking at offensive depth for 2027 Padres",
+     "summary": "A.J. Preller has added more quality to the San Diego roster.",
+     "pubDate": "2026-12-15T14:30:00.000Z",
+     "link": "https://sports.yahoo.com/mlb/articles/good-morning-san-diego-looking-143000723.html"
     },
     {
-     "title": "LOVB Austin is focused on growing the game while playing for a third championship",
-     "summary": "After winning back-to-back championships, LOVB Austin is preparing for another season with familiar faces.",
-     "pubDate": "2026-12-15T12:30:00.000Z",
-     "link": "https://sports.yahoo.com/college-sports/articles/lovb-austin-focused-growing-game-123000701.html"
+     "title": "What does Friday’s first round CFP matchup at BYU mean for Indiana football?",
+     "summary": "Assessing the 2026 season in full, from prior expectations to results, to frame this Friday’s CFP bout with BYU.",
+     "pubDate": "2026-12-15T14:30:00.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/does-friday-first-round-cfp-143000072.html"
     },
     {
-     "title": "Cushing leading candidate to become Arsenal Women head coach",
-     "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
-     "pubDate": "2026-12-15T12:29:27.000Z",
-     "link": "https://sports.yahoo.com/wnba/articles/cushing-leading-candidate-become-arsenal-122927843.html"
+     "title": "Diego Simeone demands Atletico Madrid self-criticism ahead of Copa del Rey opener and brushes off contract renewal talk",
+     "summary": "Diego Simeone has called for his Atletico Madrid side to embrace a period of intense self-reflection following a string of disappointing results in La Liga. As the Colchoneros prepare for their Copa del Rey debut, the Argentine manager has also moved to silence growing speculation regarding his long-term future at the Metropolitano.",
+     "pubDate": "2026-12-15T14:27:34.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/diego-simeone-demands-atletico-madrid-142734027.html"
     }
    ]
   }
