@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-15T05:29:41.238Z",
+ "generatedAt": "2026-12-15T09:17:30.154Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Vazquez’s 1-Meter Pool Record Tops First Day Of UNLV Invitational",
+   "slug": "swimming-diving-vazquezs-1-meter-pool-record-tops-first-day-of-unlv-invitational",
+   "url": "https://unlvrebels.com/news/2026/12/15/swimming-diving-vazquezs-1-meter-pool-record-tops-first-day-of-unlv-invitational",
+   "publishedAt": "2026-12-15T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Lady Rebels Collect 73-66 Victory Over UC Santa Barbara At Jack Jones Classic",
    "slug": "womens-basketball-lady-rebels-collect-73-66-victory-over-uc-santa-barbara-at-jack-jones-classic",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Kacey Bingham Steps Down As UNLV Women's Soccer Coach",
+   "title": "Kacey Bingham Steps Down As UNLV Women's Soccer Coach, published December 12, 2026",
    "slug": "kacey-bingham-steps-down-as-unlv-womens-soccer-coach",
    "url": "https://unlvrebels.com/news/2026/12/12/kacey-bingham-steps-down-as-unlv-womens-soccer-coach",
    "publishedAt": "2026-12-12T20:00:00.000Z",

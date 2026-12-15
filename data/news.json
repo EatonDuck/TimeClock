@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T07:14:16.747Z",
+ "generatedAt": "2026-12-15T09:17:36.730Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
-     "summary": "Putin delivered remarks virtually.",
-     "pubDate": "2026-12-15T02:59:58.000Z",
-     "link": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+     "title": "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say",
+     "summary": "\"The airport is operating normally,\" the Port Authority said.",
+     "pubDate": "2026-12-15T07:50:50.000Z",
+     "link": "https://abcnews.com/US/2-planes-collide-jfk-tarmac-resulting-3-injuries/story?id=138933105"
     },
     {
-     "title": "Massachusetts court blocks Kalshi from offering sports betting in the state",
-     "summary": "Massachusetts' highest court has blocked Kalshi from offering sports betting in the state, deciding the prediction market is skirting regulations.",
-     "pubDate": "2026-12-14T19:57:38.000Z",
-     "link": "https://abcnews.com/US/massachusetts-court-blocks-kalshi-offering-sports-betting-state/story?id=138913306"
+     "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
+     "summary": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area",
+     "pubDate": "2026-12-15T07:42:28.000Z",
+     "link": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780"
     },
     {
      "title": "WATCH: Avengers: Doomsday' world premiere in Los Angeles",
@@ -117,6 +117,12 @@
    ],
    "items": [
     {
+     "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+     "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
+     "pubDate": "2026-12-15T08:47:51.000Z",
+     "link": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/"
+    },
+    {
      "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
      "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
      "pubDate": "2026-12-15T04:27:50.000Z",
@@ -145,12 +151,6 @@
      "summary": "On December 14, 2025, two gunmen opened fire as crowds gathered to celebrate the first night of Hanukkah at Bondi Beach in Sydney. Fifteen were killed and dozens more were injured in the attack. Authorities declared it a terrorist incident driven by anti-semitism. Sharri Markson, co-author of \"Bondi Terror: The Tragedy, the Courage, the Aftermath,\" joined CBS News to discuss the attack.",
      "pubDate": "2026-12-15T01:12:19.000Z",
      "link": "https://www.cbsnews.com/video/australia-marks-1-year-since-deadly-bondi-beach-shooting/"
-    },
-    {
-     "title": "Hawley moves to stop chips from being diverted to China",
-     "summary": "Sen. Josh Hawley is introducing a new bill aimed at preventing advanced American technology, like chips, from going to China. CBS News' Taurean Small has more.",
-     "pubDate": "2026-12-15T00:55:00.000Z",
-     "link": "https://www.cbsnews.com/video/hawley-moves-to-stop-chips-from-being-diverted-to-china/"
     }
    ]
   },
@@ -173,10 +173,16 @@
    ],
    "items": [
     {
-     "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+     "title": "Cedric Coward's 44-point breakout game fuels Grizzlies, impresses Warriors",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T05:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdnZm40eEhjQkVIVm5RMDNWSnlKSXRqcEpSZnI3MHhzbElRd294dko4cTlOTnBFOGpYNFBzR0pWOTNyNG9YVFNVOHRfMWtvN1pJZ29JbXJXSzlLVFpCSDluTmhNUHpEUGloVmZQMTBWbEdJanRMVDh6ejdJWklaTWlFUDNIS0RjRmVkc3RGaVpOdXhDTnRrY1V3?oc=5"
+     "pubDate": "2026-12-15T06:11:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzZUcHFJcjdySERLUjA4aFM2bVNESkRGZmZZbFNVTnRDV3VmcGtTOUt2aV9ORVlKNW9rS3N0TmxuYWFVMGFxVXdQbUJZR19CVERtRmN5UmJCU0V4VGM1MHZMdVlQbldhaGpCTy1ndURwUkItRVNHaVhhQkxGd09XWGVfbHRqeXVuNW1pc0hGWmxFR29vaHF2NGFGc084U1I4MzNjOVdvLW5vM0d2QlZV?oc=5"
+    },
+    {
+     "title": "Boston native AJ Dybantsa makes return to TD Garden as pro",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T04:32:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjJFejFBOU5uT0lkV01nMkpVU0RjX2NXZ2ZGT21nOFZkbjVGMDkwN21FeXctOVlkQkpEZTM5Y0FqM3d1SlUyOE1UV2VTZXlCZTYwSHFaMXlkM20yOG9CbGRuXzQzR05US0RaMTZUWTQxWDFqdDd3MElhLUtUSW1aMmthX3ZtemhVNERoWTRtY0xIVndXTG1EZQ?oc=5"
     },
     {
      "title": "LaMelo Ball paces Wolves with 29 in return from ankle sprain",
@@ -185,28 +191,22 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOExyRmt6VFlEdlV1SmhpTzRQMkgycnVPckx1TmlfemZ0QnpwcDd3dHNEMTZjS1ZmMTFaazZPNkxIYXBrYncwbWF0Vi1Xa1M4dEljVW53NWtuWlZRLXJSVUNnS2Jpd2M0Y0dBNUdsNzB3eF9zV3BkV0hRQ0NCdkpsd0czVDV4dVNCWFBtS0dZdXlZRTA0Zm9j?oc=5"
     },
     {
+     "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T05:23:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdnZm40eEhjQkVIVm5RMDNWSnlKSXRqcEpSZnI3MHhzbElRd294dko4cTlOTnBFOGpYNFBzR0pWOTNyNG9YVFNVOHRfMWtvN1pJZ29JbXJXSzlLVFpCSDluTmhNUHpEUGloVmZQMTBWbEdJanRMVDh6ejdJWklaTWlFUDNIS0RjRmVkc3RGaVpOdXhDTnRrY1V3?oc=5"
+    },
+    {
      "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T04:16:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
     },
     {
-     "title": "Aidan Marquez scores late to lift Oregon State men over Marshall for College Cup",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T03:33:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVJHY3ltS0E2NnFpWlR6OU5sOENMeTkwV2ZRVjJWcmNLbGU3R2tiNjlhZDNZeUNFTEM5ek93VW5YZ2xRajFmSEgyYTdoVmVLdUx6OFl4NUF3Z1N2aldvVzZMdXl6ank5bjEtQndzbUZ6YUVOeldCVmlxMFYxbFZxN1FwanYwZTdkVHcwWDFjNnZRUkRCYW9kekY3bmJDLWMwNWsybmFlX1lvWHBp?oc=5"
-    },
-    {
      "title": "Sources: TV executive Jordan Bazant to head Big 12 Commissioner",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T00:36:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2hmYUZWNmNxdjBlcEtOMzdzN2lqMVJXbHE3YXVwTWxnYmw3XzE3aE9ZZ0UwNVkwTzVHLUEtUDZkaFVvNDI2akFHV1otSHk1a2FYa05SS2NTSzhuaWdBN05vY1BOUkZGZDRtMjBDRmJBMW81X2ExU0hPU1NreUJ1eURoNURSUl9SM00xYUN6ZWRMOTAxR0IyQ0UzM0c5V2hIYjJUVFktazFtaHlpckNTWHl5MGhmQzQ?oc=5"
-    },
-    {
-     "title": "Northern Colorado vs. Stanford (Dec 14, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T03:43:48.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TUFNQVJ1a3hWODBkUlE5VHAwT2x6VW9FcEZSWnpfTjZhVThxVHZDczZBU3JCNDB2ZGhsY29oVUlkOExxRnRWTlFHWVpIY0RUWFJsZnRWa01OSWlNN1FqQ3FlVGxGdEs4M2N1SU9KSkxXUk1h?oc=5"
     }
    ]
   },
@@ -223,6 +223,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
+     "summary": "FDNY says 46 units and 141 Fire and EMS personnel responded to a ground collision between two aircraft at John F. Kennedy International Airport Tuesday.",
+     "pubDate": "2026-12-15T07:43:15.000Z",
+     "link": "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported"
+    },
     {
      "title": "JK Dobbins scores in his Jaguars debut as Steelers handed first loss since Aaron Rodgers' debacle",
      "summary": "J.K. Dobbins scored in his Jaguars debut as Trevor Lawrence and Jacksonville's defense stifled Mason Rudolph's Steelers in the rain to reach 9-4.",
@@ -252,12 +258,6 @@
      "summary": "New surveillance video shows three teens surrounding Jacky Liang on a New York City subway moments before the Brooklyn chef was fatally beaten.",
      "pubDate": "2026-12-15T02:06:35.000Z",
      "link": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating"
-    },
-    {
-     "title": "Oregon Ducks star quarterback Dante Moore makes shocking announcement about NFL future",
-     "summary": "Dante Moore stunned college football on Monday by returning to the Oregon Ducks for 2027, passing on the NFL draft again and setting himself up as a Heisman favorite.",
-     "pubDate": "2026-12-15T01:53:01.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/oregon-ducks-star-quarterback-dante-moore-shocking-announcement-nfl-future"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
+     "summary": "FDNY says 46 units and 141 Fire and EMS personnel responded to a ground collision between two aircraft at John F. Kennedy International Airport Tuesday.",
+     "pubDate": "2026-12-15T07:43:15.000Z",
+     "link": "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported"
+    },
     {
      "title": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
      "summary": "Warren Buffett's will gives Berkshire Hathaway employees at least $100,000 each, with $3 million for longtime assistant Debbie Bosanek in Omaha.",
@@ -303,12 +309,6 @@
      "summary": "Four Minnesota defendants got a combined 143 months in prison and over $10.2 million in restitution for the $250 million Feeding Our Future fraud scheme.",
      "pubDate": "2026-12-15T01:00:42.000Z",
      "link": "https://www.foxnews.com/us/doj-slams-despicable-minnesota-fraudsters-sentenced-prison-250m-feeding-our-future-scam"
-    },
-    {
-     "title": "Tren de Aragua-linked suspects accused of luring girls with fake jobs in Texas sex trafficking case",
-     "summary": "Federal prosecutors say girls as young as 14 were held at Texas motels until paying off a $2,000 debt in an alleged Tren de Aragua trafficking ring.",
-     "pubDate": "2026-12-14T21:53:04.000Z",
-     "link": "https://www.foxnews.com/us/tren-de-aragua-linked-suspects-accused-luring-girls-fake-jobs-texas-sex-trafficking-case"
     }
    ]
   },
@@ -344,6 +344,12 @@
      "link": "https://www.nbcnews.com/meet-the-press/video/european-leaders-obviously-critical-of-putin-as-he-virtually-addressed-g20-foreign-policy-expert-275253317640"
     },
     {
+     "title": "Two planes collide on JFK airport tarmac; minor injuries reported",
+     "summary": "Two planes collided on a runway at New ‌York’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
+     "pubDate": "2026-12-15T09:05:43.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664"
+    },
+    {
      "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
      "summary": "A Brooklyn judge has decided that the oldest suspect in Jackie Liang's fatal beating will be tried as an adult. The 17-year-old entered a not guilty plea. NBC News' Steven Romo reports on the courtroom scene.",
      "pubDate": "2026-12-14T17:24:13.000Z",
@@ -354,12 +360,6 @@
      "summary": "Ohio reported its first measles-related death in decades this weekend, as the state approaches 500 cases, the highest count since 1990.",
      "pubDate": "2026-12-14T22:07:39.000Z",
      "link": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607"
-    },
-    {
-     "title": "StubHub changes its terms to make it harder for customers to dispute policies",
-     "summary": "StubHub has changed its terms of service to make it harder to dispute its policies amid mounting legal costs in the wake of a World Cup ticket scam debacle.",
-     "pubDate": "2026-12-14T23:20:58.000Z",
-     "link": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599"
     }
    ]
   },
@@ -435,10 +435,16 @@
    ],
    "items": [
     {
-     "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+     "title": "Cedric Coward's 44-point breakout game fuels Grizzlies, impresses Warriors",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T05:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdnZm40eEhjQkVIVm5RMDNWSnlKSXRqcEpSZnI3MHhzbElRd294dko4cTlOTnBFOGpYNFBzR0pWOTNyNG9YVFNVOHRfMWtvN1pJZ29JbXJXSzlLVFpCSDluTmhNUHpEUGloVmZQMTBWbEdJanRMVDh6ejdJWklaTWlFUDNIS0RjRmVkc3RGaVpOdXhDTnRrY1V3?oc=5"
+     "pubDate": "2026-12-15T06:11:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzZUcHFJcjdySERLUjA4aFM2bVNESkRGZmZZbFNVTnRDV3VmcGtTOUt2aV9ORVlKNW9rS3N0TmxuYWFVMGFxVXdQbUJZR19CVERtRmN5UmJCU0V4VGM1MHZMdVlQbldhaGpCTy1ndURwUkItRVNHaVhhQkxGd09XWGVfbHRqeXVuNW1pc0hGWmxFR29vaHF2NGFGc084U1I4MzNjOVdvLW5vM0d2QlZV?oc=5"
+    },
+    {
+     "title": "Boston native AJ Dybantsa makes return to TD Garden as pro",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T04:32:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjJFejFBOU5uT0lkV01nMkpVU0RjX2NXZ2ZGT21nOFZkbjVGMDkwN21FeXctOVlkQkpEZTM5Y0FqM3d1SlUyOE1UV2VTZXlCZTYwSHFaMXlkM20yOG9CbGRuXzQzR05US0RaMTZUWTQxWDFqdDd3MElhLUtUSW1aMmthX3ZtemhVNERoWTRtY0xIVndXTG1EZQ?oc=5"
     },
     {
      "title": "LaMelo Ball paces Wolves with 29 in return from ankle sprain",
@@ -447,28 +453,22 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOExyRmt6VFlEdlV1SmhpTzRQMkgycnVPckx1TmlfemZ0QnpwcDd3dHNEMTZjS1ZmMTFaazZPNkxIYXBrYncwbWF0Vi1Xa1M4dEljVW53NWtuWlZRLXJSVUNnS2Jpd2M0Y0dBNUdsNzB3eF9zV3BkV0hRQ0NCdkpsd0czVDV4dVNCWFBtS0dZdXlZRTA0Zm9j?oc=5"
     },
     {
+     "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T05:23:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdnZm40eEhjQkVIVm5RMDNWSnlKSXRqcEpSZnI3MHhzbElRd294dko4cTlOTnBFOGpYNFBzR0pWOTNyNG9YVFNVOHRfMWtvN1pJZ29JbXJXSzlLVFpCSDluTmhNUHpEUGloVmZQMTBWbEdJanRMVDh6ejdJWklaTWlFUDNIS0RjRmVkc3RGaVpOdXhDTnRrY1V3?oc=5"
+    },
+    {
      "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T04:16:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
     },
     {
-     "title": "Aidan Marquez scores late to lift Oregon State men over Marshall for College Cup",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T03:33:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVJHY3ltS0E2NnFpWlR6OU5sOENMeTkwV2ZRVjJWcmNLbGU3R2tiNjlhZDNZeUNFTEM5ek93VW5YZ2xRajFmSEgyYTdoVmVLdUx6OFl4NUF3Z1N2aldvVzZMdXl6ank5bjEtQndzbUZ6YUVOeldCVmlxMFYxbFZxN1FwanYwZTdkVHcwWDFjNnZRUkRCYW9kekY3bmJDLWMwNWsybmFlX1lvWHBp?oc=5"
-    },
-    {
      "title": "Sources: TV executive Jordan Bazant to head Big 12 Commissioner",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T00:36:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2hmYUZWNmNxdjBlcEtOMzdzN2lqMVJXbHE3YXVwTWxnYmw3XzE3aE9ZZ0UwNVkwTzVHLUEtUDZkaFVvNDI2akFHV1otSHk1a2FYa05SS2NTSzhuaWdBN05vY1BOUkZGZDRtMjBDRmJBMW81X2ExU0hPU1NreUJ1eURoNURSUl9SM00xYUN6ZWRMOTAxR0IyQ0UzM0c5V2hIYjJUVFktazFtaHlpckNTWHl5MGhmQzQ?oc=5"
-    },
-    {
-     "title": "Northern Colorado vs. Stanford (Dec 14, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T03:43:48.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TUFNQVJ1a3hWODBkUlE5VHAwT2x6VW9FcEZSWnpfTjZhVThxVHZDczZBU3JCNDB2ZGhsY29oVUlkOExxRnRWTlFHWVpIY0RUWFJsZnRWa01OSWlNN1FqQ3FlVGxGdEs4M2N1SU9KSkxXUk1h?oc=5"
     }
    ]
   },
@@ -498,16 +498,16 @@
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house"
     },
     {
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+     "summary": "The 49ers clinched the NFC West.",
+     "pubDate": "2026-12-15T09:07:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
+    },
+    {
      "title": "Monday Night Football: Jaguars beat up Steelers 27-9",
      "summary": "The Jaguars, who had lost two of their past three games, moved to 9-4 with a dominating performance.",
      "pubDate": "2026-12-15T04:13:54.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"
-    },
-    {
-     "title": "Travis Hunter's INT sets up Jaguars TD, 27-9 lead",
-     "summary": "The Steelers have repeatedly targeted Travis Hunter, with some success, but Mason Rudolph went at the Jaguars cornerback one too many times.",
-     "pubDate": "2026-12-15T03:53:43.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunters-int-sets-up-jaguars-td-27-9-lead"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Chelsea to terminate Jessy Derry loan at Sporting as West Ham eye move",
-     "summary": "Chelsea could terminate Jesse Derry’s loan at Sporting CP in the winter transfer window, and West Ham United are closely following the situation, A Bola reports.The Blues loaned him to the Portugues...",
-     "pubDate": "2026-12-15T07:10:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/chelsea-terminate-jessy-derry-loan-071000257.html"
+     "title": "IPL vs PSL: Exodus raises hackles, IPL chairman says 'salaries not an issue'",
+     "summary": "Not Worried Since We’re Biggest, All We Ask Is Advance Notice, Says Dhumal",
+     "pubDate": "2026-12-15T09:13:00.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/ipl-vs-psl-exodus-raises-091300850.html"
     },
     {
-     "title": "How positions are losing meaning in modern football",
-     "summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
-     "pubDate": "2026-12-15T07:03:27.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/positions-losing-meaning-modern-football-070327830.html"
+     "title": "How Shedeur Sanders, Raheim Sanders, and the rest of the Browns offense graded vs. the Falcons",
+     "summary": "How the Browns offense graded according to Pro Football Focus.",
+     "pubDate": "2026-12-15T09:10:51.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-raheim-sanders-rest-153604320.html"
     },
     {
-     "title": "Utah was never afraid to face Colorado at the Winter Classic. They just showed why",
-     "summary": "The next time the Utah Mammoth meet the Colorado Avalanche will be outdoors.",
-     "pubDate": "2026-12-15T07:02:58.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/utah-never-afraid-face-colorado-070258185.html"
+     "title": "Browns' offensive line is finally hitting its stride",
+     "summary": "The Browns rushed for 175 yards against the Falcons as Cleveland's rebuilt offensive line continues to gel at a crucial point in the season.",
+     "pubDate": "2026-12-15T09:10:50.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/browns-offensive-line-finally-hitting-020322533.html"
     },
     {
-     "title": "Celtics face the Wizards on 7-game win streak",
-     "summary": "Washington Wizards (9-17, 13th in the Eastern Conference) vs. Boston Celtics (18-8, first in the Eastern Conference)Boston; Wednesday, 7 p.",
-     "pubDate": "2026-12-15T07:02:34.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/celtics-face-wizards-7-game-070234551.html"
+     "title": "Should the Cavs ‘blow it up?’ What would that even look like? — Chris Fedor",
+     "summary": "The Cavs, struggling at 10-15, face difficult decisions when it comes to potential roster changes as internal fixes have failed to stop a skid marked by poor chemistry and underperforming stars.",
+     "pubDate": "2026-12-15T09:10:49.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/cavs-blow-even-look-chris-155618870.html"
     },
     {
-     "title": "Sacramento faces Oklahoma City on 4-game road skid",
-     "summary": "Sacramento Kings (3-21, 15th in the Western Conference) vs. Oklahoma City Thunder (13-12, 10th in the Western Conference)Oklahoma City; Wednesday, 8 p.",
-     "pubDate": "2026-12-15T07:02:33.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/sacramento-faces-oklahoma-city-4-070233730.html"
+     "title": "Sharks play the Golden Knights after Smith's 2-goal showing",
+     "summary": "San Jose Sharks (16-18-3, in the Pacific Division) vs. Vegas Golden Knights (19-8-7, in the Pacific Division)Paradise, Nevada; Wednesday, 10 p.",
+     "pubDate": "2026-12-15T09:10:24.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/sharks-play-golden-knights-smiths-091024682.html"
     },
     {
-     "title": "Memphis takes on Miami following Coward's 44-point game",
-     "summary": "Miami Heat (17-8, second in the Eastern Conference) vs. Memphis Grizzlies (18-9, fifth in the Western Conference)Memphis, Tennessee; Wednesday, 8 p.",
-     "pubDate": "2026-12-15T07:02:33.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/memphis-takes-miami-following-cowards-070233612.html"
+     "title": "Panthers visit the Bruins in Atlantic Division action",
+     "summary": "Florida Panthers (20-10-4, in the Atlantic Division) vs. Boston Bruins (18-13-1, in the Atlantic Division)Boston; Tuesday, 7 p.",
+     "pubDate": "2026-12-15T09:10:23.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/panthers-visit-bruins-atlantic-division-091023229.html"
     }
    ]
   }
