@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T09:17:36.730Z",
+ "generatedAt": "2026-12-15T11:04:37.415Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "Police resign after investigation into pepper spray, stun gun used in traffic stop",
      "summary": "The entire police force in Howe, Oklahoma, resigned after an investigation into pepper spray and a stun gun being used on a 70-year-old driver.",
-     "pubDate": "2026-12-14T20:35:21.000Z",
+     "pubDate": "2026-12-15T09:26:48.000Z",
      "link": "https://abcnews.com/US/entire-oklahoma-police-force-resigns-after-investigation-pepper/story?id=138904502"
     },
     {
@@ -27,28 +27,28 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say",
-     "summary": "\"The airport is operating normally,\" the Port Authority said.",
-     "pubDate": "2026-12-15T07:50:50.000Z",
-     "link": "https://abcnews.com/US/2-planes-collide-jfk-tarmac-resulting-3-injuries/story?id=138933105"
+     "title": "Christa Pike's attorneys fight for mental healthcare access after botched execution",
+     "summary": "Attorneys for Christa Pike are asking a judge to lift restrictions placed on mental health professionals who seek to evaluate Pike after she survived a botched execution.",
+     "pubDate": "2026-12-15T10:10:52.000Z",
+     "link": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690"
     },
     {
      "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
      "summary": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area",
-     "pubDate": "2026-12-15T07:42:28.000Z",
+     "pubDate": "2026-12-15T10:50:13.000Z",
      "link": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780"
+    },
+    {
+     "title": "WATCH: New feature lets you control your computer by voice",
+     "summary": "OpenAI has announced the launch of Skydive, a new way to have ChatGPT operate your Mac while you tell it what to do, either out loud or by typing.",
+     "pubDate": "2026-12-15T11:02:09.000Z",
+     "link": "https://abcnews.com/video/138934021/"
     },
     {
      "title": "WATCH: Avengers: Doomsday' world premiere in Los Angeles",
      "summary": "Theaters are bracing for the highly-anticipated release of 'Avengers: Doomsday.' It's already become Disney's most-watched movie trailer in 24 hours with more than 563 million views.",
      "pubDate": "2026-12-15T02:01:58.000Z",
      "link": "https://abcnews.com/video/138922427/"
-    },
-    {
-     "title": "WATCH: 7-year-old Florida drum major goes viral for HBCU marching band skills",
-     "summary": "Keith Jacobs, an aspiring drum major from Daytona Beach, Florida, and his mother, Tia Teah Culver, talk about his passion for HBCU marching band culture.",
-     "pubDate": "2026-12-15T02:56:48.000Z",
-     "link": "https://abcnews.com/video/138919881/"
     }
    ]
   },
@@ -66,10 +66,22 @@
    ],
    "items": [
     {
-     "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
-     "summary": "Global leaders have opened the annual Group of 20 summit by displaying a world divided over the governance of artificial intelligence, trade and the war in Ukraine",
-     "pubDate": "2026-12-15T04:58:14.000Z",
-     "link": "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403"
+     "title": "ICE officers testify Bay Area detentions greenlit with heart emoji not arrest order",
+     "summary": "U.S. Immigration and Customs Enforcement officers have testified in federal court that they made immigration arrests in the San Francisco Bay Area before receiving arrest orders",
+     "pubDate": "2026-12-15T01:41:48.000Z",
+     "link": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504"
+    },
+    {
+     "title": "Christa Pike's attorneys want an independent test of the execution drugs used on her",
+     "summary": "Attorneys for Christa Pike want Tennessee to preserve and allow for independent testing of the execution drugs used in her failed execution",
+     "pubDate": "2026-12-15T07:33:52.000Z",
+     "link": "https://abcnews.com/US/wireStory/christa-pikes-attorneys-independent-test-execution-drugs-138931510"
+    },
+    {
+     "title": "Putin tells the G20 that Russia is open to peace with Ukraine",
+     "summary": "Russia’s President Vladimir Putin has told the world’s top economies that Moscow is open to a peaceful settlement with Ukraine",
+     "pubDate": "2026-12-15T09:54:20.000Z",
+     "link": "https://abcnews.com/US/wireStory/putin-tells-g20-russia-open-peace-ukraine-european-138917730"
     },
     {
      "title": "Storm system brings rain, wind and higher temperatures along the East Coast",
@@ -78,28 +90,16 @@
      "link": "https://abcnews.com/US/wireStory/storm-system-brings-rain-wind-higher-temperatures-east-138915634"
     },
     {
-     "title": "Strong earthquake in northwest China has killed at least 37 and injured 88",
-     "summary": "Death toll rises to 61 in earthquake that struck China’s Gansu province",
-     "pubDate": "2026-12-14T05:14:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/strong-earthquake-northwest-china-killed-37-injured-88-138895296"
-    },
-    {
-     "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
-     "summary": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
-     "pubDate": "2026-12-14T08:50:21.000Z",
-     "link": "https://abcnews.com/US/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896584"
-    },
-    {
      "title": "Supreme Court to weigh Calif. governor's move to change hundreds of death sentences",
      "summary": "California’s Supreme Court has indicated that Gov. Gavin Newsom is one vote short in his clemency bid",
      "pubDate": "2026-12-15T03:22:25.000Z",
      "link": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807"
     },
     {
-     "title": "ICE officers testify Bay Area detentions greenlit with heart emoji not arrest order",
-     "summary": "U.S. Immigration and Customs Enforcement officers have testified in federal court that they made immigration arrests in the San Francisco Bay Area before receiving arrest orders",
-     "pubDate": "2026-12-15T01:41:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504"
+     "title": "Melania Trump, IAEA teach students worldwide about peaceful nuclear technology uses",
+     "summary": "First lady Melania Trump is announcing a partnership with the International Atomic Energy Agency to teach students around the world about peaceful uses for nuclear technology",
+     "pubDate": "2026-12-14T17:44:28.000Z",
+     "link": "https://abcnews.com/US/wireStory/melania-trump-iaea-unite-teach-students-worldwide-peaceful-138912938"
     }
    ]
   },
@@ -116,6 +116,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Banned Nvidia chips now powering some Chinese defense projects",
+     "summary": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
+     "pubDate": "2026-12-15T11:00:05.000Z",
+     "link": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/"
+    },
+    {
+     "title": "North Korea vows to bolster nuclear forces",
+     "summary": "North Korea says it is facing growing hostilities from the United States and its allies.",
+     "pubDate": "2026-12-15T10:56:03.000Z",
+     "link": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/"
+    },
     {
      "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
      "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
@@ -139,18 +151,6 @@
      "summary": "A federal judge on Monday dismissed the Justice Department's latest attempt to charge former FBI Director James Comey, after his defense lawyers had argued that the statute of limitations had long since passed.",
      "pubDate": "2026-12-15T01:51:16.000Z",
      "link": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/"
-    },
-    {
-     "title": "Vance calls for businesses to give workers a stake in companies as potential 2028 field takes shape",
-     "summary": "Vice President JD Vance during a G20 speech called for businesses to share their wealth by giving workers a company stake. Politico national politics reporter Jason Beeferman joins CBS News to discuss.",
-     "pubDate": "2026-12-15T01:26:47.000Z",
-     "link": "https://www.cbsnews.com/video/vance-calls-for-businesses-to-give-workers-a-stake-in-companies/"
-    },
-    {
-     "title": "Australia marks 1 year since deadly Bondi Beach shooting",
-     "summary": "On December 14, 2025, two gunmen opened fire as crowds gathered to celebrate the first night of Hanukkah at Bondi Beach in Sydney. Fifteen were killed and dozens more were injured in the attack. Authorities declared it a terrorist incident driven by anti-semitism. Sharri Markson, co-author of \"Bondi Terror: The Tragedy, the Courage, the Aftermath,\" joined CBS News to discuss the attack.",
-     "pubDate": "2026-12-15T01:12:19.000Z",
-     "link": "https://www.cbsnews.com/video/australia-marks-1-year-since-deadly-bondi-beach-shooting/"
     }
    ]
   },
@@ -179,6 +179,12 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzZUcHFJcjdySERLUjA4aFM2bVNESkRGZmZZbFNVTnRDV3VmcGtTOUt2aV9ORVlKNW9rS3N0TmxuYWFVMGFxVXdQbUJZR19CVERtRmN5UmJCU0V4VGM1MHZMdVlQbldhaGpCTy1ndURwUkItRVNHaVhhQkxGd09XWGVfbHRqeXVuNW1pc0hGWmxFR29vaHF2NGFGc084U1I4MzNjOVdvLW5vM0d2QlZV?oc=5"
     },
     {
+     "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T04:16:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
+    },
+    {
      "title": "Boston native AJ Dybantsa makes return to TD Garden as pro",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T04:32:00.000Z",
@@ -191,22 +197,16 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOExyRmt6VFlEdlV1SmhpTzRQMkgycnVPckx1TmlfemZ0QnpwcDd3dHNEMTZjS1ZmMTFaazZPNkxIYXBrYncwbWF0Vi1Xa1M4dEljVW53NWtuWlZRLXJSVUNnS2Jpd2M0Y0dBNUdsNzB3eF9zV3BkV0hRQ0NCdkpsd0czVDV4dVNCWFBtS0dZdXlZRTA0Zm9j?oc=5"
     },
     {
-     "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T05:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdnZm40eEhjQkVIVm5RMDNWSnlKSXRqcEpSZnI3MHhzbElRd294dko4cTlOTnBFOGpYNFBzR0pWOTNyNG9YVFNVOHRfMWtvN1pJZ29JbXJXSzlLVFpCSDluTmhNUHpEUGloVmZQMTBWbEdJanRMVDh6ejdJWklaTWlFUDNIS0RjRmVkc3RGaVpOdXhDTnRrY1V3?oc=5"
-    },
-    {
-     "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:16:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
-    },
-    {
      "title": "Sources: TV executive Jordan Bazant to head Big 12 Commissioner",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T00:36:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2hmYUZWNmNxdjBlcEtOMzdzN2lqMVJXbHE3YXVwTWxnYmw3XzE3aE9ZZ0UwNVkwTzVHLUEtUDZkaFVvNDI2akFHV1otSHk1a2FYa05SS2NTSzhuaWdBN05vY1BOUkZGZDRtMjBDRmJBMW81X2ExU0hPU1NreUJ1eURoNURSUl9SM00xYUN6ZWRMOTAxR0IyQ0UzM0c5V2hIYjJUVFktazFtaHlpckNTWHl5MGhmQzQ?oc=5"
+    },
+    {
+     "title": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T06:54:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWpCM185MnBwbGJZM0NPUC1uUDBrMFVmQmREMzV6c2hkVlZzaXNpM3RXZjBhQjhLbVpLbDJpQXVGb1ZVZkY1TGJlZjZBcDRaU1laSW5TSDAtdXNyUDE3UHZkUm5kRFFMZkg0ZVdmYWhHSnZINXJubGwxUlBIQlV4NG5aUGtkeFpqYVR0MWdWcjZVVThWTTBlUDYzbHg?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
-     "summary": "FDNY says 46 units and 141 Fire and EMS personnel responded to a ground collision between two aircraft at John F. Kennedy International Airport Tuesday.",
-     "pubDate": "2026-12-15T07:43:15.000Z",
-     "link": "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported"
+     "title": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
+     "summary": "Donald Trump and Xi Jinping meet in Miami weeks after Shenzhen, with a Jan. 10 deadline looming over China's rare earth export controls and supply chains.",
+     "pubDate": "2026-12-15T10:31:18.000Z",
+     "link": "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties"
     },
     {
-     "title": "JK Dobbins scores in his Jaguars debut as Steelers handed first loss since Aaron Rodgers' debacle",
-     "summary": "J.K. Dobbins scored in his Jaguars debut as Trevor Lawrence and Jacksonville's defense stifled Mason Rudolph's Steelers in the rain to reach 9-4.",
-     "pubDate": "2026-12-15T04:29:24.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/jk-dobbins-scores-jaguars-debut-steelers-handed-first-loss-aaron-rodgers-debacle"
+     "title": "JD Vance is flirting with big government policies and risking his GOP future",
+     "summary": "JD Vance's populist pitch on affordability and wealth inequality looks incoherent, Liz Peek argues, and could sink his GOP presidential hopes.",
+     "pubDate": "2026-12-15T10:00:45.000Z",
+     "link": "https://www.foxnews.com/opinion/jd-vance-flirting-big-government-policies-risking-gop-future"
     },
     {
-     "title": "WWE's WrestleMania 43 dates announced, setting up one-night overlap with company's biggest rival",
-     "summary": "WrestleMania 43's opening night goes head-to-head with AEW Revolution, a major clash announced by WWE during the John Cena Classic at 5 p.m. ET.",
-     "pubDate": "2026-12-15T04:09:32.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/wwe-wrestlemania-43-dates-announced-one-night-overlap-biggest-rival"
+     "title": "When Trump and Xi dine, accountability and alliances will be on the menu",
+     "summary": "Trump hosts Xi Jinping at his Doral resort for the G20 as the trade truce nears its January lapse, with critical minerals and supply chains at stake.",
+     "pubDate": "2026-12-15T10:00:33.000Z",
+     "link": "https://www.foxnews.com/opinion/trump-xi-dine-accountability-alliances-menu"
     },
     {
-     "title": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
-     "summary": "Warren Buffett's will gives Berkshire Hathaway employees at least $100,000 each, with $3 million for longtime assistant Debbie Bosanek in Omaha.",
-     "pubDate": "2026-12-15T02:53:03.000Z",
-     "link": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers"
+     "title": "Putin commits staggering sums to war machine as Trump seeks to end the bloodshed",
+     "summary": "An EU report says Vladimir Putin's 2027 budget commits 44% of federal spending to defense, security and policing as Donald Trump pushes a peace deal.",
+     "pubDate": "2026-12-15T10:00:25.000Z",
+     "link": "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal"
     },
     {
-     "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
-     "summary": "Syrian forces captured senior Islamic State operative Sulayman al-Agal, a close Abu Bakr al-Baghdadi associate, in a Raqqa raid, CENTCOM confirmed Monday.",
-     "pubDate": "2026-12-15T02:46:04.000Z",
-     "link": "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid"
+     "title": "The $1.5 trillion plan to supercharge America and usher in a new golden age",
+     "summary": "President Donald Trump's permitting reform could unlock up to $1.5 trillion in new investment and deliver $366 in annual savings for American families.",
+     "pubDate": "2026-12-15T09:50:37.000Z",
+     "link": "https://www.foxnews.com/opinion/1-5-trillion-plan-supercharge-america-usher-new-golden-age"
     },
     {
-     "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
-     "summary": "New surveillance video shows three teens surrounding Jacky Liang on a New York City subway moments before the Brooklyn chef was fatally beaten.",
-     "pubDate": "2026-12-15T02:06:35.000Z",
-     "link": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating"
+     "title": "Hemp industry faces 'apocalyptic existential crisis' as new federal THC cap wipes out shelves",
+     "summary": "A new federal law banning popular hemp-based products like seltzers, vapes and gummies is putting a damper on the holiday season for hundreds of businesses nationwide.",
+     "pubDate": "2026-12-15T09:15:39.000Z",
+     "link": "https://www.foxnews.com/culture/federal-hemp-thc-ban-hits-retailers"
     }
    ]
   },
@@ -332,6 +332,12 @@
      "link": "https://www.nbcnews.com/meet-the-press/video/what-happened-to-the-golden-era-lame-duck-session-promised-by-republicans-275250757824"
     },
     {
+     "title": "Poll: Americans split on top priorities for the next Congress after big Democratic wins",
+     "summary": "Americans want the new Congress to bring change and a greater willingness to compromise to Washington, but disagree on what policies matter most, according to a new national NBC News Decision Desk Poll powered by SurveyMonkey.",
+     "pubDate": "2026-12-13T14:00:40.000Z",
+     "link": "https://www.nbcnews.com/politics/politics-news/poll-americans-split-top-priorities-congress-big-democratic-wins-rcna613281"
+    },
+    {
      "title": "Judge dismisses D.C. criminal case against Comey alleging he helped leak classified information",
      "summary": "A federal judge dismissed a Trump administration case against former FBI Director James Comey, whom officials had accused of transmitting national defense information more than 10 years ago. NBC News' Gary Grumbach reports.",
      "pubDate": "2026-12-14T22:27:33.000Z",
@@ -348,12 +354,6 @@
      "summary": "Two planes collided on a runway at New ‌York’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
      "pubDate": "2026-12-15T09:05:43.000Z",
      "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664"
-    },
-    {
-     "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
-     "summary": "A Brooklyn judge has decided that the oldest suspect in Jackie Liang's fatal beating will be tried as an adult. The 17-year-old entered a not guilty plea. NBC News' Steven Romo reports on the courtroom scene.",
-     "pubDate": "2026-12-14T17:24:13.000Z",
-     "link": "https://www.nbcnews.com/now/video/teen-defendant-in-deadly-new-york-subway-beating-to-be-tried-as-an-adult-275238981613"
     },
     {
      "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
@@ -377,10 +377,10 @@
    ],
    "items": [
     {
-     "title": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court",
-     "summary": "Spectators wept in court as prosecutors showed footage of Liang Jie Cai’s fatal beating before a Brooklyn judge decided the oldest suspect will be tried as an adult.",
-     "pubDate": "2026-12-14T16:46:37.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099"
+     "title": "Two planes collide on JFK airport tarmac; minor injuries reported",
+     "summary": "Two planes collided on a runway at New ‌York’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
+     "pubDate": "2026-12-15T09:05:43.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664"
     },
     {
      "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
@@ -441,6 +441,12 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzZUcHFJcjdySERLUjA4aFM2bVNESkRGZmZZbFNVTnRDV3VmcGtTOUt2aV9ORVlKNW9rS3N0TmxuYWFVMGFxVXdQbUJZR19CVERtRmN5UmJCU0V4VGM1MHZMdVlQbldhaGpCTy1ndURwUkItRVNHaVhhQkxGd09XWGVfbHRqeXVuNW1pc0hGWmxFR29vaHF2NGFGc084U1I4MzNjOVdvLW5vM0d2QlZV?oc=5"
     },
     {
+     "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T04:16:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
+    },
+    {
      "title": "Boston native AJ Dybantsa makes return to TD Garden as pro",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T04:32:00.000Z",
@@ -453,22 +459,16 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOExyRmt6VFlEdlV1SmhpTzRQMkgycnVPckx1TmlfemZ0QnpwcDd3dHNEMTZjS1ZmMTFaazZPNkxIYXBrYncwbWF0Vi1Xa1M4dEljVW53NWtuWlZRLXJSVUNnS2Jpd2M0Y0dBNUdsNzB3eF9zV3BkV0hRQ0NCdkpsd0czVDV4dVNCWFBtS0dZdXlZRTA0Zm9j?oc=5"
     },
     {
-     "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T05:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdnZm40eEhjQkVIVm5RMDNWSnlKSXRqcEpSZnI3MHhzbElRd294dko4cTlOTnBFOGpYNFBzR0pWOTNyNG9YVFNVOHRfMWtvN1pJZ29JbXJXSzlLVFpCSDluTmhNUHpEUGloVmZQMTBWbEdJanRMVDh6ejdJWklaTWlFUDNIS0RjRmVkc3RGaVpOdXhDTnRrY1V3?oc=5"
-    },
-    {
-     "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:16:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
-    },
-    {
      "title": "Sources: TV executive Jordan Bazant to head Big 12 Commissioner",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T00:36:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2hmYUZWNmNxdjBlcEtOMzdzN2lqMVJXbHE3YXVwTWxnYmw3XzE3aE9ZZ0UwNVkwTzVHLUEtUDZkaFVvNDI2akFHV1otSHk1a2FYa05SS2NTSzhuaWdBN05vY1BOUkZGZDRtMjBDRmJBMW81X2ExU0hPU1NreUJ1eURoNURSUl9SM00xYUN6ZWRMOTAxR0IyQ0UzM0c5V2hIYjJUVFktazFtaHlpckNTWHl5MGhmQzQ?oc=5"
+    },
+    {
+     "title": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T06:54:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWpCM185MnBwbGJZM0NPUC1uUDBrMFVmQmREMzV6c2hkVlZzaXNpM3RXZjBhQjhLbVpLbDJpQXVGb1ZVZkY1TGJlZjZBcDRaU1laSW5TSDAtdXNyUDE3UHZkUm5kRFFMZkg0ZVdmYWhHSnZINXJubGwxUlBIQlV4NG5aUGtkeFpqYVR0MWdWcjZVVThWTTBlUDYzbHg?oc=5"
     }
    ]
   },
@@ -486,6 +486,12 @@
    ],
    "items": [
     {
+     "title": "Travis Hunter and DK Metcalf scuffled during the game, exchanged words after the game",
+     "summary": "\"Ask him,\" Hunter said about Metcalf. \"He probably was upset about how the game went. I'm just out there having fun, playing football.\"",
+     "pubDate": "2026-12-15T09:25:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game"
+    },
+    {
      "title": "Trevor Lawrence enters the concussion protocol after Monday night's win",
      "summary": "Team announced the development following the game.",
      "pubDate": "2026-12-15T05:49:39.000Z",
@@ -502,12 +508,6 @@
      "summary": "The 49ers clinched the NFC West.",
      "pubDate": "2026-12-15T09:07:03.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
-    },
-    {
-     "title": "Monday Night Football: Jaguars beat up Steelers 27-9",
-     "summary": "The Jaguars, who had lost two of their past three games, moved to 9-4 with a dominating performance.",
-     "pubDate": "2026-12-15T04:13:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"
     }
    ]
   },
@@ -525,6 +525,12 @@
    ],
    "items": [
     {
+     "title": "Travis Hunter and DK Metcalf scuffled during the game, exchanged words after the game",
+     "summary": "\"Ask him,\" Hunter said about Metcalf. \"He probably was upset about how the game went. I'm just out there having fun, playing football.\"",
+     "pubDate": "2026-12-15T09:25:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game"
+    },
+    {
      "title": "Trevor Lawrence enters the concussion protocol after Monday night's win",
      "summary": "Team announced the development following the game.",
      "pubDate": "2026-12-15T05:49:39.000Z",
@@ -537,16 +543,10 @@
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house"
     },
     {
-     "title": "Monday Night Football: Jaguars beat up Steelers 27-9",
-     "summary": "The Jaguars, who had lost two of their past three games, moved to 9-4 with a dominating performance.",
-     "pubDate": "2026-12-15T04:13:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9"
-    },
-    {
-     "title": "Travis Hunter's INT sets up Jaguars TD, 27-9 lead",
-     "summary": "The Steelers have repeatedly targeted Travis Hunter, with some success, but Mason Rudolph went at the Jaguars cornerback one too many times.",
-     "pubDate": "2026-12-15T03:53:43.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunters-int-sets-up-jaguars-td-27-9-lead"
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+     "summary": "The 49ers clinched the NFC West.",
+     "pubDate": "2026-12-15T09:07:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "IPL vs PSL: Exodus raises hackles, IPL chairman says 'salaries not an issue'",
-     "summary": "Not Worried Since We’re Biggest, All We Ask Is Advance Notice, Says Dhumal",
-     "pubDate": "2026-12-15T09:13:00.000Z",
-     "link": "https://sports.yahoo.com/cricket/articles/ipl-vs-psl-exodus-raises-091300850.html"
+     "title": "Bayern and Juventus battling for 16-year-old defender",
+     "summary": "Bayern Munich have enquired about the situation of 16-year-old KRC Genk defender Pavio Bafai, according to Sacha Tavolieri.The Belgian transfer insider adds that Juventus have also expressed interest ...",
+     "pubDate": "2026-12-15T10:57:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/bayern-juventus-battling-16-old-105700650.html"
     },
     {
-     "title": "How Shedeur Sanders, Raheim Sanders, and the rest of the Browns offense graded vs. the Falcons",
-     "summary": "How the Browns offense graded according to Pro Football Focus.",
-     "pubDate": "2026-12-15T09:10:51.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-raheim-sanders-rest-153604320.html"
+     "title": "3 Key offensive matchups to watch for the Browns against the Giants",
+     "summary": "The Browns could have their hands full against the Giants' defense in Week 14.",
+     "pubDate": "2026-12-15T10:55:49.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/3-key-offensive-matchups-watch-105549073.html"
+    },
+    {
+     "title": "Colin Cowherd tells Rams to make a Matthew Stafford decision with Shedeur Sanders comparison",
+     "summary": "The spectre of Shedeur Sanders should make the Los Angeles Rams think about a Matthew Stafford decision, says Colin Cowherd. The season hasn’t exactly gone according to plan for the Los Angeles Rams, who are flirting with being a.",
+     "pubDate": "2026-12-15T10:53:53.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/colin-cowherd-tells-rams-matthew-105353109.html"
+    },
+    {
+     "title": "Mora’s agent: “He’s a pure talent. Roma are among the candidates for the Scudetto.”",
+     "summary": "Jorge Mendes, on the sidelines of the Golden Boy award ceremony, named best agent of the year for the fourth time, gave an interview to Tuttosport in which he also spoke about Rodrigo Mora. The agent ...",
+     "pubDate": "2026-12-15T10:52:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/mora-agent-pure-talent-roma-105200092.html"
+    },
+    {
+     "title": "'They should protest even louder' - Luciano Spalletti admits furious Juventus fans 'are right' after humiliating Monza collapse",
+     "summary": "Luciano Spalletti has urged disgruntled Juventus supporters to amplify their protests after witnessing his side crumble to a 2-1 defeat against Monza at the Allianz Stadium. The Bianconeri manager cut a dejected figure following the final whistle, acknowledging that the toxic atmosphere in Turin is a justified response to their current form.",
+     "pubDate": "2026-12-15T10:51:04.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/protest-even-louder-luciano-spalletti-105104717.html"
     },
     {
      "title": "Browns' offensive line is finally hitting its stride",
      "summary": "The Browns rushed for 175 yards against the Falcons as Cleveland's rebuilt offensive line continues to gel at a crucial point in the season.",
-     "pubDate": "2026-12-15T09:10:50.000Z",
+     "pubDate": "2026-12-15T10:50:49.000Z",
      "link": "https://sports.yahoo.com/nfl/articles/browns-offensive-line-finally-hitting-020322533.html"
-    },
-    {
-     "title": "Should the Cavs ‘blow it up?’ What would that even look like? — Chris Fedor",
-     "summary": "The Cavs, struggling at 10-15, face difficult decisions when it comes to potential roster changes as internal fixes have failed to stop a skid marked by poor chemistry and underperforming stars.",
-     "pubDate": "2026-12-15T09:10:49.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/cavs-blow-even-look-chris-155618870.html"
-    },
-    {
-     "title": "Sharks play the Golden Knights after Smith's 2-goal showing",
-     "summary": "San Jose Sharks (16-18-3, in the Pacific Division) vs. Vegas Golden Knights (19-8-7, in the Pacific Division)Paradise, Nevada; Wednesday, 10 p.",
-     "pubDate": "2026-12-15T09:10:24.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/sharks-play-golden-knights-smiths-091024682.html"
-    },
-    {
-     "title": "Panthers visit the Bruins in Atlantic Division action",
-     "summary": "Florida Panthers (20-10-4, in the Atlantic Division) vs. Boston Bruins (18-13-1, in the Atlantic Division)Boston; Tuesday, 7 p.",
-     "pubDate": "2026-12-15T09:10:23.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/panthers-visit-bruins-atlantic-division-091023229.html"
     }
    ]
   }
