@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T05:29:46.663Z",
+ "generatedAt": "2026-12-15T07:14:16.747Z",
  "feeds": [
   {
    "source": "ABC",
@@ -66,10 +66,16 @@
    ],
    "items": [
     {
-     "title": "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
-     "summary": "World leaders are gathering at President Donald Trump's Miami-area golf club for the Group of 20 summit",
-     "pubDate": "2026-12-14T12:34:18.000Z",
+     "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+     "summary": "Global leaders have opened the annual Group of 20 summit by displaying a world divided over the governance of artificial intelligence, trade and the war in Ukraine",
+     "pubDate": "2026-12-15T04:58:14.000Z",
      "link": "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403"
+    },
+    {
+     "title": "Storm system brings rain, wind and higher temperatures along the East Coast",
+     "summary": "Heavy rains are pounding portions of the East Coast as part of a storm system that's expected to bring strong winds and warm temperatures as it races from Florida to New England",
+     "pubDate": "2026-12-15T07:11:34.000Z",
+     "link": "https://abcnews.com/US/wireStory/storm-system-brings-rain-wind-higher-temperatures-east-138915634"
     },
     {
      "title": "Strong earthquake in northwest China has killed at least 37 and injured 88",
@@ -85,8 +91,8 @@
     },
     {
      "title": "Supreme Court to weigh Calif. governor's move to change hundreds of death sentences",
-     "summary": "California’s Supreme Court will hear arguments on Gov. Gavin Newsom’s request to change hundreds of death sentences in the state to life in prison without the possibility of parole",
-     "pubDate": "2026-12-14T18:20:05.000Z",
+     "summary": "California’s Supreme Court has indicated that Gov. Gavin Newsom is one vote short in his clemency bid",
+     "pubDate": "2026-12-15T03:22:25.000Z",
      "link": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807"
     },
     {
@@ -94,12 +100,6 @@
      "summary": "U.S. Immigration and Customs Enforcement officers have testified in federal court that they made immigration arrests in the San Francisco Bay Area before receiving arrest orders",
      "pubDate": "2026-12-15T01:41:48.000Z",
      "link": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504"
-    },
-    {
-     "title": "Putin tells the G20 that Russia is open to peace with Ukraine",
-     "summary": "Russia’s President Vladimir Putin has told the world’s top economies that Moscow is open to a peaceful settlement with Ukraine",
-     "pubDate": "2026-12-14T21:06:29.000Z",
-     "link": "https://abcnews.com/US/wireStory/putin-tells-g20-russia-open-peace-ukraine-european-138917730"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
+     "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T05:23:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdnZm40eEhjQkVIVm5RMDNWSnlKSXRqcEpSZnI3MHhzbElRd294dko4cTlOTnBFOGpYNFBzR0pWOTNyNG9YVFNVOHRfMWtvN1pJZ29JbXJXSzlLVFpCSDluTmhNUHpEUGloVmZQMTBWbEdJanRMVDh6ejdJWklaTWlFUDNIS0RjRmVkc3RGaVpOdXhDTnRrY1V3?oc=5"
+    },
+    {
+     "title": "LaMelo Ball paces Wolves with 29 in return from ankle sprain",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T04:41:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOExyRmt6VFlEdlV1SmhpTzRQMkgycnVPckx1TmlfemZ0QnpwcDd3dHNEMTZjS1ZmMTFaazZPNkxIYXBrYncwbWF0Vi1Xa1M4dEljVW53NWtuWlZRLXJSVUNnS2Jpd2M0Y0dBNUdsNzB3eF9zV3BkV0hRQ0NCdkpsd0czVDV4dVNCWFBtS0dZdXlZRTA0Zm9j?oc=5"
+    },
+    {
+     "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T04:16:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
+    },
+    {
+     "title": "Aidan Marquez scores late to lift Oregon State men over Marshall for College Cup",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T03:33:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVJHY3ltS0E2NnFpWlR6OU5sOENMeTkwV2ZRVjJWcmNLbGU3R2tiNjlhZDNZeUNFTEM5ek93VW5YZ2xRajFmSEgyYTdoVmVLdUx6OFl4NUF3Z1N2aldvVzZMdXl6ank5bjEtQndzbUZ6YUVOeldCVmlxMFYxbFZxN1FwanYwZTdkVHcwWDFjNnZRUkRCYW9kekY3bmJDLWMwNWsybmFlX1lvWHBp?oc=5"
+    },
+    {
      "title": "Sources: TV executive Jordan Bazant to head Big 12 Commissioner",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T00:36:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2hmYUZWNmNxdjBlcEtOMzdzN2lqMVJXbHE3YXVwTWxnYmw3XzE3aE9ZZ0UwNVkwTzVHLUEtUDZkaFVvNDI2akFHV1otSHk1a2FYa05SS2NTSzhuaWdBN05vY1BOUkZGZDRtMjBDRmJBMW81X2ExU0hPU1NreUJ1eURoNURSUl9SM00xYUN6ZWRMOTAxR0IyQ0UzM0c5V2hIYjJUVFktazFtaHlpckNTWHl5MGhmQzQ?oc=5"
     },
     {
-     "title": "Arizona State vs. Oregon State (Dec 14, 2026) Live Score",
+     "title": "Northern Colorado vs. Stanford (Dec 14, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T03:09:27.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkVUI0VVRNd2ZHREdYRTk3Q3hLQ0ZrNGZJM2t0VkctdHpESm91bE9iMUR5SjlSdW5BLWYtelY5dmdYYnRYVmFGOWl3azVhODhxdkpQR25ZRTF5eUR3cGpuaWwtZnhTdmFhX19tX3k2aWFLRGc2?oc=5"
-    },
-    {
-     "title": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T01:33:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazF6YmltcXo0cnZaWDlkZzcxbTJ4Y2RvTHNUWXpnbHVVNWRQNHhxQVFxeXJEWDlEaGwzMTgzZjRqSTdObFRRM0lWSllJTUpCaEtrbk9DbGkzWjMxTlQtQjdUZ09KLXgtZ1FLeXpWaHFYNWhLN2hJTzZ6U0RuZUg5S09pUkpiUlZobXpxZ1NscW52N3AtSnhxWUNiekl1dkx3dGM5RVhGbDZVWTFxb2NqYw?oc=5"
-    },
-    {
-     "title": "Jags dominate Steelers, move to brink of AFC South title",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTJIWE5nWUUzWXYtQXpNOVhVV2k1ejZyclFqelJfQXNBWkFHNHh5aVVTd0U3cGREd3kwWUc3YzBJaG9OTWhEcTBMOTNlb3hWWVFyR1oyU29RMElUaV84THJUdy1XeXZPU2xheG1zU0txVk1wd1hnS0lidkFUOEJINlBHdTVwWF9UcXBuNlVoeERKT2JMQ1JNeFVvY3dpR1dJMGFUOQ?oc=5"
-    },
-    {
-     "title": "Kalen DeBoer: 'Never been a question' about commitment to Alabama",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T00:53:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYnpaWjJRdEtxVVN4YzdPRG93b0p6bGxJVVE0R0F3YWRLVTFYY3hlYldqNllwYmg5YlNKd1NwU0twZWUwOGlBcG1TSmdubWpTdTUzNGlHd09SU2puanZ0c2h6MnBIOTV3bTJHbW1JMDR6UEhXQk5BcEVSWE1VTkU2UGFYd28tZkE3WjJwU2FiMDE5OUFvQkVxcG5rMldJakxJOVZXY1BoMA?oc=5"
-    },
-    {
-     "title": "McNeese 86-84 Santa Clara (Dec 14, 2026) Final Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T02:02:28.000Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX0VVTFpsWXhXRjlCTXBNSnB5TnI2Rm1NVlZ0YnA0ZlNrZE9HNHplLWNwZmQ4SFZpOGdyS3VlN2V6dGVaV1ZZcWxqblM3SG9pbEU4U09fR01YT3hqU2diRXFncDF5NTZSQzVnX296WEstT0F2TmM0?oc=5"
+     "pubDate": "2026-12-15T03:43:48.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TUFNQVJ1a3hWODBkUlE5VHAwT2x6VW9FcEZSWnpfTjZhVThxVHZDczZBU3JCNDB2ZGhsY29oVUlkOExxRnRWTlFHWVpIY0RUWFJsZnRWa01OSWlNN1FqQ3FlVGxGdEs4M2N1SU9KSkxXUk1h?oc=5"
     }
    ]
   },
@@ -383,10 +383,10 @@
      "link": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099"
     },
     {
-     "title": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
-     "summary": "In letters calling for a federal judge to sentence Luigi Mangione to life in prison, the widow and sons of the slain UnitedHealthcare CEO Brian Thompson described him as an affectionate and thoughtful father who would always show up for his children before he was ripped away from his family.",
-     "pubDate": "2026-12-14T20:25:07.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494"
+     "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
+     "summary": "Ohio reported its first measles-related death in decades this weekend, as the state approaches 500 cases, the highest count since 1990.",
+     "pubDate": "2026-12-14T22:07:39.000Z",
+     "link": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607"
     },
     {
      "title": "New Jersey town faces $3.3 million loss after cyber scam",
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
+     "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T05:23:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakdnZm40eEhjQkVIVm5RMDNWSnlKSXRqcEpSZnI3MHhzbElRd294dko4cTlOTnBFOGpYNFBzR0pWOTNyNG9YVFNVOHRfMWtvN1pJZ29JbXJXSzlLVFpCSDluTmhNUHpEUGloVmZQMTBWbEdJanRMVDh6ejdJWklaTWlFUDNIS0RjRmVkc3RGaVpOdXhDTnRrY1V3?oc=5"
+    },
+    {
+     "title": "LaMelo Ball paces Wolves with 29 in return from ankle sprain",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T04:41:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOExyRmt6VFlEdlV1SmhpTzRQMkgycnVPckx1TmlfemZ0QnpwcDd3dHNEMTZjS1ZmMTFaazZPNkxIYXBrYncwbWF0Vi1Xa1M4dEljVW53NWtuWlZRLXJSVUNnS2Jpd2M0Y0dBNUdsNzB3eF9zV3BkV0hRQ0NCdkpsd0czVDV4dVNCWFBtS0dZdXlZRTA0Zm9j?oc=5"
+    },
+    {
+     "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T04:16:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NwYjBOamdsRWdlNkpvUm5uYmVIRllOMHFfYktabWd6aDJQOUgwNVh6azNCMXdpQ2xEcGVMRzMtdGFuQ2pBbHJPek5NTEU4bWN0UF9ub1Q0WlNad21xNmM5b2d4c3lNRFM2eXoyYjhkc2VIdXRpVmVpOGJYM18xVW1FbkdQbzBTN1RuakdLYTItU3R3azdVVk85cHJHdVhQdEZr?oc=5"
+    },
+    {
+     "title": "Aidan Marquez scores late to lift Oregon State men over Marshall for College Cup",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T03:33:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVJHY3ltS0E2NnFpWlR6OU5sOENMeTkwV2ZRVjJWcmNLbGU3R2tiNjlhZDNZeUNFTEM5ek93VW5YZ2xRajFmSEgyYTdoVmVLdUx6OFl4NUF3Z1N2aldvVzZMdXl6ank5bjEtQndzbUZ6YUVOeldCVmlxMFYxbFZxN1FwanYwZTdkVHcwWDFjNnZRUkRCYW9kekY3bmJDLWMwNWsybmFlX1lvWHBp?oc=5"
+    },
+    {
      "title": "Sources: TV executive Jordan Bazant to head Big 12 Commissioner",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T00:36:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2hmYUZWNmNxdjBlcEtOMzdzN2lqMVJXbHE3YXVwTWxnYmw3XzE3aE9ZZ0UwNVkwTzVHLUEtUDZkaFVvNDI2akFHV1otSHk1a2FYa05SS2NTSzhuaWdBN05vY1BOUkZGZDRtMjBDRmJBMW81X2ExU0hPU1NreUJ1eURoNURSUl9SM00xYUN6ZWRMOTAxR0IyQ0UzM0c5V2hIYjJUVFktazFtaHlpckNTWHl5MGhmQzQ?oc=5"
     },
     {
-     "title": "Arizona State vs. Oregon State (Dec 14, 2026) Live Score",
+     "title": "Northern Colorado vs. Stanford (Dec 14, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T03:09:27.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkVUI0VVRNd2ZHREdYRTk3Q3hLQ0ZrNGZJM2t0VkctdHpESm91bE9iMUR5SjlSdW5BLWYtelY5dmdYYnRYVmFGOWl3azVhODhxdkpQR25ZRTF5eUR3cGpuaWwtZnhTdmFhX19tX3k2aWFLRGc2?oc=5"
-    },
-    {
-     "title": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T01:33:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazF6YmltcXo0cnZaWDlkZzcxbTJ4Y2RvTHNUWXpnbHVVNWRQNHhxQVFxeXJEWDlEaGwzMTgzZjRqSTdObFRRM0lWSllJTUpCaEtrbk9DbGkzWjMxTlQtQjdUZ09KLXgtZ1FLeXpWaHFYNWhLN2hJTzZ6U0RuZUg5S09pUkpiUlZobXpxZ1NscW52N3AtSnhxWUNiekl1dkx3dGM5RVhGbDZVWTFxb2NqYw?oc=5"
-    },
-    {
-     "title": "Jags dominate Steelers, move to brink of AFC South title",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T04:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTJIWE5nWUUzWXYtQXpNOVhVV2k1ejZyclFqelJfQXNBWkFHNHh5aVVTd0U3cGREd3kwWUc3YzBJaG9OTWhEcTBMOTNlb3hWWVFyR1oyU29RMElUaV84THJUdy1XeXZPU2xheG1zU0txVk1wd1hnS0lidkFUOEJINlBHdTVwWF9UcXBuNlVoeERKT2JMQ1JNeFVvY3dpR1dJMGFUOQ?oc=5"
-    },
-    {
-     "title": "Kalen DeBoer: 'Never been a question' about commitment to Alabama",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T00:53:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYnpaWjJRdEtxVVN4YzdPRG93b0p6bGxJVVE0R0F3YWRLVTFYY3hlYldqNllwYmg5YlNKd1NwU0twZWUwOGlBcG1TSmdubWpTdTUzNGlHd09SU2puanZ0c2h6MnBIOTV3bTJHbW1JMDR6UEhXQk5BcEVSWE1VTkU2UGFYd28tZkE3WjJwU2FiMDE5OUFvQkVxcG5rMldJakxJOVZXY1BoMA?oc=5"
-    },
-    {
-     "title": "McNeese 86-84 Santa Clara (Dec 14, 2026) Final Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T02:02:28.000Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX0VVTFpsWXhXRjlCTXBNSnB5TnI2Rm1NVlZ0YnA0ZlNrZE9HNHplLWNwZmQ4SFZpOGdyS3VlN2V6dGVaV1ZZcWxqblM3SG9pbEU4U09fR01YT3hqU2diRXFncDF5NTZSQzVnX296WEstT0F2TmM0?oc=5"
+     "pubDate": "2026-12-15T03:43:48.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TUFNQVJ1a3hWODBkUlE5VHAwT2x6VW9FcEZSWnpfTjZhVThxVHZDczZBU3JCNDB2ZGhsY29oVUlkOExxRnRWTlFHWVpIY0RUWFJsZnRWa01OSWlNN1FqQ3FlVGxGdEs4M2N1SU9KSkxXUk1h?oc=5"
     }
    ]
   },
@@ -486,6 +486,18 @@
    ],
    "items": [
     {
+     "title": "Trevor Lawrence enters the concussion protocol after Monday night's win",
+     "summary": "Team announced the development following the game.",
+     "pubDate": "2026-12-15T05:49:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win"
+    },
+    {
+     "title": "Mike McCarthy after 27-9 loss to Jaguars: We need to \"clean our own house\"",
+     "summary": "The Steelers had won two games in a row since the very public implosion of quarterback Aaron Rodgers's relationship with the team.",
+     "pubDate": "2026-12-15T05:38:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house"
+    },
+    {
      "title": "Monday Night Football: Jaguars beat up Steelers 27-9",
      "summary": "The Jaguars, who had lost two of their past three games, moved to 9-4 with a dominating performance.",
      "pubDate": "2026-12-15T04:13:54.000Z",
@@ -496,18 +508,6 @@
      "summary": "The Steelers have repeatedly targeted Travis Hunter, with some success, but Mason Rudolph went at the Jaguars cornerback one too many times.",
      "pubDate": "2026-12-15T03:53:43.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunters-int-sets-up-jaguars-td-27-9-lead"
-    },
-    {
-     "title": "Chapter Sixty-four",
-     "summary": "Lonnie continued to stare at the sidewalk outside Frankie Gustine’s.",
-     "pubDate": "2026-12-15T03:47:47.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty-four"
-    },
-    {
-     "title": "Matthew Stafford on elbow injury: \"I can still make all the throws I need to make\"",
-     "summary": "After Sunday's 27-12 loss to the 49ers, Rams quarterback Matthew Stafford didn't have much to say about reports that he has a UCL sprain in his throwing elbow, which may require offseason surgery.",
-     "pubDate": "2026-12-15T03:36:33.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-on-elbow-injury-i-can-still-make-all-the-throws-i-need-to-make"
     }
    ]
   },
@@ -525,6 +525,18 @@
    ],
    "items": [
     {
+     "title": "Trevor Lawrence enters the concussion protocol after Monday night's win",
+     "summary": "Team announced the development following the game.",
+     "pubDate": "2026-12-15T05:49:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win"
+    },
+    {
+     "title": "Mike McCarthy after 27-9 loss to Jaguars: We need to \"clean our own house\"",
+     "summary": "The Steelers had won two games in a row since the very public implosion of quarterback Aaron Rodgers's relationship with the team.",
+     "pubDate": "2026-12-15T05:38:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house"
+    },
+    {
      "title": "Monday Night Football: Jaguars beat up Steelers 27-9",
      "summary": "The Jaguars, who had lost two of their past three games, moved to 9-4 with a dominating performance.",
      "pubDate": "2026-12-15T04:13:54.000Z",
@@ -535,18 +547,6 @@
      "summary": "The Steelers have repeatedly targeted Travis Hunter, with some success, but Mason Rudolph went at the Jaguars cornerback one too many times.",
      "pubDate": "2026-12-15T03:53:43.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunters-int-sets-up-jaguars-td-27-9-lead"
-    },
-    {
-     "title": "Chapter Sixty-four",
-     "summary": "Lonnie continued to stare at the sidewalk outside Frankie Gustine’s.",
-     "pubDate": "2026-12-15T03:47:47.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty-four"
-    },
-    {
-     "title": "Matthew Stafford on elbow injury: \"I can still make all the throws I need to make\"",
-     "summary": "After Sunday's 27-12 loss to the 49ers, Rams quarterback Matthew Stafford didn't have much to say about reports that he has a UCL sprain in his throwing elbow, which may require offseason surgery.",
-     "pubDate": "2026-12-15T03:36:33.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-on-elbow-injury-i-can-still-make-all-the-throws-i-need-to-make"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Coward says it's 'super cool' to share court with Curry after he scores 44 to Warriors star's 40",
-     "summary": "(AP) — Stephen Curry showed all of his shooting skills against the Memphis Grizzlies, but second-year player Cedric Coward got the better of the two-time MVP.In a shootout between the two guards, Curry, the Golden State veteran, scored 40 points and moved into 16th place on the NBA's career scoring list.",
-     "pubDate": "2026-12-15T05:21:30.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/coward-says-super-cool-share-052130695.html"
+     "title": "Chelsea to terminate Jessy Derry loan at Sporting as West Ham eye move",
+     "summary": "Chelsea could terminate Jesse Derry’s loan at Sporting CP in the winter transfer window, and West Ham United are closely following the situation, A Bola reports.The Blues loaned him to the Portugues...",
+     "pubDate": "2026-12-15T07:10:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/chelsea-terminate-jessy-derry-loan-071000257.html"
     },
     {
-     "title": "LSU To Host Stonehill For Annual Field Trip Game On Tuesday",
-     "summary": "BATON ROUGE, La. — The No. 7 LSU Tigers (12-0) return to the Pete Maravich Assembly Center on Tuesday to host the Stonehill Skyhawks (2-8) in their annual field trip game. LSU anticipates welcoming more than 11,000 local schoolchildren for the midday matchup. The contest marks the Tigers’ first home appearance since Nov. 23. LSU Looks To Remain Unbeaten Head coach Kim Mulkey and the…",
-     "pubDate": "2026-12-15T05:21:26.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/lsu-host-stonehill-annual-field-052126858.html"
+     "title": "How positions are losing meaning in modern football",
+     "summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
+     "pubDate": "2026-12-15T07:03:27.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/positions-losing-meaning-modern-football-070327830.html"
     },
     {
-     "title": "Alabama Prepares To Face Cincinnati In The Gasparilla Bowl",
-     "summary": "TUSCALOOSA, Ala. — The No. 13 Alabama Crimson Tide (9-3) will conclude their 2026 football season against the Cincinnati Bearcats (6-6) on Friday in the Gasparilla Bowl. The matchup marks Alabama’s first appearance in the Gasparilla Bowl and its fourth postseason trip to Tampa, Florida. Alabama Looks To Secure 10th Victory Head coach Kalen DeBoer and the Crimson Tide have an opportunity to reach…",
-     "pubDate": "2026-12-15T05:19:51.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/alabama-prepares-face-cincinnati-gasparilla-051951823.html"
+     "title": "Utah was never afraid to face Colorado at the Winter Classic. They just showed why",
+     "summary": "The next time the Utah Mammoth meet the Colorado Avalanche will be outdoors.",
+     "pubDate": "2026-12-15T07:02:58.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/utah-never-afraid-face-colorado-070258185.html"
     },
     {
-     "title": "Eagles' chief medical officer takes leave amid Hurts investigation: Sources",
-     "summary": "The Eagles' chief medical officer and head team physician, Dr. Arsh Dhanota, has taken a personal leave from the team, sources tell ESPN and Action News.",
-     "pubDate": "2026-12-15T05:19:45.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/eagles-chief-medical-officer-takes-222348321.html"
+     "title": "Celtics face the Wizards on 7-game win streak",
+     "summary": "Washington Wizards (9-17, 13th in the Eastern Conference) vs. Boston Celtics (18-8, first in the Eastern Conference)Boston; Wednesday, 7 p.",
+     "pubDate": "2026-12-15T07:02:34.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/celtics-face-wizards-7-game-070234551.html"
     },
     {
-     "title": "LeBron James suggests Orlando Magic can't 'win a playoff series' despite losing twice to them",
-     "summary": "LeBron James and the Philadelphia 76ers have lost back-to-back games against the Orlando Magic, but The King isn’t ready to give them too much credit. After a strong start to the season, the 76ers find themselves in the midst of a four-game losing streak, with two of those losses coming in consecutive games to the Magic.",
-     "pubDate": "2026-12-15T05:18:21.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/lebron-james-suggests-orlando-magic-051821848.html"
+     "title": "Sacramento faces Oklahoma City on 4-game road skid",
+     "summary": "Sacramento Kings (3-21, 15th in the Western Conference) vs. Oklahoma City Thunder (13-12, 10th in the Western Conference)Oklahoma City; Wednesday, 8 p.",
+     "pubDate": "2026-12-15T07:02:33.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/sacramento-faces-oklahoma-city-4-070233730.html"
     },
     {
-     "title": "How To Watch The Inner Circle 43 And ONE Friday Fights 183: Live Stream, Start Times, Full Fight Cards",
-     "summary": "Discover all the ways you can catch these action-packed shows anywhere on the planet!",
-     "pubDate": "2026-12-15T05:17:18.000Z",
-     "link": "https://sports.yahoo.com/mma/articles/watch-inner-circle-43-one-051718135.html"
+     "title": "Memphis takes on Miami following Coward's 44-point game",
+     "summary": "Miami Heat (17-8, second in the Eastern Conference) vs. Memphis Grizzlies (18-9, fifth in the Western Conference)Memphis, Tennessee; Wednesday, 8 p.",
+     "pubDate": "2026-12-15T07:02:33.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/memphis-takes-miami-following-cowards-070233612.html"
     }
    ]
   }
