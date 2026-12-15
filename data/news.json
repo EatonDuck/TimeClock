@@ -1,30 +1,24 @@
 {
- "generatedAt": "2026-12-15T02:11:07.923Z",
+ "generatedAt": "2026-12-15T03:49:39.647Z",
  "feeds": [
   {
    "source": "ABC",
    "label": "ABC Top Stories",
-   "ok": false,
-   "via": "previous-run",
+   "ok": true,
+   "via": "direct",
    "count": 6,
    "tried": [
     {
      "url": "https://abcnews.go.com/abcnews/topstories",
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    {
-     "url": "https://news.google.com/rss/search?q=site%3Aabcnews.go.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": false,
-     "error": "HTTP 429"
+     "ok": true
     }
    ],
    "items": [
     {
-     "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
-     "summary": "A judge has tossed charges the Justice Department sought to file against former FBI Director James Comey related to alleged leaks of classified information in 2016.",
-     "pubDate": "2026-12-14T22:02:00.000Z",
-     "link": "https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996"
+     "title": "Police resign after investigation into pepper spray, stun gun used in traffic stop",
+     "summary": "The entire police force in Howe, Oklahoma, resigned after an investigation into pepper spray and a stun gun being used on a 70-year-old driver.",
+     "pubDate": "2026-12-14T20:35:21.000Z",
+     "link": "https://abcnews.com/US/entire-oklahoma-police-force-resigns-after-investigation-pepper/story?id=138904502"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -33,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "17-year-old suspect pleads not guilty in subway beating of chef Jie Cai 'Jacky' Liang",
-     "summary": "The three teenage suspects arrested in connection with the death of Jie Cai \"Jacky\" Liang are back in court Monday as calls for justice grow.",
-     "pubDate": "2026-12-14T22:23:28.000Z",
-     "link": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
+     "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
+     "summary": "Putin delivered remarks virtually.",
+     "pubDate": "2026-12-15T02:59:58.000Z",
+     "link": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
     },
     {
      "title": "Massachusetts court blocks Kalshi from offering sports betting in the state",
@@ -45,38 +39,38 @@
      "link": "https://abcnews.com/US/massachusetts-court-blocks-kalshi-offering-sports-betting-state/story?id=138913306"
     },
     {
-     "title": "WATCH: 7-year-old Florida drum major goes viral for HBCU marching band skills",
-     "summary": "Keith Jacobs, an aspiring drum major from Daytona Beach, Florida, and his mother, Tia Teah Culver, talk about his passion for HBCU marching band culture.",
-     "pubDate": "2026-12-15T00:02:09.000Z",
-     "link": "https://abcnews.com/video/138919881/"
+     "title": "WATCH: Avengers: Doomsday' world premiere in Los Angeles",
+     "summary": "Theaters are bracing for the highly-anticipated release of 'Avengers: Doomsday.' It's already become Disney's most-watched movie trailer in 24 hours with more than 563 million views.",
+     "pubDate": "2026-12-15T02:01:58.000Z",
+     "link": "https://abcnews.com/video/138922427/"
     },
     {
-     "title": "WATCH: What to know about the growing popularity of lab-grown diamonds",
-     "summary": "Paul Zimnisky, independent diamond industry analyst, shares why lab-grown diamonds are cheaper and Esther Lee, editorial director at The Knot, shares more about engagement ring trends.",
-     "pubDate": "2026-12-14T22:35:18.000Z",
-     "link": "https://abcnews.com/video/138921505/"
+     "title": "WATCH: 7-year-old Florida drum major goes viral for HBCU marching band skills",
+     "summary": "Keith Jacobs, an aspiring drum major from Daytona Beach, Florida, and his mother, Tia Teah Culver, talk about his passion for HBCU marching band culture.",
+     "pubDate": "2026-12-15T02:56:48.000Z",
+     "link": "https://abcnews.com/video/138919881/"
     }
    ]
   },
   {
    "source": "ABC",
    "label": "ABC U.S. Headlines",
-   "ok": false,
-   "via": "previous-run",
+   "ok": true,
+   "via": "direct",
    "count": 6,
    "tried": [
     {
      "url": "https://feeds.abcnews.com/abcnews/usheadlines",
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    {
-     "url": "https://news.google.com/rss/search?q=site%3Aabcnews.go.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": false,
-     "error": "no stories found in response"
+     "ok": true
     }
    ],
    "items": [
+    {
+     "title": "ICE officers testify Bay Area detentions greenlit with heart emoji not arrest order",
+     "summary": "U.S. Immigration and Customs Enforcement officers have testified in federal court that they made immigration arrests in the San Francisco Bay Area before receiving arrest orders",
+     "pubDate": "2026-12-15T01:41:48.000Z",
+     "link": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504"
+    },
     {
      "title": "Putin tells the G20 that Russia is open to peace with Ukraine",
      "summary": "Russia’s President Vladimir Putin has told the world’s top economies that Moscow is open to a peaceful settlement with Ukraine",
@@ -106,12 +100,6 @@
      "summary": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
      "pubDate": "2026-12-14T08:50:21.000Z",
      "link": "https://abcnews.com/US/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896584"
-    },
-    {
-     "title": "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
-     "summary": "World leaders are gathering at President Donald Trump's Miami-area golf club for the Group of 20 summit",
-     "pubDate": "2026-12-14T12:34:18.000Z",
-     "link": "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403"
     }
    ]
   },
@@ -128,6 +116,12 @@
     }
    ],
    "items": [
+    {
+     "title": "17-year-old accused of killing Jacky Liang pleads not guilty",
+     "summary": "The 17-year-old suspect accused of murdering Brooklyn chef Jacky Liang pleaded not guilty as a judge ruled that he will be tried as an adult.",
+     "pubDate": "2026-12-15T03:30:45.000Z",
+     "link": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/"
+    },
     {
      "title": "Judge dismisses DOJ's latest attempt to charge James Comey",
      "summary": "A federal judge on Monday dismissed the Justice Department's latest attempt to charge former FBI Director James Comey, after his defense lawyers had argued that the statute of limitations had long since passed.",
@@ -147,12 +141,6 @@
      "link": "https://www.cbsnews.com/video/australia-marks-1-year-since-deadly-bondi-beach-shooting/"
     },
     {
-     "title": "17-year-old accused of killing Jacky Liang pleads not guilty",
-     "summary": "The 17-year-old suspect accused of murdering Brooklyn chef Jacky Liang pleaded not guilty as a judge ruled that he will be tried as an adult.",
-     "pubDate": "2026-12-15T01:00:50.000Z",
-     "link": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/"
-    },
-    {
      "title": "Hawley moves to stop chips from being diverted to China",
      "summary": "Sen. Josh Hawley is introducing a new bill aimed at preventing advanced American technology, like chips, from going to China. CBS News' Taurean Small has more.",
      "pubDate": "2026-12-15T00:55:00.000Z",
@@ -169,8 +157,8 @@
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": false,
-   "via": "previous-run",
+   "ok": true,
+   "via": "google-news",
    "count": 6,
    "tried": [
     {
@@ -180,46 +168,45 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": false,
-     "error": "HTTP 429"
+     "ok": true
     }
    ],
    "items": [
     {
-     "title": "House to vote on amended Protect College Sports Act on Tuesday",
+     "title": "Sources: TV executive Jordan Bazant to head Big 12 Commissioner",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T21:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmVucnVQdmlXclJZNkxsdEJEZDktMVZRSnlUSF9wd0NVQUp1dE5lY0tCYW9RYUE0Y2ZSSUtKeU44bkRGMFRJTzdzV09vZTZjam5qS2E3YlgwZVhiZjRIWW5paExibVd3WFVuY1dwdUp2ZWdBX0tjb2stVGRfNUxidVdjRFhZY3BRZGE2UGhRMVBlZ0U3MkVlOVhjRGVGRWxsVTZpYS0xdHBYSnJQR0E?oc=5"
+     "pubDate": "2026-12-15T00:36:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2hmYUZWNmNxdjBlcEtOMzdzN2lqMVJXbHE3YXVwTWxnYmw3XzE3aE9ZZ0UwNVkwTzVHLUEtUDZkaFVvNDI2akFHV1otSHk1a2FYa05SS2NTSzhuaWdBN05vY1BOUkZGZDRtMjBDRmJBMW81X2ExU0hPU1NreUJ1eURoNURSUl9SM00xYUN6ZWRMOTAxR0IyQ0UzM0c5V2hIYjJUVFktazFtaHlpckNTWHl5MGhmQzQ?oc=5"
     },
     {
-     "title": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
+     "title": "Arizona State vs. Oregon State (Dec 14, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T21:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdW9zV3Z3VlI2T0xIakZfaUVmV1RsUGRCOHNUUVRrdWRhbjE2Zlg3Wjd0MjRXUkxRYmEwZFpfX0h4NDF4QTN6MGRLQjdsMDJyYWxCNW1xUkh1U2FnMGloOGE5RWZ5MW1xRHl6T0xwSWxCUTNwS1pvR3oxdEctRlljUjVhdUp4Ml9HZTlTSUVXYmVkNVJVLVJMY1ZMQlhCeXltNDhz?oc=5"
+     "pubDate": "2026-12-15T03:09:27.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkVUI0VVRNd2ZHREdYRTk3Q3hLQ0ZrNGZJM2t0VkctdHpESm91bE9iMUR5SjlSdW5BLWYtelY5dmdYYnRYVmFGOWl3azVhODhxdkpQR25ZRTF5eUR3cGpuaWwtZnhTdmFhX19tX3k2aWFLRGc2?oc=5"
     },
     {
-     "title": "With Stephanie White out in Indiana, who might be the Fever's next head coach?",
+     "title": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T22:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkl1ZC1XMjZEX1NZWlVaWFJqNHhaZkk2dWdfWWhiUVR3WHNTNjVGdi04aTRHWGdKZGRwY25OTkVEdUFKbHlnOFM2ZzVWaGZBY2xMME5aMXRGREZJUmpmc1NCV0Q5SGdSeG43U1R3U0JVUHdSRS1zZ1JycHN5b3JCdVJPX1FaNVU2XzRIYmNKbzU1MmJfREhMMHFLQUhOWU42Z1I0?oc=5"
+     "pubDate": "2026-12-15T01:33:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazF6YmltcXo0cnZaWDlkZzcxbTJ4Y2RvTHNUWXpnbHVVNWRQNHhxQVFxeXJEWDlEaGwzMTgzZjRqSTdObFRRM0lWSllJTUpCaEtrbk9DbGkzWjMxTlQtQjdUZ09KLXgtZ1FLeXpWaHFYNWhLN2hJTzZ6U0RuZUg5S09pUkpiUlZobXpxZ1NscW52N3AtSnhxWUNiekl1dkx3dGM5RVhGbDZVWTFxb2NqYw?oc=5"
     },
     {
-     "title": "Texas Tech QB Will Hammond to enter transfer portal, agent says",
+     "title": "Kalen DeBoer: 'Never been a question' about commitment to Alabama",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T21:29:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFB5cGFFWnlmWi1hbjRNTmxPRzRwWDdEYVV5OFc3VVFtOG13bFNZMnhtci1za2VlcW1sYkNTN2NYUjE3TDN3bk5DakhGQ0FqaFpxOGZqSTlVdjZpaDlzcGh0ZURHUW8xNUlDdFRBTGVMU3VBTldpYkVKQkRaZzJSc3N4RUxneXIzUWdMOUdkeHdNRUtLdnJpSjUyWGppN0RQYXdaT1hqQ1ZLUjhnZFpfd2hn?oc=5"
+     "pubDate": "2026-12-15T00:53:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYnpaWjJRdEtxVVN4YzdPRG93b0p6bGxJVVE0R0F3YWRLVTFYY3hlYldqNllwYmg5YlNKd1NwU0twZWUwOGlBcG1TSmdubWpTdTUzNGlHd09SU2puanZ0c2h6MnBIOTV3bTJHbW1JMDR6UEhXQk5BcEVSWE1VTkU2UGFYd28tZkE3WjJwU2FiMDE5OUFvQkVxcG5rMldJakxJOVZXY1BoMA?oc=5"
     },
     {
-     "title": "NFL suspends Lions safety Chuck Clark one game without pay",
+     "title": "QB Dante Moore returning to Oregon for 2027, reunites with OC Chip Kelly",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T20:50:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjNsNVNDTnAwU2gwU0RNMkFWQ0JhN05UYVpRWXJIZGJZcS1PTTcwa2RtRnp3TmV2aHljQlVETU1HcnlUSDlzWGZlWFBNeFQ5VTJHdVR4R3VfbmdfTTlPOWxCWUVHZ3FxUGQtdDQxU0FicUNXUXYxOGtoNHc2N040UkFMNUUxSzd3c0I5TzB3?oc=5"
+     "pubDate": "2026-12-15T00:29:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLUpFOVhlR29aV2IyeEE1eGtTbGtUeEl1dTVfSGRabEJldWE5SEEwRTdudlg0dWRydTRHYjZOdzhvWHdKZzQzN1pFczR6WVF6MTdDR2ZuV2R1X250NnVhTkxwZ2kzemg1RjNlU1hZSFI4bm82Wm1aMXFWN2xSdmVyVmV4YU5XWVFUeWNYelJ1NlpNMGtUUE1wOHdtTjR2Ti1uUVF5MUZVNlRKM1E?oc=5"
     },
     {
-     "title": "Garber optimistic Whitecaps stay in Vancouver; Sacramento still viable",
+     "title": "Charleston vs. Belmont (Dec 14, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T21:16:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZEEwakpVLVB5MkJFS1R5cTdyLU5SWmdQeDZMVE1HVXhHb1N2WHBLdTFKbXZSc3YwYmdhUWNNOE9obkR6eWF2eVlFUXVCckpncmVTNWxOY3BBVUlLQ1JBc1liSmN1Y3FCODFJOUxtWWFsaGU3YldHZEZUcExJZmV5eV82bWpSXzlfZVE?oc=5"
+     "pubDate": "2026-12-15T01:19:50.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41b0VnSTAyYmx6dUpud1ZwZHVKQ0ZKaGhCbTFBemhqcFVzVEV4enp6bWtBNjVRd2c4MDVsU2hhc2dXSzdOUDVvQXdwLU9FeHBSa1d5eWFNcUZlbWh1YXpuRmpqdXZ6TjYtYTNBTEpHWTVfci1H?oc=5"
     }
    ]
   },
@@ -236,6 +223,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
+     "summary": "Warren Buffett's will gives Berkshire Hathaway employees at least $100,000 each, with $3 million for longtime assistant Debbie Bosanek in Omaha.",
+     "pubDate": "2026-12-15T02:53:03.000Z",
+     "link": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers"
+    },
+    {
+     "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
+     "summary": "Syrian forces captured senior Islamic State operative Sulayman al-Agal, a close Abu Bakr al-Baghdadi associate, in a Raqqa raid, CENTCOM confirmed Monday.",
+     "pubDate": "2026-12-15T02:46:04.000Z",
+     "link": "https://www.foxnews.com/world/isis-leader-tied-al-baghdadi-deadly-2019-manbij-bombing-captured-major-syrian-raid"
+    },
     {
      "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
      "summary": "New surveillance video shows three teens surrounding Jacky Liang on a New York City subway moments before the Brooklyn chef was fatally beaten.",
@@ -259,18 +258,6 @@
      "summary": "Curtis Sliwa says 100 new cops assigned to platforms and turnstiles won't stop NYC subway violence as anger grows over Jacky Liang's fatal beating.",
      "pubDate": "2026-12-15T01:27:47.000Z",
      "link": "https://www.foxnews.com/us/guardian-angels-curtis-sliwa-criticizes-nyc-subway-security-strategy-following-fatal-beating-jacky-liang"
-    },
-    {
-     "title": "Frankie Valli, 92, remains in intensive care unit as health concerns continue",
-     "summary": "Frankie Valli's reps say the 92-year-old Four Seasons legend remains in intensive care at Cedars-Sinai after health concerns canceled his farewell tour.",
-     "pubDate": "2026-12-15T01:12:05.000Z",
-     "link": "https://www.foxnews.com/entertainment/frankie-valli-92-remains-intensive-care-unit-health-concerns-continue"
-    },
-    {
-     "title": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report",
-     "summary": "Spectrum SportsNet told the Los Angeles Lakers it will stop paying the $200 million annual rights fee, creating a huge financial question for new owners.",
-     "pubDate": "2026-12-15T01:07:42.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/lakers-local-tv-partner-stop-paying-200m-annual-rights-fee-closing-shop-report"
     }
    ]
   },
@@ -287,6 +274,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
+     "summary": "Warren Buffett's will gives Berkshire Hathaway employees at least $100,000 each, with $3 million for longtime assistant Debbie Bosanek in Omaha.",
+     "pubDate": "2026-12-15T02:53:03.000Z",
+     "link": "https://www.foxnews.com/us/warren-buffetts-reveals-massive-gifts-family-longtime-berkshire-hathaway-workers"
+    },
+    {
+     "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
+     "summary": "New surveillance video shows three teens surrounding Jacky Liang on a New York City subway moments before the Brooklyn chef was fatally beaten.",
+     "pubDate": "2026-12-15T02:06:35.000Z",
+     "link": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating"
+    },
     {
      "title": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
      "summary": "Merriam-Webster names \"agency\" its 2026 word of the year as AI agents raise questions about human control, with \"prompt\" and \"alignment\" also surging.",
@@ -310,18 +309,6 @@
      "summary": "Federal prosecutors say girls as young as 14 were held at Texas motels until paying off a $2,000 debt in an alleged Tren de Aragua trafficking ring.",
      "pubDate": "2026-12-14T21:53:04.000Z",
      "link": "https://www.foxnews.com/us/tren-de-aragua-linked-suspects-accused-luring-girls-fake-jobs-texas-sex-trafficking-case"
-    },
-    {
-     "title": "DOJ moves to deport Iraqi refugee in Kentucky accused of leading al Qaeda attacks on US troops",
-     "summary": "The Justice Department seeks to deport an Iraqi refugee in Louisville, Kentucky, accused of leading al Qaeda terror attacks on U.S. troops in Iraq.",
-     "pubDate": "2026-12-14T20:19:27.000Z",
-     "link": "https://www.foxnews.com/us/doj-moves-deport-iraqi-refugee-kentucky-accused-leading-al-qaeda-attacks-us-troops"
-    },
-    {
-     "title": "Oklahoma police department folds after officer faces probe for tasing woman, 70, unconscious",
-     "summary": "The Howe Police Department resigned amid Officer Logan Ester being investigated for tasing 70-year-old Linda Mattox in a traffic stop.",
-     "pubDate": "2026-12-14T19:13:09.000Z",
-     "link": "https://www.foxnews.com/us/oklahoma-police-department-folds-officer-faces-charges-tasing-woman-70-unconscious"
     }
    ]
   },
@@ -432,8 +419,8 @@
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": false,
-   "via": "previous-run",
+   "ok": true,
+   "via": "google-news",
    "count": 6,
    "tried": [
     {
@@ -443,46 +430,45 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": false,
-     "error": "HTTP 429"
+     "ok": true
     }
    ],
    "items": [
     {
-     "title": "House to vote on amended Protect College Sports Act on Tuesday",
+     "title": "Sources: TV executive Jordan Bazant to head Big 12 Commissioner",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T21:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmVucnVQdmlXclJZNkxsdEJEZDktMVZRSnlUSF9wd0NVQUp1dE5lY0tCYW9RYUE0Y2ZSSUtKeU44bkRGMFRJTzdzV09vZTZjam5qS2E3YlgwZVhiZjRIWW5paExibVd3WFVuY1dwdUp2ZWdBX0tjb2stVGRfNUxidVdjRFhZY3BRZGE2UGhRMVBlZ0U3MkVlOVhjRGVGRWxsVTZpYS0xdHBYSnJQR0E?oc=5"
+     "pubDate": "2026-12-15T00:36:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2hmYUZWNmNxdjBlcEtOMzdzN2lqMVJXbHE3YXVwTWxnYmw3XzE3aE9ZZ0UwNVkwTzVHLUEtUDZkaFVvNDI2akFHV1otSHk1a2FYa05SS2NTSzhuaWdBN05vY1BOUkZGZDRtMjBDRmJBMW81X2ExU0hPU1NreUJ1eURoNURSUl9SM00xYUN6ZWRMOTAxR0IyQ0UzM0c5V2hIYjJUVFktazFtaHlpckNTWHl5MGhmQzQ?oc=5"
     },
     {
-     "title": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
+     "title": "Arizona State vs. Oregon State (Dec 14, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T21:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdW9zV3Z3VlI2T0xIakZfaUVmV1RsUGRCOHNUUVRrdWRhbjE2Zlg3Wjd0MjRXUkxRYmEwZFpfX0h4NDF4QTN6MGRLQjdsMDJyYWxCNW1xUkh1U2FnMGloOGE5RWZ5MW1xRHl6T0xwSWxCUTNwS1pvR3oxdEctRlljUjVhdUp4Ml9HZTlTSUVXYmVkNVJVLVJMY1ZMQlhCeXltNDhz?oc=5"
+     "pubDate": "2026-12-15T03:09:27.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkVUI0VVRNd2ZHREdYRTk3Q3hLQ0ZrNGZJM2t0VkctdHpESm91bE9iMUR5SjlSdW5BLWYtelY5dmdYYnRYVmFGOWl3azVhODhxdkpQR25ZRTF5eUR3cGpuaWwtZnhTdmFhX19tX3k2aWFLRGc2?oc=5"
     },
     {
-     "title": "With Stephanie White out in Indiana, who might be the Fever's next head coach?",
+     "title": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T22:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkl1ZC1XMjZEX1NZWlVaWFJqNHhaZkk2dWdfWWhiUVR3WHNTNjVGdi04aTRHWGdKZGRwY25OTkVEdUFKbHlnOFM2ZzVWaGZBY2xMME5aMXRGREZJUmpmc1NCV0Q5SGdSeG43U1R3U0JVUHdSRS1zZ1JycHN5b3JCdVJPX1FaNVU2XzRIYmNKbzU1MmJfREhMMHFLQUhOWU42Z1I0?oc=5"
+     "pubDate": "2026-12-15T01:33:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazF6YmltcXo0cnZaWDlkZzcxbTJ4Y2RvTHNUWXpnbHVVNWRQNHhxQVFxeXJEWDlEaGwzMTgzZjRqSTdObFRRM0lWSllJTUpCaEtrbk9DbGkzWjMxTlQtQjdUZ09KLXgtZ1FLeXpWaHFYNWhLN2hJTzZ6U0RuZUg5S09pUkpiUlZobXpxZ1NscW52N3AtSnhxWUNiekl1dkx3dGM5RVhGbDZVWTFxb2NqYw?oc=5"
     },
     {
-     "title": "Texas Tech QB Will Hammond to enter transfer portal, agent says",
+     "title": "Kalen DeBoer: 'Never been a question' about commitment to Alabama",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T21:29:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFB5cGFFWnlmWi1hbjRNTmxPRzRwWDdEYVV5OFc3VVFtOG13bFNZMnhtci1za2VlcW1sYkNTN2NYUjE3TDN3bk5DakhGQ0FqaFpxOGZqSTlVdjZpaDlzcGh0ZURHUW8xNUlDdFRBTGVMU3VBTldpYkVKQkRaZzJSc3N4RUxneXIzUWdMOUdkeHdNRUtLdnJpSjUyWGppN0RQYXdaT1hqQ1ZLUjhnZFpfd2hn?oc=5"
+     "pubDate": "2026-12-15T00:53:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYnpaWjJRdEtxVVN4YzdPRG93b0p6bGxJVVE0R0F3YWRLVTFYY3hlYldqNllwYmg5YlNKd1NwU0twZWUwOGlBcG1TSmdubWpTdTUzNGlHd09SU2puanZ0c2h6MnBIOTV3bTJHbW1JMDR6UEhXQk5BcEVSWE1VTkU2UGFYd28tZkE3WjJwU2FiMDE5OUFvQkVxcG5rMldJakxJOVZXY1BoMA?oc=5"
     },
     {
-     "title": "NFL suspends Lions safety Chuck Clark one game without pay",
+     "title": "QB Dante Moore returning to Oregon for 2027, reunites with OC Chip Kelly",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T20:50:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjNsNVNDTnAwU2gwU0RNMkFWQ0JhN05UYVpRWXJIZGJZcS1PTTcwa2RtRnp3TmV2aHljQlVETU1HcnlUSDlzWGZlWFBNeFQ5VTJHdVR4R3VfbmdfTTlPOWxCWUVHZ3FxUGQtdDQxU0FicUNXUXYxOGtoNHc2N040UkFMNUUxSzd3c0I5TzB3?oc=5"
+     "pubDate": "2026-12-15T00:29:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLUpFOVhlR29aV2IyeEE1eGtTbGtUeEl1dTVfSGRabEJldWE5SEEwRTdudlg0dWRydTRHYjZOdzhvWHdKZzQzN1pFczR6WVF6MTdDR2ZuV2R1X250NnVhTkxwZ2kzemg1RjNlU1hZSFI4bm82Wm1aMXFWN2xSdmVyVmV4YU5XWVFUeWNYelJ1NlpNMGtUUE1wOHdtTjR2Ti1uUVF5MUZVNlRKM1E?oc=5"
     },
     {
-     "title": "Garber optimistic Whitecaps stay in Vancouver; Sacramento still viable",
+     "title": "Charleston vs. Belmont (Dec 14, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-14T21:16:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZEEwakpVLVB5MkJFS1R5cTdyLU5SWmdQeDZMVE1HVXhHb1N2WHBLdTFKbXZSc3YwYmdhUWNNOE9obkR6eWF2eVlFUXVCckpncmVTNWxOY3BBVUlLQ1JBc1liSmN1Y3FCODFJOUxtWWFsaGU3YldHZEZUcExJZmV5eV82bWpSXzlfZVE?oc=5"
+     "pubDate": "2026-12-15T01:19:50.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41b0VnSTAyYmx6dUpud1ZwZHVKQ0ZKaGhCbTFBemhqcFVzVEV4enp6bWtBNjVRd2c4MDVsU2hhc2dXSzdOUDVvQXdwLU9FeHBSa1d5eWFNcUZlbWh1YXpuRmpqdXZ6TjYtYTNBTEpHWTVfci1H?oc=5"
     }
    ]
   },
@@ -500,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "2027 NFL Playoff Schedule: Dates, times, how it works",
-     "summary": "With the AFC and NFC playoff pictures coming into focus as the regular season enters the final stretch, look ahead to this year’s NFL playoff schedule.",
-     "pubDate": "2026-12-15T01:16:32.000Z",
-     "link": "https://www.nbcsports.com/nfl/news/2027-nfl-playoff-schedule-dates-times-how-it-works"
+     "title": "Chapter Sixty-four",
+     "summary": "Lonnie continued to stare at the sidewalk outside Frankie Gustine’s.",
+     "pubDate": "2026-12-15T03:47:47.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty-four"
     },
     {
-     "title": "Dante Moore will return to Oregon in 2027",
-     "summary": "Moore missed most of the 2026 season with a head injury.",
-     "pubDate": "2026-12-15T00:12:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dante-moore-will-return-to-oregon-in-2027"
+     "title": "Matthew Stafford on elbow injury: \"I can still make all the throws I need to make\"",
+     "summary": "After Sunday's 27-12 loss to the 49ers, Rams quarterback Matthew Stafford didn't have much to say about reports that he has a UCL sprain in his throwing elbow, which may require offseason surgery.",
+     "pubDate": "2026-12-15T03:36:33.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-on-elbow-injury-i-can-still-make-all-the-throws-i-need-to-make"
     },
     {
-     "title": "Monday Night Football: Jaguars RB Bhayshul Tuten, Steelers RB Rico Dowdle are active",
-     "summary": "Jaguars running back Bhayshul Tuten will return for Monday Night Football.",
-     "pubDate": "2026-12-14T23:58:17.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-rb-bhayshul-tuten-steelers-rb-rico-dowdle-are-active"
+     "title": "Rams RT Warren McClendon out for season with ruptured triceps",
+     "summary": "Rams right tackle Warren McClendon will miss the rest of the season with a ruptured triceps, coach Sean McVay said Monday.",
+     "pubDate": "2026-12-15T03:11:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-rt-warren-mcclendon-out-for-season-with-ruptured-triceps"
     },
     {
-     "title": "Bills work out OL Mekhi Becton",
-     "summary": "The Bills worked out offensive lineman Mekhi Becton on Monday, according to the NFL's transactions report.",
-     "pubDate": "2026-12-14T23:43:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-work-out-ol-mekhi-becton"
+     "title": "Monday Night Football: Jaguars run by Steelers in first half, lead 17-6",
+     "summary": "Bhayshul Tuten and JK Dobbins have combined for 101 yards and two touchdowns.",
+     "pubDate": "2026-12-15T02:54:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-run-by-steelers-in-first-half-lead-17-6"
     }
    ]
   },
@@ -539,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Dante Moore will return to Oregon in 2027",
-     "summary": "Moore missed most of the 2026 season with a head injury.",
-     "pubDate": "2026-12-15T00:12:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dante-moore-will-return-to-oregon-in-2027"
+     "title": "Matthew Stafford on elbow injury: \"I can still make all the throws I need to make\"",
+     "summary": "After Sunday's 27-12 loss to the 49ers, Rams quarterback Matthew Stafford didn't have much to say about reports that he has a UCL sprain in his throwing elbow, which may require offseason surgery.",
+     "pubDate": "2026-12-15T03:36:33.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-on-elbow-injury-i-can-still-make-all-the-throws-i-need-to-make"
     },
     {
-     "title": "Monday Night Football: Jaguars RB Bhayshul Tuten, Steelers RB Rico Dowdle are active",
-     "summary": "Jaguars running back Bhayshul Tuten will return for Monday Night Football.",
-     "pubDate": "2026-12-14T23:58:17.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-rb-bhayshul-tuten-steelers-rb-rico-dowdle-are-active"
+     "title": "Rams RT Warren McClendon out for season with ruptured triceps",
+     "summary": "Rams right tackle Warren McClendon will miss the rest of the season with a ruptured triceps, coach Sean McVay said Monday.",
+     "pubDate": "2026-12-15T03:11:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-rt-warren-mcclendon-out-for-season-with-ruptured-triceps"
     },
     {
-     "title": "Bills work out OL Mekhi Becton",
-     "summary": "The Bills worked out offensive lineman Mekhi Becton on Monday, according to the NFL's transactions report.",
-     "pubDate": "2026-12-14T23:43:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-work-out-ol-mekhi-becton"
+     "title": "Monday Night Football: Jaguars run by Steelers in first half, lead 17-6",
+     "summary": "Bhayshul Tuten and JK Dobbins have combined for 101 yards and two touchdowns.",
+     "pubDate": "2026-12-15T02:54:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-run-by-steelers-in-first-half-lead-17-6"
     },
     {
-     "title": "USC OT Elijah Paige declares for NFL draft",
-     "summary": "USC offensive tackle Elijah Paige has declared for the 2027 NFL draft.",
-     "pubDate": "2026-12-14T23:21:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/usc-ot-elijah-paige-declares-for-nfl-draft"
+     "title": "DeMeco Ryans: Blame me for Texans' late-game struggles",
+     "summary": "The Texans tied an NFL record on Sunday, losing a seventh game while leading or tied in the final two minutes.",
+     "pubDate": "2026-12-15T02:34:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-blame-me-for-texans-late-game-struggles"
     }
    ]
   },
@@ -578,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Every player from Connecticut to play for the Brooklyn Nets - John Bagley",
-     "summary": "Our focus in this article is John Bagley.",
-     "pubDate": "2026-12-15T02:00:43.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/every-player-connecticut-play-brooklyn-020043940.html"
+     "title": "Cooper Flagg has 35 points, 11 assists and 7 rebounds as the Mavericks beat the Bucks 119-104",
+     "summary": "DALLAS (AP) — Cooper Flagg had 35 points, 11 assists and seven rebounds, and the Dallas Mavericks beat the Milwaukee Bucks 119-104 on Monday night.Flagg scored 17 points in the Mavericks' 40-point third quarter that turned around the game.",
+     "pubDate": "2026-12-15T03:39:39.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/cooper-flagg-35-points-11-033939271.html"
     },
     {
-     "title": "Texas high school playoffs: State football title-game pairings, schedule and results",
-     "summary": "The 2026 Texas high school football state championship games will be held from Dec. 16-19 at AT&T Stadium in Arlington.",
-     "pubDate": "2026-12-15T02:00:00.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/texas-high-school-playoffs-state-020000193.html"
+     "title": "South Dakota State beats Buena Vista 93-39",
+     "summary": "(AP) — Joe Sayler had 18 points in South Dakota State's 93-39 win over Buena Vista on Monday.Sayler shot 6 of 10 from the field, including 2 for 5 from 3-point range, and went 4 for 4 from the line for the Jackrabbits (9-4).",
+     "pubDate": "2026-12-15T03:37:37.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/south-dakota-state-beats-buena-033737292.html"
     },
     {
-     "title": "Mike Florio says any QB other than Patrick Mahomes would have sparked ‘get that guy off the field’ calls",
-     "summary": "Patrick Mahomes’ play in the Kansas City Chiefs’ loss to the Cincinnati Bengals is under the spotlight. It is rare that a quarterback of Patrick Mahomes’ stature plays a bad game.",
-     "pubDate": "2026-12-15T02:00:00.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/mike-florio-says-qb-other-020000500.html"
+     "title": "Michkov and Couturier send Flyers past Panthers 4-3 after squandering 3-goal lead",
+     "summary": "PHILADELPHIA (AP) — Matvei Michkov had a goal and an assist, and Sean Couturier scored the winner in the eighth round of a shootout as the Philadelphia Flyers beat the Florida Panthers 4-3 on Monday night after blowing a three-goal lead. Philadelphia goalie Joseph Woll and counterpart Akira Schmid traded highlight saves in the shootout.",
+     "pubDate": "2026-12-15T03:37:33.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/michkov-couturier-send-flyers-past-033733644.html"
     },
     {
-     "title": "Why Alex Eala should have won the WTA Most Improved Player Award ahead of Marta Kostyuk",
-     "summary": "The 2026 WTA Players’ Award winners were announced on Monday. Elena Rybakina was named Player of the Year, and Qinwen Zheng won the Comeback Player...",
-     "pubDate": "2026-12-15T02:00:00.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/why-alex-eala-won-wta-020000144.html"
+     "title": "Seacoast Monday Roundup: St. Thomas sophomore shines in Division II win",
+     "summary": "The St. Thomas Aquinas girls basketball team improved to 2-0 on the season after Monday's 50-46 win over Plymouth.",
+     "pubDate": "2026-12-15T03:36:43.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/seacoast-monday-roundup-st-thomas-033643793.html"
     },
     {
-     "title": "Aryna Sabalenka states who she thinks has a better return out of herself and Iga Swiatek",
-     "summary": "Aryna Sabalenka and Iga Swiatek are among the WTA stars set to take part in The Six exhibition in Seoul later this month. Preparations for...",
-     "pubDate": "2026-12-15T02:00:00.000Z",
-     "link": "https://sports.yahoo.com/tennis/articles/aryna-sabalenka-states-she-thinks-020000039.html"
+     "title": "Matthew Stafford on elbow injury: \"I can still make all the throws I need to make\"",
+     "summary": "After Sunday's 27-12 loss to the 49ers, Rams quarterback Matthew Stafford didn't have much to say about reports that he has a UCL sprain in his throwing elbow, which may require offseason surgery.",
+     "pubDate": "2026-12-15T03:36:33.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/matthew-stafford-elbow-injury-still-033633424.html"
     },
     {
-     "title": "Greenfield-Central hires football coach with successful background in Class 3A, 2A",
-     "summary": "Greenfield-Central hires new football coach at school board meeting on Monday night.",
-     "pubDate": "2026-12-15T01:59:31.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/greenfield-central-hires-football-coach-015931685.html"
+     "title": "‘So Many Parts of the Journey That You Don’t Know About’ — Deion Sanders Reveals How Shedeur Sanders Prepared for Browns’ Big Game vs. Falcons",
+     "summary": "Cleveland Browns quarterback Shedeur Sanders had one of his best performances of the season Sunday, leading his team to a 27-13 win over the Atlanta Falcons. With Deshaun Watson out for the season after fracturing his left tibial plateau and suffering ligament damage in his knee, Sanders stepped in and delivered against his former head coach, Kevin Stefanski.",
+     "pubDate": "2026-12-15T03:36:24.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/many-parts-journey-don-t-033624133.html"
     }
    ]
   }
