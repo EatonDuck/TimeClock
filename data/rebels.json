@@ -1,9 +1,23 @@
 {
- "generatedAt": "2026-12-15T16:15:55.093Z",
+ "generatedAt": "2026-12-15T19:06:13.009Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Scordo, Vazquez Garner Academic All-America Team Recognition",
+   "slug": "mens-soccer-scordo-vazquez-garner-academic-all-america-team-recognition",
+   "url": "https://unlvrebels.com/news/2026/12/15/mens-soccer-scordo-vazquez-garner-academic-all-america-team-recognition",
+   "publishedAt": "2026-12-15T20:00:00.000Z",
+   "precise": false
+  },
+  {
+   "title": "Four Honored On CSC Academic All-District® List",
+   "slug": "womens-volleyball-four-honored-on-csc-academic-all-district-list",
+   "url": "https://unlvrebels.com/news/2026/12/15/womens-volleyball-four-honored-on-csc-academic-all-district-list",
+   "publishedAt": "2026-12-15T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Vazquez’s 1-Meter Pool Record Tops First Day Of UNLV Invitational",
    "slug": "swimming-diving-vazquezs-1-meter-pool-record-tops-first-day-of-unlv-invitational",
@@ -19,14 +33,14 @@
    "precise": false
   },
   {
-   "title": "Rebels Set To Host UNLV Invitational",
+   "title": "Rebels Set To Host UNLV Invitational, published December 13, 2026",
    "slug": "swimming-diving-rebels-set-to-host-unlv-invitational",
    "url": "https://unlvrebels.com/news/2026/12/13/swimming-diving-rebels-set-to-host-unlv-invitational",
    "publishedAt": "2026-12-13T20:00:00.000Z",
    "precise": false
   },
   {
-   "title": "Washington State Defeats Runnin' Rebels 72-66 At Jack Jones Classic",
+   "title": "Washington State Defeats Runnin' Rebels 72-66 At Jack Jones Classic, published December 12, 2026",
    "slug": "mens-basketball-washington-state-defeats-runnin-rebels-72-66-at-jack-jones-classic",
    "url": "https://unlvrebels.com/news/2026/12/12/mens-basketball-washington-state-defeats-runnin-rebels-72-66-at-jack-jones-classic",
    "publishedAt": "2026-12-12T20:00:00.000Z",
