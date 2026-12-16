@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T19:47:23.777Z",
+ "generatedAt": "2026-12-16T20:28:19.595Z",
  "feeds": [
   {
    "source": "ABC",
@@ -29,7 +29,7 @@
     {
      "title": "$200M in stolen Nvidia chips recovered in California, police say",
      "summary": "Two men were arrested in connection with the alleged theft, police said.",
-     "pubDate": "2026-12-16T17:58:16.000Z",
+     "pubDate": "2026-12-16T19:50:14.000Z",
      "link": "https://abcnews.com/US/200-million-nvidia-chips-recovered-california-police/story?id=138968436"
     },
     {
@@ -117,6 +117,24 @@
    ],
    "items": [
     {
+     "title": "National Park Service will allow visitors to carry guns into public facilities",
+     "summary": "Gun owners can now legally carry their firearms into public facilities at national parks, as long as the parks are located in areas where state and local laws would allow it.",
+     "pubDate": "2026-12-16T20:20:57.000Z",
+     "link": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/"
+    },
+    {
+     "title": "Momentum builds in Congress for new farm bill",
+     "summary": "Farmers may finally be getting a new farm bill this week as the Senate looks to take up legislation approved by the House last week. CBS News' Lana Zak reports.",
+     "pubDate": "2026-12-16T20:11:52.000Z",
+     "link": "https://www.cbsnews.com/video/momentum-builds-in-congress-for-new-farm-bill/"
+    },
+    {
+     "title": "Ethics panel finds Rep. Cuellar accepted \"impermissible gifts\"",
+     "summary": "A subcommittee recommended that the Texas Democrat be censured and fined more than $600,000.",
+     "pubDate": "2026-12-16T19:53:50.000Z",
+     "link": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/"
+    },
+    {
      "title": "Woman fired over Charlie Kirk posts reaches $400,000 settlement",
      "summary": "Pam Owens, 79, was among many people who lost their jobs or faced other backlash due to comments or posts they made in the wake of Kirk's death.",
      "pubDate": "2026-12-16T19:39:32.000Z",
@@ -133,24 +151,6 @@
      "summary": "A bipartisan group of four state attorneys general sued Anthropic, OpenAI and others on Wednesday seeking to block development of \"high-risk\" AI models until they're verifiably safe. CBS News' Nicole Sganga reports.",
      "pubDate": "2026-12-16T19:10:03.000Z",
      "link": "https://www.cbsnews.com/video/4-states-sue-ai-companies-to-block-out-of-control-models/"
-    },
-    {
-     "title": "Trump says he believes Putin wants to make a deal to end Ukraine war, Zelenskyy does not",
-     "summary": "President Trump on Tuesday said he believed Russian President Vladimir Putin wants to make a deal to end the war in Ukraine, but that he doesn't believe Ukrainian President Volodymyr Zelenskyy wants to make a deal. CBS News' Weijia Jiang reports.",
-     "pubDate": "2026-12-16T18:58:58.000Z",
-     "link": "https://www.cbsnews.com/video/trump-says-putin-wants-to-make-a-deal-to-end-ukraine-war-zelenskyy-does-not/"
-    },
-    {
-     "title": "Google to pay $1 billion over kids' privacy, offer AI-free search",
-     "summary": "The search giant will let students use Google Search without AI, after previously saying schools opting out of AI would lose the search function.",
-     "pubDate": "2026-12-16T18:32:56.000Z",
-     "link": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
-    },
-    {
-     "title": "A timeline of the Karen Read case",
-     "summary": "Here's a look at how events have unfolded in the Karen Read case.",
-     "pubDate": "2026-12-16T18:28:14.000Z",
-     "link": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/"
     }
    ]
   },
@@ -179,16 +179,10 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQlk0TmZrMWdSc25YOFhITldlNU5uSWJiTEVrRE13YlNlWXUzQWZjbTNjcGxxdzNIQTFPSnEzSHFvRTlwckx0bmliaUUycFR4ajJ2amw1Z0lOOHVENkJsdV9YdUJfWk9Zak40ZGI2LVFiV3E0a1V3aldkcXpfVTV0WnhNckZwa2hnanYyQnJFNTEyZnBmVUtDSXdFTWdLQ1hZdXltWHZaZmExLVU?oc=5"
     },
     {
-     "title": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
+     "title": "2027 SEC football schedules - Team-by-team listings",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T16:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVRic2lKYld5YXBjT2JBaHdfR3BjQUUwaHlwbHp6WkpDQmN4VzBEQ1RnTVRZaE9ISjNzNGQ1NFB6VGYzb09sU2o2UTN4TkdkN21kRXF1Tm5hQkJzWlZRSDFMS0UwQ0o3N3dGcDFEV28xcUk2MFBKdlNIVWFqVVpzakVjcmtId2tPM3Jac3R6RWxzZ1kySWxkV3R4dGpIRGx2b3N0TE9reWU0QVRsSkNobEtQdDdEZHlOVnJBbGxvWQ?oc=5"
-    },
-    {
-     "title": "Cardinals exec suspended for violating gambling policy to be charged",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T17:28:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc3FWMWpxNW9YMzNSaXZrMTFCOGlXUVFZLUhfdFR4Smd6NjFBMG5BVkZXelZwTFBBbTZmWnQ3UUVOUm56TlB5TS1sWm53NUhiZlVnVVN6V3hFWVVmZ0laVTBUNkk4Qklra09KUWNNUGJ3TXl4ajNZSmVFcVlXazVzZjkzT1lsTllrQ3l6MVlWbHJKRDh6WFpaU3BEbw?oc=5"
+     "pubDate": "2026-12-16T19:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGF4VnpjX2tIOFNjbUNIS2JReVAyajVKMXFJRXZSR3IyS1ZWVDBiS24yakxWRUN1dW1CQ3hoTnkwXzhPZFJSU19BMks1ZjhIYlFFUm5jS2VnaHp4YzdhQ3REc2F2Z0NjdEwzdzlNYU5DSy1tUk1seldIcE5XU1ZZVC13cGZMWFMwN0JhZ2xUX1RuOTE2NGhMcVhYcmJpZkZ2LUNtd21Oaw?oc=5"
     },
     {
      "title": "VCU band director uses CPR to resuscitate building staffer",
@@ -197,16 +191,22 @@
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNjcxajI5ME95T0xEd2dJaVJIT3NHdUtWamtIemVCNHlTQlNsb2RIX09qUmFibUJKNjNuQ0RRbXlURG9yenFXaEFzc2loaHFmVHljTDlJampPRFlqX0xuaGxTTzVud0dSbkp2OG03czNVckl5LVppbm55MVVSY2dKMmp6bjNQOFF4UzlGYjNrVU1DbnIwWUhxdkVHVmlGMV9IRmhCTFMxUDFyblBUdTB6NjFud3ptVTk1TkFmaA?oc=5"
     },
     {
+     "title": "Cardinals exec suspended for violating gambling policy to be charged",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T17:28:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc3FWMWpxNW9YMzNSaXZrMTFCOGlXUVFZLUhfdFR4Smd6NjFBMG5BVkZXelZwTFBBbTZmWnQ3UUVOUm56TlB5TS1sWm53NUhiZlVnVVN6V3hFWVVmZ0laVTBUNkk4Qklra09KUWNNUGJ3TXl4ajNZSmVFcVlXazVzZjkzT1lsTllrQ3l6MVlWbHJKRDh6WFpaU3BEbw?oc=5"
+    },
+    {
+     "title": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T16:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVRic2lKYld5YXBjT2JBaHdfR3BjQUUwaHlwbHp6WkpDQmN4VzBEQ1RnTVRZaE9ISjNzNGQ1NFB6VGYzb09sU2o2UTN4TkdkN21kRXF1Tm5hQkJzWlZRSDFMS0UwQ0o3N3dGcDFEV28xcUk2MFBKdlNIVWFqVVpzakVjcmtId2tPM3Jac3R6RWxzZ1kySWxkV3R4dGpIRGx2b3N0TE9reWU0QVRsSkNobEtQdDdEZHlOVnJBbGxvWQ?oc=5"
+    },
+    {
      "title": "Texas Tech board chair says Castellanos is 'going to play'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T15:35:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzk1SUpCMmJ1WjhQNEI0a3Nib3U5SEpqblNSbWlUNDBzUEI4ZEJHX1lNZkNrV2ZISkxpbTZZMzQzREFSZEdUUzA5MlBPYURNUElFV0RoOXZWZWdnWnRxeUJSalFVMlU2dy1rR01sc2ktTVNXLVRHdHplNXN3VGJlTXg2VjN0STlvcnNPZ1ZjTVBKMTZqNVZHam91WnlrUFZOc0M1UHV4WkFGT2g1?oc=5"
-    },
-    {
-     "title": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T15:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGljMS1jOU5ORVpLa3dRSjJQT1ZEbEpneGl0Wllsa0pMRmV3NnRPb1pqUkF3Z09GWUozdjQ2VmpMY3JUVGlhMDRlSlNWYklkelhJbzlkWGEtM2pjb2ZFaWZmbGNfRjBTU0xYSW9NNGZ4TlY5OGE0SjJrczFoZnctSnJaOTBHNnVNX1Mwc2VUcEFKbFJKTFp4WU9zWjNBdHg4eTdKd09B?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Illegal immigrant Lyft driver accused of raping passenger was released into US under Biden admin, DHS says",
-     "summary": "ICE has lodged a detainer against an illegal immigrant accused of raping a victim he picked up while working as a Lyft driver.",
-     "pubDate": "2026-12-16T19:32:57.000Z",
-     "link": "https://www.foxnews.com/politics/illegal-immigrant-lyft-driver-accused-raping-passenger-released-us-biden-admin-dhs"
+     "title": "Texas teacher arrested for allegedly using police-style lights to stop 17-year-old driver",
+     "summary": "Stephanie Norman allegedly used police lights on a Dodge Challenger to stop a teen in The Woodlands before the 17-year-old called 911, deputies say.",
+     "pubDate": "2026-12-16T20:22:39.000Z",
+     "link": "https://www.foxnews.com/us/texas-teacher-arrested-allegedly-using-police-style-lights-stop-17-year-old-driver"
     },
     {
-     "title": "Trump administration sues Houston Mayor John Whitmire over executive order limiting ICE cooperation",
-     "summary": "The Trump administration sues Houston and Mayor John Whitmire, claiming an executive order limiting HPD cooperation with ICE conflicts with federal law.",
-     "pubDate": "2026-12-16T19:32:17.000Z",
-     "link": "https://www.foxnews.com/politics/trump-administration-sues-houston-mayor-john-whitmire-executive-order-limiting-ice-cooperation"
+     "title": "Pathetic wannabe broadcaster Mark Jones calls Caitlin Clark an 'overrated coach killer'",
+     "summary": "Mark Jones mocked Caitlin Clark as a \"coach killer\" on Bluesky after the Indiana Fever fired Stephanie White, but the narrative falls apart on history.",
+     "pubDate": "2026-12-16T20:15:44.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/pathetic-wannabe-broadcaster-mark-jones-calls-caitlin-clark-overrated-coach-killer"
     },
     {
-     "title": "Charles Barkley bends a knee to 'bitter women' on 'The View' after heated back-and-forth",
-     "summary": "Charles Barkley sent Sunny Hostin a groveling text after calling \"The View\" women bitter, but she's rejecting his \"little lame-ass apology\" on air.",
-     "pubDate": "2026-12-16T19:31:01.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/charles-barkley-bends-knee-bitter-women-view-heated-back-forth"
+     "title": "UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy",
+     "summary": "Outgoing UN Secretary-General António Guterres declined to condemn Francesca Albanese over remarks the U.S. calls antisemitic, defending his own record.",
+     "pubDate": "2026-12-16T20:09:56.000Z",
+     "link": "https://www.foxnews.com/world/un-chiefs-farewell-presser-puts-him-defensive-over-officials-antisemitism-controversy"
     },
     {
-     "title": "More than 12M visas issued without interviews or fingerprints under pandemic-era policy, watchdog finds",
-     "summary": "A watchdog report says the Biden White House eased visa rules despite warnings, allowing 12 million nonimmigrant visas without interviews or fingerprints.",
-     "pubDate": "2026-12-16T19:24:07.000Z",
-     "link": "https://www.foxnews.com/politics/more-than-12m-visas-issued-without-interviews-fingerprints-under-pandemic-era-policy-watchdog-finds"
+     "title": "DAVID MARCUS: These 6 factions will decide if the MAGA movement lives or dies",
+     "summary": "Five years after Joe Biden's win, midterm disaster has the Republican Party's six MAGA factions facing a rift over foreign policy between Rubio and Vance.",
+     "pubDate": "2026-12-16T19:52:58.000Z",
+     "link": "https://www.foxnews.com/opinion/david-marcus-6-factions-decide-maga-movement-lives-dies"
     },
     {
-     "title": "Are retailers using your data to charge you more?",
-     "summary": "Surveillance pricing expert Lindsay Owens of Groundwork Collaborative explains how your browsing history and location may shape the prices you see online.",
-     "pubDate": "2026-12-16T19:10:49.000Z",
-     "link": "https://www.foxnews.com/tech/retailers-using-your-data-charge-you-more"
+     "title": "Fans pounce on Ex-NBA player after his Victor Wembanyama take backfires spectacularly",
+     "summary": "Kendrick Perkins said Victor Wembanyama doesn't close games, but hours later the San Antonio Spurs star dropped 39 points and dominated the fourth quarter.",
+     "pubDate": "2026-12-16T19:50:16.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/fans-pounce-ex-nba-player-victor-wembanyama-take-backfires-spectacularly"
     },
     {
-     "title": "2026 edition of Army-Navy rivalry becomes second-most-watched game in series since 1990",
-     "summary": "The Army-Navy Game drew 8.5 million viewers, its second-highest audience since 1990, as patriotism and pride outshone the NIL era of college football.",
-     "pubDate": "2026-12-16T19:10:35.000Z",
-     "link": "https://www.foxnews.com/sports/2026-edition-army-navy-rivalry-becomes-second-most-watched-game-series-since-1990"
+     "title": "Socialist councilman under fire over Pledge of Allegiance move right after taking office: 'Just the beginning'",
+     "summary": "Newly sworn-in Burbank City Councilmember Nolan Southerland faced pushback after staying seated during the Pledge of Allegiance at his first meeting.",
+     "pubDate": "2026-12-16T19:45:02.000Z",
+     "link": "https://www.foxnews.com/politics/socialist-councilman-fire-pledge-allegiance-move-taking-office-just-beginning"
     }
    ]
   },
@@ -275,6 +275,12 @@
    ],
    "items": [
     {
+     "title": "Texas teacher arrested for allegedly using police-style lights to stop 17-year-old driver",
+     "summary": "Stephanie Norman allegedly used police lights on a Dodge Challenger to stop a teen in The Woodlands before the 17-year-old called 911, deputies say.",
+     "pubDate": "2026-12-16T20:22:39.000Z",
+     "link": "https://www.foxnews.com/us/texas-teacher-arrested-allegedly-using-police-style-lights-stop-17-year-old-driver"
+    },
+    {
      "title": "Treasury sanctions massive alleged Caribbean cocaine network located 50 miles from US shore",
      "summary": "The Treasury Department sanctioned 17 people and 6 companies in a Bahamas network accused of smuggling 15,000 kilograms of cocaine into the U.S. yearly.",
      "pubDate": "2026-12-16T18:38:20.000Z",
@@ -287,8 +293,8 @@
      "link": "https://www.foxnews.com/us/nypd-detectives-union-backs-proposal-add-580-officers-ranks-after-jacky-liang-killing"
     },
     {
-     "title": "Child of Chinese illegal immigrants in US custody in connection to attempted bombing at Air Force base",
-     "summary": "Alen Zheng, accused of planting a homemade explosive at MacDill Air Force Base, reportedly was booked into the Pinellas County Jail in Florida.",
+     "title": "Son of Chinese illegal immigrants accused of targeting US military base faces decades behind bars",
+     "summary": "Alen Zheng, accused of attempting to bomb MacDill Air Force Base, is back in U.S. custody after being expelled from China, federal authorities announced.",
      "pubDate": "2026-12-16T17:50:00.000Z",
      "link": "https://www.foxnews.com/us/child-chinese-illegal-immigrants-us-custody-connection-attempted-bombing-air-force-base"
     },
@@ -303,12 +309,6 @@
      "summary": "Adva Lavie, the influencer once known as Mia Ventura, posed as a girlfriend on dating apps to burglarize homes across Los Angeles and Beverly Hills.",
      "pubDate": "2026-12-16T16:34:43.000Z",
      "link": "https://www.foxnews.com/us/model-sent-prison-burglarizing-homes-sugar-daddies-younger-women-dating-apps"
-    },
-    {
-     "title": "US special forces soldier admits winning $400K on Polymarket on Maduro, says it was a 'bet on my own life'",
-     "summary": "A U.S. Army soldier involved in the operation and capture of Venezuelan President Nicolás Maduro faces multiple charges and up to 60 years in prison.",
-     "pubDate": "2026-12-16T16:20:52.000Z",
-     "link": "https://www.foxnews.com/us/us-special-forces-soldier-admits-winning-400k-polymarket-maduro-bet-own-life"
     }
    ]
   },
@@ -441,16 +441,10 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQlk0TmZrMWdSc25YOFhITldlNU5uSWJiTEVrRE13YlNlWXUzQWZjbTNjcGxxdzNIQTFPSnEzSHFvRTlwckx0bmliaUUycFR4ajJ2amw1Z0lOOHVENkJsdV9YdUJfWk9Zak40ZGI2LVFiV3E0a1V3aldkcXpfVTV0WnhNckZwa2hnanYyQnJFNTEyZnBmVUtDSXdFTWdLQ1hZdXltWHZaZmExLVU?oc=5"
     },
     {
-     "title": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
+     "title": "2027 SEC football schedules - Team-by-team listings",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T16:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVRic2lKYld5YXBjT2JBaHdfR3BjQUUwaHlwbHp6WkpDQmN4VzBEQ1RnTVRZaE9ISjNzNGQ1NFB6VGYzb09sU2o2UTN4TkdkN21kRXF1Tm5hQkJzWlZRSDFMS0UwQ0o3N3dGcDFEV28xcUk2MFBKdlNIVWFqVVpzakVjcmtId2tPM3Jac3R6RWxzZ1kySWxkV3R4dGpIRGx2b3N0TE9reWU0QVRsSkNobEtQdDdEZHlOVnJBbGxvWQ?oc=5"
-    },
-    {
-     "title": "Cardinals exec suspended for violating gambling policy to be charged",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T17:28:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc3FWMWpxNW9YMzNSaXZrMTFCOGlXUVFZLUhfdFR4Smd6NjFBMG5BVkZXelZwTFBBbTZmWnQ3UUVOUm56TlB5TS1sWm53NUhiZlVnVVN6V3hFWVVmZ0laVTBUNkk4Qklra09KUWNNUGJ3TXl4ajNZSmVFcVlXazVzZjkzT1lsTllrQ3l6MVlWbHJKRDh6WFpaU3BEbw?oc=5"
+     "pubDate": "2026-12-16T19:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGF4VnpjX2tIOFNjbUNIS2JReVAyajVKMXFJRXZSR3IyS1ZWVDBiS24yakxWRUN1dW1CQ3hoTnkwXzhPZFJSU19BMks1ZjhIYlFFUm5jS2VnaHp4YzdhQ3REc2F2Z0NjdEwzdzlNYU5DSy1tUk1seldIcE5XU1ZZVC13cGZMWFMwN0JhZ2xUX1RuOTE2NGhMcVhYcmJpZkZ2LUNtd21Oaw?oc=5"
     },
     {
      "title": "VCU band director uses CPR to resuscitate building staffer",
@@ -459,16 +453,22 @@
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNjcxajI5ME95T0xEd2dJaVJIT3NHdUtWamtIemVCNHlTQlNsb2RIX09qUmFibUJKNjNuQ0RRbXlURG9yenFXaEFzc2loaHFmVHljTDlJampPRFlqX0xuaGxTTzVud0dSbkp2OG03czNVckl5LVppbm55MVVSY2dKMmp6bjNQOFF4UzlGYjNrVU1DbnIwWUhxdkVHVmlGMV9IRmhCTFMxUDFyblBUdTB6NjFud3ptVTk1TkFmaA?oc=5"
     },
     {
+     "title": "Cardinals exec suspended for violating gambling policy to be charged",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T17:28:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc3FWMWpxNW9YMzNSaXZrMTFCOGlXUVFZLUhfdFR4Smd6NjFBMG5BVkZXelZwTFBBbTZmWnQ3UUVOUm56TlB5TS1sWm53NUhiZlVnVVN6V3hFWVVmZ0laVTBUNkk4Qklra09KUWNNUGJ3TXl4ajNZSmVFcVlXazVzZjkzT1lsTllrQ3l6MVlWbHJKRDh6WFpaU3BEbw?oc=5"
+    },
+    {
+     "title": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T16:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVRic2lKYld5YXBjT2JBaHdfR3BjQUUwaHlwbHp6WkpDQmN4VzBEQ1RnTVRZaE9ISjNzNGQ1NFB6VGYzb09sU2o2UTN4TkdkN21kRXF1Tm5hQkJzWlZRSDFMS0UwQ0o3N3dGcDFEV28xcUk2MFBKdlNIVWFqVVpzakVjcmtId2tPM3Jac3R6RWxzZ1kySWxkV3R4dGpIRGx2b3N0TE9reWU0QVRsSkNobEtQdDdEZHlOVnJBbGxvWQ?oc=5"
+    },
+    {
      "title": "Texas Tech board chair says Castellanos is 'going to play'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T15:35:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzk1SUpCMmJ1WjhQNEI0a3Nib3U5SEpqblNSbWlUNDBzUEI4ZEJHX1lNZkNrV2ZISkxpbTZZMzQzREFSZEdUUzA5MlBPYURNUElFV0RoOXZWZWdnWnRxeUJSalFVMlU2dy1rR01sc2ktTVNXLVRHdHplNXN3VGJlTXg2VjN0STlvcnNPZ1ZjTVBKMTZqNVZHam91WnlrUFZOc0M1UHV4WkFGT2g1?oc=5"
-    },
-    {
-     "title": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T15:14:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGljMS1jOU5ORVpLa3dRSjJQT1ZEbEpneGl0Wllsa0pMRmV3NnRPb1pqUkF3Z09GWUozdjQ2VmpMY3JUVGlhMDRlSlNWYklkelhJbzlkWGEtM2pjb2ZFaWZmbGNfRjBTU0xYSW9NNGZ4TlY5OGE0SjJrczFoZnctSnJaOTBHNnVNX1Mwc2VUcEFKbFJKTFp4WU9zWjNBdHg4eTdKd09B?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
+     "title": "Anthony Richardson: I want to show I can be the Colts' franchise quarterback",
+     "summary": "\"I love Indy, I love the support I get from the fans and everybody in the building. I love it here and hopefully they appreciate me being here,\" Richardson said.",
+     "pubDate": "2026-12-16T20:06:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-i-want-to-show-i-can-be-the-colts-franchise-quarterback"
+    },
+    {
+     "title": "Jaycee Horn limited in return to Panthers practice",
+     "summary": "Panthers head coach Dave Canales said earlier this week that cornerback Jaycee Horn would return to practice and Horn's first day back on the field was Wednesday.",
+     "pubDate": "2026-12-16T19:58:24.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaycee-horn-limited-in-return-to-panthers-practice"
+    },
+    {
+     "title": "Baker Mayfield: Bucky Irving's more than a teammate, I'll support him no matter what",
+     "summary": "Irving was excused from the team's practice on Wednesday.",
+     "pubDate": "2026-12-16T20:04:58.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-bucky-irvings-more-than-a-teammate-ill-support-him-no-matter-what"
+    },
+    {
      "title": "Parker Washington will fully participate in practice this week",
      "summary": "The Jaguars are getting closer to having a key offensive piece back in the lineup.",
      "pubDate": "2026-12-16T19:37:46.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-will-fully-participate-in-practice-this-week"
-    },
-    {
-     "title": "Lions sign Kelvin Beachum, Chris Hubbard to their active roster",
-     "summary": "The Lions have had a run of injuries at offensive tackle recently and the team has added a pair of veterans to help fill out the group.",
-     "pubDate": "2026-12-16T19:30:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-sign-kelvin-beachum-chris-hubbard-to-their-active-roster"
-    },
-    {
-     "title": "Kedon Slovis will start for Cardinals in Week 15 vs. Jets",
-     "summary": "Coming out of their bye week, the Cardinals are sticking with the proverbial hot hand at quarterback.",
-     "pubDate": "2026-12-16T19:09:14.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-will-start-for-cardinals-in-week-15-vs-jets"
-    },
-    {
-     "title": "Chapter Sixty-seven",
-     "summary": "The wheels of the plane skidded against the runway in Pittsburgh.",
-     "pubDate": "2026-12-16T19:04:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty-seven"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Parker Washington will fully participate in practice this week",
-     "summary": "The Jaguars are getting closer to having a key offensive piece back in the lineup.",
-     "pubDate": "2026-12-16T19:37:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-will-fully-participate-in-practice-this-week"
+     "title": "Ravens to figure out this week if Trey Hendrickson will return this season",
+     "summary": "Ravens linebacker Trey Hendrickson remained out of practice on Wednesday and head coach Jesse Minter didn't rule out the possibility that his season is over later in the day.",
+     "pubDate": "2026-12-16T20:26:25.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-to-figure-out-this-week-if-trey-hendrickson-will-return-this-season"
     },
     {
-     "title": "Lions sign Kelvin Beachum, Chris Hubbard to their active roster",
-     "summary": "The Lions have had a run of injuries at offensive tackle recently and the team has added a pair of veterans to help fill out the group.",
-     "pubDate": "2026-12-16T19:30:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-sign-kelvin-beachum-chris-hubbard-to-their-active-roster"
+     "title": "Anthony Richardson: I want to show I can be the Colts' franchise quarterback",
+     "summary": "\"I love Indy, I love the support I get from the fans and everybody in the building. I love it here and hopefully they appreciate me being here,\" Richardson said.",
+     "pubDate": "2026-12-16T20:06:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-i-want-to-show-i-can-be-the-colts-franchise-quarterback"
     },
     {
-     "title": "Kedon Slovis will start for Cardinals in Week 15 vs. Jets",
-     "summary": "Coming out of their bye week, the Cardinals are sticking with the proverbial hot hand at quarterback.",
-     "pubDate": "2026-12-16T19:09:14.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-will-start-for-cardinals-in-week-15-vs-jets"
+     "title": "Jaycee Horn limited in return to Panthers practice",
+     "summary": "Panthers head coach Dave Canales said earlier this week that cornerback Jaycee Horn would return to practice and Horn's first day back on the field was Wednesday.",
+     "pubDate": "2026-12-16T19:58:24.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaycee-horn-limited-in-return-to-panthers-practice"
     },
     {
-     "title": "Chapter Sixty-seven",
-     "summary": "The wheels of the plane skidded against the runway in Pittsburgh.",
-     "pubDate": "2026-12-16T19:04:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty-seven"
+     "title": "Baker Mayfield: Bucky Irving's more than a teammate, I'll support him no matter what",
+     "summary": "Irving was excused from the team's practice on Wednesday.",
+     "pubDate": "2026-12-16T20:04:58.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-bucky-irvings-more-than-a-teammate-ill-support-him-no-matter-what"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "NFL Week 15 odds, picks: Why the Browns and Panthers are worth backing as underdogs",
-     "summary": "Underdog bettors finally caught a break last week. Here are two opportunities to build on that momentum.",
-     "pubDate": "2026-12-16T19:42:08.000Z",
-     "link": "https://sports.yahoo.com/nfl/betting/article/nfl-week-15-odds-picks-why-the-browns-and-panthers-are-worth-backing-as-underdogs-194208636.html"
+     "title": "Greg Olsen implies he's interested in replacing Troy Aikman on 'Monday Night Football'",
+     "summary": "Greg Olsen is considered the favorite to succeed Troy Aikman at ESPN.",
+     "pubDate": "2026-12-16T20:17:53.000Z",
+     "link": "https://sports.yahoo.com/nfl/article/greg-olsen-implies-hes-interested-in-replacing-troy-aikman-on-monday-night-football-201753459.html"
     },
     {
-     "title": "Packers expected to turn to Carrington Valentine at CB after Brandon Cisse injury",
-     "summary": "The Packers are turning to veteran Carrington Valentine at cornerback after losing rookie Brandon Cisse to injury.",
-     "pubDate": "2026-12-16T19:39:58.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/packers-expected-turn-carrington-valentine-193958899.html"
+     "title": "Pitt volleyball star Olivia Babcock calls out ugly rise in online hate during tournament",
+     "summary": "Pitt volleyball star Olivia Babcock dropped an important statement about the unnecessary rise in online hate surrounding the NCAA tournament.",
+     "pubDate": "2026-12-16T20:16:51.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/pitt-volleyball-star-olivia-babcock-201651206.html"
     },
     {
-     "title": "3 reasons why Dan Campbell is confident despite mounting Detroit Lions injuries",
-     "summary": "Lions coach Dan Campbell gave three reasons why he’s not discouraged by the mounting injuries.",
-     "pubDate": "2026-12-16T19:38:45.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/3-reasons-why-dan-campbell-193845842.html"
+     "title": "Which Power Four Basketball Players Deserve More Recognition?",
+     "summary": "With the college basketball season well underway, several players across the nation’s power conferences have emerged as stars. These four players have exceeded preseason expectations and established themselves as some of the best in their conferences. Whether it’s a returning player who took a big leap from last season or a transfer who has thrived […] The post Which Power Four Basketball Players…",
+     "pubDate": "2026-12-16T20:15:44.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/power-four-basketball-players-deserve-201544130.html"
     },
     {
-     "title": "Jaguars get exciting 'full go' update on Parker Washington on return from injury",
-     "summary": "The Jaguars' No. 1 WR appears to be heading in the right direction for Week 15.",
-     "pubDate": "2026-12-16T19:37:11.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/jaguars-exciting-full-parker-washington-193711597.html"
+     "title": "Jake Dickert’s Father Makes Feelings Clear on Son’s Abrupt $64M Michigan Move From Wake Forest",
+     "summary": "Jake Dickert’s move from Wake Forest to Michigan is a big step in a career that took him through 10 different stops before landing at one of the biggest programs in college football. For his father, Jeff, it means much more than that.",
+     "pubDate": "2026-12-16T20:11:40.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/jake-dickert-father-makes-feelings-201140891.html"
     },
     {
-     "title": "Packers signing rookie TE Tanner Arkin off Patriots practice squad",
-     "summary": "The Packers are adding help at tight end, signing rookie Tanner Arkin off the Patriots practice squad.",
-     "pubDate": "2026-12-16T19:36:28.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/packers-signing-rookie-te-tanner-193628780.html"
+     "title": "Texas A&M volleyball commit Maya Ogbogu to reclassify to 2027",
+     "summary": "Texas A&M volleyball commit Maya Ogbogu, the nation's top 2028 prospect, will reportedly join the Aggies a year earlier than expected.",
+     "pubDate": "2026-12-16T20:11:15.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/texas-m-volleyball-commit-maya-201115808.html"
     },
     {
-     "title": "49ers are odds on favorites to reach key feat for 1st time since 1994",
-     "summary": "The 49ers are hoping to accomplish a feat no NFL team has done in over 30 years.",
-     "pubDate": "2026-12-16T19:36:21.000Z",
-     "link": "https://sports.yahoo.com/betting/articles/49ers-odds-favorites-reach-key-193621212.html"
+     "title": "Darren Waller did not practice on Wednesday",
+     "summary": "Darren Waller misses practice to start the week for the Panthers.",
+     "pubDate": "2026-12-16T20:11:02.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/darren-waller-did-not-practice-201102737.html"
     }
    ]
   }
