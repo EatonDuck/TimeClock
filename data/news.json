@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T23:26:33.875Z",
+ "generatedAt": "2026-12-16T23:57:39.426Z",
  "feeds": [
   {
    "source": "ABC",
@@ -78,10 +78,10 @@
      "link": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427"
     },
     {
-     "title": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
-     "summary": "A woman has reached a $400,000 legal settlement with Tennessee officials after she was fired over her social media posts about Charlie Kirk",
-     "pubDate": "2026-12-16T15:51:14.000Z",
-     "link": "https://abcnews.com/US/wireStory/tennessee-woman-fired-state-charlie-kirk-posts-reaches-138974896"
+     "title": "Federal prosecutors use anti-terror law to combat transit violence",
+     "summary": "U.S. prosecutors have used an anti-terrorism law passed after the 9/11 attacks to bring charges this week against two people accused of violent acts on New York City’s subway system",
+     "pubDate": "2026-12-16T23:34:37.000Z",
+     "link": "https://abcnews.com/US/wireStory/after-subway-killing-federal-prosecutors-anti-terror-law-138989113"
     },
     {
      "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
@@ -96,10 +96,10 @@
      "link": "https://abcnews.com/US/wireStory/ohio-democrat-sherrod-brown-sworn-office-cutting-gops-138937324"
     },
     {
-     "title": "Virginia Democrats, celebrating earlier role in 2028 primary, plan major events to draw candidates",
-     "summary": "Virginia Democrats are expanding the slate and ambition of next year’s political programming as their party expects the state’s voters to play a more decisive role in the 2028 presidential primary",
-     "pubDate": "2026-12-15T12:53:26.000Z",
-     "link": "https://abcnews.com/US/wireStory/virginia-democrats-celebrating-earlier-role-2028-primary-plan-138935230"
+     "title": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
+     "summary": "A woman has reached a $400,000 legal settlement with Tennessee officials after she was fired over her social media posts about Charlie Kirk",
+     "pubDate": "2026-12-16T15:51:14.000Z",
+     "link": "https://abcnews.com/US/wireStory/tennessee-woman-fired-state-charlie-kirk-posts-reaches-138974896"
     }
    ]
   },
@@ -117,6 +117,24 @@
    ],
    "items": [
     {
+     "title": "Kushner, Witkoff meet with Russian and Ukrainian officials on second day of prisoner swap",
+     "summary": "U.S. envoys Jared Kushner and Steve Witkoff met Wednesday with leaders of both Ukraine and Russia for the second day of a large prisoner swap. CBS News' Charlie D'Agata has more.",
+     "pubDate": "2026-12-16T23:39:05.000Z",
+     "link": "https://www.cbsnews.com/video/kushner-witkoff-meet-with-russian-and-ukrainian-officials-on-second-day-of-prisoner-swap/"
+    },
+    {
+     "title": "Final day for Trump to sign or veto Epstein files bill",
+     "summary": "It's the last day for President Trump to either sign or veto the new Epstein files bill passed by Congress. CBS News' Ed O'Keefe has more.",
+     "pubDate": "2026-12-16T23:33:34.000Z",
+     "link": "https://www.cbsnews.com/video/final-day-for-trump-to-sign-or-veto-epstein-files-bill/"
+    },
+    {
+     "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
+     "summary": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
+     "pubDate": "2026-12-16T23:27:39.000Z",
+     "link": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/"
+    },
+    {
      "title": "Previewing Lutnick's Capitol Hill testimony over Nvidia",
      "summary": "Commerce Secretary Howard Lutnick will testify Thursday before the Senate Banking Committee about his own ties to Nvidia and Nvidia-linked companies.",
      "pubDate": "2026-12-16T23:18:55.000Z",
@@ -133,24 +151,6 @@
      "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
      "pubDate": "2026-12-16T23:18:44.000Z",
      "link": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
-    },
-    {
-     "title": "Pilot of missing NH plane believed to have left country",
-     "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-     "pubDate": "2026-12-16T22:48:47.000Z",
-     "link": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/"
-    },
-    {
-     "title": "Details on new reporting that Jensen Huang admitted to sex with other foreign nationals",
-     "summary": "The New York Times reports that Jensen Huang testified last week to the House Intelligence Committee that he had \"sex with more foreign nationals than he had previously acknowledged.\" CBS News' Major Garrett and Kelly O'Grady have more.",
-     "pubDate": "2026-12-16T22:47:35.000Z",
-     "link": "https://www.cbsnews.com/video/details-on-new-reporting-that-jensen-huang-admited-to/"
-    },
-    {
-     "title": "Alaska closes probe into 2 Dan Sullivans, finding no evidence of crime",
-     "summary": "Alaska law enforcement officials found no evidence of criminal wrongdoing after a weekslong investigation into how two people with the same name ended up on the ballot in the state's Senate election.",
-     "pubDate": "2026-12-16T22:44:28.000Z",
-     "link": "https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/"
     }
    ]
   },
@@ -179,10 +179,10 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmNJZHUxWGNhN2YzV0dscnZVdDg3OVdYTjhUX3VScGRCYmpialJ4WENUX0U2d2hpMDMyTU5aSlNSUWoyX0pIcnBNaVZDWXNTOEswR0ZkRUJmelpvN1g3RUtpVkZTd2RBZXJESWlNd3dsMEQ1ck9hNWxwSHR1ejZFcWFiMHllbVlidEtuQmxCYWRfS016SG92aTZMdGIxSW13U202eWstUkVwNjZyaENCR3JCSk4?oc=5"
     },
     {
-     "title": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+     "title": "Sources - NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T20:39:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1ozekhuaC0yR0s4U2txT2NUUTh0WmhZRHhKUUhOeHlEZk93Sks2N1BCU091R19zVERERjYzVnFDZnpzUUNZS0hkcC1kbks3UWlZdU1UMFdKRERjczlEazZhb3A3bVV2MmYwSDhTTnJxXzZQZENyeldPaVdOTE9lSTNVNnhfLTg3bGc?oc=5"
+     "pubDate": "2026-12-16T21:02:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYkM4alNGTllaRHVJeF9DS3pCS0J2MHQ2ZUw5dVFhVjB5NXVza2VQNHh2TkxucnVZejQxUjVpenh0N3gyeVQ2WTlxcXJjU19KNUlyZ0liVTZ0Q09TbVRsTnpOYkxpa25XT1hEb1JMa09jcjFCeTVrWW4xQ0pTbWRzMTgwbG8zcDRMWlhXTThsYUNxdEszZjVfRXJPNTZ3clpmRUJBOEwtREZFWFll?oc=5"
     },
     {
      "title": "ESPN Sources: The NBA is expected to award the Las Vegas...",
@@ -191,16 +191,16 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50QnFvZ3V5Um9nMXo0ZzBKWHdpQVRzWm8wM0prWlRhM1pGTWVlaHZwSWpjWFpocVJmRV9Ra3RzV01OejRkUktJLXhsM09BRzdCc1RLU09TaFR5ZmVhd2VCZDNxVXFTRnRaUU51dmdR?oc=5"
     },
     {
-     "title": "2027 SEC football schedules - Team-by-team listings",
+     "title": "Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T19:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGF4VnpjX2tIOFNjbUNIS2JReVAyajVKMXFJRXZSR3IyS1ZWVDBiS24yakxWRUN1dW1CQ3hoTnkwXzhPZFJSU19BMks1ZjhIYlFFUm5jS2VnaHp4YzdhQ3REc2F2Z0NjdEwzdzlNYU5DSy1tUk1seldIcE5XU1ZZVC13cGZMWFMwN0JhZ2xUX1RuOTE2NGhMcVhYcmJpZkZ2LUNtd21Oaw?oc=5"
+     "pubDate": "2026-12-16T22:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV2FnWXBrVUI2dVRUdHUtSURWRVhSUElxdm1Gb3o0YWlvWXRrLUsteElLdzRCUEFSLVA2M2ROcGFQZnZHa0VYb3BvaDdWb21hY2pkYnN2aGV1Q3BNTEVYb2kyNjdOSFFkVWVTZld4VTRkeFNPbEdfNzdQblNxcVNGakkyM2dyV0pQQXZsSlBHM0hCTWhud1c2RWhDNXFNc1U4bHgw?oc=5"
     },
     {
-     "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
+     "title": "Liverpool 4-2 Bournemouth (Dec 16, 2026) Game Analysis",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T19:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnJzOEJyR2U0YmVwQXNLSlZzZVBXUWRuOHZsRTVyN0FpWXkyRmpxTGpOcVg5WnN2OXBrbFdwWlF1Y0ZFaGhZRmxLS3JJM1h4TWF0angxanZ1YlBZSkd5ZS15SGJGaGtpam1LZ2RPaVlvNDNRdVFSZTBrbUpLQS1SRDNLX1lmTExkVkFZT0VLTUo2dkxucnlzbmdBMTJod0p6MzNjT0JsWjY0dExxbGJPcQ?oc=5"
+     "pubDate": "2026-12-16T22:37:11.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pZS1uUnBxNlF5eWxYd3dISEdHOERlRklCNTNZQzZsMlFJT1NVUXlfVl9fdUtHcW9uNWVfMFNpODJTQ1BJc0NtRFdPRHgwS2M1TThPT3Vxak40LWhmY0Zsd2JXRQ?oc=5"
     },
     {
      "title": "Cristiano Ronaldo 9 goals away from 1,000 after scoring brace in Al Nassr win",
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
+     "title": "Biden-era abortion pill rules under scrutiny as study finds pregnancy-loss death rate surged nearly 50%",
+     "summary": "An Ethics and Public Policy Center analysis of Centers for Disease Control and Prevention data claims ectopic pregnancy deaths surged 63% after mifepristone dispensing rules eased.",
+     "pubDate": "2026-12-16T23:34:31.000Z",
+     "link": "https://www.foxnews.com/politics/biden-era-abortion-pill-rules-scrutiny-study-finds-pregnancy-loss-death-rate-surged-nearly-50-percent"
+    },
+    {
+     "title": "Senators cross the aisle to end 'toothless discipline' for campus antisemitism",
+     "summary": "Senators Dave McCormick and John Fetterman team up on a bill that would force schools to discipline campus antisemitism or risk losing federal funding.",
+     "pubDate": "2026-12-16T23:30:09.000Z",
+     "link": "https://www.foxnews.com/media/senators-cross-aisle-end-toothless-discipline-campus-antisemitism"
+    },
+    {
+     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 in FanCash for the NBA Including Celtics vs Wizards",
+     "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for tonight's NBA slate including Celtics vs Wizards.",
+     "pubDate": "2026-12-16T23:27:31.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-nba-including-celtics-vs-wizards"
+    },
+    {
+     "title": "VCU band director performed CPR and resuscitated building staffer prior to game against Central Connecticut",
+     "summary": "VCU band director Ryan Kopacsi performed life-saving CPR on a collapsed security staffer before the game, then quietly returned to directing the Peppas.",
+     "pubDate": "2026-12-16T23:27:24.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/vcu-band-director-performed-cpr-resuscitated-building-staffer-prior-game-against-central-connecticut"
+    },
+    {
+     "title": "‘Landman’ stars Ali Larter, Billy Bob Thornton spark fan frenzy with dramatic Season 3 photos: ‘Let’s gooo’",
+     "summary": "Paramount+ announced \"Landman\" Season 3 returns in early 2027, with Ali Larter sharing first-look photos alongside Billy Bob Thornton's Tommy Norris.",
+     "pubDate": "2026-12-16T23:26:35.000Z",
+     "link": "https://www.foxnews.com/entertainment/landman-stars-ali-larter-billy-bob-thornton-spark-fan-frenzy-dramatic-season-3-photos-lets-gooo"
+    },
+    {
      "title": "Betr Promo Code FOXNEWS: Claim $200 and 4x Free Picks for Tonight's NBA Slate, Starting With Celtics-Wizards",
      "summary": "Betr promo code FOXNEWS unlocks the Betr $200 promo, with $200 in bonuses and four free picks for tonight's 13-game NBA slate, starting with Celtics vs Wizards.",
      "pubDate": "2026-12-16T23:20:49.000Z",
      "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-claim-200-4x-free-picks-tonights-nba-slate-starting-celtics-wizards"
-    },
-    {
-     "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
-     "summary": "Mike Huckabee met Gadi Eisenkot in Jerusalem ahead of the new Israeli prime minister's first Mar-a-Lago meeting with Donald Trump later this month.",
-     "pubDate": "2026-12-16T23:14:34.000Z",
-     "link": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump"
-    },
-    {
-     "title": "BetMGM Bonus Code FOXNEWS Covers Your First NBA Bet up to $1500 Tonight, Celtics-Wizards, Lakers-Timberwolves",
-     "summary": "BetMGM bonus code FOXNEWS covers new users' first NBA bet up to $1,500 tonight, including Celtics vs Wizards and Lakers vs Timberwolves.",
-     "pubDate": "2026-12-16T23:10:44.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-nba-bet-up-to-1500-tonight-celtics-wizards-lakers-timberwolves"
-    },
-    {
-     "title": "Former Tennessee government employee reaches settlement with state after firing over Charlie Kirk posts",
-     "summary": "Pam Owens, 79, says she was fired from a Tennessee government job over Facebook posts about Charlie Kirk, then landed a $400,000 settlement with the state.",
-     "pubDate": "2026-12-16T23:09:54.000Z",
-     "link": "https://www.foxnews.com/us/former-tennessee-government-employee-reaches-settlement-state-firing-charlie-kirk-posts"
-    },
-    {
-     "title": "Texas Tech could beat Miami and still lose, as CFP committee agrees playing Castellanos could trigger forfeit",
-     "summary": "The CFP committee weighed whether Texas Tech must forfeit its College Football Playoff game if Thomas Castellanos plays without a court order, sources say.",
-     "pubDate": "2026-12-16T23:04:39.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/texas-tech-could-beat-miami-still-lose-cfp-committee-agrees-playing-castellanos-could-trigger-forfeit"
-    },
-    {
-     "title": "Antonio Brown chimes in on Bucky Irving, willing to offer advice amid running back's retirement speculation",
-     "summary": "Antonio Brown offered support for Bucky Irving as the Buccaneers running back's cryptic Instagram posts spark retirement speculation after three seasons.",
-     "pubDate": "2026-12-16T23:00:13.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/antonio-brown-chimes-bucky-irving-willing-offer-advice-running-backs-retirement-speculation"
     }
    ]
   },
@@ -344,6 +344,12 @@
      "link": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967"
     },
     {
+     "title": "National park visitors can now carry firearms into sites’ public facilities",
+     "summary": "Visitors to national parks can legally carry firearms in public areas of federal facilities, the National Park Service announced Wednesday.",
+     "pubDate": "2026-12-16T23:09:11.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036"
+    },
+    {
      "title": "Google backs down on forcing AI search on student devices",
      "summary": "Google must let schools switch to a version of its search engine without AI features under a record $1 billion settlement with the Federal Trade Commission.",
      "pubDate": "2026-12-16T17:42:15.000Z",
@@ -354,12 +360,6 @@
      "summary": "Entertainment critics are assembling, but not to sing Marvel’s praises.",
      "pubDate": "2026-12-16T21:33:10.000Z",
      "link": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016"
-    },
-    {
-     "title": "Texas Tech’s QB will play vs. Miami even if CFP rules team must forfeit, board chair says",
-     "summary": "Cody Campbell, the billionaire benefactor for Texas Tech athletics, told NBC News on Wednesday that Red Raiders quarterback Thomas Castellanos will play in the team’s upcoming playoff game despite being ruled ineligible — even if the College Football Playoff rules that Texas Tech must forfeit the game.",
-     "pubDate": "2026-12-16T17:59:49.000Z",
-     "link": "https://www.nbcnews.com/sports/college-football/texas-tech-thomas-castellanos-miami-college-football-playoff-rcna614969"
     }
    ]
   },
@@ -441,10 +441,10 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmNJZHUxWGNhN2YzV0dscnZVdDg3OVdYTjhUX3VScGRCYmpialJ4WENUX0U2d2hpMDMyTU5aSlNSUWoyX0pIcnBNaVZDWXNTOEswR0ZkRUJmelpvN1g3RUtpVkZTd2RBZXJESWlNd3dsMEQ1ck9hNWxwSHR1ejZFcWFiMHllbVlidEtuQmxCYWRfS016SG92aTZMdGIxSW13U202eWstUkVwNjZyaENCR3JCSk4?oc=5"
     },
     {
-     "title": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+     "title": "Sources - NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T20:39:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1ozekhuaC0yR0s4U2txT2NUUTh0WmhZRHhKUUhOeHlEZk93Sks2N1BCU091R19zVERERjYzVnFDZnpzUUNZS0hkcC1kbks3UWlZdU1UMFdKRERjczlEazZhb3A3bVV2MmYwSDhTTnJxXzZQZENyeldPaVdOTE9lSTNVNnhfLTg3bGc?oc=5"
+     "pubDate": "2026-12-16T21:02:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYkM4alNGTllaRHVJeF9DS3pCS0J2MHQ2ZUw5dVFhVjB5NXVza2VQNHh2TkxucnVZejQxUjVpenh0N3gyeVQ2WTlxcXJjU19KNUlyZ0liVTZ0Q09TbVRsTnpOYkxpa25XT1hEb1JMa09jcjFCeTVrWW4xQ0pTbWRzMTgwbG8zcDRMWlhXTThsYUNxdEszZjVfRXJPNTZ3clpmRUJBOEwtREZFWFll?oc=5"
     },
     {
      "title": "ESPN Sources: The NBA is expected to award the Las Vegas...",
@@ -453,16 +453,16 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50QnFvZ3V5Um9nMXo0ZzBKWHdpQVRzWm8wM0prWlRhM1pGTWVlaHZwSWpjWFpocVJmRV9Ra3RzV01OejRkUktJLXhsM09BRzdCc1RLU09TaFR5ZmVhd2VCZDNxVXFTRnRaUU51dmdR?oc=5"
     },
     {
-     "title": "2027 SEC football schedules - Team-by-team listings",
+     "title": "Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T19:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGF4VnpjX2tIOFNjbUNIS2JReVAyajVKMXFJRXZSR3IyS1ZWVDBiS24yakxWRUN1dW1CQ3hoTnkwXzhPZFJSU19BMks1ZjhIYlFFUm5jS2VnaHp4YzdhQ3REc2F2Z0NjdEwzdzlNYU5DSy1tUk1seldIcE5XU1ZZVC13cGZMWFMwN0JhZ2xUX1RuOTE2NGhMcVhYcmJpZkZ2LUNtd21Oaw?oc=5"
+     "pubDate": "2026-12-16T22:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV2FnWXBrVUI2dVRUdHUtSURWRVhSUElxdm1Gb3o0YWlvWXRrLUsteElLdzRCUEFSLVA2M2ROcGFQZnZHa0VYb3BvaDdWb21hY2pkYnN2aGV1Q3BNTEVYb2kyNjdOSFFkVWVTZld4VTRkeFNPbEdfNzdQblNxcVNGakkyM2dyV0pQQXZsSlBHM0hCTWhud1c2RWhDNXFNc1U4bHgw?oc=5"
     },
     {
-     "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
+     "title": "Liverpool 4-2 Bournemouth (Dec 16, 2026) Game Analysis",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T19:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnJzOEJyR2U0YmVwQXNLSlZzZVBXUWRuOHZsRTVyN0FpWXkyRmpxTGpOcVg5WnN2OXBrbFdwWlF1Y0ZFaGhZRmxLS3JJM1h4TWF0angxanZ1YlBZSkd5ZS15SGJGaGtpam1LZ2RPaVlvNDNRdVFSZTBrbUpLQS1SRDNLX1lmTExkVkFZT0VLTUo2dkxucnlzbmdBMTJod0p6MzNjT0JsWjY0dExxbGJPcQ?oc=5"
+     "pubDate": "2026-12-16T22:37:11.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pZS1uUnBxNlF5eWxYd3dISEdHOERlRklCNTNZQzZsMlFJT1NVUXlfVl9fdUtHcW9uNWVfMFNpODJTQ1BJc0NtRFdPRHgwS2M1TThPT3Vxak40LWhmY0Zsd2JXRQ?oc=5"
     },
     {
      "title": "Cristiano Ronaldo 9 goals away from 1,000 after scoring brace in Al Nassr win",
@@ -486,6 +486,18 @@
    ],
    "items": [
     {
+     "title": "Trevor Lawrence in meetings, but out of practice due to a concussion",
+     "summary": "Jaguars quarterback Trevor Lawrence did not practice on Wednesday.",
+     "pubDate": "2026-12-16T23:47:33.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-in-meetings-but-out-of-practice-due-to-a-concussion"
+    },
+    {
+     "title": "Packers put Tucker Kraft on injured reserve",
+     "summary": "Packers tight end Tucker Kraft tore his MCL last Sunday and he was officially ruled out for the rest of the regular season on Wednesday.",
+     "pubDate": "2026-12-16T23:30:21.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-put-tucker-kraft-on-injured-reserve"
+    },
+    {
      "title": "Rams list Matthew Stafford as full practice participant, Myles Garrett as out of practice",
      "summary": "Rams quarterback Matthew Stafford has declined to delve into the details of his right elbow injury, but he's been adamant that it won't keep him from playing and it didn't limit his practice work either.",
      "pubDate": "2026-12-16T22:40:42.000Z",
@@ -496,18 +508,6 @@
      "summary": "Falcons center Corey Levin was flagged for three false starts in Sunday's loss to the Browns.",
      "pubDate": "2026-12-16T22:15:03.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-center-corey-levin-says-nfl-admitted-false-start-calls-on-him-were-wrong"
-    },
-    {
-     "title": "Davante Adams will not return to practice for Week 15",
-     "summary": "The Rams will not get one of their top receivers back for Sunday's game against the Cowboys.",
-     "pubDate": "2026-12-16T22:08:55.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-will-not-return-to-practice-for-week-15"
-    },
-    {
-     "title": "Chargers list Derwin James as questionable to be activated Thursday night",
-     "summary": "The Chargers will take a little more time before deciding if safety Derwin James will play against the 49ers on Thursday night.",
-     "pubDate": "2026-12-16T22:23:51.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-questionable-to-be-activated-thursday-night"
     }
    ]
   },
@@ -525,6 +525,18 @@
    ],
    "items": [
     {
+     "title": "Trevor Lawrence in meetings, but out of practice due to a concussion",
+     "summary": "Jaguars quarterback Trevor Lawrence did not practice on Wednesday.",
+     "pubDate": "2026-12-16T23:47:33.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-in-meetings-but-out-of-practice-due-to-a-concussion"
+    },
+    {
+     "title": "Packers put Tucker Kraft on injured reserve",
+     "summary": "Packers tight end Tucker Kraft tore his MCL last Sunday and he was officially ruled out for the rest of the regular season on Wednesday.",
+     "pubDate": "2026-12-16T23:30:21.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-put-tucker-kraft-on-injured-reserve"
+    },
+    {
      "title": "Rams list Matthew Stafford as full practice participant, Myles Garrett as out of practice",
      "summary": "Rams quarterback Matthew Stafford has declined to delve into the details of his right elbow injury, but he's been adamant that it won't keep him from playing and it didn't limit his practice work either.",
      "pubDate": "2026-12-16T22:40:42.000Z",
@@ -535,18 +547,6 @@
      "summary": "Falcons center Corey Levin was flagged for three false starts in Sunday's loss to the Browns.",
      "pubDate": "2026-12-16T22:15:03.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-center-corey-levin-says-nfl-admitted-false-start-calls-on-him-were-wrong"
-    },
-    {
-     "title": "Davante Adams will not return to practice for Week 15",
-     "summary": "The Rams will not get one of their top receivers back for Sunday's game against the Cowboys.",
-     "pubDate": "2026-12-16T22:08:55.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-will-not-return-to-practice-for-week-15"
-    },
-    {
-     "title": "Chargers list Derwin James as questionable to be activated Thursday night",
-     "summary": "The Chargers will take a little more time before deciding if safety Derwin James will play against the 49ers on Thursday night.",
-     "pubDate": "2026-12-16T22:23:51.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-questionable-to-be-activated-thursday-night"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Who will coach the Indiana Fever in 2027? + WNBA schedule release & a sneak peak into the Players Era Showcase",
-     "summary": "Hoops 360 host Caroline Fenton and women’s basketball writer Cassandra Negley react to this week’s hottest news of the Indiana Fever firing Stephanie White. They tackle the biggest questions surrounding the Fever’s massive offseason overhaul: What is Becky Bonner looking for in the team’s next head coach? Can the new hire navigate the challenge of coaching a championship-caliber team while managi…",
-     "pubDate": "2026-12-16T23:20:31.000Z",
-     "link": "https://sports.yahoo.com/article/who-will-coach-the-indiana-fever-in-2027--wnba-schedule-release--a-sneak-peak-into-the-players-era-showcase-232031151.html"
+     "title": "Jaguars QB Trevor Lawrence does not practice due to injury",
+     "summary": "Jacksonville Jaguars' QB Trevor Lawrence did not practice on Wednesday, as he continues to work through concussion protocol.",
+     "pubDate": "2026-12-16T23:49:22.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/jaguars-qb-trevor-lawrence-does-234922670.html"
     },
     {
-     "title": "Every player from Connecticut to play for the Brooklyn Nets - Jordan Williams",
-     "summary": "Our focus in this article is Our focus in this article is Jordan Williams.",
-     "pubDate": "2026-12-16T23:17:26.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/every-player-connecticut-play-brooklyn-231726091.html"
+     "title": "Why Stephen Curry is Bears star QB Caleb Williams’ favorite point guard",
+     "summary": "Chicago Bears quarterback Caleb Williams turned to a basketball analogy Tuesday when discussing how he wants to operate Chicago’s offense. Williams compared his responsibilities to those of an NBA point guard during his press conference at Halas Hall. The third-year quarterback emphasized getting the ball out quicker, improving his accuracy and […] The post Why Stephen Curry is Bears star QB Cale…",
+     "pubDate": "2026-12-16T23:49:02.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/why-stephen-curry-bears-star-234902799.html"
     },
     {
-     "title": "How to watch South Alabama vs. Fresno State: San Juan Bowl live stream, TV channel, start time",
-     "summary": "The South Alabama Jaguars (7-5) face the Fresno State Bulldogs (6-6) at Hiram Bithorn Stadium in San Juan, Puerto Rico, on Wednesday night in the TransPerfect San Juan Bowl. How to Watch South Alabama vs Fresno State When: Wednesday, December…",
-     "pubDate": "2026-12-16T23:15:00.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/watch-south-alabama-vs-fresno-231500771.html"
+     "title": "3 2027 NFL Draft prospects Chargers must watch closely in College Football Playoff",
+     "summary": "The Los Angeles Chargers still face landing the No. 1 overall pick of the 2027 NFL Draft. Even after looking completely different in the 41-18 thrashing of the Las Vegas Raiders. Regardless, the upcoming College Football Playoff presents coach Jim Harbaugh, plus general manager Joe Hortiz, a chance to scout potential future Bolts. Granted, the […] The post 3 2027 NFL Draft prospects Chargers must…",
+     "pubDate": "2026-12-16T23:48:51.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/3-2027-nfl-draft-prospects-234851736.html"
     },
     {
-     "title": "World Darts Championship schedule and results",
-     "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
-     "pubDate": "2026-12-16T23:12:48.000Z",
-     "link": "https://sports.yahoo.com/general/articles/world-darts-championship-schedule-results-124647443.html"
+     "title": "Devin Booker shouts out Hockeytown with new Red Wings-inspired sneaker",
+     "summary": "The Grand Rapids native shared a picture of the red sneakers on Instagram.",
+     "pubDate": "2026-12-16T23:48:19.000Z",
+     "link": "https://sports.yahoo.com/collectibles/articles/devin-booker-shouts-hockeytown-red-234819485.html"
     },
     {
-     "title": "J.J. McCarthy gets called out ahead of Giants-Browns showdown",
-     "summary": "Is J.J. McCarthy the quarterback to lead the New York Giants to a win?",
-     "pubDate": "2026-12-16T23:12:43.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-gets-called-231243545.html"
+     "title": "Trevor Lawrence in meetings, but out of practice due to a concussion",
+     "summary": "Jaguars quarterback Trevor Lawrence did not practice on Wednesday.",
+     "pubDate": "2026-12-16T23:47:33.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-meetings-practice-due-234733285.html"
     },
     {
-     "title": "Hearn considering offers for Matchroom Sport",
-     "summary": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
-     "pubDate": "2026-12-16T23:12:39.000Z",
-     "link": "https://sports.yahoo.com/sports-business/articles/hearn-considering-offers-matchroom-sport-225214540.html"
+     "title": "Nuggets rumors: Denver has ‘conducted background work’ on Derrick Jones Jr. amid trade speculation",
+     "summary": "The Los Angeles Clippers have been making calls around the league to see if any team is interested in their veterans, as the re-aggregation deadline is coming up. Rumors have gone around over the past few weeks about the Clippers’ veterans, with heavy emphasis on players such as Brook Lopez, Max Strus and Derrick Jones Jr. The Clippers may have […] The post Nuggets rumors: Denver has ‘conducted b…",
+     "pubDate": "2026-12-16T23:46:35.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/nuggets-rumors-denver-conducted-background-234635759.html"
     }
    ]
   }
