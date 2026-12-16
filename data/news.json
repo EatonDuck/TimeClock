@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:43:15.562Z",
+ "generatedAt": "2026-12-16T11:28:37.778Z",
  "feeds": [
   {
    "source": "ABC",
@@ -41,7 +41,7 @@
     {
      "title": "WATCH: Chilling video shows deadly road rage confrontation in San Francisco",
      "summary": "The woman can be seen repeatedly striking the officer’s car with an umbrella before she's shot dead by the driver.",
-     "pubDate": "2026-12-16T00:55:31.000Z",
+     "pubDate": "2026-12-16T10:43:33.000Z",
      "link": "https://abcnews.com/video/138958150/"
     },
     {
@@ -117,6 +117,12 @@
    ],
    "items": [
     {
+     "title": "Senate panel seeks years' worth of intel on tech diversion to China",
+     "summary": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips and tech to China.",
+     "pubDate": "2026-12-16T11:00:02.000Z",
+     "link": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/"
+    },
+    {
      "title": "Will inflation ever drop, and other key economic questions for 2027",
      "summary": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027.",
      "pubDate": "2026-12-16T10:16:29.000Z",
@@ -145,12 +151,6 @@
      "summary": "CBS News contributor Patrick McGee looks back at the moments that shaped AI in 2026, from the Nvidia scandal to backlash against OpenAI for its approach to safety.",
      "pubDate": "2026-12-16T02:00:13.000Z",
      "link": "https://www.cbsnews.com/video/a-look-back-at-the-moments-that-defined-ai-policy-in-2026/"
-    },
-    {
-     "title": "China's military sought Nvidia AI chips for over 300 projects, records show",
-     "summary": "Records reviewed by CBS News reveal that the Chinese military has sought to obtain some of Nvidia's most powerful AI chips since 2023. Planned projects included analyzing surveillance camera footage and mapping ocean areas around U.S. allies. CBS News' Josh Boswell reports.",
-     "pubDate": "2026-12-16T01:57:00.000Z",
-     "link": "https://www.cbsnews.com/video/chinas-military-sought-nvidia-ai-chips-for-over-300-projects-records-show/"
     }
    ]
   },
@@ -203,10 +203,10 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
     },
     {
-     "title": "LaMelo Ball details 'easy' fit with surging Timberwolves",
+     "title": "Spurs 117-113 Cavaliers (Dec 15, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T01:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzUwZFhGZkE0QXYxOHdNQUM0am5MQU02bE9JVDlXZjFVRXNTU1o5MEpoLXdRTE9ncGJIVUlZbXVBOV9rRk9JTmdwLTJIM1JQRzVDSzYtZ0J0SmRMcFBNVUxIeTh5UnRLazRBNWNsTmhPWGJoZE40ZjNaY2lvNy1CUnl2bW5PU0VKYTAyaDltYkk0T2FvQ3BjcmVB?oc=5"
+     "pubDate": "2026-12-16T04:14:33.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aWUVyRGMxelR3NXVZb0V5aGVuZTdXZ0hOcHl3SGotSko3Y0Q1T0hRN1dWZEI1Tm5zaFE4d3dWd3A4VVVWcUJtM0xGTGtScTV3OTFDbEtGbHM4ODQ?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
+     "title": "Trans athlete empowerment resurgence brews as SCOTUS denies alleged wrestling assault victim emergency relief",
+     "summary": "Kallie Keeler has wrestled since age 4, but after an alleged assault by a transgender opponent, courts blocked her bid to compete this season.",
+     "pubDate": "2026-12-16T11:17:42.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/trans-athlete-empowerment-resurgence-brews-scotus-denies-alleged-wrestling-assault-victim-emergency-relief"
+    },
+    {
+     "title": "Florida HOA battle leaves man, 78, behind bars after standing up for homeowners alleging corruption",
+     "summary": "Florida attorney Bruce Burtoff has spent nine months in jail for contempt of court after refusing to name homeowners suing their HOA over election claims.",
+     "pubDate": "2026-12-16T11:00:48.000Z",
+     "link": "https://www.foxnews.com/us/florida-hoa-battle-leaves-man-78-behind-bars-standing-homeowners-alleging-corruption"
+    },
+    {
+     "title": "Diners face hidden restaurant fees before sitting down: What to look for",
+     "summary": "A new tool tracks 15 fee categories, credit card surcharges and automatic gratuities at 6,000-plus restaurants, offering price transparency before the bill.",
+     "pubDate": "2026-12-16T11:00:06.000Z",
+     "link": "https://www.foxnews.com/food-drink/diners-face-hidden-restaurant-fees-before-sitting-down-what-look"
+    },
+    {
+     "title": "DEI agenda at city transit meeting in wake of fatal subway beating sparks fury",
+     "summary": "A viral NYC MTA meeting clip on DEI workforce demographics sparked backlash from Vickie Paladino as the city reels from Jacky Liang's fatal subway beating.",
+     "pubDate": "2026-12-16T11:00:00.000Z",
+     "link": "https://www.foxnews.com/politics/dei-agenda-city-transit-meeting-wake-fatal-subway-beating-sparks-fury"
+    },
+    {
      "title": "LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting'",
      "summary": "Nithya Raman's first mayoral speech slammed LA's homelessness response, but critics and social media users say her own record tells another story.",
      "pubDate": "2026-12-16T10:00:46.000Z",
      "link": "https://www.foxnews.com/politics/las-socialist-mayors-first-speech-backfires-calls-out-greatest-danger-facing-city-insulting"
     },
     {
-     "title": "America banned their language, then Navajo Code Talkers helped win WWII",
-     "summary": "The United States once banned Navajo in its boarding schools, then trusted Thomas H. Begay and fellow Code Talkers with Marines' lives at Iwo Jima.",
-     "pubDate": "2026-12-16T10:00:44.000Z",
-     "link": "https://www.foxnews.com/opinion/thomas-begay-death-leaves-peter-macdonald-last-surviving-navajo-code-talker-alive"
-    },
-    {
      "title": "Warren Buffett’s death may have just handed the left a massive secret weapon ahead of election season",
      "summary": "Warren Buffett's $160 billion fortune is headed to a family foundation run by his three children, whose charity has funneled millions to left-wing groups.",
      "pubDate": "2026-12-16T10:00:44.000Z",
      "link": "https://www.foxnews.com/politics/warren-buffett-death-handed-left-massive-secret-weapons-ahead-election-season"
-    },
-    {
-     "title": "The higher AOC climbs, the greater the threat to the Founders' vision",
-     "summary": "New York Democratic Rep. Alexandria Ocasio-Cortez skips a 2028 presidential run to eye Chuck Schumer's Senate seat, but her ambition is a trap.",
-     "pubDate": "2026-12-16T09:50:29.000Z",
-     "link": "https://www.foxnews.com/opinion/higher-aoc-climbs-greater-threat-founders-vision"
-    },
-    {
-     "title": "It's time to destroy the status quo and rescue the American Dream",
-     "summary": "Young Americans face soaring home prices, college tuition and wages lagging the cost of living, and distrust in the American Dream and institutions.",
-     "pubDate": "2026-12-16T09:50:18.000Z",
-     "link": "https://www.foxnews.com/opinion/time-destroy-status-quo-rescue-american-dream"
-    },
-    {
-     "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
-     "summary": "President Donald Trump touted $625 billion in new G20 trade deals at the Miami summit, linking U.S. market access to tariffs, AI and Ukraine.",
-     "pubDate": "2026-12-16T09:00:23.000Z",
-     "link": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Florida HOA battle leaves man, 78, behind bars after standing up for homeowners alleging corruption",
+     "summary": "Florida attorney Bruce Burtoff has spent nine months in jail for contempt of court after refusing to name homeowners suing their HOA over election claims.",
+     "pubDate": "2026-12-16T11:00:48.000Z",
+     "link": "https://www.foxnews.com/us/florida-hoa-battle-leaves-man-78-behind-bars-standing-homeowners-alleging-corruption"
+    },
     {
      "title": "North Carolina high school teacher smiles in mugshot after arrest over alleged student sex act",
      "summary": "Tarboro High School teacher Delicia Cherry faces a felony charge after investigators allege she engaged in a sex act with a student in North Carolina.",
@@ -303,12 +309,6 @@
      "summary": "Tennessee authorities probe the killing of Liberty Alderman Connie Martin as a homicide as her daughter urges detectives to weigh a political motive.",
      "pubDate": "2026-12-15T21:57:52.000Z",
      "link": "https://www.foxnews.com/us/investigators-probe-small-town-alderman-stabbing-death-homicide-silent-possible-political-motive"
-    },
-    {
-     "title": "2 men killed, 2 seriously injured in Charleston shopping center shooting",
-     "summary": "Two men were killed, and two others were seriously injured in a shooting Tuesday at Ashley Crossing Shopping Center in Charleston, South Carolina, according to police.",
-     "pubDate": "2026-12-15T20:32:37.000Z",
-     "link": "https://www.foxnews.com/us/2-men-killed-2-seriously-injured-charleston-shopping-center-shooting"
     }
    ]
   },
@@ -356,10 +356,10 @@
      "link": "https://www.nbcnews.com/video/dash-cam-shows-san-francisco-woman-threaten-off-duty-cpb-officer-before-shooting-275345989656"
     },
     {
-     "title": "Chipotle removes nonstick coating on grills after public outrage with unclear safety risks",
-     "summary": "Chipotle says it will remove grills using a nonstick coating in more than 2,000 of its restaurants. It’s all in response to public complaints over taste and safety. NBC News’ Allie Canal breaks down how serious those fears are and what it means for the chain’s business.",
-     "pubDate": "2026-12-16T01:16:04.000Z",
-     "link": "https://www.nbcnews.com/video/chipotle-removes-nonstick-coating-on-grills-after-public-outrage-275344965819"
+     "title": "25+ last-minute gifts that don’t look like you left shopping until now",
+     "summary": "Shopping late? These last-minute gifts, including gift cards, flowers, food and more ship fast and arrive before the holidays. Shop picks for everyone on your list.",
+     "pubDate": "2026-12-10T23:50:10.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/best-last-minute-gifts-rcna613965"
     }
    ]
   },
@@ -376,18 +376,6 @@
     }
    ],
    "items": [
-    {
-     "title": "Immigration agent charged with murder in shooting of Alex Pretti in Minneapolis",
-     "summary": "A federal immigration agent has been charged with murder in the fatal shooting of Alex Pretti in Minneapolis earlier this year.",
-     "pubDate": "2026-12-15T20:00:04.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/minnesota-prosecutors-charge-immigration-agent-alex-pretti-shooting-rcna614781"
-    },
-    {
-     "title": "San Francisco teacher threatened to kill federal officer in fatal road rage confrontation",
-     "summary": "Dashcam video released Tuesday by San Francisco police shows school teacher Olivia Kim Quinn driving erratically and threatening to kill an off-duty federal officer before he fatally shoots her. The shooter is a Customs and Border Protection officer who works at a local airport, San Francisco Police Chief Derrick Lew told reporters Tuesday afternoon.",
-     "pubDate": "2026-12-15T23:15:14.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/san-francisco-teacher-threatened-kill-federal-officer-fatal-road-rage-rcna614773"
-    },
     {
      "title": "L.A. model sentenced to 4 years for stealing from wealthy people using dating apps",
      "summary": "Adva Lavie, a social media influencer who was also known as Mia Ventura, was sentenced to four years in prison after she pleaded no contest to several charges. Authorities say she stole money and other valuables from people she met on dating apps. NBC Los Angeles’ Robert Kovacik reports.",
@@ -411,6 +399,18 @@
      "summary": "A powerful storm system is impacting much of the country. We’re already seeing a deadly pile-up in the Midwest and flooding rains in the South. NBC News’ Jesse Kirsch reports from the storm zone.",
      "pubDate": "2026-12-16T00:14:11.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/dangerous-winter-weather-across-the-country-275338309945"
+    },
+    {
+     "title": "What the world watched, celebrated and mourned in 2026",
+     "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
+     "pubDate": "2026-12-15T11:00:40.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
+    },
+    {
+     "title": "What is tranexamic acid? Everything derms want you to know about the under-the-radar brightening ingredient",
+     "summary": "Tranexamic acid serum is good for melasma and dark spots. Dermatologists recommend tranexamic acid serum from brands like SkinMedica, Glow Recipe and Paula’s Choice.",
+     "pubDate": "2024-04-09T13:44:02.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/best-tranexamic-acid-serum-rcna146988"
     }
    ]
   }
@@ -465,10 +465,10 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
     },
     {
-     "title": "LaMelo Ball details 'easy' fit with surging Timberwolves",
+     "title": "Spurs 117-113 Cavaliers (Dec 15, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T01:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzUwZFhGZkE0QXYxOHdNQUM0am5MQU02bE9JVDlXZjFVRXNTU1o5MEpoLXdRTE9ncGJIVUlZbXVBOV9rRk9JTmdwLTJIM1JQRzVDSzYtZ0J0SmRMcFBNVUxIeTh5UnRLazRBNWNsTmhPWGJoZE40ZjNaY2lvNy1CUnl2bW5PU0VKYTAyaDltYkk0T2FvQ3BjcmVB?oc=5"
+     "pubDate": "2026-12-16T04:14:33.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aWUVyRGMxelR3NXVZb0V5aGVuZTdXZ0hOcHl3SGotSko3Y0Q1T0hRN1dWZEI1Tm5zaFE4d3dWd3A4VVVWcUJtM0xGTGtScTV3OTFDbEtGbHM4ODQ?oc=5"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "“Get Your Facts Straight Before You Open Your Mouth”: CFB Fans Target Taylor Lewan as He Compares Thomas Castellanos’ Eligibility With Miami’s 2019 Recruit",
-     "summary": "On Tuesday, Texas Tech quarterback Thomas Castellanos was deemed ineligible to continue playing after a prior temporary injunction, following a decision by the Kentucky Court of Appeals. A tweet resurfaced from January about Miami linebacker Mohamed Toure returning for his eighth season in college football.",
-     "pubDate": "2026-12-16T10:39:00.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/facts-straight-open-mouth-cfb-103900657.html"
+     "title": "Defender Jurrien Timber signs new long-term contract with Arsenal",
+     "summary": "LONDON (AP) — Dutch defender Jurrien Timber has signed a new long-term contract with Arsenal, the Premier league club said on Wednesday.Arsenal did not give details of the deal but British media said his new contract runs until 2031.",
+     "pubDate": "2026-12-16T11:24:24.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/defender-jurrien-timber-signs-long-112424401.html"
     },
     {
-     "title": "Jurrien Timber signs new Arsenal deal",
-     "summary": "Arsenal defender Jurrien Timber has signed a new five-year contract with the Premier League champions. The 25-year-old full back follows in the footsteps of Declan Rice, who last week committed his future to Arsenal by rubber-stamping a long-term deal.",
-     "pubDate": "2026-12-16T10:33:28.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/jurrien-timber-signs-arsenal-deal-103328896.html"
+     "title": "Former Michigan staffer Paige Shiver sues school over ‘four-plus-year nightmare’ with ex-coach Sherrone Moore",
+     "summary": "Former Michigan athletics staff member Paige Shiver, who was embroiled in the Sherrone Moore controversy at the school, is suing the university",
+     "pubDate": "2026-12-16T11:21:42.000Z",
+     "link": "https://sports.yahoo.com/college-sports/articles/former-michigan-staffer-paige-shiver-112142472.html"
     },
     {
-     "title": "‘Best player in the world’ - Jude Bellingham Ballon d’Or prediction made by ex-England star as Real Madrid ‘Galactico’ is likened to Frank Lampard",
-     "summary": "Jude Bellingham will have his sights set on Ballon d’Or glory and the title of “best player in the world”, former England international Jermain Defoe has told GOAL. Three Lions captain Harry Kane has secured that standing in 2026, with inspiration being offered to fellow countrymen. A ‘Galactico’ at Real Madrid is expected to tread a similar path, while also being likened to Premier League great…",
-     "pubDate": "2026-12-16T10:32:12.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/best-player-world-jude-bellingham-103212218.html"
-    },
-    {
-     "title": "Is Texas A&M a legitimate landing spot for Auburn transfer LB?",
-     "summary": "Writer Mike Farrell listed Texas A&M as one of five possible destinations for Auburn transfer LB Xavier Atkins.",
-     "pubDate": "2026-12-16T10:31:26.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/texas-m-legitimate-landing-spot-103126983.html"
-    },
-    {
-     "title": "Vaibhav Sooryavanshi falls for 35 after record-breaking century in Vijay Hazare Trophy",
-     "summary": "Vaibhav Sooryavanshi had made a stunning 102 off just 42 balls against Tamil Nadu in Bihar's opening match of the tournament. However, he managed only 35 runs off 36 balls against Baroda, hitting three fours and three sixes.",
-     "pubDate": "2026-12-16T10:31:00.000Z",
-     "link": "https://sports.yahoo.com/general/articles/vaibhav-sooryavanshi-falls-35-record-103100394.html"
+     "title": "Jake Paul and Cedric Doumbe feud gets personal ahead of return fight",
+     "summary": "Almost a year after his fight against Anthony Joshua and suffering a broken jaw , Jake Paul is now set to face Cedric Doumbe. Later this month, on Dec. 24, 2026, in Dubai, UAE, Paul will be making his boxing comeback against French kickboxing veteran Cedric Doumbe. Heading into their fight, Paul wanted to make things interesting and first put his […] The post Jake Paul and Cedric Doumbe feud gets…",
+     "pubDate": "2026-12-16T11:21:16.000Z",
+     "link": "https://sports.yahoo.com/boxing/articles/jake-paul-cedric-doumbe-feud-112116969.html"
     },
     {
      "title": "How Denzel Ward, Maliek Collins, and the rest of the Browns defense graded vs. the Falcons",
      "summary": "How the Browns defense graded according to Pro Football Focus.",
-     "pubDate": "2026-12-16T10:30:56.000Z",
+     "pubDate": "2026-12-16T11:20:42.000Z",
      "link": "https://sports.yahoo.com/nfl/articles/denzel-ward-maliek-collins-rest-154145850.html"
+    },
+    {
+     "title": "Who isn't nostalgic over Chip Kelly's Oregon return? Chip Kelly | Bill Oram",
+     "summary": "Indulging too much in his own history at Oregon could be the only thing that throws this sweet story off track. Kelly knows that.",
+     "pubDate": "2026-12-16T11:20:41.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/isnt-nostalgic-over-chip-kellys-221945052.html"
+    },
+    {
+     "title": "Ohio State QB Julian Sayin’s return gives Buckeyes chance at back-to-back Heisman Trophy winners: Buckeye Breakfast",
+     "summary": "Could Ohio State have a chance to produce back-to-back Heisman Trophy winners with return of Julian Sayin in 2027?",
+     "pubDate": "2026-12-16T11:20:41.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-julian-sayin-110151984.html"
     }
    ]
   }
