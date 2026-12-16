@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T22:54:25.605Z",
+ "generatedAt": "2026-12-16T00:02:46.803Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,16 +15,16 @@
    ],
    "items": [
     {
-     "title": "LIVE: President Trump speaks after 2nd day of G20: ABC News Live",
-     "summary": "24/7 coverage of breaking news and live events",
-     "pubDate": "2026-12-15T21:51:25.000Z",
-     "link": "https://abcnews.com/video/41463246/"
-    },
-    {
      "title": "Trump touts relationship with Chinese President Xi on 2nd day of G20",
      "summary": "Trump also said a Russia-Ukraine deal \"could take 10 minutes.\"",
      "pubDate": "2026-12-15T20:45:06.000Z",
      "link": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+    },
+    {
+     "title": "LIVE: ABC News Live",
+     "summary": "24/7 coverage of breaking news and live events",
+     "pubDate": "2026-12-15T22:00:19.000Z",
+     "link": "https://abcnews.com/video/41463246/"
     },
     {
      "title": "Woman fatally shot by off-duty CBP officer said 'I'm going to kill you': Dashcam",
@@ -33,10 +33,10 @@
      "link": "https://abcnews.com/US/woman-fatally-shot-off-duty-cbp-officer-yelled/story?id=138946177"
     },
     {
-     "title": "DC 'totally vulnerable to attack' without Trump’s arch, Justice Department says",
-     "summary": "“This is a Military and National Security Emergency,” the Justice Department brief declares.",
-     "pubDate": "2026-12-15T18:37:45.000Z",
-     "link": "https://abcnews.com/Politics/dc-totally-vulnerable-attack-trumps-arch-justice-department/story?id=138943004"
+     "title": "'I wasn't trying to hide anything,' testifies soldier charged over Polymarket bets",
+     "summary": "Gannon Van Dyke, the soldier on trial for allegedly using classified information to win over $400,000 on Polymarket, took the witness stand in his own defense Tuesday.",
+     "pubDate": "2026-12-15T21:55:15.000Z",
+     "link": "https://abcnews.com/US/soldier-charged-polymarket-bets-testifies-defense/story?id=138949848"
     },
     {
      "title": "WATCH: Simu Liu celebrates 'Avengers: Doomsday' premiere",
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Medicaid recipients fear losing coverage as work requirement looms",
-     "summary": "As states prepare to implement new Medicaid eligibility rules, critics say administrative hurdles could leave Americans without health insurance.",
-     "pubDate": "2026-12-15T22:16:22.000Z",
-     "link": "https://www.cbsnews.com/news/medicaid-work-requirements-paperwork-coverage-risks/"
+     "title": "No charges filed in shooting of teen killed while camping",
+     "summary": "Santa Rosa County Sheriff Bob Johnson said that no criminal charges will be filed in the death of Carey Vinson, 19, after interviewing four men identified as persons of interest last month.",
+     "pubDate": "2026-12-15T23:54:00.000Z",
+     "link": "https://www.cbsnews.com/news/carey-vinson-florida-camping-shooting-no-charges/"
     },
     {
-     "title": "Grand jury rejects James Comey indictment",
-     "summary": "This was the latest move by the Justice Department to criminally charge former FBI Director James Comey.",
-     "pubDate": "2026-12-15T22:11:00.000Z",
-     "link": "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/"
+     "title": "Border Patrol agent charged with murder in Alex Pretti's death",
+     "summary": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities in Minneapolis in less than three weeks.",
+     "pubDate": "2026-12-15T23:49:13.000Z",
+     "link": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/"
     },
     {
-     "title": "Trump holds press conference following G20",
-     "summary": "President Trump is holding a press conference at the conclusion of the G20 summit of world leaders in Miami.",
-     "pubDate": "2026-12-15T22:07:55.000Z",
+     "title": "Mike Johnson looks back on “3 incredible years” as House speaker in farewell speech",
+     "summary": "Outgoing House Speaker Mike Johnson delivered his farewell address to fellow lawmakers amid questions about his career's future.",
+     "pubDate": "2026-12-15T23:38:27.000Z",
+     "link": "https://www.cbsnews.com/video/mike-johnson-looks-back-on-3-incredible-years-as-house-speaker-in-farewell-speech/"
+    },
+    {
+     "title": "Trump says he thinks Putin wants to make a deal, but not Zelenskyy",
+     "summary": "President Trump told reporters he believes Putin wants to make a deal to end the war in Ukraine, while Zelenskyy does not, citing his \"gut,\" rather than any evidence.",
+     "pubDate": "2026-12-15T23:36:33.000Z",
      "link": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
     },
     {
-     "title": "Watch: Officials take questions, share new details on murder charges in Alex Pretti shooting",
-     "summary": "Officials held a press conference Tuesday after charging U.S. Border Patrol agent Jesus Ochoa with murder in connection with the January shooting death of protester Alex Pretti. CBS News' Anna Schecter and Jessica Levinson have more.",
-     "pubDate": "2026-12-15T22:02:26.000Z",
-     "link": "https://www.cbsnews.com/video/watch-officials-take-questions-share-new-details-on-murder-charges-in-alex-pretti-shooting/"
+     "title": "Watch: Trump talks Russia, Ukraine, Jensen Huang, AI and more in post-G20 news conference",
+     "summary": "President Trump delivered remarks Tuesday after the G20 summit wrapped up in Florida. He addressed tariffs, the war in Ukraine, working with China on AI regulation and more. Following the president's comments, Matt Kroenig, a senior fellow at the Atlantic Council who served in the Department of Defense and the intelligence community under Presidents Bush, Obama and Trump, joined \"The Takeout\" to…",
+     "pubDate": "2026-12-15T23:17:02.000Z",
+     "link": "https://www.cbsnews.com/video/watch-trump-holds-press-conference-after-most-consequential-g20-summit/"
     },
     {
-     "title": "Government faces rash of cyberattacks fueled by \"dirt cheap\" AI",
-     "summary": "Cybersecurity experts say government agencies are rich in consumer data, making them prime targets for attack.",
-     "pubDate": "2026-12-15T21:55:07.000Z",
-     "link": "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems/"
-    },
-    {
-     "title": "Border Patrol agent charged in shooting death of Alex Pretti",
-     "summary": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities in Minneapolis in less than three weeks.",
-     "pubDate": "2026-12-15T21:54:23.000Z",
-     "link": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/"
+     "title": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
+     "summary": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
+     "pubDate": "2026-12-15T23:09:15.000Z",
+     "link": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/"
     }
    ]
   },
@@ -173,10 +173,28 @@
    ],
    "items": [
     {
+     "title": "Brown's regular season over as Patriots use last IR-return move on Henderson",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T20:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3A2ZmI2ZDJvR08tdV9qSkdRYmMxSmZHOVlCbUZPQV92aGM4VWc4Z1dvSXJEMFNCZjN5WjRHMV9vWHdPbHJ5aXZkQUV6ZEMtdWdHNHZSa2w3ZnEwN1oxejNVVlVSd2NMelRKc2FHZzVFMmx4RG1aaU5EUEx2d2kzUUpFaHlyVEw0VTJTUnc1TEc0M0I0UlhlVGloYw?oc=5"
+    },
+    {
+     "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T21:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLW50T3ZWTDE5SlZyMUFvbjFMUThGM1NnQVJ5bnJCeHRac08tOTR5Sm9ucnB5T0lQVjdUeU9BYWtvSVQ4ZnU4Tm9VenR5Q1YwajFnWURXUTdDbm9oaGlhYVd3QXhYQnBtX0VFb2x5Z3ZSTFVsOVp2UC00dTdkVnVHY2U1UUFqN2RuUFNUYnJJNlNPaVRsV0VBZk85NDdjdw?oc=5"
+    },
+    {
      "title": "Texans claim former Patriots DL Christian Barmore off waivers",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T21:30:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0tQN0JJME01TXcwRUlFYWdjSHBOTkFETVYyY0d6RFFVUHhRaWp0ZVJaWHVFWi0xYlhzM091RTc2VFpBVnlSOFIwM0NDTlVQSmZxMy1wQ0pha056ZzZFUlpVNUJhbXpUOFFmcjM5U2xtUWFGbXI1ZEhfOUFITUlseEl5NHJmSmdRejg1WE12MGdHUmE5Wm0wVW83WXVyNjlzTVhOYw?oc=5"
+    },
+    {
+     "title": "Sources--Jokic is Nuggets' only untouchable in trade talks",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T21:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTGhwYkU1c3lQT2R3akd0dk8yeTRZa080YlE2a0JOQXVJRmU3MXIteUN5THJxM1d3WEdtZlpxajFlX2hUSGxGYzBJcWp4V1JBc2dDWWh5VnpOQlZQUEw0dDR1aUM4bDJqckhaMk93TEIzek1tSmZuU2wxTEw3MDIzdDdYX3Uwd21sbUZxOXk3NDQxc3Y0U0pTYTdn?oc=5"
     },
     {
      "title": "Shiver suit claims U-M indifference led to coerced sex, abuse by ex-coach Moore",
@@ -189,24 +207,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T19:31:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUExxOVBRN2ZIYUFvS0pSOUxES0RqLVk5R1huUmJra2dRalJERXNSZXhaU2puamVYSDAtRXgtd21LNHdDM1NUVjBZVFdlWmhYaGZSaFhTVHROZXRETjQ2SndlU1BQQlBSTEZiRXlZZmdMRHM4SkZ5Nk4wMVRkLU1sM2xJbEdVOVhycXUwQmh6dGZVWHpBOFdDSExfcHgybllwQnl6SlEydDR5QUxsTGFyU2h3MlNOSXhV?oc=5"
-    },
-    {
-     "title": "Sources--Jokic is Nuggets' only untouchable in trade talks",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T21:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTGhwYkU1c3lQT2R3akd0dk8yeTRZa080YlE2a0JOQXVJRmU3MXIteUN5THJxM1d3WEdtZlpxajFlX2hUSGxGYzBJcWp4V1JBc2dDWWh5VnpOQlZQUEw0dDR1aUM4bDJqckhaMk93TEIzek1tSmZuU2wxTEw3MDIzdDdYX3Uwd21sbUZxOXk3NDQxc3Y0U0pTYTdn?oc=5"
-    },
-    {
-     "title": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T20:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkFjS1ZvdVRFM3JjOVRzUnZpVWN2S05iVGlWQUUzOGw1VFVDYXVBN1NCOEhHcll0dFRvUmpYOHYwUUs4YmpfQ1hyQVNsZkdxX2YwUzVYSVJaNGhhMzN0dVBneGkxT1M1ODlydHQxSVdzWG5qTmZJZUpYc29hb1J0TFZyYW10d2VSdVFHb3RoSEY2RkJUbnJEQ0lEbFc0SzQzOXp5WkVLR1Y?oc=5"
-    },
-    {
-     "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T21:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLW50T3ZWTDE5SlZyMUFvbjFMUThGM1NnQVJ5bnJCeHRac08tOTR5Sm9ucnB5T0lQVjdUeU9BYWtvSVQ4ZnU4Tm9VenR5Q1YwajFnWURXUTdDbm9oaGlhYVd3QXhYQnBtX0VFb2x5Z3ZSTFVsOVp2UC00dTdkVnVHY2U1UUFqN2RuUFNUYnJJNlNPaVRsV0VBZk85NDdjdw?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Sherrone Moore's ex assistant sues Michigan over alleged coercion, manipulation by former coach",
-     "summary": "Paige Shiver is suing the University of Michigan, alleging coach Sherrone Moore coerced her into unwanted sex and used suicide threats to manipulate her.",
-     "pubDate": "2026-12-15T22:39:38.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/sherrone-moores-ex-assistant-sues-michigan-alleged-coercion-manipulation-former-coach"
+     "title": "SCOTUS denies female wrestler's emergency appeal over concerns about trans athletes",
+     "summary": "The Supreme Court on Tuesday rejected an appeal from a female Washington state athlete who requested emergency relief over her concerns about competing against transgender athletes.",
+     "pubDate": "2026-12-15T23:53:17.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/scotus-denies-female-wrestlers-emergency-appeal-over-concerns-about-trans-athletes"
     },
     {
-     "title": "NYC attorney hits back at Don Lemon after clash over Jacky Liang coverage, rejects 'MAGA' label",
-     "summary": "Joe Sweeny says Don Lemon walked away mid-interview after he questioned why CNN and Rev. Al Sharpton weren't outside the Brooklyn courthouse daily.",
-     "pubDate": "2026-12-15T22:30:35.000Z",
-     "link": "https://www.foxnews.com/media/nyc-attorney-hits-back-don-lemon-after-clash-over-jacky-liang-coverage-rejects-maga-label"
+     "title": "Patriots' AJ Brown ineligible to return for regular season, ending disappointing first season in New England",
+     "summary": "A.J. Brown's hamstring injury will keep him out for the regular season as the New England Patriots used their last return spot on TreVeyon Henderson.",
+     "pubDate": "2026-12-15T23:43:48.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/patriots-aj-brown-ineligible-return-regular-season-ending-disappointing-first-season-new-england"
     },
     {
-     "title": "María Corina Machado declares ‘infinite victory’ as Venezuela pardons over 1,000 detainees",
-     "summary": "The former Vice President of Nicolás Maduro announced a blanket pardon for over 1,000 political prisoners on Monday, a step towards ending Venezuela's history persecution.",
-     "pubDate": "2026-12-15T22:27:49.000Z",
-     "link": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees"
+     "title": "Mike Florio hasn't taken a day off in 23 years, claims to have worked 8,300 days straight | Bobby Burack",
+     "summary": "ProFootballTalk founder Mike Florio has worked 8,384 consecutive days without a day off, a streak detailed in a new Awful Announcing profile.",
+     "pubDate": "2026-12-15T23:40:58.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/mike-florio-hasnt-taken-day-off-23-years-claims-worked-8300-days-straight-bobby-burack"
     },
     {
-     "title": "Golf rivals Paige Spiranac and Hailey Ostrom squeezed into a golf cart together to tease content",
-     "summary": "Paige Spiranac and Hailey Ostrom reunited in a golf cart at an Arizona course, teasing new content years after their public feud erupted on social media.",
-     "pubDate": "2026-12-15T22:25:02.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/golf-rivals-paige-spiranac-hailey-ostrom-squeezed-golf-cart-tease-content"
+     "title": "Florida halal butcher shop owner arrested upon return to US amid animal cruelty investigation",
+     "summary": "Mohammad Razzaq, owner of a Florida halal butcher shop, was arrested upon arriving in the United States as officials pursue animal cruelty charges.",
+     "pubDate": "2026-12-15T23:38:34.000Z",
+     "link": "https://www.foxnews.com/us/florida-halal-butcher-shop-owner-arrested-return-us-amid-animal-cruelty-investigation"
     },
     {
-     "title": "Texas Tech in QB chaos before CFP clash with Miami after Thomas Castellanos ruled ineligible by Kentucky court",
-     "summary": "Thomas Castellanos is ruled ineligible after the NCAA won an appeal in a Kentucky court, leaving Texas Tech racing to restore its quarterback before Miami.",
-     "pubDate": "2026-12-15T22:23:57.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/texas-tech-qb-chaos-cfp-clash-miami-thomas-castellanos-ruled-ineligible-kentucky-court"
+     "title": "Passenger jet forced to abort landing at last second as unexpected hazard appears",
+     "summary": "A Delta Air Lines flight had to interrupt its landing in Los Angeles after a fox darted across the runway, with air traffic control ordering a go-around. People reacted online.",
+     "pubDate": "2026-12-15T23:33:57.000Z",
+     "link": "https://www.foxnews.com/travel/passenger-jet-forced-abort-landing-last-second-hazard-appears"
     },
     {
-     "title": "Texas deputy tumbles onto highway as immigration stop erupts into chaos beneath overpass",
-     "summary": "Elmer Vasquez-Morales allegedly shoved a Texas sheriff's deputy into traffic during an ICE highway stop, leaving her injured as vehicles rushed past.",
-     "pubDate": "2026-12-15T22:19:56.000Z",
-     "link": "https://www.foxnews.com/us/texas-deputy-tumbles-onto-highway-immigration-stop-erupts-chaos-beneath-overpass"
+     "title": "FIRST ON FOX: Rising antisemitism in 2026 turned anti-Israel hostility into direct targeting of Jews, ADL says",
+     "summary": "The Anti-Defamation League says Iran used AI to spread antisemitic content that gained a billion views after U.S.- and Israel-led strikes on Iran.",
+     "pubDate": "2026-12-15T23:30:22.000Z",
+     "link": "https://www.foxnews.com/media/rising-antisemitism-2026-turned-anti-israel-hostility-direct-targeting-jews-adl-says"
     }
    ]
   },
@@ -275,6 +275,12 @@
    ],
    "items": [
     {
+     "title": "Florida halal butcher shop owner arrested upon return to US amid animal cruelty investigation",
+     "summary": "Mohammad Razzaq, owner of a Florida halal butcher shop, was arrested upon arriving in the United States as officials pursue animal cruelty charges.",
+     "pubDate": "2026-12-15T23:38:34.000Z",
+     "link": "https://www.foxnews.com/us/florida-halal-butcher-shop-owner-arrested-return-us-amid-animal-cruelty-investigation"
+    },
+    {
      "title": "Texas deputy tumbles onto highway as immigration stop erupts into chaos beneath overpass",
      "summary": "Elmer Vasquez-Morales allegedly shoved a Texas sheriff's deputy into traffic during an ICE highway stop, leaving her injured as vehicles rushed past.",
      "pubDate": "2026-12-15T22:19:56.000Z",
@@ -287,10 +293,10 @@
      "link": "https://www.foxnews.com/us/investigators-probe-small-town-alderman-stabbing-death-homicide-silent-possible-political-motive"
     },
     {
-     "title": "Multiple people shot near Charleston shopping center, police say",
-     "summary": "Multiple people were shot Tuesday afternoon at Ashley Crossing Shopping Center in Charleston, South Carolina, according to police and local reports.",
+     "title": "2 men killed, 2 seriously injured in Charleston shopping center shooting",
+     "summary": "Two men were killed, and two others were seriously injured in a shooting Tuesday at Ashley Crossing Shopping Center in Charleston, South Carolina, according to police.",
      "pubDate": "2026-12-15T20:32:37.000Z",
-     "link": "https://www.foxnews.com/us/multiple-people-shot-near-charleston-shopping-center-police-say"
+     "link": "https://www.foxnews.com/us/2-men-killed-2-seriously-injured-charleston-shopping-center-shooting"
     },
     {
      "title": "Border Patrol agent charged with murder in fatal shooting of Alex Pretti during Minnesota operation",
@@ -303,12 +309,6 @@
      "summary": "Prosecutors moved to dismiss assault charges in the Utah Tech University dorm attack on a Turning Point USA president, citing evidence of mutual violence.",
      "pubDate": "2026-12-15T19:46:35.000Z",
      "link": "https://www.foxnews.com/us/prosecutors-move-drop-charges-utah-tech-student-accused-assaulting-tpusa-chapter-leader"
-    },
-    {
-     "title": "Hochul announces $350M subway safety push, says Jacky Liang’s fatal beating motivated crackdown",
-     "summary": "New York Gov. Kathy Hochul unveiled a $350 million plan to bring modern fare gates to 200 subway stations, citing Jacky Liang's fatal beating.",
-     "pubDate": "2026-12-15T18:32:45.000Z",
-     "link": "https://www.foxnews.com/us/hochul-announces-350m-subway-safety-push-jacky-liang-fatal-beating-motivated-crackdown"
     }
    ]
   },
@@ -356,10 +356,10 @@
      "link": "https://www.nbcnews.com/select/shopping/best-last-minute-gifts-rcna613965"
     },
     {
-     "title": "Why 2028 Democrats are grappling with how to approach Trump: From the Politics Desk",
-     "summary": "In today’s edition, Natasha Korecki explores an early dividing line in the nascent Democratic presidential primary.",
-     "pubDate": "2026-12-15T22:35:11.000Z",
-     "link": "https://www.nbcnews.com/politics/politics-news/2028-democrats-are-grappling-approach-trump-politics-desk-rcna614808"
+     "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
+     "summary": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate animus” at this time.",
+     "pubDate": "2026-12-13T14:00:06.000Z",
+     "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682"
     }
    ]
   },
@@ -435,10 +435,28 @@
    ],
    "items": [
     {
+     "title": "Brown's regular season over as Patriots use last IR-return move on Henderson",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T20:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3A2ZmI2ZDJvR08tdV9qSkdRYmMxSmZHOVlCbUZPQV92aGM4VWc4Z1dvSXJEMFNCZjN5WjRHMV9vWHdPbHJ5aXZkQUV6ZEMtdWdHNHZSa2w3ZnEwN1oxejNVVlVSd2NMelRKc2FHZzVFMmx4RG1aaU5EUEx2d2kzUUpFaHlyVEw0VTJTUnc1TEc0M0I0UlhlVGloYw?oc=5"
+    },
+    {
+     "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T21:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLW50T3ZWTDE5SlZyMUFvbjFMUThGM1NnQVJ5bnJCeHRac08tOTR5Sm9ucnB5T0lQVjdUeU9BYWtvSVQ4ZnU4Tm9VenR5Q1YwajFnWURXUTdDbm9oaGlhYVd3QXhYQnBtX0VFb2x5Z3ZSTFVsOVp2UC00dTdkVnVHY2U1UUFqN2RuUFNUYnJJNlNPaVRsV0VBZk85NDdjdw?oc=5"
+    },
+    {
      "title": "Texans claim former Patriots DL Christian Barmore off waivers",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T21:30:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0tQN0JJME01TXcwRUlFYWdjSHBOTkFETVYyY0d6RFFVUHhRaWp0ZVJaWHVFWi0xYlhzM091RTc2VFpBVnlSOFIwM0NDTlVQSmZxMy1wQ0pha056ZzZFUlpVNUJhbXpUOFFmcjM5U2xtUWFGbXI1ZEhfOUFITUlseEl5NHJmSmdRejg1WE12MGdHUmE5Wm0wVW83WXVyNjlzTVhOYw?oc=5"
+    },
+    {
+     "title": "Sources--Jokic is Nuggets' only untouchable in trade talks",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-15T21:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTGhwYkU1c3lQT2R3akd0dk8yeTRZa080YlE2a0JOQXVJRmU3MXIteUN5THJxM1d3WEdtZlpxajFlX2hUSGxGYzBJcWp4V1JBc2dDWWh5VnpOQlZQUEw0dDR1aUM4bDJqckhaMk93TEIzek1tSmZuU2wxTEw3MDIzdDdYX3Uwd21sbUZxOXk3NDQxc3Y0U0pTYTdn?oc=5"
     },
     {
      "title": "Shiver suit claims U-M indifference led to coerced sex, abuse by ex-coach Moore",
@@ -451,24 +469,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-15T19:31:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUExxOVBRN2ZIYUFvS0pSOUxES0RqLVk5R1huUmJra2dRalJERXNSZXhaU2puamVYSDAtRXgtd21LNHdDM1NUVjBZVFdlWmhYaGZSaFhTVHROZXRETjQ2SndlU1BQQlBSTEZiRXlZZmdMRHM4SkZ5Nk4wMVRkLU1sM2xJbEdVOVhycXUwQmh6dGZVWHpBOFdDSExfcHgybllwQnl6SlEydDR5QUxsTGFyU2h3MlNOSXhV?oc=5"
-    },
-    {
-     "title": "Sources--Jokic is Nuggets' only untouchable in trade talks",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T21:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTGhwYkU1c3lQT2R3akd0dk8yeTRZa080YlE2a0JOQXVJRmU3MXIteUN5THJxM1d3WEdtZlpxajFlX2hUSGxGYzBJcWp4V1JBc2dDWWh5VnpOQlZQUEw0dDR1aUM4bDJqckhaMk93TEIzek1tSmZuU2wxTEw3MDIzdDdYX3Uwd21sbUZxOXk3NDQxc3Y0U0pTYTdn?oc=5"
-    },
-    {
-     "title": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T20:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkFjS1ZvdVRFM3JjOVRzUnZpVWN2S05iVGlWQUUzOGw1VFVDYXVBN1NCOEhHcll0dFRvUmpYOHYwUUs4YmpfQ1hyQVNsZkdxX2YwUzVYSVJaNGhhMzN0dVBneGkxT1M1ODlydHQxSVdzWG5qTmZJZUpYc29hb1J0TFZyYW10d2VSdVFHb3RoSEY2RkJUbnJEQ0lEbFc0SzQzOXp5WkVLR1Y?oc=5"
-    },
-    {
-     "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-15T21:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLW50T3ZWTDE5SlZyMUFvbjFMUThGM1NnQVJ5bnJCeHRac08tOTR5Sm9ucnB5T0lQVjdUeU9BYWtvSVQ4ZnU4Tm9VenR5Q1YwajFnWURXUTdDbm9oaGlhYVd3QXhYQnBtX0VFb2x5Z3ZSTFVsOVp2UC00dTdkVnVHY2U1UUFqN2RuUFNUYnJJNlNPaVRsV0VBZk85NDdjdw?oc=5"
     }
    ]
   },
@@ -486,6 +486,18 @@
    ],
    "items": [
     {
+     "title": "49ers CB Deommodore Lenoir has sprained knee, not ruled out for Thursday",
+     "summary": "49ers cornerback Deommodore Lenoir sprained his knee in Sunday's victory over the Rams, coach Kyle Shanahan said Tuesday.",
+     "pubDate": "2026-12-15T23:16:07.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cb-deommodore-lenoir-has-sprained-knee-not-ruled-out-for-sunday"
+    },
+    {
+     "title": "Jets place OT Blake Freeland on IR",
+     "summary": "The Jets placed offensive tackle Blake Freeland on injured reserve Tuesday, the team announced.",
+     "pubDate": "2026-12-15T23:02:40.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-place-ot-blake-freeland-on-ir"
+    },
+    {
      "title": "Vikings worked out Darius Slayton",
      "summary": "Veteran wide receiver Darius Slayton got a look from the Vikings today.",
      "pubDate": "2026-12-15T22:48:21.000Z",
@@ -496,18 +508,6 @@
      "summary": "The Titans are making a change to their defensive line for the final weeks of the regular season.",
      "pubDate": "2026-12-15T22:35:04.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-claim-dt-demonte-capehart"
-    },
-    {
-     "title": "Giants sign K Ben Sauls to practice squad after Dominic Zvada missed another kick",
-     "summary": "The Giants brought in competition for Dominic Zvada after he missed another field goal Sunday.",
-     "pubDate": "2026-12-15T22:31:22.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick"
-    },
-    {
-     "title": "Eagles bring back A.J. Epenesa, put Jalyx Hunt on IR",
-     "summary": "The Eagles waived linebacker A.J.",
-     "pubDate": "2026-12-15T22:28:07.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-bring-back-a-j-epenesa-put-jalyx-hunt-on-ir"
     }
    ]
   },
@@ -525,6 +525,18 @@
    ],
    "items": [
     {
+     "title": "49ers CB Deommodore Lenoir has sprained knee, not ruled out for Thursday",
+     "summary": "49ers cornerback Deommodore Lenoir sprained his knee in Sunday's victory over the Rams, coach Kyle Shanahan said Tuesday.",
+     "pubDate": "2026-12-15T23:16:07.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cb-deommodore-lenoir-has-sprained-knee-not-ruled-out-for-sunday"
+    },
+    {
+     "title": "Jets place OT Blake Freeland on IR",
+     "summary": "The Jets placed offensive tackle Blake Freeland on injured reserve Tuesday, the team announced.",
+     "pubDate": "2026-12-15T23:02:40.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-place-ot-blake-freeland-on-ir"
+    },
+    {
      "title": "Vikings worked out Darius Slayton",
      "summary": "Veteran wide receiver Darius Slayton got a look from the Vikings today.",
      "pubDate": "2026-12-15T22:48:21.000Z",
@@ -535,18 +547,6 @@
      "summary": "The Titans are making a change to their defensive line for the final weeks of the regular season.",
      "pubDate": "2026-12-15T22:35:04.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-claim-dt-demonte-capehart"
-    },
-    {
-     "title": "Giants sign K Ben Sauls to practice squad after Dominic Zvada missed another kick",
-     "summary": "The Giants brought in competition for Dominic Zvada after he missed another field goal Sunday.",
-     "pubDate": "2026-12-15T22:31:22.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick"
-    },
-    {
-     "title": "Eagles bring back A.J. Epenesa, put Jalyx Hunt on IR",
-     "summary": "The Eagles waived linebacker A.J.",
-     "pubDate": "2026-12-15T22:28:07.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-bring-back-a-j-epenesa-put-jalyx-hunt-on-ir"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Jesus double and Cancelo sent off after three assists in Barca win",
-     "summary": "Joao Cancelo makes a hat-trick of assists before being sent off as Barcelona ease past third-tier Real Zaragoza to reach the Copa del Rey last 16.",
-     "pubDate": "2026-12-15T22:47:44.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/jesus-double-cancelo-sent-off-221451082.html"
+     "title": "Bruins vs. Panthers Score, Live Updates, Highlights From NHL Game",
+     "summary": "NESN will provide live coverage of Tuesday's game between the Bruins and Panthers.",
+     "pubDate": "2026-12-15T23:57:00.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/bruins-vs-panthers-score-live-230001261.html"
     },
     {
-     "title": "Prince William criticises football finance regulations",
-     "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
-     "pubDate": "2026-12-15T22:47:44.000Z",
-     "link": "https://sports.yahoo.com/sports-business/articles/prince-william-criticises-football-finance-203540240.html"
+     "title": "How Victor Wembanyama has made us take the astonishing for granted",
+     "summary": "We've become desensitized. Desensitized to the astonishing. Desensitized to the unprecedented. Desensitized, somehow, to just how objectively ridiculous Victor Wembanyama is.",
+     "pubDate": "2026-12-15T23:53:14.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/victor-wembanyama-made-us-astonishing-235314838.html"
     },
     {
-     "title": "‘He’s apologized’ – Hansi Flick talks Joao Cancelo’s red card and starting Joan Garcia for Barcelona vs Real Zaragoza",
-     "summary": "The boss shared his thoughts after the 3-0 victory.",
-     "pubDate": "2026-12-15T22:45:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/apologized-hansi-flick-talks-joao-224500896.html"
+     "title": "Hammer and Rails Readers Reacts Survey: Will Purdue Men’s Basketball Make the NCAA Tournament?",
+     "summary": "Purdue seems likely to be on the dreaded bubble this season.",
+     "pubDate": "2026-12-15T23:52:10.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/hammer-rails-readers-reacts-survey-235210438.html"
     },
     {
-     "title": "A.J. Brown’s disappointing regular season comes to an unceremonious end",
-     "summary": "The Patriots wide receiver won’t be able to return from injured reserve before the playoffs.",
-     "pubDate": "2026-12-15T22:44:06.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/j-brown-disappointing-regular-season-224406217.html"
+     "title": "Report: Penn State-Pitt Football Series Scheduled For 2029-2032",
+     "summary": "Centre Daily Times writer Jon Sauber reported earlier this afternoon that Pitt is back on Penn State’s schedule, with the two sides agreeing to a double home-and-home from 2029-2032. Part of this comes off the heels of the College Football Playoff expansion to 24 teams, as Power 4 teams are now required to play 10 […]",
+     "pubDate": "2026-12-15T23:51:14.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/report-penn-state-pitt-football-235114177.html"
     },
     {
-     "title": "Louisiana Tech LB Alonzo Jackson Jr. plans to enter NCAA transfer portal",
-     "summary": "Louisiana Tech linebacker Alonzo Jackson Jr. plans to enter the NCAA transfer portal, On3’s Pete Nakos reported. He was the Sun Belt Defensive Player of the Year after putting together a huge season with the Bulldogs. Jackson led the Sun Belt with 19.5 tackles for loss and 11.5 sacks this season. He also had 95 […]",
-     "pubDate": "2026-12-15T22:43:39.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/louisiana-tech-lb-alonzo-jackson-224339086.html"
+     "title": "Georgia Tech hires Toledo's Cris Reisert as offensive coordinator after 3-9 season",
+     "summary": "Georgia Tech named Cris Reisert its next offensive coordinator on Tuesday.Reisert comes off a one-year stint as offensive coordinator and quarterbacks coach at Toledo, where he helped lead the Rockets to an 11-2 record and Mid-American Conference championship in 2026.",
+     "pubDate": "2026-12-15T23:51:14.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/georgia-tech-hires-toledos-cris-235114258.html"
     },
     {
-     "title": "Bowling Without Purpose: Do Bowl Games Even Matter Anymore?",
-     "summary": "Bowl Season kicks off tonight. Kennesaw State and Tulsa in the Salute to Veterans Bowl, followed by Buffalo and North Texas in the Frisco Classic, start an 18-day stretch filled with Pop-Tarts dancing, mayonnaise dumping and fun cross-conference matchups in the Holiday season. Surely social media was talking all about the first night of Bowl-mania, […]",
-     "pubDate": "2026-12-15T22:42:28.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/bowling-without-purpose-bowl-games-224228156.html"
+     "title": "Mikaylah Williams joins exclusive LSU club with 200th 3-pointer",
+     "summary": "With a pair of 3-pointers in No. 7 LSU’s 79-30 win over Stonehill on Tuesday, Mikaylah Williams became the third player in LSU women’s basketball history to reach 200 career 3-pointers. The senior guard from Bossier City finished with 13 points and six assists, going 2 of 5 from beyond the arc as the Tigers improved to 13-0 ahead of Sunday’s […] The post Mikaylah Williams joins exclusive LSU club…",
+     "pubDate": "2026-12-15T23:50:53.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/mikaylah-williams-joins-exclusive-lsu-235053035.html"
     }
    ]
   }
