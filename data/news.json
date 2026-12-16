@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T09:58:14.998Z",
+ "generatedAt": "2026-12-16T10:43:15.562Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-     "summary": "Trump said at the end of the G20 Summit that he believes Putin wants to make a deal to end the war in Ukraine but Zelenskyy doesn't.",
-     "pubDate": "2026-12-16T04:38:24.000Z",
-     "link": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+     "title": "Witkoff and Kushner land in Belarus ahead of Russia-Ukraine prisoner exchange",
+     "summary": "Ukraine and Russia are conducting the largest exchange since the war began in 2022.",
+     "pubDate": "2026-12-16T10:08:17.000Z",
+     "link": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597"
     },
     {
      "title": "House again fails to advance crucial defense spending bill",
@@ -66,24 +66,6 @@
    ],
    "items": [
     {
-     "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
-     "summary": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots",
-     "pubDate": "2026-12-16T03:19:47.000Z",
-     "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
-    },
-    {
-     "title": "Man cleared in Brown shooting says university and 2 newspapers defamed him",
-     "summary": "A man who was a Brown University student when he was taken into custody and later cleared in last year’s deadly campus shooting is suing the university and two newspapers, alleging negligence and defamation",
-     "pubDate": "2026-12-16T03:30:15.000Z",
-     "link": "https://abcnews.com/US/wireStory/man-cleared-brown-shooting-university-2-newspapers-defamed-138957780"
-    },
-    {
-     "title": "California governor’s mass clemency bid hits a snag at the state Supreme Court",
-     "summary": "A push by outgoing California Gov. Gavin Newsom to commute the sentences of the state’s death row inmates has run into a snag on the state’s Supreme Court",
-     "pubDate": "2026-12-16T00:02:10.000Z",
-     "link": "https://abcnews.com/US/wireStory/california-governors-mass-clemency-bid-hits-snag-state-138957590"
-    },
-    {
      "title": "Bipartisan Texas lawmakers urge Trump to speed up screwworm eradication efforts as cases surge",
      "summary": "More than 100 Texas lawmakers are urging President Donald Trump to speed up efforts to eradicate the New World screwworm as the flesh-eating parasite has continued to burrow through the state, with cases surging in recent weeks",
      "pubDate": "2026-12-15T19:42:15.000Z",
@@ -96,10 +78,28 @@
      "link": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427"
     },
     {
-     "title": "New York to install new fare gates to more subway stations after killing of Chinese chef",
-     "summary": "New York will install new fare gates in subway stations across the city, officials announced as they expand an existing program after the fatal beating of Chinese immigrant Liang Jiecai raises worries over safety in the transit system",
-     "pubDate": "2026-12-15T19:42:46.000Z",
-     "link": "https://abcnews.com/US/wireStory/new-york-install-new-fare-gates-subway-stations-138948758"
+     "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority",
+     "summary": "Democrat Sherrod Brown of Ohio has returned to the Senate two years after suffering defeat",
+     "pubDate": "2026-12-15T21:03:49.000Z",
+     "link": "https://abcnews.com/US/wireStory/ohio-democrat-sherrod-brown-sworn-office-cutting-gops-138937324"
+    },
+    {
+     "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
+     "summary": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots",
+     "pubDate": "2026-12-16T03:19:47.000Z",
+     "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
+    },
+    {
+     "title": "Virginia Democrats, celebrating earlier role in 2028 primary, plan major events to draw candidates",
+     "summary": "Virginia Democrats are expanding the slate and ambition of next year’s political programming as their party expects the state’s voters to play a more decisive role in the 2028 presidential primary",
+     "pubDate": "2026-12-15T12:53:26.000Z",
+     "link": "https://abcnews.com/US/wireStory/virginia-democrats-celebrating-earlier-role-2028-primary-plan-138935230"
+    },
+    {
+     "title": "ICE officers testify Bay Area detentions greenlit with heart emoji not arrest order",
+     "summary": "U.S. Immigration and Customs Enforcement officers have testified in federal court that they made immigration arrests in the San Francisco Bay Area before receiving arrest orders",
+     "pubDate": "2026-12-15T01:41:48.000Z",
+     "link": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504"
     }
    ]
   },
@@ -116,6 +116,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Will inflation ever drop, and other key economic questions for 2027",
+     "summary": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027.",
+     "pubDate": "2026-12-16T10:16:29.000Z",
+     "link": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/"
+    },
     {
      "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
      "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by a judge.",
@@ -145,12 +151,6 @@
      "summary": "Records reviewed by CBS News reveal that the Chinese military has sought to obtain some of Nvidia's most powerful AI chips since 2023. Planned projects included analyzing surveillance camera footage and mapping ocean areas around U.S. allies. CBS News' Josh Boswell reports.",
      "pubDate": "2026-12-16T01:57:00.000Z",
      "link": "https://www.cbsnews.com/video/chinas-military-sought-nvidia-ai-chips-for-over-300-projects-records-show/"
-    },
-    {
-     "title": "Deadline approaches for Congress to pass final legislation before holiday recess",
-     "summary": "Members of Congress are aiming to pass final pieces of legislation, including the National Defense Authorization Act and the Protect College Sports Act, before the holiday recess starts later this week. CBS News' Taurean Small reports.",
-     "pubDate": "2026-12-16T01:55:00.000Z",
-     "link": "https://www.cbsnews.com/video/deadline-approaches-for-house-to-pass-final-legislation-before-holiday-recess/"
     }
    ]
   },
@@ -191,16 +191,16 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXJ5dlUxRm9GLVoxcmdTVmJ0ZkgzS1pvck1PSE14RXgxQmtTNU1Fcy1jeFJqaDZzYlZjSG5HUllpR1pXVDNjU19XU1BFaDRWdDQyX3QtZVJ4TVUtblcweTl0bDV0YjR3b0VhMGhGdWZzbExFci1tOXhuWm9TTWYtOHUyM2VvTGJjUW5wLQ?oc=5"
     },
     {
-     "title": "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T04:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
-    },
-    {
      "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T02:09:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3VnMVJaV3UxLW5WUk96WE9ZaGJOakhxNlV6UWpPUFRqR1pJcFdZeUVuRldoeW9uU1ljeklramI4Q2JKSnRiZjRVTkZMSGtZeUoxLURlWWRwTm0yc0lVdnRwQmRUMDNQNE5Fd2NPOTBLYVdIWEtmYVlBOEY0cFdHbXQtM29FbUpaV3E3NVliVGRGYjA2UkJVMkJVdHFoNVNQclVUWXNSUHhSNlgzSEppN1hBeUtWTFNk?oc=5"
+    },
+    {
+     "title": "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T04:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
     },
     {
      "title": "LaMelo Ball details 'easy' fit with surging Timberwolves",
@@ -224,6 +224,24 @@
    ],
    "items": [
     {
+     "title": "LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting'",
+     "summary": "Nithya Raman's first mayoral speech slammed LA's homelessness response, but critics and social media users say her own record tells another story.",
+     "pubDate": "2026-12-16T10:00:46.000Z",
+     "link": "https://www.foxnews.com/politics/las-socialist-mayors-first-speech-backfires-calls-out-greatest-danger-facing-city-insulting"
+    },
+    {
+     "title": "America banned their language, then Navajo Code Talkers helped win WWII",
+     "summary": "The United States once banned Navajo in its boarding schools, then trusted Thomas H. Begay and fellow Code Talkers with Marines' lives at Iwo Jima.",
+     "pubDate": "2026-12-16T10:00:44.000Z",
+     "link": "https://www.foxnews.com/opinion/thomas-begay-death-leaves-peter-macdonald-last-surviving-navajo-code-talker-alive"
+    },
+    {
+     "title": "Warren Buffett’s death may have just handed the left a massive secret weapon ahead of election season",
+     "summary": "Warren Buffett's $160 billion fortune is headed to a family foundation run by his three children, whose charity has funneled millions to left-wing groups.",
+     "pubDate": "2026-12-16T10:00:44.000Z",
+     "link": "https://www.foxnews.com/politics/warren-buffett-death-handed-left-massive-secret-weapons-ahead-election-season"
+    },
+    {
      "title": "The higher AOC climbs, the greater the threat to the Founders' vision",
      "summary": "New York Democratic Rep. Alexandria Ocasio-Cortez skips a 2028 presidential run to eye Chuck Schumer's Senate seat, but her ambition is a trap.",
      "pubDate": "2026-12-16T09:50:29.000Z",
@@ -240,24 +258,6 @@
      "summary": "President Donald Trump touted $625 billion in new G20 trade deals at the Miami summit, linking U.S. market access to tariffs, AI and Ukraine.",
      "pubDate": "2026-12-16T09:00:23.000Z",
      "link": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries"
-    },
-    {
-     "title": "NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report",
-     "summary": "Damian Lillard faces an NBA Fitness to Play panel review over possible new blood clots in his right calf that have sidelined him three weeks.",
-     "pubDate": "2026-12-16T03:59:17.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/nba-panel-reviews-damian-lillard-status-possible-new-blood-clots-raise-concerns-report"
-    },
-    {
-     "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
-     "summary": "A conservative nonprofit is urging House leadership to make the China select committee a permanent fixture, citing its Nvidia probe and TikTok scrutiny.",
-     "pubDate": "2026-12-16T02:58:42.000Z",
-     "link": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal"
-    },
-    {
-     "title": "Colombia eyes extraditing four suspects to US over alleged plot to assassinate president",
-     "summary": "Colombia seeks to extradite four FARC-EMC suspects to the U.S. over a drone attack on President Abelardo de la Espriella's helicopter in Pasto.",
-     "pubDate": "2026-12-16T02:47:42.000Z",
-     "link": "https://www.foxnews.com/world/colombia-eyes-extraditing-four-suspects-us-alleged-plot-assassinate-president"
     }
    ]
   },
@@ -344,10 +344,10 @@
      "link": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637"
     },
     {
-     "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
-     "summary": "WASHINGTON — A federal grand jury in the nation’s capital refused to indict James Comey on Friday over what the Trump administration claimed was an illegal leak to the press when Comey was FBI director in 2016, an official revealed in federal court on Tuesday.",
-     "pubDate": "2026-12-15T22:32:32.000Z",
-     "link": "https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804"
+     "title": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
+     "summary": "More than $200 million worth of stolen Nvidia chips have been recovered in southern California, local police said.",
+     "pubDate": "2026-12-16T10:09:57.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868"
     },
     {
      "title": "Dash cam shows San Francisco woman threaten off-duty CPB officer before shooting",
@@ -453,16 +453,16 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXJ5dlUxRm9GLVoxcmdTVmJ0ZkgzS1pvck1PSE14RXgxQmtTNU1Fcy1jeFJqaDZzYlZjSG5HUllpR1pXVDNjU19XU1BFaDRWdDQyX3QtZVJ4TVUtblcweTl0bDV0YjR3b0VhMGhGdWZzbExFci1tOXhuWm9TTWYtOHUyM2VvTGJjUW5wLQ?oc=5"
     },
     {
-     "title": "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T04:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
-    },
-    {
      "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T02:09:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3VnMVJaV3UxLW5WUk96WE9ZaGJOakhxNlV6UWpPUFRqR1pJcFdZeUVuRldoeW9uU1ljeklramI4Q2JKSnRiZjRVTkZMSGtZeUoxLURlWWRwTm0yc0lVdnRwQmRUMDNQNE5Fd2NPOTBLYVdIWEtmYVlBOEY0cFdHbXQtM29FbUpaV3E3NVliVGRGYjA2UkJVMkJVdHFoNVNQclVUWXNSUHhSNlgzSEppN1hBeUtWTFNk?oc=5"
+    },
+    {
+     "title": "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T04:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
     },
     {
      "title": "LaMelo Ball details 'easy' fit with surging Timberwolves",
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "High stakes as mini auction fever grips IPL",
-     "summary": "LSG Lead Spending Race With Rs 50.85 Cr As Ben Stokes, Deepak Chahar Headline Big-Name Hunt; Uncapped Indians Also Eye Big Deals",
-     "pubDate": "2026-12-16T09:51:00.000Z",
-     "link": "https://sports.yahoo.com/general/articles/high-stakes-mini-auction-fever-095100680.html"
+     "title": "“Get Your Facts Straight Before You Open Your Mouth”: CFB Fans Target Taylor Lewan as He Compares Thomas Castellanos’ Eligibility With Miami’s 2019 Recruit",
+     "summary": "On Tuesday, Texas Tech quarterback Thomas Castellanos was deemed ineligible to continue playing after a prior temporary injunction, following a decision by the Kentucky Court of Appeals. A tweet resurfaced from January about Miami linebacker Mohamed Toure returning for his eighth season in college football.",
+     "pubDate": "2026-12-16T10:39:00.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/facts-straight-open-mouth-cfb-103900657.html"
     },
     {
-     "title": "'The best choice!' - Nico Paz reveals why he turned down Real Madrid and Inter to stay at Como",
-     "summary": "Nico Paz has doubled down on his decision to remain at Como despite summer transfer interest from both Real Madrid and Inter. Speaking after receiving a major individual honour, the midfielder opened up on his development under Cesc Fabregas and why staying put has proven rewarding.",
-     "pubDate": "2026-12-16T09:49:09.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/best-choice-nico-paz-reveals-094909317.html"
+     "title": "Jurrien Timber signs new Arsenal deal",
+     "summary": "Arsenal defender Jurrien Timber has signed a new five-year contract with the Premier League champions. The 25-year-old full back follows in the footsteps of Declan Rice, who last week committed his future to Arsenal by rubber-stamping a long-term deal.",
+     "pubDate": "2026-12-16T10:33:28.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/jurrien-timber-signs-arsenal-deal-103328896.html"
     },
     {
-     "title": "Lleyton Hewitt to have tennis court named after him, ‘I’m so proud’",
-     "summary": "The Adelaide International Centre Court is set to be re-named. The iconic court in South Australia will be named after one of the nation’s greatest-ever...",
-     "pubDate": "2026-12-16T09:47:33.000Z",
-     "link": "https://sports.yahoo.com/tennis/articles/lleyton-hewitt-tennis-court-named-094733069.html"
+     "title": "‘Best player in the world’ - Jude Bellingham Ballon d’Or prediction made by ex-England star as Real Madrid ‘Galactico’ is likened to Frank Lampard",
+     "summary": "Jude Bellingham will have his sights set on Ballon d’Or glory and the title of “best player in the world”, former England international Jermain Defoe has told GOAL. Three Lions captain Harry Kane has secured that standing in 2026, with inspiration being offered to fellow countrymen. A ‘Galactico’ at Real Madrid is expected to tread a similar path, while also being likened to Premier League great…",
+     "pubDate": "2026-12-16T10:32:12.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/best-player-world-jude-bellingham-103212218.html"
     },
     {
-     "title": "5 things that stood out from Indiana Fever's 2027 schedule release",
-     "summary": "The Indiana Fever released their 2027 schedule on Monday, Dec. 14. Here are five takeaways from the schedule.",
-     "pubDate": "2026-12-16T09:45:48.000Z",
-     "link": "https://sports.yahoo.com/wnba/articles/5-things-stood-indiana-fevers-094548221.html"
+     "title": "Is Texas A&M a legitimate landing spot for Auburn transfer LB?",
+     "summary": "Writer Mike Farrell listed Texas A&M as one of five possible destinations for Auburn transfer LB Xavier Atkins.",
+     "pubDate": "2026-12-16T10:31:26.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/texas-m-legitimate-landing-spot-103126983.html"
     },
     {
-     "title": "‘A good amount’ – Rich Paul breaks silence on Anthony Davis trade interest amid 76ers rumours",
-     "summary": "Rich Paul has offered an intriguing update on the trade interest surrounding Anthony Davis after being pressed on the subject by Max Kellerman. The Klutch Sports CEO initially tried to shut down the conversation, but eventually acknowledged that several teams are interested in the Washington Wizards big man.",
-     "pubDate": "2026-12-16T09:45:00.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/good-amount-rich-paul-breaks-094500821.html"
+     "title": "Vaibhav Sooryavanshi falls for 35 after record-breaking century in Vijay Hazare Trophy",
+     "summary": "Vaibhav Sooryavanshi had made a stunning 102 off just 42 balls against Tamil Nadu in Bihar's opening match of the tournament. However, he managed only 35 runs off 36 balls against Baroda, hitting three fours and three sixes.",
+     "pubDate": "2026-12-16T10:31:00.000Z",
+     "link": "https://sports.yahoo.com/general/articles/vaibhav-sooryavanshi-falls-35-record-103100394.html"
     },
     {
-     "title": "Barcelona team bus attacked before Copa del Rey clash",
-     "summary": "Several windows were smashed but no injuries were reported",
-     "pubDate": "2026-12-16T09:44:13.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/barcelona-team-bus-attacked-copa-093819257.html"
+     "title": "How Denzel Ward, Maliek Collins, and the rest of the Browns defense graded vs. the Falcons",
+     "summary": "How the Browns defense graded according to Pro Football Focus.",
+     "pubDate": "2026-12-16T10:30:56.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/denzel-ward-maliek-collins-rest-154145850.html"
     }
    ]
   }
