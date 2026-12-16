@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:58:18.540Z",
+ "generatedAt": "2026-12-16T23:26:33.875Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "$200M in stolen Nvidia chips recovered in California, police say",
-     "summary": "Two men were arrested in connection with the alleged theft, police said.",
-     "pubDate": "2026-12-16T19:50:14.000Z",
-     "link": "https://abcnews.com/US/200-million-nvidia-chips-recovered-california-police/story?id=138968436"
+     "title": "9-year-old dies after being found inside HVAC system at St. Louis elementary school",
+     "summary": "A 9-year-old girl died on Wednesday after she was found inside an air heating and cooling system at Mann Elementary School in St. Louis, according to authorities.",
+     "pubDate": "2026-12-16T22:52:05.000Z",
+     "link": "https://abcnews.com/US/9-year-dies-after-found-inside-hvac-system/story?id=138987403"
     },
     {
      "title": "Chef 'Jacky' Liang beating death prompts NYPD subway surge",
@@ -78,10 +78,10 @@
      "link": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427"
     },
     {
-     "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority",
-     "summary": "Democrat Sherrod Brown of Ohio has returned to the Senate two years after suffering defeat",
-     "pubDate": "2026-12-15T21:03:49.000Z",
-     "link": "https://abcnews.com/US/wireStory/ohio-democrat-sherrod-brown-sworn-office-cutting-gops-138937324"
+     "title": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
+     "summary": "A woman has reached a $400,000 legal settlement with Tennessee officials after she was fired over her social media posts about Charlie Kirk",
+     "pubDate": "2026-12-16T15:51:14.000Z",
+     "link": "https://abcnews.com/US/wireStory/tennessee-woman-fired-state-charlie-kirk-posts-reaches-138974896"
     },
     {
      "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
@@ -90,10 +90,10 @@
      "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
     },
     {
-     "title": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
-     "summary": "A woman has reached a $400,000 legal settlement with Tennessee officials after she was fired over her social media posts about Charlie Kirk",
-     "pubDate": "2026-12-16T15:51:14.000Z",
-     "link": "https://abcnews.com/US/wireStory/tennessee-woman-fired-state-charlie-kirk-posts-reaches-138974896"
+     "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority",
+     "summary": "Democrat Sherrod Brown of Ohio has returned to the Senate two years after suffering defeat",
+     "pubDate": "2026-12-15T21:03:49.000Z",
+     "link": "https://abcnews.com/US/wireStory/ohio-democrat-sherrod-brown-sworn-office-cutting-gops-138937324"
     },
     {
      "title": "Virginia Democrats, celebrating earlier role in 2028 primary, plan major events to draw candidates",
@@ -117,6 +117,24 @@
    ],
    "items": [
     {
+     "title": "Previewing Lutnick's Capitol Hill testimony over Nvidia",
+     "summary": "Commerce Secretary Howard Lutnick will testify Thursday before the Senate Banking Committee about his own ties to Nvidia and Nvidia-linked companies.",
+     "pubDate": "2026-12-16T23:18:55.000Z",
+     "link": "https://www.cbsnews.com/video/what-to-expect-from-lutnicks-capitol-hill-testimony-over-nvidia/"
+    },
+    {
+     "title": "DOJ warns employees not to be in direct contact with Congress",
+     "summary": "The Justice Department warned its employees not to directly communicate with lawmakers or their staff, in a message sent about two weeks before Democrats take control of the Senate and House.",
+     "pubDate": "2026-12-16T23:18:45.000Z",
+     "link": "https://www.cbsnews.com/news/doj-warns-employees-not-contact-congress-before-democrats-take-control/"
+    },
+    {
+     "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
+     "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
+     "pubDate": "2026-12-16T23:18:44.000Z",
+     "link": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+    },
+    {
      "title": "Pilot of missing NH plane believed to have left country",
      "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
      "pubDate": "2026-12-16T22:48:47.000Z",
@@ -133,24 +151,6 @@
      "summary": "Alaska law enforcement officials found no evidence of criminal wrongdoing after a weekslong investigation into how two people with the same name ended up on the ballot in the state's Senate election.",
      "pubDate": "2026-12-16T22:44:28.000Z",
      "link": "https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/"
-    },
-    {
-     "title": "Ethics panel finds Rep. Cuellar accepted \"impermissible gifts\"",
-     "summary": "A subcommittee recommended that the Texas Democrat be censured and fined more than $600,000.",
-     "pubDate": "2026-12-16T22:21:13.000Z",
-     "link": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/"
-    },
-    {
-     "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
-     "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
-     "pubDate": "2026-12-16T22:05:00.000Z",
-     "link": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
-    },
-    {
-     "title": "Trump administration extends Obamacare enrollment after complaints",
-     "summary": "The Affordable Care Act enrollment extension came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new identity verification requirements.",
-     "pubDate": "2026-12-16T22:02:00.000Z",
-     "link": "https://www.cbsnews.com/news/aca-open-enrollment-deadlines-extended-id-verification/"
     }
    ]
   },
@@ -172,6 +172,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T16:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmNJZHUxWGNhN2YzV0dscnZVdDg3OVdYTjhUX3VScGRCYmpialJ4WENUX0U2d2hpMDMyTU5aSlNSUWoyX0pIcnBNaVZDWXNTOEswR0ZkRUJmelpvN1g3RUtpVkZTd2RBZXJESWlNd3dsMEQ1ck9hNWxwSHR1ejZFcWFiMHllbVlidEtuQmxCYWRfS016SG92aTZMdGIxSW13U202eWstUkVwNjZyaENCR3JCSk4?oc=5"
+    },
     {
      "title": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
      "summary": "Latest from ESPN",
@@ -197,12 +203,6 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnJzOEJyR2U0YmVwQXNLSlZzZVBXUWRuOHZsRTVyN0FpWXkyRmpxTGpOcVg5WnN2OXBrbFdwWlF1Y0ZFaGhZRmxLS3JJM1h4TWF0angxanZ1YlBZSkd5ZS15SGJGaGtpam1LZ2RPaVlvNDNRdVFSZTBrbUpLQS1SRDNLX1lmTExkVkFZT0VLTUo2dkxucnlzbmdBMTJod0p6MzNjT0JsWjY0dExxbGJPcQ?oc=5"
     },
     {
-     "title": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T20:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXRjSmRKbEh3MEdzVW5PTHF2VXoySzdYaU43WVVBWWZGcWR0M0FVUU9EdGhQeUFueXRmakt2LW14Ql96bGFfZ2I2T3RLRnlndTRCLWxfd0pJUDVGN0pmbnMybDNQMk9UU3h6QlF5cXNKSWFjQ1NYNlpmaHQ0VGdNT0dYUXNsVUY5ZHQ4LUR0RlUtN3hrMGVCcw?oc=5"
-    },
-    {
      "title": "Cristiano Ronaldo 9 goals away from 1,000 after scoring brace in Al Nassr win",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T18:46:00.000Z",
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Michelle Obama says she got sex advice with her daughters on what vibrators to use",
-     "summary": "Former First Lady Michelle Obama revealed on the \"IMO\" podcast that she took notes as she and her daughters got self-pleasure advice from friends.",
-     "pubDate": "2026-12-16T22:39:58.000Z",
-     "link": "https://www.foxnews.com/media/michelle-obama-says-she-got-sex-advice-her-daughters-what-vibrators-use"
+     "title": "Betr Promo Code FOXNEWS: Claim $200 and 4x Free Picks for Tonight's NBA Slate, Starting With Celtics-Wizards",
+     "summary": "Betr promo code FOXNEWS unlocks the Betr $200 promo, with $200 in bonuses and four free picks for tonight's 13-game NBA slate, starting with Celtics vs Wizards.",
+     "pubDate": "2026-12-16T23:20:49.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-claim-200-4x-free-picks-tonights-nba-slate-starting-celtics-wizards"
     },
     {
-     "title": "A'ja Wilson wants a 'player-first' WNBA commissioner, and that's the last thing the league needs",
-     "summary": "WNBA players already have a union, so if A'ja Wilson gets her wish for a commissioner who puts players first, who sits on the other side of the negotiating table?",
-     "pubDate": "2026-12-16T22:37:13.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/aja-wilson-wants-player-first-wnba-commissioner-last-thing-league-needs"
+     "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
+     "summary": "Mike Huckabee met Gadi Eisenkot in Jerusalem ahead of the new Israeli prime minister's first Mar-a-Lago meeting with Donald Trump later this month.",
+     "pubDate": "2026-12-16T23:14:34.000Z",
+     "link": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump"
     },
     {
-     "title": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
-     "summary": "Four Nepalese U.N. peacekeepers died when an Israeli artillery shell hit a U.N. outpost near Mount Hermon in the Golan Heights, prompting a military probe.",
-     "pubDate": "2026-12-16T22:36:49.000Z",
-     "link": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
+     "title": "BetMGM Bonus Code FOXNEWS Covers Your First NBA Bet up to $1500 Tonight, Celtics-Wizards, Lakers-Timberwolves",
+     "summary": "BetMGM bonus code FOXNEWS covers new users' first NBA bet up to $1,500 tonight, including Celtics vs Wizards and Lakers vs Timberwolves.",
+     "pubDate": "2026-12-16T23:10:44.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-nba-bet-up-to-1500-tonight-celtics-wizards-lakers-timberwolves"
     },
     {
-     "title": "'Possible vampire': Frosty bitten on video as barefoot man leaves inflatable Christmas snowman deflated",
-     "summary": "Surveillance video shows a barefoot man bite an inflatable snowman in Burlington, Wisconsin, on Thanksgiving Day before the display deflated.",
-     "pubDate": "2026-12-16T22:27:35.000Z",
-     "link": "https://www.foxnews.com/us/possible-vampire-frosty-bitten-video-barefoot-man-leaves-inflatable-christmas-snowman-deflated"
+     "title": "Former Tennessee government employee reaches settlement with state after firing over Charlie Kirk posts",
+     "summary": "Pam Owens, 79, says she was fired from a Tennessee government job over Facebook posts about Charlie Kirk, then landed a $400,000 settlement with the state.",
+     "pubDate": "2026-12-16T23:09:54.000Z",
+     "link": "https://www.foxnews.com/us/former-tennessee-government-employee-reaches-settlement-state-firing-charlie-kirk-posts"
     },
     {
-     "title": "JD Vance celebrates ‘proud dad moment’ after 9-year-old son bags 10-point buck",
-     "summary": "JD Vance reveals the Secret Service helped him learn to hunt for his son Ewan, whose 10-point buck in Virginia capped a year of shooting range practice.",
-     "pubDate": "2026-12-16T22:24:27.000Z",
-     "link": "https://www.foxnews.com/politics/jd-vance-celebrates-proud-dad-moment-9-year-old-son-bags-10-point-buck"
+     "title": "Texas Tech could beat Miami and still lose, as CFP committee agrees playing Castellanos could trigger forfeit",
+     "summary": "The CFP committee weighed whether Texas Tech must forfeit its College Football Playoff game if Thomas Castellanos plays without a court order, sources say.",
+     "pubDate": "2026-12-16T23:04:39.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/texas-tech-could-beat-miami-still-lose-cfp-committee-agrees-playing-castellanos-could-trigger-forfeit"
     },
     {
-     "title": "Prepare for all your holiday cooking with a fresh set of HexClad pots and pans while it’s more than $450 off",
-     "summary": "Get 40% off the HexClad Hybrid Pots and Pans set during the brand's holiday sale.",
-     "pubDate": "2026-12-16T22:20:34.000Z",
-     "link": "https://www.foxnews.com/deals/hexclad-cookware-deal"
+     "title": "Antonio Brown chimes in on Bucky Irving, willing to offer advice amid running back's retirement speculation",
+     "summary": "Antonio Brown offered support for Bucky Irving as the Buccaneers running back's cryptic Instagram posts spark retirement speculation after three seasons.",
+     "pubDate": "2026-12-16T23:00:13.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/antonio-brown-chimes-bucky-irving-willing-offer-advice-running-backs-retirement-speculation"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Former Tennessee government employee reaches settlement with state after firing over Charlie Kirk posts",
+     "summary": "Pam Owens, 79, says she was fired from a Tennessee government job over Facebook posts about Charlie Kirk, then landed a $400,000 settlement with the state.",
+     "pubDate": "2026-12-16T23:09:54.000Z",
+     "link": "https://www.foxnews.com/us/former-tennessee-government-employee-reaches-settlement-state-firing-charlie-kirk-posts"
+    },
     {
      "title": "'Possible vampire': Frosty bitten on video as barefoot man leaves inflatable Christmas snowman deflated",
      "summary": "Surveillance video shows a barefoot man bite an inflatable snowman in Burlington, Wisconsin, on Thanksgiving Day before the display deflated.",
@@ -303,12 +309,6 @@
      "summary": "Stephanie Norman allegedly used police lights on a Dodge Challenger to stop a teen in The Woodlands before the 17-year-old called 911, deputies say.",
      "pubDate": "2026-12-16T20:22:39.000Z",
      "link": "https://www.foxnews.com/us/texas-teacher-arrested-allegedly-using-police-style-lights-stop-17-year-old-driver"
-    },
-    {
-     "title": "Treasury sanctions massive alleged Caribbean cocaine network located 50 miles from US shore",
-     "summary": "The Treasury Department sanctioned 17 people and 6 companies in a Bahamas network accused of smuggling 15,000 kilograms of cocaine into the U.S. yearly.",
-     "pubDate": "2026-12-16T18:38:20.000Z",
-     "link": "https://www.foxnews.com/us/treasury-sanctions-massive-alleged-caribbean-cocaine-network-located-50-miles-us-shore"
     }
    ]
   },
@@ -435,6 +435,12 @@
    ],
    "items": [
     {
+     "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T16:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmNJZHUxWGNhN2YzV0dscnZVdDg3OVdYTjhUX3VScGRCYmpialJ4WENUX0U2d2hpMDMyTU5aSlNSUWoyX0pIcnBNaVZDWXNTOEswR0ZkRUJmelpvN1g3RUtpVkZTd2RBZXJESWlNd3dsMEQ1ck9hNWxwSHR1ejZFcWFiMHllbVlidEtuQmxCYWRfS016SG92aTZMdGIxSW13U202eWstUkVwNjZyaENCR3JCSk4?oc=5"
+    },
+    {
      "title": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T20:39:00.000Z",
@@ -457,12 +463,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T19:20:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnJzOEJyR2U0YmVwQXNLSlZzZVBXUWRuOHZsRTVyN0FpWXkyRmpxTGpOcVg5WnN2OXBrbFdwWlF1Y0ZFaGhZRmxLS3JJM1h4TWF0angxanZ1YlBZSkd5ZS15SGJGaGtpam1LZ2RPaVlvNDNRdVFSZTBrbUpLQS1SRDNLX1lmTExkVkFZT0VLTUo2dkxucnlzbmdBMTJod0p6MzNjT0JsWjY0dExxbGJPcQ?oc=5"
-    },
-    {
-     "title": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T20:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXRjSmRKbEh3MEdzVW5PTHF2VXoySzdYaU43WVVBWWZGcWR0M0FVUU9EdGhQeUFueXRmakt2LW14Ql96bGFfZ2I2T3RLRnlndTRCLWxfd0pJUDVGN0pmbnMybDNQMk9UU3h6QlF5cXNKSWFjQ1NYNlpmaHQ0VGdNT0dYUXNsVUY5ZHQ4LUR0RlUtN3hrMGVCcw?oc=5"
     },
     {
      "title": "Cristiano Ronaldo 9 goals away from 1,000 after scoring brace in Al Nassr win",
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "IPL 2027: Full squads of all 10 teams after mini-auction, check retained players, auction buys and trade deals",
-     "summary": "The IPL 2027 mini-auction is over, with all ten franchises completing their squads for the upcoming season. Teams combined retained players, auction-day signings and pre-auction trades to shape their line-ups. Matheesha Pathirana and Cameron Green were among the biggest names attracting attention, while moves involving Hardik Pandya, Rishabh Pant and Arshdeep Singh had already altered team plans.…",
-     "pubDate": "2026-12-16T22:51:00.000Z",
-     "link": "https://sports.yahoo.com/cricket/articles/ipl-2027-full-squads-10-225100520.html"
+     "title": "Who will coach the Indiana Fever in 2027? + WNBA schedule release & a sneak peak into the Players Era Showcase",
+     "summary": "Hoops 360 host Caroline Fenton and women’s basketball writer Cassandra Negley react to this week’s hottest news of the Indiana Fever firing Stephanie White. They tackle the biggest questions surrounding the Fever’s massive offseason overhaul: What is Becky Bonner looking for in the team’s next head coach? Can the new hire navigate the challenge of coaching a championship-caliber team while managi…",
+     "pubDate": "2026-12-16T23:20:31.000Z",
+     "link": "https://sports.yahoo.com/article/who-will-coach-the-indiana-fever-in-2027--wnba-schedule-release--a-sneak-peak-into-the-players-era-showcase-232031151.html"
     },
     {
-     "title": "Deebo Samuel Sr. receives questionable tag",
-     "summary": "49ers WR Deebo Samuel Sr. is still dealing with a shoulder injury but has a good chance to play despite being questionable",
-     "pubDate": "2026-12-16T22:46:01.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/deebo-samuel-sr-receives-questionable-224601521.html"
+     "title": "Every player from Connecticut to play for the Brooklyn Nets - Jordan Williams",
+     "summary": "Our focus in this article is Our focus in this article is Jordan Williams.",
+     "pubDate": "2026-12-16T23:17:26.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/every-player-connecticut-play-brooklyn-231726091.html"
     },
     {
-     "title": "House lawmakers pass amended Protect College Sports Act",
-     "summary": "The Senate, which intends to adjourn on Friday, has little time to review the House’s changes and vote on the bill.",
-     "pubDate": "2026-12-16T22:46:00.000Z",
-     "link": "https://sports.yahoo.com/college-sports/articles/house-lawmakers-pass-amended-protect-224600357.html"
+     "title": "How to watch South Alabama vs. Fresno State: San Juan Bowl live stream, TV channel, start time",
+     "summary": "The South Alabama Jaguars (7-5) face the Fresno State Bulldogs (6-6) at Hiram Bithorn Stadium in San Juan, Puerto Rico, on Wednesday night in the TransPerfect San Juan Bowl. How to Watch South Alabama vs Fresno State When: Wednesday, December…",
+     "pubDate": "2026-12-16T23:15:00.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/watch-south-alabama-vs-fresno-231500771.html"
     },
     {
-     "title": "Indiana stadium authority holds first meeting in attempt to lure Chicago Bears to Hammond",
-     "summary": "Indiana made its next move in the race for the Chicago Bears Wednesday morning.",
-     "pubDate": "2026-12-16T22:45:19.000Z",
-     "link": "https://sports.yahoo.com/sports-business/articles/indiana-stadium-authority-meeting-wednesday-110930284.html"
+     "title": "World Darts Championship schedule and results",
+     "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+     "pubDate": "2026-12-16T23:12:48.000Z",
+     "link": "https://sports.yahoo.com/general/articles/world-darts-championship-schedule-results-124647443.html"
     },
     {
-     "title": "Packers designate DL Warren Brinson for return from IR",
-     "summary": "The Green Bay Packers designated defensive lineman Warren Brinson for return from injured reserve, opening his 21-day practice window on Wednesday.",
-     "pubDate": "2026-12-16T22:45:12.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/packers-designate-dl-warren-brinson-224512351.html"
+     "title": "J.J. McCarthy gets called out ahead of Giants-Browns showdown",
+     "summary": "Is J.J. McCarthy the quarterback to lead the New York Giants to a win?",
+     "pubDate": "2026-12-16T23:12:43.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-gets-called-231243545.html"
     },
     {
-     "title": "WWE Worlds Collide Doomsday live results: Updates, grades for tonight's Avengers crossover",
-     "summary": "Follow WWE Worlds Collide: Doomsday live results and match-by-match updates for Wednesday's Avengers-themed crossover event in Orlando.",
-     "pubDate": "2026-12-16T22:45:00.000Z",
-     "link": "https://sports.yahoo.com/wrestling/live/wwe-worlds-collide-doomsday-live-results-updates-grades-for-tonights-avengers-crossover-224500907.html"
+     "title": "Hearn considering offers for Matchroom Sport",
+     "summary": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
+     "pubDate": "2026-12-16T23:12:39.000Z",
+     "link": "https://sports.yahoo.com/sports-business/articles/hearn-considering-offers-matchroom-sport-225214540.html"
     }
    ]
   }
