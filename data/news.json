@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:13:09.899Z",
+ "generatedAt": "2026-12-16T13:08:44.354Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "US plans to send additional troops to Guantanamo Bay for exercises: Sources",
      "summary": "The planned move comes amid an ongoing U.S. pressure campaign against Cuba.",
-     "pubDate": "2026-12-16T04:26:47.000Z",
+     "pubDate": "2026-12-16T12:29:23.000Z",
      "link": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713"
     },
     {
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Witkoff and Kushner land in Belarus ahead of Russia-Ukraine prisoner exchange",
-     "summary": "Ukraine and Russia are conducting the largest exchange since the war began in 2022.",
-     "pubDate": "2026-12-16T11:35:41.000Z",
-     "link": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597"
+     "title": "$200 million in stolen Nvidia chips recovered in California, police say",
+     "summary": "Two men were arrested in connection with the alleged theft, police said.",
+     "pubDate": "2026-12-16T13:05:02.000Z",
+     "link": "https://abcnews.com/US/200-million-nvidia-chips-recovered-california-police/story?id=138968436"
     },
     {
      "title": "House again fails to advance crucial defense spending bill",
@@ -41,7 +41,7 @@
     {
      "title": "WATCH: College carolers carry on great tradition by phone",
      "summary": "Dial-a-Carol involves a group of students at the University of Illinois who take 24-hour requests for Christmas carols over the phone during finals week.",
-     "pubDate": "2026-12-16T11:32:16.000Z",
+     "pubDate": "2026-12-16T12:26:22.000Z",
      "link": "https://abcnews.com/video/138967428/"
     },
     {
@@ -117,6 +117,12 @@
    ],
    "items": [
     {
+     "title": "Soldier who made $400,000 on Maduro bet takes the stand",
+     "summary": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
+     "pubDate": "2026-12-16T12:35:15.000Z",
+     "link": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/"
+    },
+    {
      "title": "Outlet shopping 101: How to tell if you're really getting a deal",
      "summary": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what they're cracked up to be.",
      "pubDate": "2026-12-16T12:00:02.000Z",
@@ -145,12 +151,6 @@
      "summary": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027.",
      "pubDate": "2026-12-16T10:16:29.000Z",
      "link": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/"
-    },
-    {
-     "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
-     "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by a judge.",
-     "pubDate": "2026-12-16T05:02:25.000Z",
-     "link": "https://www.cbsnews.com/news/timothy-busfield-child-sexual-abuse-charges-refiled-new-mexico/"
     }
    ]
   },
@@ -173,6 +173,24 @@
    ],
    "items": [
     {
+     "title": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T11:10:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWFUR3lqLUJ4VUpUa1hLVnFNajJCUFQxOXRYYTI5eGxMa0tsSWUtMmFrT2xZWEJNNHRSd1FjSUZUWmtiWW10aWdreEVpR016SjdzVFhLdy1CVGlId25vdVBSS3F4cFAzN3VidDF6OVR1QTVSZHl2LW01N0lKM05VbFl3SVVoaVhzWlVXYzMxN082N283WGtENEpjQncyc2c?oc=5"
+    },
+    {
+     "title": "2027 NFL draft rankings: Top players at every position from Kiper, Reid, Yates",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T11:15:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUh0eGZLal9fc3BUVzFDaDlOY0JuUjNwU2NTR2trZHBxMVdYSmtKN3NXY0o2YVN5ak9pOUFQeTRyLWE1ZVRSN3dBcVpUSWlOdk1YdUhzMlF1OGQ0M180WmdxR1RUWHZvQmFLQUxCT1dfaXdVakMwOFdseU1GcUVQQ0xacllGaXRHdEY5ekdiNFVvZElpelNqazlueUVaOS1GaEs3clA5QmJBb1U?oc=5"
+    },
+    {
+     "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T11:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5"
+    },
+    {
      "title": "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T07:26:00.000Z",
@@ -185,28 +203,10 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzEyeUcxNVhQRXpVWDJFMjFsOWlxNHA2SHRfXzVWR0ZaWHA2WnhOR29mMHZNeE1LNXUyTEFwUXpmTmlCQXlpOXFYelQ0VGtTZEJQRnNDV1lWRXNsRmxvOUFTVmJVMThWMWdPalBORUFUb2RWSk1iN1pfR3BOMmMtNEZXOHd6VEQtQWdxVUZfUG5CUGs?oc=5"
     },
     {
-     "title": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge",
+     "title": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T02:43:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXJ5dlUxRm9GLVoxcmdTVmJ0ZkgzS1pvck1PSE14RXgxQmtTNU1Fcy1jeFJqaDZzYlZjSG5HUllpR1pXVDNjU19XU1BFaDRWdDQyX3QtZVJ4TVUtblcweTl0bDV0YjR3b0VhMGhGdWZzbExFci1tOXhuWm9TTWYtOHUyM2VvTGJjUW5wLQ?oc=5"
-    },
-    {
-     "title": "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T04:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
-    },
-    {
-     "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T02:09:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3VnMVJaV3UxLW5WUk96WE9ZaGJOakhxNlV6UWpPUFRqR1pJcFdZeUVuRldoeW9uU1ljeklramI4Q2JKSnRiZjRVTkZMSGtZeUoxLURlWWRwTm0yc0lVdnRwQmRUMDNQNE5Fd2NPOTBLYVdIWEtmYVlBOEY0cFdHbXQtM29FbUpaV3E3NVliVGRGYjA2UkJVMkJVdHFoNVNQclVUWXNSUHhSNlgzSEppN1hBeUtWTFNk?oc=5"
-    },
-    {
-     "title": "LaMelo Ball details 'easy' fit with surging Timberwolves",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T01:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzUwZFhGZkE0QXYxOHdNQUM0am5MQU02bE9JVDlXZjFVRXNTU1o5MEpoLXdRTE9ncGJIVUlZbXVBOV9rRk9JTmdwLTJIM1JQRzVDSzYtZ0J0SmRMcFBNVUxIeTh5UnRLazRBNWNsTmhPWGJoZE40ZjNaY2lvNy1CUnl2bW5PU0VKYTAyaDltYkk0T2FvQ3BjcmVB?oc=5"
+     "pubDate": "2026-12-16T11:15:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2xyM3FnU0ZFNThoSHRnQWhOaUZlMTJueS1nNDM5RXRqOWk0bmZtX1ZyZjdJYXpzRzV2WEFsQ2dsWWF4ZmpsUWxzdnhHdWFlUE9nbmV3NHh2TUtRYVlVcEMwUDJkQXlFcnJhNUNEelp6bU9JRFpDc0VfMzAxZnRYTVl1RV9lZm1lV2NPaTI4dlpqd1JiNG9UMFRSQnJKOHNkWHU5Rmk4TlJEX0E?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Meloni comes face to face with Trump months after his brutal ‘restraining order’ jab",
-     "summary": "Italian Prime Minister Giorgia Meloni went viral at G20 summit in Miami for staring down Mark Carney while her daughter's drawing charmed Lee Jae-myung.",
-     "pubDate": "2026-12-16T12:09:47.000Z",
-     "link": "https://www.foxnews.com/politics/meloni-face-to-face-trump-months-after-brutal-restraining-order-jab"
+     "title": "Wisconsin diver searching for trash discovers 1,000-year-old dugout canoe on lake bottom",
+     "summary": "A diver's trash-hunting trip in Pewaukee Lake in Wisconsin led to a 1,000-year-old white oak dugout canoe, and archaeologists say its burial hints at a nearby site.",
+     "pubDate": "2026-12-16T13:00:40.000Z",
+     "link": "https://www.foxnews.com/travel/wisconsin-diver-searching-trash-discovers-1000-year-old-dugout-canoe-lake-bottom"
     },
     {
-     "title": "Wife, 66, accused of plotting husband's murder with 19-year-old 'situationship' lover: sheriff",
-     "summary": "A North Carolina woman, 66, and her 19-year-old \"situationship\" lover are accused of conspiring to murder her 67-year-old husband, who was found shot to death inside his home.",
-     "pubDate": "2026-12-16T12:00:58.000Z",
-     "link": "https://www.foxnews.com/us/wife-66-accused-plotting-husbands-murder-19-year-old-situationship-lover-sheriff"
+     "title": "Chiefs' Travis Kelce says him yelling at coaches 'gets taken way out of context'",
+     "summary": "Travis Kelce addressed his heated sideline exchange with Andy Reid on the \"New Heights\" podcast, insisting he's not butting heads with his Chiefs coach.",
+     "pubDate": "2026-12-16T12:59:58.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/chiefs-travis-kelce-says-yelling-coaches-gets-taken-way-out-context"
     },
     {
-     "title": "GOP targets DC's soft-on-crime laws after 19-year-old gunman walks away with probation",
-     "summary": "Sen. Ashley Moody and Rep. Brandon Gill aim to strip sentencing breaks under D.C.'s Youth Rehabilitation Act after a 19-year-old gunman got probation.",
-     "pubDate": "2026-12-16T12:00:35.000Z",
-     "link": "https://www.foxnews.com/politics/gop-targets-dcs-soft-crime-laws-after-19-year-old-gunman-walks-away-probation"
+     "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
+     "summary": "Nvidia CEO Jensen Huang reportedly told Congress he had sex with more foreign nationals than first disclosed, as lawmakers probe possible blackmail risks.",
+     "pubDate": "2026-12-16T12:47:29.000Z",
+     "link": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
     },
     {
-     "title": "NASA administrator says new telescope is just the beginning of new age of exploration",
-     "summary": "Jared Isaacman says NASA's Nancy Grace Roman Space Telescope opens a new age of space exploration, with images revealing the Orion Nebula and new stars.",
-     "pubDate": "2026-12-16T12:00:13.000Z",
-     "link": "https://www.foxnews.com/media/nasa-administrator-says-new-telescope-just-beginning-new-age-exploration"
+     "title": "Tech executive allegedly stabbed to death by teenage son in affluent suburb: police",
+     "summary": "Red River CFO Michael Sang, 45, was fatally stabbed inside his McLean, Virginia home, and Fairfax County police say his teenage son is now in custody.",
+     "pubDate": "2026-12-16T12:30:43.000Z",
+     "link": "https://www.foxnews.com/us/tech-executive-allegedly-stabbed-death-teenage-son-affluent-suburb-police"
     },
     {
-     "title": "My rabbi was murdered at Bondi Beach. One year later, has Australia woken up to antisemitism?",
-     "summary": "Rabbi Eli Schlanger faced the Bondi Beach gunman with hands raised and died at 41. As Australia's royal commission reports, his shofar warning rings true.",
-     "pubDate": "2026-12-16T12:00:11.000Z",
-     "link": "https://www.foxnews.com/opinion/my-rabbi-murdered-bondi-beach-one-year-later-has-australia-woken-up-antisemitism"
+     "title": "Bucs' Bucky Irving appears to announce retirement with shocking post amid career-best season",
+     "summary": "Bucky Irving's Instagram post and cryptic stories suggest the Tampa Bay Buccaneers running back is walking away at the peak of a career-best season.",
+     "pubDate": "2026-12-16T12:27:26.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/bucs-bucky-irving-appears-announce-retirement-shocking-post-amid-career-best-season"
     },
     {
-     "title": "The Killers’ Dave Keuning and wife survived a near-fatal stroke and terrifying home invasion weeks apart",
-     "summary": "The Killers' guitarist Dave Keuning says his wife Emilie broke both feet jumping from a window with their baby to escape four armed robbers in Los Angeles.",
-     "pubDate": "2026-12-16T12:00:09.000Z",
-     "link": "https://www.foxnews.com/entertainment/killers-dave-keuning-wife-survived-near-fatal-stroke-terrifying-home-invasion-weeks-apart"
+     "title": "Girls’ sports movement hits breaking point after SCOTUS setback and more top headlines",
+     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+     "pubDate": "2026-12-16T12:27:12.000Z",
+     "link": "https://www.foxnews.com/us/girls-sports-movement-hits-breaking-point-after-scotus-setback-more-top-headlines"
     }
    ]
   },
@@ -274,6 +274,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Tech executive allegedly stabbed to death by teenage son in affluent suburb: police",
+     "summary": "Red River CFO Michael Sang, 45, was fatally stabbed inside his McLean, Virginia home, and Fairfax County police say his teenage son is now in custody.",
+     "pubDate": "2026-12-16T12:30:43.000Z",
+     "link": "https://www.foxnews.com/us/tech-executive-allegedly-stabbed-death-teenage-son-affluent-suburb-police"
+    },
+    {
+     "title": "Girls’ sports movement hits breaking point after SCOTUS setback and more top headlines",
+     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+     "pubDate": "2026-12-16T12:27:12.000Z",
+     "link": "https://www.foxnews.com/us/girls-sports-movement-hits-breaking-point-after-scotus-setback-more-top-headlines"
+    },
     {
      "title": "Wife, 66, accused of plotting husband's murder with 19-year-old 'situationship' lover: sheriff",
      "summary": "A North Carolina woman, 66, and her 19-year-old \"situationship\" lover are accused of conspiring to murder her 67-year-old husband, who was found shot to death inside his home.",
@@ -297,18 +309,6 @@
      "summary": "Tarboro High School teacher Delicia Cherry faces a felony charge after investigators allege she engaged in a sex act with a student in North Carolina.",
      "pubDate": "2026-12-16T01:48:19.000Z",
      "link": "https://www.foxnews.com/us/north-carolina-high-school-teacher-smiles-mugshot-after-arrest-over-alleged-student-sex-act"
-    },
-    {
-     "title": "Florida sheriff says no charges in death of newly elected commissioner’s son killed while camping",
-     "summary": "Santa Rosa County Sheriff Bob Johnson says no charges will be filed in Carey Washington Vinson's shooting death, though the investigation remains open.",
-     "pubDate": "2026-12-16T01:15:30.000Z",
-     "link": "https://www.foxnews.com/us/florida-sheriff-says-no-charges-death-newly-elected-commissioners-son-killed-while-camping"
-    },
-    {
-     "title": "Florida halal butcher shop owner arrested upon return to US amid animal cruelty investigation",
-     "summary": "Mohammad Razzaq, owner of a Florida halal butcher shop, was arrested upon arriving in the United States as officials pursue animal cruelty charges.",
-     "pubDate": "2026-12-15T23:38:34.000Z",
-     "link": "https://www.foxnews.com/us/florida-halal-butcher-shop-owner-arrested-return-us-amid-animal-cruelty-investigation"
     }
    ]
   },
@@ -326,16 +326,16 @@
    ],
    "items": [
     {
-     "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
-     "summary": "President Trump says his relationship with Russia's President Vladimir Putin is a \"positive\" for geopolitics, and that there could be \"a WWIII\" if it wasn't for him. Trump says Putin has the capacity to do \"really terrible\" things to Ukraine, and touts the positive impact of his mediation in the conflict.",
-     "pubDate": "2026-12-15T22:47:44.000Z",
-     "link": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836"
+     "title": "Trump Meets With China’s Xi Jinping as G20 Summit Wraps Up",
+     "summary": "President Donald Trump hosted Chinese President Xi Jinping Tuesday night for a private dinner in Florida, primarily to discuss managing the rapid growth of artificial intelligence. Their fourth high-stakes meeting of the year comes at the conclusion of the G20 summit, which was heavily focused on the war in Ukraine and saw many world leaders demand Russia’s Vladimir Putin to end the conflict. NBC…",
+     "pubDate": "2026-12-16T12:22:52.000Z",
+     "link": "https://www.today.com/video/trump-meets-with-china-s-xi-jinping-as-g20-summit-wraps-up-275358277779"
     },
     {
-     "title": "NBC News exclusive: U.S. military plans to send troops to Guantanamo Bay in Cuba",
-     "summary": "The Pentagon is planning to move potentially hundreds of troops to the military base at Guantanamo Bay to conduct training exercises, as President Trump ratchets up pressure on Cuban leaders to give up power and weighs potential action against the island nation, according to three U.S. officials. NBC News' Courtney Kube reports.",
-     "pubDate": "2026-12-16T00:00:30.000Z",
-     "link": "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714"
+     "title": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+     "summary": "President Donald Trump’s peace envoys traveled Wednesday to oversee the largest prisoner exchange of the war between Russia and Ukraine, in their latest effort to tout progress even as U.S. support for Moscow angers Kyiv and the Kremlin intensifies its deadly bombardment.",
+     "pubDate": "2026-12-16T11:30:41.000Z",
+     "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871"
     },
     {
      "title": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
@@ -344,22 +344,22 @@
      "link": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637"
     },
     {
-     "title": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
-     "summary": "More than $200 million worth of stolen Nvidia chips have been recovered in southern California, local police said.",
-     "pubDate": "2026-12-16T10:09:57.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868"
+     "title": "Democrats’ bill calls for ban on electric shock gloves by ICE, other federal officers",
+     "summary": "Senators Cory Booker and Alex Padilla said ICE needs more training, “not a new tool for inflicting pain.”",
+     "pubDate": "2026-12-16T12:05:40.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/democrats-bill-calls-ban-electric-shock-gloves-ice-federal-officers-rcna614698"
     },
     {
-     "title": "Hand signals, walkie-talkies and QB scrambles: How NFL teams worked through a headset outage",
-     "summary": "The NFL reportedly experienced a brief communications outage Sunday, leading coaches and players to be cut off from talking with one another.",
-     "pubDate": "2026-12-16T11:14:00.000Z",
-     "link": "https://www.nbcnews.com/sports/nfl/nfl-headset-outage-walk-talkies-cleveland-browns-rcna614824"
+     "title": "Jensen Huang Admits to More Affairs With Foreign Nationals",
+     "summary": "The New York Times is reporting that Nvidia CEO Jensen Huang admitted at a closed-door Congressional hearing last week to additional affairs with foreign nationals. The embattled chipmaker is now down 50% from its historic high, and is sending shockwaves through the economy. NBC’s Brian Cheung reports for TODAY.",
+     "pubDate": "2026-12-16T12:21:38.000Z",
+     "link": "https://www.today.com/video/jensen-huang-scandals-sends-nvidia-stock-plummeting-275358277770"
     },
     {
-     "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
-     "summary": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate animus” at this time.",
-     "pubDate": "2026-12-13T14:00:06.000Z",
-     "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682"
+     "title": "NBC News exclusive: U.S. military plans to send troops to Guantanamo Bay in Cuba",
+     "summary": "The Pentagon is planning to move potentially hundreds of troops to the military base at Guantanamo Bay to conduct training exercises, as President Trump ratchets up pressure on Cuban leaders to give up power and weighs potential action against the island nation, according to three U.S. officials. NBC News' Courtney Kube reports.",
+     "pubDate": "2026-12-16T00:00:30.000Z",
+     "link": "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714"
     }
    ]
   },
@@ -435,6 +435,24 @@
    ],
    "items": [
     {
+     "title": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T11:10:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWFUR3lqLUJ4VUpUa1hLVnFNajJCUFQxOXRYYTI5eGxMa0tsSWUtMmFrT2xZWEJNNHRSd1FjSUZUWmtiWW10aWdreEVpR016SjdzVFhLdy1CVGlId25vdVBSS3F4cFAzN3VidDF6OVR1QTVSZHl2LW01N0lKM05VbFl3SVVoaVhzWlVXYzMxN082N283WGtENEpjQncyc2c?oc=5"
+    },
+    {
+     "title": "2027 NFL draft rankings: Top players at every position from Kiper, Reid, Yates",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T11:15:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUh0eGZLal9fc3BUVzFDaDlOY0JuUjNwU2NTR2trZHBxMVdYSmtKN3NXY0o2YVN5ak9pOUFQeTRyLWE1ZVRSN3dBcVpUSWlOdk1YdUhzMlF1OGQ0M180WmdxR1RUWHZvQmFLQUxCT1dfaXdVakMwOFdseU1GcUVQQ0xacllGaXRHdEY5ekdiNFVvZElpelNqazlueUVaOS1GaEs3clA5QmJBb1U?oc=5"
+    },
+    {
+     "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T11:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5"
+    },
+    {
      "title": "Nuggets' Nikola Jokic, Trail Blazers' Ja Morant ejected after late-game scuffle",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T07:26:00.000Z",
@@ -447,28 +465,10 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzEyeUcxNVhQRXpVWDJFMjFsOWlxNHA2SHRfXzVWR0ZaWHA2WnhOR29mMHZNeE1LNXUyTEFwUXpmTmlCQXlpOXFYelQ0VGtTZEJQRnNDV1lWRXNsRmxvOUFTVmJVMThWMWdPalBORUFUb2RWSk1iN1pfR3BOMmMtNEZXOHd6VEQtQWdxVUZfUG5CUGs?oc=5"
     },
     {
-     "title": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge",
+     "title": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T02:43:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXJ5dlUxRm9GLVoxcmdTVmJ0ZkgzS1pvck1PSE14RXgxQmtTNU1Fcy1jeFJqaDZzYlZjSG5HUllpR1pXVDNjU19XU1BFaDRWdDQyX3QtZVJ4TVUtblcweTl0bDV0YjR3b0VhMGhGdWZzbExFci1tOXhuWm9TTWYtOHUyM2VvTGJjUW5wLQ?oc=5"
-    },
-    {
-     "title": "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T04:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
-    },
-    {
-     "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T02:09:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3VnMVJaV3UxLW5WUk96WE9ZaGJOakhxNlV6UWpPUFRqR1pJcFdZeUVuRldoeW9uU1ljeklramI4Q2JKSnRiZjRVTkZMSGtZeUoxLURlWWRwTm0yc0lVdnRwQmRUMDNQNE5Fd2NPOTBLYVdIWEtmYVlBOEY0cFdHbXQtM29FbUpaV3E3NVliVGRGYjA2UkJVMkJVdHFoNVNQclVUWXNSUHhSNlgzSEppN1hBeUtWTFNk?oc=5"
-    },
-    {
-     "title": "LaMelo Ball details 'easy' fit with surging Timberwolves",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T01:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzUwZFhGZkE0QXYxOHdNQUM0am5MQU02bE9JVDlXZjFVRXNTU1o5MEpoLXdRTE9ncGJIVUlZbXVBOV9rRk9JTmdwLTJIM1JQRzVDSzYtZ0J0SmRMcFBNVUxIeTh5UnRLazRBNWNsTmhPWGJoZE40ZjNaY2lvNy1CUnl2bW5PU0VKYTAyaDltYkk0T2FvQ3BjcmVB?oc=5"
+     "pubDate": "2026-12-16T11:15:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb2xyM3FnU0ZFNThoSHRnQWhOaUZlMTJueS1nNDM5RXRqOWk0bmZtX1ZyZjdJYXpzRzV2WEFsQ2dsWWF4ZmpsUWxzdnhHdWFlUE9nbmV3NHh2TUtRYVlVcEMwUDJkQXlFcnJhNUNEelp6bU9JRFpDc0VfMzAxZnRYTVl1RV9lZm1lV2NPaTI4dlpqd1JiNG9UMFRSQnJKOHNkWHU5Rmk4TlJEX0E?oc=5"
     }
    ]
   },
@@ -486,6 +486,12 @@
    ],
    "items": [
     {
+     "title": "Mike McCarthy: No negatives to DK Metcalf's sideline exchange with Mason Rudolph",
+     "summary": "Monday night's broadcast caught Steelers wide receiver DK Metcalf giving quarterback Mason Rudolph a piece of his mind after Rudolph threw an interception in the fourth quarter, but head coach Mike McCarthy wasn't bothered by the interaction.",
+     "pubDate": "2026-12-16T12:16:00.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-no-negatives-to-dk-metcalfs-sideline-exchange-with-mason-rudolph"
+    },
+    {
      "title": "Bucky Irving says he's \"closing a chapter\" in apparent retirement announcement",
      "summary": "\"At 24, I’m closing a chapter that meant everything to me,\" Irving wrote.",
      "pubDate": "2026-12-16T11:59:22.000Z",
@@ -502,12 +508,6 @@
      "summary": "Henry ran for his 12th touchdown of the season on Sunday.",
      "pubDate": "2026-12-16T08:46:12.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-is-the-first-player-in-nfl-history-with-12-rushing-tds-in-eight-seasons"
-    },
-    {
-     "title": "OLB DeMarcus Lawrence, OG Quenton Nelson sat out Tuesday's practice",
-     "summary": "The Seahawks had a walkthrough Tuesday as they began preparations for Saturday's game against the Eagles.",
-     "pubDate": "2026-12-16T04:52:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/olb-demarcus-lawrence-og-quenton-nelson-sat-out-tuesdays-practice"
     }
    ]
   },
@@ -525,6 +525,12 @@
    ],
    "items": [
     {
+     "title": "Mike McCarthy: No negatives to DK Metcalf's sideline exchange with Mason Rudolph",
+     "summary": "Monday night's broadcast caught Steelers wide receiver DK Metcalf giving quarterback Mason Rudolph a piece of his mind after Rudolph threw an interception in the fourth quarter, but head coach Mike McCarthy wasn't bothered by the interaction.",
+     "pubDate": "2026-12-16T12:16:00.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-no-negatives-to-dk-metcalfs-sideline-exchange-with-mason-rudolph"
+    },
+    {
      "title": "Bucky Irving says he's \"closing a chapter\" in apparent retirement announcement",
      "summary": "\"At 24, I’m closing a chapter that meant everything to me,\" Irving wrote.",
      "pubDate": "2026-12-16T11:59:22.000Z",
@@ -541,12 +547,6 @@
      "summary": "Henry ran for his 12th touchdown of the season on Sunday.",
      "pubDate": "2026-12-16T08:46:12.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-is-the-first-player-in-nfl-history-with-12-rushing-tds-in-eight-seasons"
-    },
-    {
-     "title": "OLB DeMarcus Lawrence, OG Quenton Nelson sat out Tuesday's practice",
-     "summary": "The Seahawks had a walkthrough Tuesday as they began preparations for Saturday's game against the Eagles.",
-     "pubDate": "2026-12-16T04:52:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/olb-demarcus-lawrence-og-quenton-nelson-sat-out-tuesdays-practice"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Enzo Maresca admits fringe players may push to leave Man City in January",
-     "summary": "Maresca says nobody has told him they want to leave but admits some players will be thinking of an exit",
-     "pubDate": "2026-12-16T12:08:12.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/enzo-maresca-admits-fringe-players-120812731.html"
+     "title": "NFL Week 15 power rankings: Packers take a fall, 49ers remain on top",
+     "summary": "Here's a look at our Week 15 NFL power rankings, where the Packers took a big fall and the 49ers remain the team to beat.",
+     "pubDate": "2026-12-16T13:01:27.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/nfl-week-15-power-rankings-130127465.html"
     },
     {
-     "title": "Hornets vs. Clippers: How to watch, projected lineups and more",
-     "summary": "The Charlotte Hornets host the Los Angeles Clippers Wednesday, looking to earn their third consecutive victory.",
-     "pubDate": "2026-12-16T12:04:26.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/hornets-vs-clippers-watch-projected-120426530.html"
+     "title": "Oklahoma's 2027 OL wishlist: names to watch including a familiar face",
+     "summary": "Former Sooner Joshua Bates headlines Oklahoma's OL wishlist as the team looks to add experience up front.",
+     "pubDate": "2026-12-16T13:01:17.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/oklahomas-2027-ol-wishlist-names-130117368.html"
     },
     {
-     "title": "Penn State expects to play Music City Bowl without Tony Rojas and more",
-     "summary": "Matt Campbell provides some updates on the status of a number of players for the Music City Bowl. Linebacker Tony Rojas is not expected to play.",
-     "pubDate": "2026-12-16T12:04:24.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/penn-state-expects-play-music-120424572.html"
+     "title": "David Ornstein names Arsenal’s top left-wing January target",
+     "summary": "David Ornstein understands that Antonio Nusa is Arsenal’s top target for a left-wing signing in January, but it will be a costly deal to do mid-season.Photo by Stuart Franklin/Getty ImagesWith the J...",
+     "pubDate": "2026-12-16T13:01:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/david-ornstein-names-arsenal-top-130100376.html"
     },
     {
-     "title": "NFL's 13 most disappointing players in 2026, including five QBs",
-     "summary": "The NFL season has had its fair share of letdowns in 2026, But which players rank as the most disappointing?",
-     "pubDate": "2026-12-16T12:03:30.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/nfls-13-most-disappointing-players-120330651.html"
+     "title": "ISPL Season 4: Falcon Risers Hyderabad chase down 134 against Ahmedabad Lions to go top of the table",
+     "summary": "A 44-run sixth over under the Double Trouble rule powered Falcon Risers Hyderabad to a five-wicket win over Ahmedabad Lions, extending their unbeaten run to four matches.",
+     "pubDate": "2026-12-16T13:01:00.000Z",
+     "link": "https://sports.yahoo.com/general/articles/ispl-season-4-falcon-risers-130100902.html"
     },
     {
-     "title": "ESPN: Falcons will be only team to beat 49ers in 2026",
-     "summary": "ESPN: Falcons will be only team to beat 49ers in 2026",
-     "pubDate": "2026-12-16T12:03:11.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/espn-falcons-only-team-beat-120311971.html"
+     "title": "How Denzel Ward, Maliek Collins, and the rest of the Browns defense graded vs. the Falcons",
+     "summary": "How the Browns defense graded according to Pro Football Focus.",
+     "pubDate": "2026-12-16T13:00:58.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/denzel-ward-maliek-collins-rest-154145850.html"
     },
     {
-     "title": "IPL 2027 mini auction results: Complete list of players unsold",
-     "summary": "With 282 players registered for the IPL 2027 mini-auction, only 66 slots will be filled across the ten franchises, leaving 216 players unsold. Here's their list.",
-     "pubDate": "2026-12-16T12:03:01.000Z",
-     "link": "https://sports.yahoo.com/cricket/articles/ipl-2027-mini-auction-results-040001314.html"
+     "title": "Where the Browns stand in the AFC North and playoff race after the Steelers’ loss to the Jaguars on Monday Night Football",
+     "summary": "Where the Browns stand in the AFC North and playoff race after the Steelers' loss to the Jaguars on Monday Night Football.",
+     "pubDate": "2026-12-16T13:00:57.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/where-browns-stand-afc-north-052850773.html"
     }
    ]
   }
