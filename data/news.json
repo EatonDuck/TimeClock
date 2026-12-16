@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T16:16:04.504Z",
+ "generatedAt": "2026-12-16T17:10:13.193Z",
  "feeds": [
   {
    "source": "ABC",
@@ -29,7 +29,7 @@
     {
      "title": "Supreme Court will hear Trump's appeal of $83M E. Jean Carroll defamation suit",
      "summary": "The Supreme Court says it will hear President Trump's appeal of the $83 million judgment against him in the defamation case brought by the writer E. Jean Carroll.",
-     "pubDate": "2026-12-16T15:59:04.000Z",
+     "pubDate": "2026-12-16T16:27:39.000Z",
      "link": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069"
     },
     {
@@ -66,28 +66,10 @@
    ],
    "items": [
     {
-     "title": "Bipartisan Texas lawmakers urge Trump to speed up screwworm eradication efforts as cases surge",
-     "summary": "More than 100 Texas lawmakers are urging President Donald Trump to speed up efforts to eradicate the New World screwworm as the flesh-eating parasite has continued to burrow through the state, with cases surging in recent weeks",
-     "pubDate": "2026-12-15T19:42:15.000Z",
-     "link": "https://abcnews.com/US/wireStory/bipartisan-texas-lawmakers-urge-trump-speed-screwworm-eradication-138950564"
-    },
-    {
-     "title": "MacKenzie Scott gifts $1 billion to Feeding America's hunger relief network",
-     "summary": "Feeding America, the largest domestic network of hunger-relief groups in the United States, is receiving a $1 billion gift from the philanthropist MacKenzie Scott",
-     "pubDate": "2026-12-15T19:41:22.000Z",
-     "link": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427"
-    },
-    {
-     "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority",
-     "summary": "Democrat Sherrod Brown of Ohio has returned to the Senate two years after suffering defeat",
-     "pubDate": "2026-12-15T21:03:49.000Z",
-     "link": "https://abcnews.com/US/wireStory/ohio-democrat-sherrod-brown-sworn-office-cutting-gops-138937324"
-    },
-    {
-     "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
-     "summary": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots",
-     "pubDate": "2026-12-16T03:19:47.000Z",
-     "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
+     "title": "Supreme Court will weigh state bans on large-capacity magazines",
+     "summary": "The Supreme Court has announced it will hear a major gun case regarding state limits on large-capacity ammunition magazines",
+     "pubDate": "2026-12-16T16:23:28.000Z",
+     "link": "https://abcnews.com/US/wireStory/supreme-court-weigh-state-bans-large-capacity-magazines-138975805"
     },
     {
      "title": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
@@ -96,10 +78,28 @@
      "link": "https://abcnews.com/US/wireStory/tennessee-woman-fired-state-charlie-kirk-posts-reaches-138974896"
     },
     {
-     "title": "Virginia Democrats, celebrating earlier role in 2028 primary, plan major events to draw candidates",
-     "summary": "Virginia Democrats are expanding the slate and ambition of next year’s political programming as their party expects the state’s voters to play a more decisive role in the 2028 presidential primary",
-     "pubDate": "2026-12-15T12:53:26.000Z",
-     "link": "https://abcnews.com/US/wireStory/virginia-democrats-celebrating-earlier-role-2028-primary-plan-138935230"
+     "title": "Retail sales flatten in November from October as shoppers spent less on gas",
+     "summary": "Americans eased back on spending in November as the holiday shopping season kicked off, but the pause in shopping was mostly due to shoppers spending less at the pump as gas prices eased",
+     "pubDate": "2026-12-16T14:04:43.000Z",
+     "link": "https://abcnews.com/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349"
+    },
+    {
+     "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
+     "summary": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots",
+     "pubDate": "2026-12-16T03:19:47.000Z",
+     "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
+    },
+    {
+     "title": "Man cleared in Brown shooting says university and 2 newspapers defamed him",
+     "summary": "A man who was a Brown University student when he was taken into custody and later cleared in last year’s deadly campus shooting is suing the university and two newspapers, alleging negligence and defamation",
+     "pubDate": "2026-12-16T03:30:15.000Z",
+     "link": "https://abcnews.com/US/wireStory/man-cleared-brown-shooting-university-2-newspapers-defamed-138957780"
+    },
+    {
+     "title": "California governor’s mass clemency bid hits a snag at the state Supreme Court",
+     "summary": "A push by outgoing California Gov. Gavin Newsom to commute the sentences of the state’s death row inmates has run into a snag on the state’s Supreme Court",
+     "pubDate": "2026-12-16T00:02:10.000Z",
+     "link": "https://abcnews.com/US/wireStory/california-governors-mass-clemency-bid-hits-snag-state-138957590"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
+     "title": "Supreme Court tosses finding that Alabama map was discriminatory",
+     "summary": "The Supreme Court tossed out a lower court decision that found an Alabama congressional map​ redrawn in 2023 was intentionally discriminatory against Black voters.",
+     "pubDate": "2026-12-16T17:05:29.000Z",
+     "link": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/"
+    },
+    {
      "title": "4 states sue AI companies to halt \"high-risk AI models\"",
      "summary": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
-     "pubDate": "2026-12-16T16:11:19.000Z",
+     "pubDate": "2026-12-16T16:43:59.000Z",
      "link": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
     },
     {
-     "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
-     "summary": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
-     "pubDate": "2026-12-16T16:10:31.000Z",
-     "link": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/"
+     "title": "Woman fired over Charlie Kirk posts reaches $400,000 settlement",
+     "summary": "Pam Owens, 79, was among many people who lost their jobs or faced other backlash due to comments or posts they made in the wake of Kirk's death.",
+     "pubDate": "2026-12-16T16:32:53.000Z",
+     "link": "https://www.cbsnews.com/news/tennessee-woman-fired-charlie-kirk-posts-settlement/"
     },
     {
-     "title": "Exclusive discounts from CBS Mornings Deals",
-     "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
-     "pubDate": "2026-12-16T16:00:57.000Z",
-     "link": "https://www.cbsnews.com/video/cbs-mornings-deals-121626/"
+     "title": "Storms wreak havoc on travel, cause ground stops across the U.S.",
+     "summary": "Storms led to ground stops at East Coast airports, while snow and ice caused accidents and traffic delays in the Midwest. Rob Marciano reports.",
+     "pubDate": "2026-12-16T16:20:17.000Z",
+     "link": "https://www.cbsnews.com/video/storms-wreak-havoc-on-travel-cause-ground-stops-across-the-u-s/"
     },
     {
-     "title": "John Grisham on inspiration behind latest short story",
-     "summary": "Bestselling author John Grisham sits down with \"CBS Mornings\" to discuss the inspiration behind his latest short story, \"Another Brother for Christmas.\"",
-     "pubDate": "2026-12-16T15:53:34.000Z",
-     "link": "https://www.cbsnews.com/video/john-grisham-on-inspiration-behind-latest-short-story/"
+     "title": "A timeline of the Karen Read case",
+     "summary": "Here's a look at how events have unfolded in the Karen Read case.",
+     "pubDate": "2026-12-16T16:18:45.000Z",
+     "link": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/"
     },
     {
-     "title": "U.K. probes leak of envoy's criticism of Trump-Putin relationship",
-     "summary": "U.K. Prime Minister Andy Burnham was attending the G20 summit of world leaders in Miami when the leaked note emerged.",
-     "pubDate": "2026-12-16T15:53:17.000Z",
-     "link": "https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/"
-    },
-    {
-     "title": "Supreme Court to decide whether states can ban large gun magazines",
-     "summary": "The Supreme Court will weigh whether the Second Amendment prohibits states from restricting gun magazines that can hold more than 10 rounds of ammunition.",
-     "pubDate": "2026-12-16T15:50:29.000Z",
-     "link": "https://www.cbsnews.com/news/supreme-court-new-jersey-large-capacity-magazines-10-rounds/"
+     "title": "Supreme Court agrees to review appeal of E. Jean Carroll defamation case against Trump",
+     "summary": "The Supreme Court has agreed to review the Department of Justice's appeal of the verdict in the defamation case E. Jean Carroll won against President Trump. CBS News' Katrina Kaufman explains.",
+     "pubDate": "2026-12-16T16:14:40.000Z",
+     "link": "https://www.cbsnews.com/video/supreme-court-agrees-to-hear-revire-of-e-jean-carroll-defamation-case-against-trump/"
     }
    ]
   },
@@ -173,16 +173,16 @@
    ],
    "items": [
     {
+     "title": "Texas Tech board chair says Castellanos is 'going to play'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T15:35:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzk1SUpCMmJ1WjhQNEI0a3Nib3U5SEpqblNSbWlUNDBzUEI4ZEJHX1lNZkNrV2ZISkxpbTZZMzQzREFSZEdUUzA5MlBPYURNUElFV0RoOXZWZWdnWnRxeUJSalFVMlU2dy1rR01sc2ktTVNXLVRHdHplNXN3VGJlTXg2VjN0STlvcnNPZ1ZjTVBKMTZqNVZHam91WnlrUFZOc0M1UHV4WkFGT2g1?oc=5"
+    },
+    {
      "title": "Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T13:08:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3Y2UGNuekpuanQxX3RBWWN4TGRkMTNCalpfU1pJZkFYYS12UVNVZmwxMEw2ZVYteFBGM3VIc202RGNPelduaTdkU3lvRXhfdkhUREx4ZDltcjBYZkYwY1M2N3NfcGo2LUFsS0s5QUxuTVIwaHhCOWlxRW9HbTBzdjlTQTdrZGY2b2RYVzFSUDEwT0NfdW90Zi1RU2JwYlh4azRyMm03dzhyU0c0YUo1a09yeFRIUQ?oc=5"
-    },
-    {
-     "title": "Are these seven early-season men's basketball trends real or not?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T14:30:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObk5DQjgyOC1obEFFemtDeWhERTJFbGd3QTlCcHRWSmRUakNRN3ZFYW51eTRCVEx2cS1UUWxpM0RFSjAwamJPa3d5ZlB5WUl6d1ctTlJKY3owdjF5UFBTTzhCenc4ajRBeTVDRGlSbUFmb0E2VUJ2U0c0a3VULUczTzRCODk3NWFUczd0OVJHanpsSHVEeGh5UmFB?oc=5"
     },
     {
      "title": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
@@ -191,22 +191,22 @@
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWxad003WmR2eHZyWVJtOFJWdHpudlBIT2VOdV9KTk9sUFZvN1hjUlJ6Vk5LM3FpMTBNTFFQZmJENXNPVzFrV25ZTlliSXFlYmJfZFdnN19KOUFlU0trWmdxdW5OT3RFZHc3LXFjbS1URW5oRWZYb2x2NEtpcEN3NTdrRTdMaUs1bEUzb2NvNGFwM2MzRzFxUml4c0tWUWJRdXpNTkxWSjVJOUtaaXFwamJR?oc=5"
     },
     {
+     "title": "Are these seven early-season men's basketball trends real or not?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T14:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObk5DQjgyOC1obEFFemtDeWhERTJFbGd3QTlCcHRWSmRUakNRN3ZFYW51eTRCVEx2cS1UUWxpM0RFSjAwamJPa3d5ZlB5WUl6d1ctTlJKY3owdjF5UFBTTzhCenc4ajRBeTVDRGlSbUFmb0E2VUJ2U0c0a3VULUczTzRCODk3NWFUczd0OVJHanpsSHVEeGh5UmFB?oc=5"
+    },
+    {
      "title": "Newcastle plan to build new stadium and knock down St James' Park",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T12:28:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUJPSVptS0c4LWNUcUJIeXUtcTRzdjZ1dDRZLW00LVpNMWJONVlZZEVOQy05bDVIVE1TRC1yTW4xTHZEUkZQazNEZmtEb3ZpQWZrN3dqWnJuOHR5SGxpSXlKZ2xtd01jWXdlMVgzMmtlenFwOGJELXNxOE5CTkZ0UjBGX3BjXzZFSWlZ?oc=5"
     },
     {
-     "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
+     "title": "Scheffler matches Woods with 5th straight PGA Tour Player of Year award",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T11:46:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5"
-    },
-    {
-     "title": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T15:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWFUR3lqLUJ4VUpUa1hLVnFNajJCUFQxOXRYYTI5eGxMa0tsSWUtMmFrT2xZWEJNNHRSd1FjSUZUWmtiWW10aWdreEVpR016SjdzVFhLdy1CVGlId25vdVBSS3F4cFAzN3VidDF6OVR1QTVSZHl2LW01N0lKM05VbFl3SVVoaVhzWlVXYzMxN082N283WGtENEpjQncyc2c?oc=5"
+     "pubDate": "2026-12-16T13:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYUpSeFMzZGhLVlVVSU1wYUptNlNrVTR4S29lcVBUcEdQR0x2bUM5cllzRkU4YjM4Yjc4X0x1MEtpUVlqSHp1QUcxZzhfYTBtTmI4Sl8yTHpfeHBQVE1FWmZOR0d6THMyZVFqSWpxamVKZHZLSjNZMG9kWmYzLVZvN2E1NFVTS1dRaDZhYmtncmwwek8zMU94cWhZU1hZRGFwS3BOSXZR?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "This $26 snow broom tackles heavy snow that flimsy brushes can't handle",
-     "summary": "Get ready for winter with this $26 Snow Joe snow broom. Its wide foam head, telescoping handle and built-in ice scraper help tackle snow and ice quickly.",
-     "pubDate": "2026-12-16T16:08:40.000Z",
-     "link": "https://www.foxnews.com/deals/snow-joe-snow-brush"
+     "title": "South Alabama vs Fresno State in the San Juan Bowl with the over as today's top pick",
+     "summary": "South Alabama and Fresno State meet in the TransPerfect San Juan Bowl as bowl games continue, with quarterback Bishop Davenport back for the Jaguars.",
+     "pubDate": "2026-12-16T17:00:09.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/south-alabama-vs-fresno-state-san-juan-bowl-over-todays-top-pick"
     },
     {
-     "title": "Alito, Thomas rip Supreme Court over ‘refusal to protect’ girl who alleges assault by trans wrestler",
-     "summary": "Justices Clarence Thomas and Samuel Alito blasted the Supreme Court for refusing to hear a Washington mother's Title IX case over a wrestling match.",
-     "pubDate": "2026-12-16T15:55:32.000Z",
-     "link": "https://www.foxnews.com/politics/alito-thomas-rip-supreme-court-over-refusal-protect-girl-who-alleges-assault-trans-wrestler"
+     "title": "Rogan locks horns with William Shatner, defends Elon Musk's Twitter purchase and DOGE impact",
+     "summary": "Joe Rogan clashed with William Shatner over Elon Musk's DOGE leadership, defending the chainsaw cuts as a strike against USAID fraud and corruption.",
+     "pubDate": "2026-12-16T16:55:30.000Z",
+     "link": "https://www.foxnews.com/media/rogan-locks-horns-william-shatner-defends-elon-musk-twitter-purchase-doge-impact"
     },
     {
-     "title": "Learn to cook with Gordon Ramsay for 50% off during the MasterClass year-end sale",
-     "summary": "A MasterClass subscription makes the perfect last-minute holiday gift, with 1-year memberships 50% off and instant delivery, even on Christmas day.",
-     "pubDate": "2026-12-16T15:45:50.000Z",
-     "link": "https://www.foxnews.com/deals/masterclass-subscription-gift"
+     "title": "GOP holdouts could block $1.15T defense bill as House prepares to skip town for Christmas",
+     "summary": "Mike Johnson has until Jan. 3 to revive the stalled NDAA after President Donald Trump's Iran war and China chip disputes left military pay raises in limbo.",
+     "pubDate": "2026-12-16T16:51:51.000Z",
+     "link": "https://www.foxnews.com/politics/republicans-buck-iran-funding-troop-pay-raise-christmas-recess-risks-65-year-defense-bill-streak"
     },
     {
-     "title": "'I'm the only outsider': Diplomat with decades-long Trump ties makes unlikely play to lead UN",
-     "summary": "Ivonne Baki, vying to become the first woman to lead the United Nations, says it's plagued by bureaucracy and corruption and backs Trump's reform calls.",
-     "pubDate": "2026-12-16T15:44:19.000Z",
-     "link": "https://www.foxnews.com/politics/im-only-outsider-diplomat-decades-long-trump-ties-makes-unlikely-play-lead-un"
+     "title": "How to stream safely while traveling for the holidays",
+     "summary": "Forgot to sign out of Netflix on a hotel TV? Learn how to stream safely on public Wi-Fi with a VPN, two-factor authentication and offline downloads.",
+     "pubDate": "2026-12-16T16:38:43.000Z",
+     "link": "https://www.foxnews.com/tech/how-stream-safely-while-traveling-holidays"
     },
     {
-     "title": "Taylor Sheridan's 'Dutton Ranch' and 'The Madison' get major update ahead of second seasons",
-     "summary": "Taylor Sheridan fans get updates from Christina Alexandra Voros: \"The Madison\" returns in 2027 and \"Dutton Ranch\" starts shooting early next year.",
-     "pubDate": "2026-12-16T15:37:31.000Z",
-     "link": "https://www.foxnews.com/outkick-culture/taylor-sheridan-dutton-ranch-madison-major-update-ahead-second-seasons"
+     "title": "Model sent to prison for burglarizing the homes of 'sugar daddies' and younger women she met on dating apps",
+     "summary": "Adva Lavie, the influencer once known as Mia Ventura, posed as a girlfriend on dating apps to burglarize homes across Los Angeles and Beverly Hills.",
+     "pubDate": "2026-12-16T16:34:43.000Z",
+     "link": "https://www.foxnews.com/us/model-sent-prison-burglarizing-homes-sugar-daddies-younger-women-dating-apps"
     },
     {
-     "title": "Nazi salute, death threats and abuse fuel antisemitism concerns in UK's National Health Service",
-     "summary": "Britain's government vows to eradicate antisemitism in its National Health Service as Jewish patients report hiding their identity and medical staff describe abuse.",
-     "pubDate": "2026-12-16T15:36:39.000Z",
-     "link": "https://www.foxnews.com/world/nazi-salute-death-threats-abuse-fuel-antisemitism-concerns-uks-national-health-service"
+     "title": "Old rivals LSU and Ole Miss find themselves in full blown offseason war over assistant coaches",
+     "summary": "Ole Miss beats LSU to Tosh Lupoi as the former Cal coach skips Baton Rouge, the latest off-field shot in the rivals' escalating coaching war.",
+     "pubDate": "2026-12-16T16:32:27.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/old-rivals-lsu-ole-miss-find-themselves-full-blown-offseason-war-assistant-coaches"
     }
    ]
   },
@@ -275,6 +275,30 @@
    ],
    "items": [
     {
+     "title": "Licensed gun owner turns tables on armed robbery crew in deadly shooting: report",
+     "summary": "A legal gun owner walked free after a reported botched robbery in Queens left one man dead, as the District Attorney weighs possible charges.",
+     "pubDate": "2026-12-16T17:07:01.000Z",
+     "link": "https://www.foxnews.com/us/licensed-gun-owner-turns-tables-armed-robbery-crew-deadly-shooting-report"
+    },
+    {
+     "title": "Model sent to prison for burglarizing the homes of 'sugar daddies' and younger women she met on dating apps",
+     "summary": "Adva Lavie, the influencer once known as Mia Ventura, posed as a girlfriend on dating apps to burglarize homes across Los Angeles and Beverly Hills.",
+     "pubDate": "2026-12-16T16:34:43.000Z",
+     "link": "https://www.foxnews.com/us/model-sent-prison-burglarizing-homes-sugar-daddies-younger-women-dating-apps"
+    },
+    {
+     "title": "US special forces soldier admits winning $400K on Polymarket on Maduro, says it was a 'bet on my own life'",
+     "summary": "A U.S. Army soldier involved in the operation and capture of Venezuelan President Nicolás Maduro faces multiple charges and up to 60 years in prison.",
+     "pubDate": "2026-12-16T16:20:52.000Z",
+     "link": "https://www.foxnews.com/us/us-special-forces-soldier-admits-winning-400k-polymarket-maduro-bet-own-life"
+    },
+    {
+     "title": "Former 'super mayor' Tiffany Henyard accused of using taxpayer funds for 'glam squad', lavish trips: feds",
+     "summary": "Federal prosecutors allege Tiffany Henyard spent $8,822 in Thornton Township taxpayer funds on a personal glam squad while doling out luxury travel perks.",
+     "pubDate": "2026-12-16T16:15:07.000Z",
+     "link": "https://www.foxnews.com/us/former-super-mayor-tiffany-henyard-accused-using-taxpayer-funds-glam-squad-lavish-trips-feds"
+    },
+    {
      "title": "San Francisco woman threatened to kill off-duty federal agent before fatal shooting, video shows",
      "summary": "Dashcam footage shows Olivia Kim Quinn screaming death threats before a San Francisco road rage shooting, as police weigh self-defense claims.",
      "pubDate": "2026-12-16T15:20:04.000Z",
@@ -285,30 +309,6 @@
      "summary": "Red River CFO Michael Sang, 45, was fatally stabbed inside his McLean, Virginia home, and Fairfax County police say his teenage son is now in custody.",
      "pubDate": "2026-12-16T12:30:43.000Z",
      "link": "https://www.foxnews.com/us/tech-executive-allegedly-stabbed-death-teenage-son-affluent-suburb-police"
-    },
-    {
-     "title": "Girls’ sports movement hits breaking point after SCOTUS setback and more top headlines",
-     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-     "pubDate": "2026-12-16T12:27:12.000Z",
-     "link": "https://www.foxnews.com/us/girls-sports-movement-hits-breaking-point-after-scotus-setback-more-top-headlines"
-    },
-    {
-     "title": "Wife, 66, accused of plotting husband's murder with 19-year-old 'situationship' lover: sheriff",
-     "summary": "A North Carolina woman, 66, and her 19-year-old \"situationship\" lover are accused of conspiring to murder her 67-year-old husband, who was found shot to death inside his home.",
-     "pubDate": "2026-12-16T12:00:58.000Z",
-     "link": "https://www.foxnews.com/us/wife-66-accused-plotting-husbands-murder-19-year-old-situationship-lover-sheriff"
-    },
-    {
-     "title": "Mayor apologizes for ordering flags raised after they were lowered for slain police officer",
-     "summary": "Jackson Township Mayor Jennifer Kuhn claims she didn't know flags honored fallen Patrolman Evan Sands and says she regrets asking they be raised.",
-     "pubDate": "2026-12-16T11:30:50.000Z",
-     "link": "https://www.foxnews.com/us/mayor-apologizes-ordering-flags-raised-after-lowered-slain-police-officer"
-    },
-    {
-     "title": "Florida HOA battle leaves man, 78, behind bars after standing up for homeowners alleging corruption",
-     "summary": "Florida attorney Bruce Burtoff has spent nine months in jail for contempt of court after refusing to name homeowners suing their HOA over election claims.",
-     "pubDate": "2026-12-16T11:00:48.000Z",
-     "link": "https://www.foxnews.com/us/florida-hoa-battle-leaves-man-78-behind-bars-standing-homeowners-alleging-corruption"
     }
    ]
   },
@@ -435,16 +435,16 @@
    ],
    "items": [
     {
+     "title": "Texas Tech board chair says Castellanos is 'going to play'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T15:35:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzk1SUpCMmJ1WjhQNEI0a3Nib3U5SEpqblNSbWlUNDBzUEI4ZEJHX1lNZkNrV2ZISkxpbTZZMzQzREFSZEdUUzA5MlBPYURNUElFV0RoOXZWZWdnWnRxeUJSalFVMlU2dy1rR01sc2ktTVNXLVRHdHplNXN3VGJlTXg2VjN0STlvcnNPZ1ZjTVBKMTZqNVZHam91WnlrUFZOc0M1UHV4WkFGT2g1?oc=5"
+    },
+    {
      "title": "Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T13:08:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3Y2UGNuekpuanQxX3RBWWN4TGRkMTNCalpfU1pJZkFYYS12UVNVZmwxMEw2ZVYteFBGM3VIc202RGNPelduaTdkU3lvRXhfdkhUREx4ZDltcjBYZkYwY1M2N3NfcGo2LUFsS0s5QUxuTVIwaHhCOWlxRW9HbTBzdjlTQTdrZGY2b2RYVzFSUDEwT0NfdW90Zi1RU2JwYlh4azRyMm03dzhyU0c0YUo1a09yeFRIUQ?oc=5"
-    },
-    {
-     "title": "Are these seven early-season men's basketball trends real or not?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T14:30:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObk5DQjgyOC1obEFFemtDeWhERTJFbGd3QTlCcHRWSmRUakNRN3ZFYW51eTRCVEx2cS1UUWxpM0RFSjAwamJPa3d5ZlB5WUl6d1ctTlJKY3owdjF5UFBTTzhCenc4ajRBeTVDRGlSbUFmb0E2VUJ2U0c0a3VULUczTzRCODk3NWFUczd0OVJHanpsSHVEeGh5UmFB?oc=5"
     },
     {
      "title": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
@@ -453,22 +453,22 @@
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWxad003WmR2eHZyWVJtOFJWdHpudlBIT2VOdV9KTk9sUFZvN1hjUlJ6Vk5LM3FpMTBNTFFQZmJENXNPVzFrV25ZTlliSXFlYmJfZFdnN19KOUFlU0trWmdxdW5OT3RFZHc3LXFjbS1URW5oRWZYb2x2NEtpcEN3NTdrRTdMaUs1bEUzb2NvNGFwM2MzRzFxUml4c0tWUWJRdXpNTkxWSjVJOUtaaXFwamJR?oc=5"
     },
     {
+     "title": "Are these seven early-season men's basketball trends real or not?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T14:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObk5DQjgyOC1obEFFemtDeWhERTJFbGd3QTlCcHRWSmRUakNRN3ZFYW51eTRCVEx2cS1UUWxpM0RFSjAwamJPa3d5ZlB5WUl6d1ctTlJKY3owdjF5UFBTTzhCenc4ajRBeTVDRGlSbUFmb0E2VUJ2U0c0a3VULUczTzRCODk3NWFUczd0OVJHanpsSHVEeGh5UmFB?oc=5"
+    },
+    {
      "title": "Newcastle plan to build new stadium and knock down St James' Park",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T12:28:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUJPSVptS0c4LWNUcUJIeXUtcTRzdjZ1dDRZLW00LVpNMWJONVlZZEVOQy05bDVIVE1TRC1yTW4xTHZEUkZQazNEZmtEb3ZpQWZrN3dqWnJuOHR5SGxpSXlKZ2xtd01jWXdlMVgzMmtlenFwOGJELXNxOE5CTkZ0UjBGX3BjXzZFSWlZ?oc=5"
     },
     {
-     "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
+     "title": "Scheffler matches Woods with 5th straight PGA Tour Player of Year award",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T11:46:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5"
-    },
-    {
-     "title": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T15:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWFUR3lqLUJ4VUpUa1hLVnFNajJCUFQxOXRYYTI5eGxMa0tsSWUtMmFrT2xZWEJNNHRSd1FjSUZUWmtiWW10aWdreEVpR016SjdzVFhLdy1CVGlId25vdVBSS3F4cFAzN3VidDF6OVR1QTVSZHl2LW01N0lKM05VbFl3SVVoaVhzWlVXYzMxN082N283WGtENEpjQncyc2c?oc=5"
+     "pubDate": "2026-12-16T13:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYUpSeFMzZGhLVlVVSU1wYUptNlNrVTR4S29lcVBUcEdQR0x2bUM5cllzRkU4YjM4Yjc4X0x1MEtpUVlqSHp1QUcxZzhfYTBtTmI4Sl8yTHpfeHBQVE1FWmZOR0d6THMyZVFqSWpxamVKZHZLSjNZMG9kWmYzLVZvN2E1NFVTS1dRaDZhYmtncmwwek8zMU94cWhZU1hZRGFwS3BOSXZR?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Fantasy Football Playoffs: What is a sabotage drop and how can it help you win?",
-     "summary": "Alfredo Brown identifies seven big-name players to drop ahead of the fantasy football playoffs who could sabotage your opponents.",
-     "pubDate": "2026-12-16T16:09:07.000Z",
-     "link": "https://www.nbcsports.com/fantasy/football/news/fantasy-football-playoffs-what-is-a-sabotage-drop-and-how-can-it-help-you-win"
+     "title": "Bengals designate LB Oren Burks for return",
+     "summary": "The Bengals are starting the process of bringing linebacker Oren Burks back from injured reserve.",
+     "pubDate": "2026-12-16T16:54:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-designate-lb-oren-burks-for-return"
     },
     {
-     "title": "Texans announce addition of Christian Barmore, place Blake Fisher on IR",
-     "summary": "The Texans have announced several roster moves, including the addition of a significant defensive player.",
-     "pubDate": "2026-12-16T15:58:56.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-announce-addition-of-christian-barmore-place-blake-fisher-on-ir"
+     "title": "Sauce Gardner suffered fractured vertebrae in neck, will not need surgery",
+     "summary": "There is additional information on the neck injury Colts cornerback Sauce Gardner suffered on Sunday.",
+     "pubDate": "2026-12-16T16:43:42.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sauce-gardner-suffered-fractured-vertebrae-in-neck-will-not-need-surgery"
     },
     {
-     "title": "Quentin Johnston, Malik Nabers highlight Week 15's Regression Files",
-     "summary": "Denny Carter takes a close look at players due for positive or negative regression in Week 15.",
-     "pubDate": "2026-12-16T15:50:06.000Z",
-     "link": "https://www.nbcsports.com/fantasy/football/news/quentin-johnston-malik-nabers-highlight-week-15s-regression-files"
+     "title": "Titans designate G Peter Skoronski to return from IR",
+     "summary": "The Titans are getting a few players back on the practice field.",
+     "pubDate": "2026-12-16T16:34:26.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-designate-g-peter-skoronski-to-return-from-ir"
     },
     {
-     "title": "Jerry Jones on Bill Belichick: \"He's a great football mind\"",
-     "summary": "The apparent media-driven effort to force Bill Belichick into the NFL coaching carousel (despite the fact that he's gotten only one interview in three hiring cycles since being fired by the Patriots) has compelled the NFL's most talkative (by far) owner to address the current college coach with a record of 10-14 in two seasons.",
-     "pubDate": "2026-12-16T15:27:53.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-on-bill-belichick-hes-a-great-football-mind"
+     "title": "Texas Tech board chairman Cody Campbell says QB Thomas Castellanos will \"play either way\"",
+     "summary": "The word \"chaos\" gets thrown around repeatedly now, by anyone connected to college sports who's dealing with an outcome they don't like.",
+     "pubDate": "2026-12-16T16:22:18.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-tech-board-chairman-cody-campbell-says-qb-thomas-castellanos-will-play-either-way"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Texans announce addition of Christian Barmore, place Blake Fisher on IR",
-     "summary": "The Texans have announced several roster moves, including the addition of a significant defensive player.",
-     "pubDate": "2026-12-16T15:58:56.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-announce-addition-of-christian-barmore-place-blake-fisher-on-ir"
+     "title": "Josh Allen named the AFC offensive player of the week for the 20th time",
+     "summary": "Bills quarterback Josh Allen got stopped short of the end zone late in Week 13's loss to the Patriots, but lightning didn't strike twice.",
+     "pubDate": "2026-12-16T17:08:33.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-named-the-afc-offensive-player-of-the-week-for-the-20th-time"
     },
     {
-     "title": "Jerry Jones on Bill Belichick: \"He's a great football mind\"",
-     "summary": "The apparent media-driven effort to force Bill Belichick into the NFL coaching carousel (despite the fact that he's gotten only one interview in three hiring cycles since being fired by the Patriots) has compelled the NFL's most talkative (by far) owner to address the current college coach with a record of 10-14 in two seasons.",
-     "pubDate": "2026-12-16T15:27:53.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-on-bill-belichick-hes-a-great-football-mind"
+     "title": "Chuba Hubbard wins NFC offensive player of the week",
+     "summary": "For the second time in his career, Chuba Hubbard has been named offensive player of the week.",
+     "pubDate": "2026-12-16T17:06:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-wins-nfc-offensive-player-of-the-week"
     },
     {
-     "title": "To win the NFC East, Commanders need to win one more game than the Giants in the next four",
-     "summary": "The NFC East will be a two-team race over the last four weeks, with the Giants having a one-game lead but the Commanders owning the tiebreaker, and both teams facing approximately equally tough schedules the rest of the way.",
-     "pubDate": "2026-12-16T15:17:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/to-win-the-nfc-east-commanders-need-to-win-one-more-game-than-the-giants-in-the-next-four"
+     "title": "Bengals designate LB Oren Burks for return",
+     "summary": "The Bengals are starting the process of bringing linebacker Oren Burks back from injured reserve.",
+     "pubDate": "2026-12-16T16:54:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-designate-lb-oren-burks-for-return"
     },
     {
-     "title": "Caleb Williams: Josh Allen is a special player, I'm excited to face him",
-     "summary": "The Bears and Bills will play in a marquee matchup on Saturday night, which will be the first time Caleb Williams and Josh Allen play one another.",
-     "pubDate": "2026-12-16T15:17:09.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-josh-allen-is-a-special-player-im-excited-to-face-him"
+     "title": "Sauce Gardner suffered fractured vertebrae in neck, will not need surgery",
+     "summary": "There is additional information on the neck injury Colts cornerback Sauce Gardner suffered on Sunday.",
+     "pubDate": "2026-12-16T16:43:42.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sauce-gardner-suffered-fractured-vertebrae-in-neck-will-not-need-surgery"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "DC IPL Squad 2027: Delhi Capitals full players list with prices, complete list of players bought at IPL auction, retained and released players",
-     "summary": "DC IPL Squad 2027: Check the Delhi Capitals (DC) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The franchise will look to strengthen its squad in pursuit of a maiden IPL title. Follow live updates on the DC team 2027 players list, auction purchases, most expensive players, remaining purse and ava…",
-     "pubDate": "2026-12-16T16:09:00.000Z",
-     "link": "https://sports.yahoo.com/general/articles/dc-ipl-squad-2027-delhi-160900722.html"
+     "title": "MI IPL Squad 2027: Mumbai Indians full players list with prices, complete list of players bought at IPL auction, retained and released players",
+     "summary": "MI IPL Squad 2027: Check the Mumbai Indians (MI) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The five-time IPL champions will look to strengthen their squad ahead of the new season. Follow live updates on the MI team 2027 players list, auction purchases, most expensive players, remaining purse…",
+     "pubDate": "2026-12-16T17:06:00.000Z",
+     "link": "https://sports.yahoo.com/general/articles/mi-ipl-squad-2027-mumbai-170600759.html"
     },
     {
-     "title": "Dan Graziano names five NFL coordinators expected to receive head coach interviews",
-     "summary": "Two coordinators from the Los Angeles Rams were named in a recent list from Dan Graziano. Five coordinators are reportedly expected to have interviews for NFL head coaching jobs during the upcoming offseason.",
-     "pubDate": "2026-12-16T16:07:54.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/dan-graziano-names-five-nfl-160754687.html"
+     "title": "Why Mauricio Pochettino’s Manchester United Job Is Harder Than Expected",
+     "summary": "One win in seven games has left Mauricio Pochettino facing a relegation battle at Manchester United. A packed Christmas schedule leaves him little time to turn it around.",
+     "pubDate": "2026-12-16T17:05:56.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/why-mauricio-pochettino-manchester-united-170556912.html"
     },
     {
-     "title": "Denver and Atlanta meet in non-conference matchup",
-     "summary": "Atlanta Hawks (15-10, fourth in the Eastern Conference) vs. Denver Nuggets (13-10, seventh in the Western Conference)Denver; Thursday, 9 p.",
-     "pubDate": "2026-12-16T16:07:09.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/denver-atlanta-meet-non-conference-160709026.html"
+     "title": "Kings vs. Thunder injury report: Keegan Murray, Isaiah Hartenstein up in air",
+     "summary": "The Sacramento Kings play the Oklahoma City Thunder on Wednesday night. The Kings’ Keegan Murray is on the injury report alongside the Thunder’s Isaiah Hartenstein, with both players listed as questionable. Murray is managing a left ankle injury while Hartenstein is dealing with low back spasms. Here’s everything we know about their injuries. […] The post Kings vs. Thunder injury report: Keegan M…",
+     "pubDate": "2026-12-16T17:05:18.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/kings-vs-thunder-injury-report-170518333.html"
     },
     {
-     "title": "This is a system most shooters dream about. When I was playing… if there was a place I could choose it would’ve been Miami. Spo runs a great",
-     "summary": "Heat Central: Danny Green says it’s most shooters DREAM in the NBA to play for Erik Spoelstra’s system: “This is a system most shooters dream about.",
-     "pubDate": "2026-12-16T16:06:18.000Z",
-     "link": "https://sports.yahoo.com/general/articles/system-most-shooters-dream-playing-160618928.html"
+     "title": "Tom Brady reveals biggest regret of NFL career",
+     "summary": "Tom Brady looks back on a painful moment from his NFL career that continues to stay with him years later.",
+     "pubDate": "2026-12-16T17:04:09.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/tom-brady-reveals-biggest-regret-170409526.html"
     },
     {
-     "title": "'This is the situation...' - Hansi Flick explains why Gabriel Jesus cannot displace 27-goal Raphinha despite Barcelona brace",
-     "summary": "Barcelona manager Hansi Flick has insisted that Gabriel Jesus' biggest obstacle to regular starts is the prolific form of Raphinha. Despite netting a Tuesday brace against Real Zaragoza to reach nine goals for the season, the former Arsenal forward remains firmly behind his team-mate in the pecking order.",
-     "pubDate": "2026-12-16T16:06:01.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/situation-hansi-flick-explains-why-160601119.html"
+     "title": "Fantasy Football: Justin Boone's rest-of-season quarterback rankings for Week 15",
+     "summary": "Fantasy football analyst Justin Boone provides his rest-of-season rankings for quarterbacks going into Week 15.",
+     "pubDate": "2026-12-16T17:03:43.000Z",
+     "link": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-quarterback-rankings-for-week-15-170343487.html"
     },
     {
-     "title": "Arkansas football hiring Rhett Holcomb as offensive assistant | Report",
-     "summary": "Arkansas football will pluck Baylor offensive assistant coach Rhett Holcomb to join Ryan Silverfield's staff, according to a report from CBS Sports.",
-     "pubDate": "2026-12-16T16:04:59.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/arkansas-football-hiring-rhett-holcomb-160459627.html"
+     "title": "Fantasy Football: Justin Boone's rest-of-season running back rankings for Week 15",
+     "summary": "Fantasy football analyst Justin Boone provides his rest-of-season rankings for running backs going into Week 15.",
+     "pubDate": "2026-12-16T17:03:41.000Z",
+     "link": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-running-back-rankings-for-week-15-170341294.html"
     }
    ]
   }
