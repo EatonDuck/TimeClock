@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:24:56.839Z",
+ "generatedAt": "2026-12-16T22:58:18.540Z",
  "feeds": [
   {
    "source": "ABC",
@@ -66,16 +66,16 @@
    ],
    "items": [
     {
-     "title": "MacKenzie Scott gifts $1 billion to Feeding America's hunger relief network",
-     "summary": "Feeding America, the largest domestic network of hunger-relief groups in the United States, is receiving a $1 billion gift from the philanthropist MacKenzie Scott",
-     "pubDate": "2026-12-15T19:41:22.000Z",
-     "link": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427"
-    },
-    {
      "title": "Bipartisan Texas lawmakers urge Trump to speed up screwworm eradication efforts as cases surge",
      "summary": "More than 100 Texas lawmakers are urging President Donald Trump to speed up efforts to eradicate the New World screwworm as the flesh-eating parasite has continued to burrow through the state, with cases surging in recent weeks",
      "pubDate": "2026-12-15T19:42:15.000Z",
      "link": "https://abcnews.com/US/wireStory/bipartisan-texas-lawmakers-urge-trump-speed-screwworm-eradication-138950564"
+    },
+    {
+     "title": "MacKenzie Scott gifts $1 billion to Feeding America's hunger relief network",
+     "summary": "Feeding America, the largest domestic network of hunger-relief groups in the United States, is receiving a $1 billion gift from the philanthropist MacKenzie Scott",
+     "pubDate": "2026-12-15T19:41:22.000Z",
+     "link": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427"
     },
     {
      "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority",
@@ -117,6 +117,24 @@
    ],
    "items": [
     {
+     "title": "Pilot of missing NH plane believed to have left country",
+     "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+     "pubDate": "2026-12-16T22:48:47.000Z",
+     "link": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/"
+    },
+    {
+     "title": "Details on new reporting that Jensen Huang admitted to sex with other foreign nationals",
+     "summary": "The New York Times reports that Jensen Huang testified last week to the House Intelligence Committee that he had \"sex with more foreign nationals than he had previously acknowledged.\" CBS News' Major Garrett and Kelly O'Grady have more.",
+     "pubDate": "2026-12-16T22:47:35.000Z",
+     "link": "https://www.cbsnews.com/video/details-on-new-reporting-that-jensen-huang-admited-to/"
+    },
+    {
+     "title": "Alaska closes probe into 2 Dan Sullivans, finding no evidence of crime",
+     "summary": "Alaska law enforcement officials found no evidence of criminal wrongdoing after a weekslong investigation into how two people with the same name ended up on the ballot in the state's Senate election.",
+     "pubDate": "2026-12-16T22:44:28.000Z",
+     "link": "https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/"
+    },
+    {
      "title": "Ethics panel finds Rep. Cuellar accepted \"impermissible gifts\"",
      "summary": "A subcommittee recommended that the Texas Democrat be censured and fined more than $600,000.",
      "pubDate": "2026-12-16T22:21:13.000Z",
@@ -133,24 +151,6 @@
      "summary": "The Affordable Care Act enrollment extension came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new identity verification requirements.",
      "pubDate": "2026-12-16T22:02:00.000Z",
      "link": "https://www.cbsnews.com/news/aca-open-enrollment-deadlines-extended-id-verification/"
-    },
-    {
-     "title": "Pilot of missing NH plane believed to have left country",
-     "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-     "pubDate": "2026-12-16T21:49:58.000Z",
-     "link": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/"
-    },
-    {
-     "title": "Huang's reported affairs with more foreign nationals raise national security concerns",
-     "summary": "Nvidia CEO Jensen Huang admitted to affairs with foreign nationals other than Alice Huang in a classified congressional hearing last week, the New York Times reports. CBS News' Nikole Killions breaks down the national security concerns raised.",
-     "pubDate": "2026-12-16T21:28:00.000Z",
-     "link": "https://www.cbsnews.com/video/huangs-reported-affairs-with-more-foreign-nationals-raise-security-concerns/"
-    },
-    {
-     "title": "Adults make up 4 in 10 measles cases in U.S. this year, CDC reports",
-     "summary": "Adults now make up about four in 10 confirmed measles cases in the U.S. this year, the CDC says. That's up from three in ten cases last year. CBS News' Dr. Céline Gounder has more.",
-     "pubDate": "2026-12-16T21:25:49.000Z",
-     "link": "https://www.cbsnews.com/video/adults-make-up-4-in-10-measles-cases-in-us-this-year-cdc-reports/"
     }
    ]
   },
@@ -179,16 +179,16 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1ozekhuaC0yR0s4U2txT2NUUTh0WmhZRHhKUUhOeHlEZk93Sks2N1BCU091R19zVERERjYzVnFDZnpzUUNZS0hkcC1kbks3UWlZdU1UMFdKRERjczlEazZhb3A3bVV2MmYwSDhTTnJxXzZQZENyeldPaVdOTE9lSTNVNnhfLTg3bGc?oc=5"
     },
     {
-     "title": "2027 SEC football schedules - Team-by-team listings",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T19:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGF4VnpjX2tIOFNjbUNIS2JReVAyajVKMXFJRXZSR3IyS1ZWVDBiS24yakxWRUN1dW1CQ3hoTnkwXzhPZFJSU19BMks1ZjhIYlFFUm5jS2VnaHp4YzdhQ3REc2F2Z0NjdEwzdzlNYU5DSy1tUk1seldIcE5XU1ZZVC13cGZMWFMwN0JhZ2xUX1RuOTE2NGhMcVhYcmJpZkZ2LUNtd21Oaw?oc=5"
-    },
-    {
      "title": "ESPN Sources: The NBA is expected to award the Las Vegas...",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T21:10:09.000Z",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50QnFvZ3V5Um9nMXo0ZzBKWHdpQVRzWm8wM0prWlRhM1pGTWVlaHZwSWpjWFpocVJmRV9Ra3RzV01OejRkUktJLXhsM09BRzdCc1RLU09TaFR5ZmVhd2VCZDNxVXFTRnRaUU51dmdR?oc=5"
+    },
+    {
+     "title": "2027 SEC football schedules - Team-by-team listings",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T19:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGF4VnpjX2tIOFNjbUNIS2JReVAyajVKMXFJRXZSR3IyS1ZWVDBiS24yakxWRUN1dW1CQ3hoTnkwXzhPZFJSU19BMks1ZjhIYlFFUm5jS2VnaHp4YzdhQ3REc2F2Z0NjdEwzdzlNYU5DSy1tUk1seldIcE5XU1ZZVC13cGZMWFMwN0JhZ2xUX1RuOTE2NGhMcVhYcmJpZkZ2LUNtd21Oaw?oc=5"
     },
     {
      "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
@@ -197,16 +197,16 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnJzOEJyR2U0YmVwQXNLSlZzZVBXUWRuOHZsRTVyN0FpWXkyRmpxTGpOcVg5WnN2OXBrbFdwWlF1Y0ZFaGhZRmxLS3JJM1h4TWF0angxanZ1YlBZSkd5ZS15SGJGaGtpam1LZ2RPaVlvNDNRdVFSZTBrbUpLQS1SRDNLX1lmTExkVkFZT0VLTUo2dkxucnlzbmdBMTJod0p6MzNjT0JsWjY0dExxbGJPcQ?oc=5"
     },
     {
-     "title": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T19:49:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjVQeU9XQVJMellHYk9fZEFRX1ZCR3hTOUw4UWw3bHpUQjVIVTcxSnNvMzcxY0RjaG9hUVlFRGNKVHUxd1kzam9pRjBMMUlNeThsMHNraWZJbHZFWFhWWnFHdlB1Qm5vTzBGNmRXRDVQczBrTjhVcGEycHJyc2ZxbjJmMUhPdUJoZXc?oc=5"
-    },
-    {
      "title": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T20:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXRjSmRKbEh3MEdzVW5PTHF2VXoySzdYaU43WVVBWWZGcWR0M0FVUU9EdGhQeUFueXRmakt2LW14Ql96bGFfZ2I2T3RLRnlndTRCLWxfd0pJUDVGN0pmbnMybDNQMk9UU3h6QlF5cXNKSWFjQ1NYNlpmaHQ0VGdNT0dYUXNsVUY5ZHQ4LUR0RlUtN3hrMGVCcw?oc=5"
+    },
+    {
+     "title": "Cristiano Ronaldo 9 goals away from 1,000 after scoring brace in Al Nassr win",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T18:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTNRcVZzZXE4cTNfUEktNld0Z2Q5UWdRUkZBdF9Sb2dLbGlGblFKVm5aOFAwRGVOWTExaXZYWkh4MEs5bUpQeWE0bHR6X052VzZ5dGNfbEFLX1FmM181bHJCSDZtYXhIM0RqSjludjZnX2RSczBMaWx4Ny1tXzduR0ljRGhyWks1eHU5TExiZTFyc3hyWjMxRjYzTU9icjFOUGVZZw?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
+     "title": "Michelle Obama says she got sex advice with her daughters on what vibrators to use",
+     "summary": "Former First Lady Michelle Obama revealed on the \"IMO\" podcast that she took notes as she and her daughters got self-pleasure advice from friends.",
+     "pubDate": "2026-12-16T22:39:58.000Z",
+     "link": "https://www.foxnews.com/media/michelle-obama-says-she-got-sex-advice-her-daughters-what-vibrators-use"
+    },
+    {
+     "title": "A'ja Wilson wants a 'player-first' WNBA commissioner, and that's the last thing the league needs",
+     "summary": "WNBA players already have a union, so if A'ja Wilson gets her wish for a commissioner who puts players first, who sits on the other side of the negotiating table?",
+     "pubDate": "2026-12-16T22:37:13.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/aja-wilson-wants-player-first-wnba-commissioner-last-thing-league-needs"
+    },
+    {
+     "title": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+     "summary": "Four Nepalese U.N. peacekeepers died when an Israeli artillery shell hit a U.N. outpost near Mount Hermon in the Golan Heights, prompting a military probe.",
+     "pubDate": "2026-12-16T22:36:49.000Z",
+     "link": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
+    },
+    {
+     "title": "'Possible vampire': Frosty bitten on video as barefoot man leaves inflatable Christmas snowman deflated",
+     "summary": "Surveillance video shows a barefoot man bite an inflatable snowman in Burlington, Wisconsin, on Thanksgiving Day before the display deflated.",
+     "pubDate": "2026-12-16T22:27:35.000Z",
+     "link": "https://www.foxnews.com/us/possible-vampire-frosty-bitten-video-barefoot-man-leaves-inflatable-christmas-snowman-deflated"
+    },
+    {
+     "title": "JD Vance celebrates ‘proud dad moment’ after 9-year-old son bags 10-point buck",
+     "summary": "JD Vance reveals the Secret Service helped him learn to hunt for his son Ewan, whose 10-point buck in Virginia capped a year of shooting range practice.",
+     "pubDate": "2026-12-16T22:24:27.000Z",
+     "link": "https://www.foxnews.com/politics/jd-vance-celebrates-proud-dad-moment-9-year-old-son-bags-10-point-buck"
+    },
+    {
      "title": "Prepare for all your holiday cooking with a fresh set of HexClad pots and pans while it’s more than $450 off",
      "summary": "Get 40% off the HexClad Hybrid Pots and Pans set during the brand's holiday sale.",
      "pubDate": "2026-12-16T22:20:34.000Z",
      "link": "https://www.foxnews.com/deals/hexclad-cookware-deal"
-    },
-    {
-     "title": "Feds target violent NYC subway crime as police chief warns 'the status quo is intolerable'",
-     "summary": "Daniel Evans and Alvin Suber face federal charges after a Rockefeller Center hammer attack and Bronx subway shooting as \"Operation Safe Passage\" launches.",
-     "pubDate": "2026-12-16T22:01:51.000Z",
-     "link": "https://www.foxnews.com/us/feds-target-violent-nyc-subway-crime-police-chief-warns-status-quo-intolerable"
-    },
-    {
-     "title": "Women's college volleyball star Harper Murray exposes hateful social media messages after crushing loss",
-     "summary": "Harper Murray exposed the hateful messages she received after Nebraska's NCAA tournament loss to Penn State, urging fans to lead with kindness online.",
-     "pubDate": "2026-12-16T21:56:13.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/womens-college-volleyball-star-harper-murray-exposes-hateful-social-media-messages-crushing-loss"
-    },
-    {
-     "title": "US warns Americans in one nation of aerial attack threats: 'Stay away from glass doors'",
-     "summary": "The U.S. Embassy in Kuwait warns Americans to stay away from glass during an aerial attack as threats from Iran and the Houthis could escalate rapidly.",
-     "pubDate": "2026-12-16T21:52:42.000Z",
-     "link": "https://www.foxnews.com/travel/us-warns-americans-one-nation-aerial-attack-threats-stay-away-from-glass-doors"
-    },
-    {
-     "title": "Popular Lions blog urges Detroit fans to vote Caleb Williams into the Pro Bowl for a genius reason",
-     "summary": "Caleb Williams ruined Thanksgiving in Detroit, and now a popular Lions blog wants fans to give the Bears quarterback a Christmas present with Chicago’s money.",
-     "pubDate": "2026-12-16T21:39:25.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/popular-lions-blog-urges-detroit-fans-vote-caleb-williams-pro-bowl-genius-reason"
-    },
-    {
-     "title": "Thousands of officers salute slain Jersey Shore police officer as widow shares emotional farewell",
-     "summary": "Thousands of officers gathered at the Jersey Shore to honor Barnegat Township Police Officer Evan Sands, who was fatally shot during a traffic stop two weeks ago.",
-     "pubDate": "2026-12-16T21:38:42.000Z",
-     "link": "https://www.foxnews.com/us/thousands-officers-salute-slain-jersey-shore-police-officer-widow-shares-emotional-farewell"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "'Possible vampire': Frosty bitten on video as barefoot man leaves inflatable Christmas snowman deflated",
+     "summary": "Surveillance video shows a barefoot man bite an inflatable snowman in Burlington, Wisconsin, on Thanksgiving Day before the display deflated.",
+     "pubDate": "2026-12-16T22:27:35.000Z",
+     "link": "https://www.foxnews.com/us/possible-vampire-frosty-bitten-video-barefoot-man-leaves-inflatable-christmas-snowman-deflated"
+    },
     {
      "title": "Feds target violent NYC subway crime as police chief warns 'the status quo is intolerable'",
      "summary": "Daniel Evans and Alvin Suber face federal charges after a Rockefeller Center hammer attack and Bronx subway shooting as \"Operation Safe Passage\" launches.",
@@ -303,12 +309,6 @@
      "summary": "The Treasury Department sanctioned 17 people and 6 companies in a Bahamas network accused of smuggling 15,000 kilograms of cocaine into the U.S. yearly.",
      "pubDate": "2026-12-16T18:38:20.000Z",
      "link": "https://www.foxnews.com/us/treasury-sanctions-massive-alleged-caribbean-cocaine-network-located-50-miles-us-shore"
-    },
-    {
-     "title": "NYPD detectives' union backs proposal to add 580 officers to ranks after Jacky Liang killing",
-     "summary": "The Detectives' Endowment Association backs hiring 580 new NYPD officers after Jacky Liang's subway killing, setting up a clash with Mayor Zohran Mamdani.",
-     "pubDate": "2026-12-16T18:08:33.000Z",
-     "link": "https://www.foxnews.com/us/nypd-detectives-union-backs-proposal-add-580-officers-ranks-after-jacky-liang-killing"
     }
    ]
   },
@@ -377,12 +377,6 @@
    ],
    "items": [
     {
-     "title": "Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says",
-     "summary": "Loved ones of a San Francisco educator who was fatally shot by an off-duty law enforcement officer during a road rage confrontation acknowledged Tuesday that she struggled with her mental health — but insisted that what she needed was someone “to de-escalate the situation” and “not kill her. “ San Francisco police released dashcam video from the car of Olivia Kim Quinn, 50, who was killed by a si…",
-     "pubDate": "2026-12-16T19:20:08.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/victim-road-rage-shooting-struggled-psychological-challenges-rcna614977"
-    },
-    {
      "title": "L.A. model sentenced to 4 years for stealing from wealthy people using dating apps",
      "summary": "Adva Lavie, a social media influencer who was also known as Mia Ventura, was sentenced to four years in prison after she pleaded no contest to several charges. Authorities say she stole money and other valuables from people she met on dating apps. NBC Los Angeles’ Robert Kovacik reports.",
      "pubDate": "2026-12-16T04:32:09.000Z",
@@ -411,6 +405,12 @@
      "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
      "pubDate": "2026-12-15T11:00:40.000Z",
      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
+    },
+    {
+     "title": "Norovirus cases are spiking — these products (not hand sanitizer) can keep you healthy",
+     "summary": "Norovirus is on the rise, and hand sanitizer doesn’t kill it. Shop highly rated soap, disinfectants and bleach cleansers, based on CDC guidance.",
+     "pubDate": "2026-12-16T22:02:29.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/how-to-prevent-norovirus-rcna615053"
     }
    ]
   }
@@ -441,16 +441,16 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1ozekhuaC0yR0s4U2txT2NUUTh0WmhZRHhKUUhOeHlEZk93Sks2N1BCU091R19zVERERjYzVnFDZnpzUUNZS0hkcC1kbks3UWlZdU1UMFdKRERjczlEazZhb3A3bVV2MmYwSDhTTnJxXzZQZENyeldPaVdOTE9lSTNVNnhfLTg3bGc?oc=5"
     },
     {
-     "title": "2027 SEC football schedules - Team-by-team listings",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T19:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGF4VnpjX2tIOFNjbUNIS2JReVAyajVKMXFJRXZSR3IyS1ZWVDBiS24yakxWRUN1dW1CQ3hoTnkwXzhPZFJSU19BMks1ZjhIYlFFUm5jS2VnaHp4YzdhQ3REc2F2Z0NjdEwzdzlNYU5DSy1tUk1seldIcE5XU1ZZVC13cGZMWFMwN0JhZ2xUX1RuOTE2NGhMcVhYcmJpZkZ2LUNtd21Oaw?oc=5"
-    },
-    {
      "title": "ESPN Sources: The NBA is expected to award the Las Vegas...",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T21:10:09.000Z",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50QnFvZ3V5Um9nMXo0ZzBKWHdpQVRzWm8wM0prWlRhM1pGTWVlaHZwSWpjWFpocVJmRV9Ra3RzV01OejRkUktJLXhsM09BRzdCc1RLU09TaFR5ZmVhd2VCZDNxVXFTRnRaUU51dmdR?oc=5"
+    },
+    {
+     "title": "2027 SEC football schedules - Team-by-team listings",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T19:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGF4VnpjX2tIOFNjbUNIS2JReVAyajVKMXFJRXZSR3IyS1ZWVDBiS24yakxWRUN1dW1CQ3hoTnkwXzhPZFJSU19BMks1ZjhIYlFFUm5jS2VnaHp4YzdhQ3REc2F2Z0NjdEwzdzlNYU5DSy1tUk1seldIcE5XU1ZZVC13cGZMWFMwN0JhZ2xUX1RuOTE2NGhMcVhYcmJpZkZ2LUNtd21Oaw?oc=5"
     },
     {
      "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
@@ -459,16 +459,16 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnJzOEJyR2U0YmVwQXNLSlZzZVBXUWRuOHZsRTVyN0FpWXkyRmpxTGpOcVg5WnN2OXBrbFdwWlF1Y0ZFaGhZRmxLS3JJM1h4TWF0angxanZ1YlBZSkd5ZS15SGJGaGtpam1LZ2RPaVlvNDNRdVFSZTBrbUpLQS1SRDNLX1lmTExkVkFZT0VLTUo2dkxucnlzbmdBMTJod0p6MzNjT0JsWjY0dExxbGJPcQ?oc=5"
     },
     {
-     "title": "Matt LaFleur disagrees with Bills player's take that Packers defense quit Sunday",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T19:49:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjVQeU9XQVJMellHYk9fZEFRX1ZCR3hTOUw4UWw3bHpUQjVIVTcxSnNvMzcxY0RjaG9hUVlFRGNKVHUxd1kzam9pRjBMMUlNeThsMHNraWZJbHZFWFhWWnFHdlB1Qm5vTzBGNmRXRDVQczBrTjhVcGEycHJyc2ZxbjJmMUhPdUJoZXc?oc=5"
-    },
-    {
      "title": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T20:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXRjSmRKbEh3MEdzVW5PTHF2VXoySzdYaU43WVVBWWZGcWR0M0FVUU9EdGhQeUFueXRmakt2LW14Ql96bGFfZ2I2T3RLRnlndTRCLWxfd0pJUDVGN0pmbnMybDNQMk9UU3h6QlF5cXNKSWFjQ1NYNlpmaHQ0VGdNT0dYUXNsVUY5ZHQ4LUR0RlUtN3hrMGVCcw?oc=5"
+    },
+    {
+     "title": "Cristiano Ronaldo 9 goals away from 1,000 after scoring brace in Al Nassr win",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T18:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTNRcVZzZXE4cTNfUEktNld0Z2Q5UWdRUkZBdF9Sb2dLbGlGblFKVm5aOFAwRGVOWTExaXZYWkh4MEs5bUpQeWE0bHR6X052VzZ5dGNfbEFLX1FmM181bHJCSDZtYXhIM0RqSjludjZnX2RSczBMaWx4Ny1tXzduR0ljRGhyWks1eHU5TExiZTFyc3hyWjMxRjYzTU9icjFOUGVZZw?oc=5"
     }
    ]
   },
@@ -486,6 +486,12 @@
    ],
    "items": [
     {
+     "title": "Rams list Matthew Stafford as full practice participant, Myles Garrett as out of practice",
+     "summary": "Rams quarterback Matthew Stafford has declined to delve into the details of his right elbow injury, but he's been adamant that it won't keep him from playing and it didn't limit his practice work either.",
+     "pubDate": "2026-12-16T22:40:42.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-list-matthew-stafford-as-full-practice-participant-myles-garrett-as-out-of-practice"
+    },
+    {
      "title": "Falcons center Corey Levin says NFL admitted false start calls on him were wrong",
      "summary": "Falcons center Corey Levin was flagged for three false starts in Sunday's loss to the Browns.",
      "pubDate": "2026-12-16T22:15:03.000Z",
@@ -502,12 +508,6 @@
      "summary": "The Chargers will take a little more time before deciding if safety Derwin James will play against the 49ers on Thursday night.",
      "pubDate": "2026-12-16T22:23:51.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-questionable-to-be-activated-thursday-night"
-    },
-    {
-     "title": "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night",
-     "summary": "The 49ers have released their final injury report for Thursday night's game against the Chargers.",
-     "pubDate": "2026-12-16T21:55:07.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-deommodore-lenoir-ruled-out-for-thursday-night"
     }
    ]
   },
@@ -525,6 +525,12 @@
    ],
    "items": [
     {
+     "title": "Rams list Matthew Stafford as full practice participant, Myles Garrett as out of practice",
+     "summary": "Rams quarterback Matthew Stafford has declined to delve into the details of his right elbow injury, but he's been adamant that it won't keep him from playing and it didn't limit his practice work either.",
+     "pubDate": "2026-12-16T22:40:42.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-list-matthew-stafford-as-full-practice-participant-myles-garrett-as-out-of-practice"
+    },
+    {
      "title": "Falcons center Corey Levin says NFL admitted false start calls on him were wrong",
      "summary": "Falcons center Corey Levin was flagged for three false starts in Sunday's loss to the Browns.",
      "pubDate": "2026-12-16T22:15:03.000Z",
@@ -541,12 +547,6 @@
      "summary": "The Chargers will take a little more time before deciding if safety Derwin James will play against the 49ers on Thursday night.",
      "pubDate": "2026-12-16T22:23:51.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-questionable-to-be-activated-thursday-night"
-    },
-    {
-     "title": "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night",
-     "summary": "The 49ers have released their final injury report for Thursday night's game against the Chargers.",
-     "pubDate": "2026-12-16T21:55:07.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-deommodore-lenoir-ruled-out-for-thursday-night"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Whether your season is over or you're still chasing a title, here are 8 reasons to join a Yahoo Fantasy Playoff League",
-     "summary": "The day your fantasy football season ends doesn't have to be the saddest day of the year, thanks to Yahoo Fantasy Playoff Leagues.",
-     "pubDate": "2026-12-16T22:18:58.000Z",
-     "link": "https://sports.yahoo.com/fantasy/article/whether-your-season-is-over-or-youre-still-chasing-a-title-here-are-8-reasons-to-join-a-yahoo-fantasy-playoff-league-221858156.html"
+     "title": "IPL 2027: Full squads of all 10 teams after mini-auction, check retained players, auction buys and trade deals",
+     "summary": "The IPL 2027 mini-auction is over, with all ten franchises completing their squads for the upcoming season. Teams combined retained players, auction-day signings and pre-auction trades to shape their line-ups. Matheesha Pathirana and Cameron Green were among the biggest names attracting attention, while moves involving Hardik Pandya, Rishabh Pant and Arshdeep Singh had already altered team plans.…",
+     "pubDate": "2026-12-16T22:51:00.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/ipl-2027-full-squads-10-225100520.html"
     },
     {
-     "title": "Questionable tag for Tre' Harris in Week 15",
-     "summary": "Chargers WR Tre' Harris sits out Wednesday's walkthrough and is listed as questionable for the game",
-     "pubDate": "2026-12-16T22:17:12.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/questionable-tag-tre-harris-week-221712728.html"
+     "title": "Deebo Samuel Sr. receives questionable tag",
+     "summary": "49ers WR Deebo Samuel Sr. is still dealing with a shoulder injury but has a good chance to play despite being questionable",
+     "pubDate": "2026-12-16T22:46:01.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/deebo-samuel-sr-receives-questionable-224601521.html"
     },
     {
-     "title": "Larne and Coleraine ease into BetMcLean Cup last four",
-     "summary": "Larne and Coleraine book their places in the BetMcLean Cup semi-finals after comfortable 4-0 victories over Limavady United and Carrick Rangers respectively.",
-     "pubDate": "2026-12-16T22:12:33.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/larne-coleraine-ease-betmclean-cup-220033771.html"
+     "title": "House lawmakers pass amended Protect College Sports Act",
+     "summary": "The Senate, which intends to adjourn on Friday, has little time to review the House’s changes and vote on the bill.",
+     "pubDate": "2026-12-16T22:46:00.000Z",
+     "link": "https://sports.yahoo.com/college-sports/articles/house-lawmakers-pass-amended-protect-224600357.html"
     },
     {
-     "title": "Shams: Anthony Davis trade expected by end of January; Warriors, Hawks, Raptors lead suitors",
-     "summary": "APHoops: The leading suitors for Anthony Davis include the Warriors, Hawks, and Raptors with a trade resolution expected before the end of January,",
-     "pubDate": "2026-12-16T22:12:22.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/shams-anthony-davis-trade-expected-221222952.html"
+     "title": "Indiana stadium authority holds first meeting in attempt to lure Chicago Bears to Hammond",
+     "summary": "Indiana made its next move in the race for the Chicago Bears Wednesday morning.",
+     "pubDate": "2026-12-16T22:45:19.000Z",
+     "link": "https://sports.yahoo.com/sports-business/articles/indiana-stadium-authority-meeting-wednesday-110930284.html"
     },
     {
-     "title": "Betting on each other: Why former AFA OC Mike Thiessen chose San Jose State",
-     "summary": "After 30 years at Air Force, the nation's longest-tenured OC chose trust, change and a roster he wants to keep",
-     "pubDate": "2026-12-16T22:12:17.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/betting-other-why-former-afa-221217481.html"
+     "title": "Packers designate DL Warren Brinson for return from IR",
+     "summary": "The Green Bay Packers designated defensive lineman Warren Brinson for return from injured reserve, opening his 21-day practice window on Wednesday.",
+     "pubDate": "2026-12-16T22:45:12.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/packers-designate-dl-warren-brinson-224512351.html"
     },
     {
-     "title": "Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup",
-     "summary": "A stunning solo goal by teenager Trey Nyoni capped an exhilarating display by Liverpool’s youngsters in a 4-2 win over Bournemouth that secured a place in the semifinals of the English League Cup on Wednesday.Nyoni, a highly rated 19-year-old midfielder, collected the ball on the edge of the area, weaved his way between two players, dribbled past U.",
-     "pubDate": "2026-12-16T22:11:46.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/liverpool-youngsters-thrill-nyoni-solo-221146277.html"
+     "title": "WWE Worlds Collide Doomsday live results: Updates, grades for tonight's Avengers crossover",
+     "summary": "Follow WWE Worlds Collide: Doomsday live results and match-by-match updates for Wednesday's Avengers-themed crossover event in Orlando.",
+     "pubDate": "2026-12-16T22:45:00.000Z",
+     "link": "https://sports.yahoo.com/wrestling/live/wwe-worlds-collide-doomsday-live-results-updates-grades-for-tonights-avengers-crossover-224500907.html"
     }
    ]
   }
