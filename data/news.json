@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T14:56:52.928Z",
+ "generatedAt": "2026-12-16T15:33:40.770Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Witkoff and Kushner land in Belarus ahead of Russia-Ukraine prisoner exchange",
-     "summary": "Ukraine and Russia are conducting the largest exchange since the war began in 2022.",
-     "pubDate": "2026-12-16T14:53:43.000Z",
-     "link": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597"
+     "title": "Supreme Court will hear Trump's appeal of $83M E. Jean Carroll defamation suit",
+     "summary": "The Supreme Court says it will hear President Trump's appeal of the $83 million judgment against him in the defamation case brought by the writer E. Jean Carroll.",
+     "pubDate": "2026-12-16T15:00:18.000Z",
+     "link": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069"
     },
     {
      "title": "Retail sales flatten in November from October as shoppers spent less on gas",
@@ -66,16 +66,16 @@
    ],
    "items": [
     {
-     "title": "MacKenzie Scott gifts $1 billion to Feeding America's hunger relief network",
-     "summary": "Feeding America, the largest domestic network of hunger-relief groups in the United States, is receiving a $1 billion gift from the philanthropist MacKenzie Scott",
-     "pubDate": "2026-12-15T19:41:22.000Z",
-     "link": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427"
-    },
-    {
      "title": "Bipartisan Texas lawmakers urge Trump to speed up screwworm eradication efforts as cases surge",
      "summary": "More than 100 Texas lawmakers are urging President Donald Trump to speed up efforts to eradicate the New World screwworm as the flesh-eating parasite has continued to burrow through the state, with cases surging in recent weeks",
      "pubDate": "2026-12-15T19:42:15.000Z",
      "link": "https://abcnews.com/US/wireStory/bipartisan-texas-lawmakers-urge-trump-speed-screwworm-eradication-138950564"
+    },
+    {
+     "title": "MacKenzie Scott gifts $1 billion to Feeding America's hunger relief network",
+     "summary": "Feeding America, the largest domestic network of hunger-relief groups in the United States, is receiving a $1 billion gift from the philanthropist MacKenzie Scott",
+     "pubDate": "2026-12-15T19:41:22.000Z",
+     "link": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427"
     },
     {
      "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
-     "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
-     "pubDate": "2026-12-16T14:51:27.000Z",
-     "link": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/"
+     "title": "ChatGPT maker OpenAI rolls out Skydive interface",
+     "summary": "OpenAI is rolling out Skydive, an AI-powered assistant that listens to users' voice commands. Lance Ulanoff, editor-at-large for TechRadar, shares his reaction.",
+     "pubDate": "2026-12-16T15:23:57.000Z",
+     "link": "https://www.cbsnews.com/video/chatgpt-maker-openai-rolls-out-skydive-interface/"
     },
     {
-     "title": "FDA approves blood test that can look for cancer in healthy people",
-     "summary": "Grail Inc.'s Galleri becomes the first test cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
-     "pubDate": "2026-12-16T14:48:14.000Z",
-     "link": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/"
+     "title": "Outlet shopping 101: How to tell if you're really getting a deal",
+     "summary": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what they're cracked up to be.",
+     "pubDate": "2026-12-16T15:14:25.000Z",
+     "link": "https://www.cbsnews.com/news/holiday-shopping-2026-outlet-deals/"
+    },
+    {
+     "title": "Here's how to tell if you're getting a good deal at an outlet",
+     "summary": "Ash-har Quraishi does a deep dive into whether or not you're getting a good deal at the outlets.",
+     "pubDate": "2026-12-16T15:13:00.000Z",
+     "link": "https://www.cbsnews.com/video/heres-how-to-tell-if-youre-getting-a-good-deal-at-an-outlet/"
+    },
+    {
+     "title": "No charges filed in shooting of teen killed while camping",
+     "summary": "Santa Rosa County Sheriff Bob Johnson said that no criminal charges will be filed in the death of Carey Vinson, 19, after interviewing four men identified as persons of interest last month.",
+     "pubDate": "2026-12-16T15:11:36.000Z",
+     "link": "https://www.cbsnews.com/news/carey-vinson-florida-camping-shooting-no-charges/"
+    },
+    {
+     "title": "No charges filed in fatal Florida campsite shooting of 19-year-old",
+     "summary": "Authorities announced no charges will be filed in the fatal shooting of 19-year-old Carey Washington Vinson at a Florida campsite. Tom Hanson reports.",
+     "pubDate": "2026-12-16T15:10:40.000Z",
+     "link": "https://www.cbsnews.com/video/no-charges-filed-in-fatal-florida-campsite-shooting-of-19-year-old/"
     },
     {
      "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
      "summary": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
-     "pubDate": "2026-12-16T14:46:30.000Z",
+     "pubDate": "2026-12-16T15:07:47.000Z",
      "link": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/"
-    },
-    {
-     "title": "FDA approves first-of-its-kind blood test that could screen for cancer",
-     "summary": "The FDA approved a blood test that's designed to screen for nearly 100 cancers. Dr. Céline Gounder joins with more on what to know.",
-     "pubDate": "2026-12-16T14:32:23.000Z",
-     "link": "https://www.cbsnews.com/video/fda-approves-first-of-its-kind-blood-test-that-could-screen-for-cancer/"
-    },
-    {
-     "title": "Tennessee wants to keep Christa Pike's execution drug supplier secret",
-     "summary": "Tennessee said it's prepared to test the drugs used in Christa Pike's failed execution, but the state is concerned that turning over the evidence would expose its lethal drug supplier.",
-     "pubDate": "2026-12-16T14:31:07.000Z",
-     "link": "https://www.cbsnews.com/news/christa-pike-botched-execution-tennessee-test-drugs-wants-supplier-secret/"
-    },
-    {
-     "title": "Growing concerns that Trump could be planning operations in Cuba",
-     "summary": "The Pentagon plans to send hundreds of troops to Guantanamo Bay, officials say. This comes as the Trump administration is piling pressure on the Cuban government. CBS News' Charlie D'Agata has more on this.",
-     "pubDate": "2026-12-16T14:28:36.000Z",
-     "link": "https://www.cbsnews.com/video/growing-concerns-that-trump-could-be-planning-cuba/"
     }
    ]
   },
@@ -179,6 +179,18 @@
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3Y2UGNuekpuanQxX3RBWWN4TGRkMTNCalpfU1pJZkFYYS12UVNVZmwxMEw2ZVYteFBGM3VIc202RGNPelduaTdkU3lvRXhfdkhUREx4ZDltcjBYZkYwY1M2N3NfcGo2LUFsS0s5QUxuTVIwaHhCOWlxRW9HbTBzdjlTQTdrZGY2b2RYVzFSUDEwT0NfdW90Zi1RU2JwYlh4azRyMm03dzhyU0c0YUo1a09yeFRIUQ?oc=5"
     },
     {
+     "title": "Newcastle plan to build new stadium and knock down St James' Park",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T12:28:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUJPSVptS0c4LWNUcUJIeXUtcTRzdjZ1dDRZLW00LVpNMWJONVlZZEVOQy05bDVIVE1TRC1yTW4xTHZEUkZQazNEZmtEb3ZpQWZrN3dqWnJuOHR5SGxpSXlKZ2xtd01jWXdlMVgzMmtlenFwOGJELXNxOE5CTkZ0UjBGX3BjXzZFSWlZ?oc=5"
+    },
+    {
+     "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T11:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5"
+    },
+    {
      "title": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T13:25:00.000Z",
@@ -191,22 +203,10 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWFUR3lqLUJ4VUpUa1hLVnFNajJCUFQxOXRYYTI5eGxMa0tsSWUtMmFrT2xZWEJNNHRSd1FjSUZUWmtiWW10aWdreEVpR016SjdzVFhLdy1CVGlId25vdVBSS3F4cFAzN3VidDF6OVR1QTVSZHl2LW01N0lKM05VbFl3SVVoaVhzWlVXYzMxN082N283WGtENEpjQncyc2c?oc=5"
     },
     {
-     "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T11:46:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5"
-    },
-    {
      "title": "NBA Power Rankings: Every team's most impactful bench player",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T12:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalNVYUo2ZVVQWnZrb2V2YUg2UjVmNEJSVGpTck1fd3FRQzczOFpLOU4tR3pZTjhuUVptVFFoWER3YzBQakVSYk5MZWJlUGlWY1kyRWpfb0t4SG1xSF9GYkwwamI1SkhsVWFqeUVaOW9INUJRNUlrSTZBRmhkbjEzVnlJM0pGaG5XaS1WOGN3?oc=5"
-    },
-    {
-     "title": "Jurriën Timber signs new Arsenal contract through to 2031",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T10:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1FCQTNCYVZFWWlaN0lXcDFpMS1TRGYtMklqYmRPWE5fZWhQQjFVQnlUQThVQ3dQQUQwMjJDaUIyUkgwT0FDVmxka2tZZVdOWFlLZkg1TmdlM09OMEVOdmVrRmhuTGx5UVd6SklEM2dSOTRjeE9HV1E1M1d5NGpIdzdNVnFlN3k3UXhrR0I2UFhqZkZ3?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
-     "summary": "Germany's AfD pushes tougher migration policies as Austrian state introduces new integration rules and Portugal backs efforts to expand voluntary returns amid a wider European policy shift.",
-     "pubDate": "2026-12-16T14:49:20.000Z",
-     "link": "https://www.foxnews.com/world/germanys-afd-targets-illegal-migration-austrian-politician-tells-asylum-seekers-our-country-our-rules"
+     "title": "Gretchen Wilson calls out double standard after Ella Langley faces backlash over deer hunting photos",
+     "summary": "Gretchen Wilson, who admits hunting would make her cry, defends Ella Langley over deer hunting photos, calling out a double standard for women in music.",
+     "pubDate": "2026-12-16T15:26:02.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/gretchen-wilson-calls-double-standard-ella-langley-backlash-deer-hunting-photos"
     },
     {
-     "title": "WWE star Stephanie Vaquer shares how much pressure was put on her to drop complaint against abuser",
-     "summary": "Stephanie Vaquer revealed she received death threats meant to force her to drop the complaint against Rogelio Reyes, who got 12 years and 8 months in prison.",
-     "pubDate": "2026-12-16T14:36:05.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/wwe-star-stephanie-vaquer-shares-pressure-drop-complaint-against-abuser"
+     "title": "China says Trump told Xi US is 'willing to export more chips'",
+     "summary": "China claims Donald Trump offered to export more U.S. chips to Beijing during their G20 summit dinner, an assertion the White House has yet to confirm.",
+     "pubDate": "2026-12-16T15:22:37.000Z",
+     "link": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips"
     },
     {
-     "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
-     "summary": "Iran's oil income runs out in December, but experts say billions held abroad by trustees could keep Tehran afloat until the economic pain peaks in spring.",
-     "pubDate": "2026-12-16T14:15:48.000Z",
-     "link": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat"
+     "title": "San Francisco woman threatened to kill off-duty federal agent before fatal shooting, video shows",
+     "summary": "Dashcam footage shows Olivia Kim Quinn screaming death threats before a San Francisco road rage shooting, as police weigh self-defense claims.",
+     "pubDate": "2026-12-16T15:20:04.000Z",
+     "link": "https://www.foxnews.com/us/san-francisco-woman-threatened-kill-off-duty-federal-agent-fatal-shooting-video-shows"
     },
     {
-     "title": "Olivia Dunne brings holiday cheer for Miller Lite as Bud Light bets on Peyton Manning and George Kittle",
-     "summary": "Screencaps, America's Best Daily Column, asks if Peyton Manning's Bud Light ads work while Olivia Dunne's Miller Lite thrive and Instagram skips women.",
-     "pubDate": "2026-12-16T14:11:33.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/olivia-dunne-brings-holiday-cheer-miller-lite-bud-light-bets-peyton-manning-george-kittle"
+     "title": "Rory McIlroy set to co-design golf course that will host the 2031 Ryder Cup in Europe",
+     "summary": "Rory McIlroy will team with Gil Hanse and Jim Wagner to design the Camiral course hosting the 2031 Ryder Cup, his first-ever golf course design project.",
+     "pubDate": "2026-12-16T15:14:25.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/rory-mcilroy-co-design-golf-course-2031-ryder-cup-europe"
     },
     {
-     "title": "Olivia Dunne, the First Lady of MLB, takes blowtorch to Forbes writer for 'hit piece' on Paul Skenes",
-     "summary": "Olivia Dunne ripped a Forbes writer over a \"hit piece\" on Paul Skenes while Major League Baseball's quiet winter leaves fans with little else.",
-     "pubDate": "2026-12-16T14:08:39.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/olivia-dunne-first-lady-mlb-takes-blowtorch-forbes-writer-hit-piece-paul-skenes"
+     "title": "Campbell's confirms beloved soup is gone for good while fans race to find remaining cans",
+     "summary": "A longtime soup was discontinued in September, sending loyal fans on missions to stock up before the cans vanish from shelves forever.",
+     "pubDate": "2026-12-16T15:08:36.000Z",
+     "link": "https://www.foxnews.com/food-drink/campbells-confirms-beloved-soup-gone-good-while-fans-race-find-remaining-cans"
     },
     {
-     "title": "Prince Harry can’t make Princess Diana film from ‘pool house in Montecito’ as UK move sparks tension: expert",
-     "summary": "Prince William will not make a Diana film for the 2027 anniversary, reports say, wary of friction as Prince Harry considers his own documentary.",
-     "pubDate": "2026-12-16T14:00:58.000Z",
-     "link": "https://www.foxnews.com/entertainment/prince-harry-cant-make-princess-diana-film-pool-house-montecito-uk-move-sparks-tension-expert"
+     "title": "Historic city rakes in $18M from tourist tax as locals clash over cash grab",
+     "summary": "A \"visitor levy\" in Edinburgh, Scotland, hauled in about $18.36 million so far, beating forecasts by 56%, as locals debate whether the tourist tax windfall is really improving the city.",
+     "pubDate": "2026-12-16T14:54:53.000Z",
+     "link": "https://www.foxnews.com/travel/historic-city-rakes-18m-tourist-tax-locals-clash-cash-grab"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "San Francisco woman threatened to kill off-duty federal agent before fatal shooting, video shows",
+     "summary": "Dashcam footage shows Olivia Kim Quinn screaming death threats before a San Francisco road rage shooting, as police weigh self-defense claims.",
+     "pubDate": "2026-12-16T15:20:04.000Z",
+     "link": "https://www.foxnews.com/us/san-francisco-woman-threatened-kill-off-duty-federal-agent-fatal-shooting-video-shows"
+    },
     {
      "title": "Tech executive allegedly stabbed to death by teenage son in affluent suburb: police",
      "summary": "Red River CFO Michael Sang, 45, was fatally stabbed inside his McLean, Virginia home, and Fairfax County police say his teenage son is now in custody.",
@@ -303,12 +309,6 @@
      "summary": "Florida attorney Bruce Burtoff has spent nine months in jail for contempt of court after refusing to name homeowners suing their HOA over election claims.",
      "pubDate": "2026-12-16T11:00:48.000Z",
      "link": "https://www.foxnews.com/us/florida-hoa-battle-leaves-man-78-behind-bars-standing-homeowners-alleging-corruption"
-    },
-    {
-     "title": "North Carolina high school teacher smiles in mugshot after arrest over alleged student sex act",
-     "summary": "Tarboro High School teacher Delicia Cherry faces a felony charge after investigators allege she engaged in a sex act with a student in North Carolina.",
-     "pubDate": "2026-12-16T01:48:19.000Z",
-     "link": "https://www.foxnews.com/us/north-carolina-high-school-teacher-smiles-mugshot-after-arrest-over-alleged-student-sex-act"
     }
    ]
   },
@@ -326,10 +326,10 @@
    ],
    "items": [
     {
-     "title": "Supreme Court agrees to hear Trump’s bid to toss $83 million E. Jean Carroll verdict",
-     "summary": "The Supreme Court on Wednesday took up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll.",
-     "pubDate": "2026-12-16T14:39:13.000Z",
-     "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-agrees-hear-trump-e-jean-carroll-83-million-verdict-rcna610230"
+     "title": "Supreme Court to take up E. Jean Carroll case",
+     "summary": "The Supreme Court agreed to take up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll. NBC News’ Gary Grumbach explains what the justices will consider in this case.",
+     "pubDate": "2026-12-16T15:06:36.000Z",
+     "link": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967"
     },
     {
      "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
@@ -441,6 +441,18 @@
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3Y2UGNuekpuanQxX3RBWWN4TGRkMTNCalpfU1pJZkFYYS12UVNVZmwxMEw2ZVYteFBGM3VIc202RGNPelduaTdkU3lvRXhfdkhUREx4ZDltcjBYZkYwY1M2N3NfcGo2LUFsS0s5QUxuTVIwaHhCOWlxRW9HbTBzdjlTQTdrZGY2b2RYVzFSUDEwT0NfdW90Zi1RU2JwYlh4azRyMm03dzhyU0c0YUo1a09yeFRIUQ?oc=5"
     },
     {
+     "title": "Newcastle plan to build new stadium and knock down St James' Park",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T12:28:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUJPSVptS0c4LWNUcUJIeXUtcTRzdjZ1dDRZLW00LVpNMWJONVlZZEVOQy05bDVIVE1TRC1yTW4xTHZEUkZQazNEZmtEb3ZpQWZrN3dqWnJuOHR5SGxpSXlKZ2xtd01jWXdlMVgzMmtlenFwOGJELXNxOE5CTkZ0UjBGX3BjXzZFSWlZ?oc=5"
+    },
+    {
+     "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T11:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5"
+    },
+    {
      "title": "Sources: Ex-Giants HC Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T13:25:00.000Z",
@@ -453,22 +465,10 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWFUR3lqLUJ4VUpUa1hLVnFNajJCUFQxOXRYYTI5eGxMa0tsSWUtMmFrT2xZWEJNNHRSd1FjSUZUWmtiWW10aWdreEVpR016SjdzVFhLdy1CVGlId25vdVBSS3F4cFAzN3VidDF6OVR1QTVSZHl2LW01N0lKM05VbFl3SVVoaVhzWlVXYzMxN082N283WGtENEpjQncyc2c?oc=5"
     },
     {
-     "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T11:46:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5"
-    },
-    {
      "title": "NBA Power Rankings: Every team's most impactful bench player",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T12:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalNVYUo2ZVVQWnZrb2V2YUg2UjVmNEJSVGpTck1fd3FRQzczOFpLOU4tR3pZTjhuUVptVFFoWER3YzBQakVSYk5MZWJlUGlWY1kyRWpfb0t4SG1xSF9GYkwwamI1SkhsVWFqeUVaOW9INUJRNUlrSTZBRmhkbjEzVnlJM0pGaG5XaS1WOGN3?oc=5"
-    },
-    {
-     "title": "Jurriën Timber signs new Arsenal contract through to 2031",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T10:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1FCQTNCYVZFWWlaN0lXcDFpMS1TRGYtMklqYmRPWE5fZWhQQjFVQnlUQThVQ3dQQUQwMjJDaUIyUkgwT0FDVmxka2tZZVdOWFlLZkg1TmdlM09OMEVOdmVrRmhuTGx5UVd6SklEM2dSOTRjeE9HV1E1M1d5NGpIdzdNVnFlN3k3UXhrR0I2UFhqZkZ3?oc=5"
     }
    ]
   },
@@ -486,6 +486,12 @@
    ],
    "items": [
     {
+     "title": "10 Fantasy Football Takeaways from Week 14: Justin Herbert and Josh Allen return to form",
+     "summary": "Josh Allen had been underwhelming fantasy managers for a few weeks while Justin Herbert had been for the entire season. Both players got back on track with breakout performances in Week 14.",
+     "pubDate": "2026-12-16T14:59:33.000Z",
+     "link": "https://www.nbcsports.com/fantasy/football/news/10-fantasy-football-takeaways-from-week-14-justin-herbert-and-josh-allen-return-to-form"
+    },
+    {
      "title": "Despite passing the House, the Protect College Sports Act may die on the vine",
      "summary": "On Tuesday night, the Protect College Sports Act officially assumed \"zombie\" status, thanks to an amended version that managed to get enough votes to pass.",
      "pubDate": "2026-12-16T14:49:39.000Z",
@@ -494,7 +500,7 @@
     {
      "title": "Will Tommy DeVito play against the Kansas City Chiefs in Week 15?",
      "summary": "Tom E. Curran breaks down the status of Tommy DeVito ahead of the New England Patriots' game against the Kansas City Chiefs on Monday Night Football.",
-     "pubDate": "2026-12-16T14:55:08.000Z",
+     "pubDate": "2026-12-16T15:00:04.000Z",
      "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/will-tommy-devito-play-against-the-kansas-city-chiefs-in-week-15"
     },
     {
@@ -502,12 +508,6 @@
      "summary": "A pair of failed former NFL head coaches will be partnering up to produce better results at LSU.",
      "pubDate": "2026-12-16T14:26:11.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-judge-is-expected-to-reunite-with-lane-kiffin-at-lsu"
-    },
-    {
-     "title": "Tom E. Curran breaks down the state of the New England Patriots in 2026",
-     "summary": "Tom E. Curran and Mike Florio discuss the state of the Patriots, with Curran explaining why he’s not confident New England can make a real playoff run as contenders.",
-     "pubDate": "2026-12-16T14:45:04.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/tom-e-curran-breaks-down-the-state-of-the-new-england-patriots-in-2026"
     }
    ]
   },
@@ -525,22 +525,22 @@
    ],
    "items": [
     {
+     "title": "To win the NFC East, Commanders need to win one more game than the Giants in the next four",
+     "summary": "The NFC East will be a two-team race over the last four weeks, with the Giants having a one-game lead but the Commanders owning the tiebreaker, and both teams facing approximately equally tough schedules the rest of the way.",
+     "pubDate": "2026-12-16T15:17:35.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/to-win-the-nfc-east-commanders-need-to-win-one-more-game-than-the-giants-in-the-next-four"
+    },
+    {
+     "title": "Caleb Williams: Josh Allen is a special player, I'm excited to face him",
+     "summary": "The Bears and Bills will play in a marquee matchup on Saturday night, which will be the first time Caleb Williams and Josh Allen play one another.",
+     "pubDate": "2026-12-16T15:17:09.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-josh-allen-is-a-special-player-im-excited-to-face-him"
+    },
+    {
      "title": "Despite passing the House, the Protect College Sports Act may die on the vine",
      "summary": "On Tuesday night, the Protect College Sports Act officially assumed \"zombie\" status, thanks to an amended version that managed to get enough votes to pass.",
      "pubDate": "2026-12-16T14:49:39.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/despite-passing-the-house-the-protect-college-sports-act-may-die-on-the-vine"
-    },
-    {
-     "title": "Joe Judge is expected to reunite with Lane Kiffin at LSU",
-     "summary": "A pair of failed former NFL head coaches will be partnering up to produce better results at LSU.",
-     "pubDate": "2026-12-16T14:26:11.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-judge-is-expected-to-reunite-with-lane-kiffin-at-lsu"
-    },
-    {
-     "title": "Caleb Williams: I've got to get back to playing point guard",
-     "summary": "One of the top highlights of last Sunday's Bears win was a 58-yard touchdown by wide receiver Luther Burden, but quarterback Caleb Williams wasn't happy with his performance on the play.",
-     "pubDate": "2026-12-16T14:03:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-ive-got-to-get-back-to-playing-point-guard"
     }
    ]
   },
@@ -558,40 +558,40 @@
    ],
    "items": [
     {
-     "title": "The Celtics are the best team in the East right now, says Stephen A. Smith",
-     "summary": "Stephen A. Smith has called the Boston Celtics the best team in the Eastern Conference this week.",
-     "pubDate": "2026-12-16T14:50:00.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/celtics-best-team-east-now-145000749.html"
+     "title": "Bucky Irving posts photo revealing injury amid retirement talk",
+     "summary": "As retirement talk continues to swirl, Bucky Irving continues to post on Instagram, and this time it's injury related.",
+     "pubDate": "2026-12-16T15:26:49.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/bucky-irving-posts-photo-revealing-152649596.html"
     },
     {
-     "title": "“ You still see all the great players in the stands at games. The only one missing is Tony Parker ,” Salvador Stein also laments.",
-     "summary": "Very busy with his numerous activities in France, Tony Parker has consequently disappeared from the public eye in San Antonio, even though he tries",
-     "pubDate": "2026-12-16T14:48:32.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/still-see-great-players-stands-144832718.html"
+     "title": "‘This Time It’s Different’ – Nico Carrillo Ready To Rewrite The Ending Against Nabil Anane At The Inner Circle 43",
+     "summary": "The Scottish powerhouse vows to settle the score with his biggest rival on December 18.",
+     "pubDate": "2026-12-16T15:23:05.000Z",
+     "link": "https://sports.yahoo.com/mma/articles/time-different-nico-carrillo-ready-152305259.html"
     },
     {
-     "title": "Jason Whitlock pounces on Rick Carlisle's 'bad' Fever comments",
-     "summary": "Fever fans had their first name for the head coach role, as Jenny Boucek was linked. The Fever are looking toward the NBA in their head-coaching search, hoping to pull someone from that side of the game.",
-     "pubDate": "2026-12-16T14:48:00.000Z",
-     "link": "https://sports.yahoo.com/wnba/articles/jason-whitlock-pounces-rick-carlisles-144800689.html"
+     "title": "Former FSU edge target to enter transfer portal",
+     "summary": "Former FSU edge target Zavion Griffin-Haynes is entering the transfer portal after one season at North Carolina.",
+     "pubDate": "2026-12-16T15:22:56.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/former-fsu-edge-target-enter-152256651.html"
     },
     {
-     "title": "Packers vs. Dolphins: 5 things to know about Green Bay's Week 15 opponent",
-     "summary": "The Packers host the 1-12 Dolphins on Sunday. Five things to know about Green Bay's Week 15 opponent.",
-     "pubDate": "2026-12-16T14:46:26.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/packers-vs-dolphins-5-things-144626728.html"
+     "title": "Jerry Jones shares thoughts on Bill Belichick as Cowboys rumors swirl",
+     "summary": "Jerry Jones spoke about Bill Belichick on Wednesday as rumors linking him to the Cowboys continue to swirl.",
+     "pubDate": "2026-12-16T15:21:34.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/jerry-jones-shares-thoughts-bill-152134809.html"
     },
     {
-     "title": "Ben Stokes to lead KKR in IPL 2027? KKR say 'We're going to put our heads together fast'",
-     "summary": "KKR CEO Venky Mysore said the franchise had planned to sign Ben Stokes well before the auction. He also confirmed that a decision on the team's captaincy would be taken soon. The three-time IPL champions spent Rs 14 crore to sign the England all-rounder at the IPL 2027 auction on Wednesday.",
-     "pubDate": "2026-12-16T14:46:00.000Z",
-     "link": "https://sports.yahoo.com/cricket/articles/ben-stokes-lead-kkr-ipl-144600038.html"
+     "title": "Drew McIntyre reveals WWE’s ‘genuinely awful’ Doctor Doom",
+     "summary": "It didn’t take long for WWE Superstar Drew McIntyre to figure out who the equivalent of the Avengers: Doomsday villain Doctor Doom is in the professional wrestling company. Speaking to Katie Feeney at the premiere of Avengers: Doomsday, he was asked who the company’s Doctor Doom was . He brought up his longtime foe, CM Punk . “I guess CM Punk is a […] The post Drew McIntyre reveals WWE’s ‘genuine…",
+     "pubDate": "2026-12-16T15:21:27.000Z",
+     "link": "https://sports.yahoo.com/wrestling/articles/drew-mcintyre-reveals-wwe-genuinely-152127481.html"
     },
     {
-     "title": "Latest trade reports suggest Knicks have little confidence in Andre Drummond",
-     "summary": "The Knicks are looking for a backup center upgrade.",
-     "pubDate": "2026-12-16T14:45:56.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/latest-trade-reports-suggest-knicks-144556513.html"
+     "title": "Former PSG defender Layvin Kurzawa opens up on Aceh flood mission after Persib Bandung spell",
+     "summary": "Former Paris Saint-Germain and France left-back Layvin Kurzawa has opened up on helping flood victims in Aceh following his title-winning spell with Persib Bandung. Speaking after his retirement at 34, the decorated defender revealed how supporters in Indonesia restored the warmth he had lost in France.",
+     "pubDate": "2026-12-16T15:21:15.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/former-psg-defender-layvin-kurzawa-152115235.html"
     }
    ]
   }
