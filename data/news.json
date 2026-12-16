@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T09:02:20.537Z",
+ "generatedAt": "2026-12-16T09:58:14.998Z",
  "feeds": [
   {
    "source": "ABC",
@@ -66,6 +66,24 @@
    ],
    "items": [
     {
+     "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
+     "summary": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots",
+     "pubDate": "2026-12-16T03:19:47.000Z",
+     "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
+    },
+    {
+     "title": "Man cleared in Brown shooting says university and 2 newspapers defamed him",
+     "summary": "A man who was a Brown University student when he was taken into custody and later cleared in last year’s deadly campus shooting is suing the university and two newspapers, alleging negligence and defamation",
+     "pubDate": "2026-12-16T03:30:15.000Z",
+     "link": "https://abcnews.com/US/wireStory/man-cleared-brown-shooting-university-2-newspapers-defamed-138957780"
+    },
+    {
+     "title": "California governor’s mass clemency bid hits a snag at the state Supreme Court",
+     "summary": "A push by outgoing California Gov. Gavin Newsom to commute the sentences of the state’s death row inmates has run into a snag on the state’s Supreme Court",
+     "pubDate": "2026-12-16T00:02:10.000Z",
+     "link": "https://abcnews.com/US/wireStory/california-governors-mass-clemency-bid-hits-snag-state-138957590"
+    },
+    {
      "title": "Bipartisan Texas lawmakers urge Trump to speed up screwworm eradication efforts as cases surge",
      "summary": "More than 100 Texas lawmakers are urging President Donald Trump to speed up efforts to eradicate the New World screwworm as the flesh-eating parasite has continued to burrow through the state, with cases surging in recent weeks",
      "pubDate": "2026-12-15T19:42:15.000Z",
@@ -78,28 +96,10 @@
      "link": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427"
     },
     {
-     "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority",
-     "summary": "Democrat Sherrod Brown of Ohio has returned to the Senate two years after suffering defeat",
-     "pubDate": "2026-12-15T21:03:49.000Z",
-     "link": "https://abcnews.com/US/wireStory/ohio-democrat-sherrod-brown-sworn-office-cutting-gops-138937324"
-    },
-    {
-     "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
-     "summary": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots",
-     "pubDate": "2026-12-16T03:19:47.000Z",
-     "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
-    },
-    {
-     "title": "Virginia Democrats, celebrating earlier role in 2028 primary, plan major events to draw candidates",
-     "summary": "Virginia Democrats are expanding the slate and ambition of next year’s political programming as their party expects the state’s voters to play a more decisive role in the 2028 presidential primary",
-     "pubDate": "2026-12-15T12:53:26.000Z",
-     "link": "https://abcnews.com/US/wireStory/virginia-democrats-celebrating-earlier-role-2028-primary-plan-138935230"
-    },
-    {
-     "title": "ICE officers testify Bay Area detentions greenlit with heart emoji not arrest order",
-     "summary": "U.S. Immigration and Customs Enforcement officers have testified in federal court that they made immigration arrests in the San Francisco Bay Area before receiving arrest orders",
-     "pubDate": "2026-12-15T01:41:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504"
+     "title": "New York to install new fare gates to more subway stations after killing of Chinese chef",
+     "summary": "New York will install new fare gates in subway stations across the city, officials announced as they expand an existing program after the fatal beating of Chinese immigrant Liang Jiecai raises worries over safety in the transit system",
+     "pubDate": "2026-12-15T19:42:46.000Z",
+     "link": "https://abcnews.com/US/wireStory/new-york-install-new-fare-gates-subway-stations-138948758"
     }
    ]
   },
@@ -191,6 +191,12 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXJ5dlUxRm9GLVoxcmdTVmJ0ZkgzS1pvck1PSE14RXgxQmtTNU1Fcy1jeFJqaDZzYlZjSG5HUllpR1pXVDNjU19XU1BFaDRWdDQyX3QtZVJ4TVUtblcweTl0bDV0YjR3b0VhMGhGdWZzbExFci1tOXhuWm9TTWYtOHUyM2VvTGJjUW5wLQ?oc=5"
     },
     {
+     "title": "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T04:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
+    },
+    {
      "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T02:09:00.000Z",
@@ -201,12 +207,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T01:24:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzUwZFhGZkE0QXYxOHdNQUM0am5MQU02bE9JVDlXZjFVRXNTU1o5MEpoLXdRTE9ncGJIVUlZbXVBOV9rRk9JTmdwLTJIM1JQRzVDSzYtZ0J0SmRMcFBNVUxIeTh5UnRLazRBNWNsTmhPWGJoZE40ZjNaY2lvNy1CUnl2bW5PU0VKYTAyaDltYkk0T2FvQ3BjcmVB?oc=5"
-    },
-    {
-     "title": "Duke's Patrick Ngongba II believed to have suffered high ankle sprain in win",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T03:52:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmhaMGJCNWJYbXI2ZDM0UWNHZDYxT2lWMmlpWDV5eXJ1R3Jka09XMTV1b09ySEFrLTd0dy1ZVXp5ejkyS0dBNE1WX0JMcmE4Q3g1RGxiUmhCWTA2Z2lUWDNORVpRamdwVGJ2cjBWMzVLOEtoMHYtM2FBWklkOEtXdTJnWk9meG10OFdfRmYzUk5PNG9JNXB3MEJxeHkzOTY3LTFIbXRGQVhfUXpFTUhfNk5iMmJSNk0?oc=5"
     }
    ]
   },
@@ -224,6 +224,24 @@
    ],
    "items": [
     {
+     "title": "The higher AOC climbs, the greater the threat to the Founders' vision",
+     "summary": "New York Democratic Rep. Alexandria Ocasio-Cortez skips a 2028 presidential run to eye Chuck Schumer's Senate seat, but her ambition is a trap.",
+     "pubDate": "2026-12-16T09:50:29.000Z",
+     "link": "https://www.foxnews.com/opinion/higher-aoc-climbs-greater-threat-founders-vision"
+    },
+    {
+     "title": "It's time to destroy the status quo and rescue the American Dream",
+     "summary": "Young Americans face soaring home prices, college tuition and wages lagging the cost of living, and distrust in the American Dream and institutions.",
+     "pubDate": "2026-12-16T09:50:18.000Z",
+     "link": "https://www.foxnews.com/opinion/time-destroy-status-quo-rescue-american-dream"
+    },
+    {
+     "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
+     "summary": "President Donald Trump touted $625 billion in new G20 trade deals at the Miami summit, linking U.S. market access to tariffs, AI and Ukraine.",
+     "pubDate": "2026-12-16T09:00:23.000Z",
+     "link": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries"
+    },
+    {
      "title": "NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report",
      "summary": "Damian Lillard faces an NBA Fitness to Play panel review over possible new blood clots in his right calf that have sidelined him three weeks.",
      "pubDate": "2026-12-16T03:59:17.000Z",
@@ -240,24 +258,6 @@
      "summary": "Colombia seeks to extradite four FARC-EMC suspects to the U.S. over a drone attack on President Abelardo de la Espriella's helicopter in Pasto.",
      "pubDate": "2026-12-16T02:47:42.000Z",
      "link": "https://www.foxnews.com/world/colombia-eyes-extraditing-four-suspects-us-alleged-plot-assassinate-president"
-    },
-    {
-     "title": "Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks",
-     "summary": "The Protect College Sports Act survived the House 218-205, adding transfer portal restrictions, a five-year eligibility rule and a federal NIL standard.",
-     "pubDate": "2026-12-16T02:35:29.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/left-dead-protect-college-sports-act-passes-house-vote-sets-senate-showdown-clock-ticks"
-    },
-    {
-     "title": "Trent Williams offers reality check, warns 49ers against embracing 'unstoppable' label",
-     "summary": "Trent Williams says the 49ers are far from unstoppable despite an NFL-best 12-1 record, pointing to the loss in Week 7 to the Atlanta Falcons.",
-     "pubDate": "2026-12-16T02:03:22.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/trent-williams-offers-reality-check-warns-49ers-against-embracing-unstoppable-label"
-    },
-    {
-     "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
-     "summary": "Iran claims its armed forces have orders to break the U.S. blockade of ports in the Strait of Hormuz, and Mohsen Rezaei touted new aircraft technology.",
-     "pubDate": "2026-12-16T01:58:26.000Z",
-     "link": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes"
     }
    ]
   },
@@ -350,16 +350,16 @@
      "link": "https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804"
     },
     {
+     "title": "Dash cam shows San Francisco woman threaten off-duty CPB officer before shooting",
+     "summary": "Dash cam video released by San Francisco police shows school teacher Olivia Kim Quinn driving erratically and threatening to kill an off-duty federal officer before he fatally shoots her. NBC News’ Andres Gutierrez reports.",
+     "pubDate": "2026-12-16T01:08:56.000Z",
+     "link": "https://www.nbcnews.com/video/dash-cam-shows-san-francisco-woman-threaten-off-duty-cpb-officer-before-shooting-275345989656"
+    },
+    {
      "title": "Chipotle removes nonstick coating on grills after public outrage with unclear safety risks",
      "summary": "Chipotle says it will remove grills using a nonstick coating in more than 2,000 of its restaurants. It’s all in response to public complaints over taste and safety. NBC News’ Allie Canal breaks down how serious those fears are and what it means for the chain’s business.",
      "pubDate": "2026-12-16T01:16:04.000Z",
      "link": "https://www.nbcnews.com/video/chipotle-removes-nonstick-coating-on-grills-after-public-outrage-275344965819"
-    },
-    {
-     "title": "Hundreds of sick, oil-covered birds appear on California coast",
-     "summary": "Veterinary teams are working nonstop to help save hundreds of oil-covered birds that have appeared along the California coast, believed to be impacted by a shipwreck from decades ago that was disturbed by recent storms in the Pacific.",
-     "pubDate": "2026-12-15T20:21:02.000Z",
-     "link": "https://www.nbcnews.com/video/hundreds-of-sick-oil-covered-birds-appear-on-california-coast-275325509532"
     }
    ]
   },
@@ -453,6 +453,12 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXJ5dlUxRm9GLVoxcmdTVmJ0ZkgzS1pvck1PSE14RXgxQmtTNU1Fcy1jeFJqaDZzYlZjSG5HUllpR1pXVDNjU19XU1BFaDRWdDQyX3QtZVJ4TVUtblcweTl0bDV0YjR3b0VhMGhGdWZzbExFci1tOXhuWm9TTWYtOHUyM2VvTGJjUW5wLQ?oc=5"
     },
     {
+     "title": "Erik Karlsson scores empty-netter, senses time with Penguins 'coming to an end'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-16T04:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0lUYzVtSDZLUVJ5Z3BZWWI3UDU3ZkkwZWNHQ1c2NXAwTW1ub3ptM0NtUzBGSm4zRXJjUG0zSTc0ZWFtYmV3UHpWZkprVHhucm44MHVmNVh5SzBBVTBKOWVqZUtvUTBDSlk5STIzREtWV3NYS1h6NFNIbkR4WWlzTkFRT20zUjRTTzY4SkxFNUkwQVFWS2MyQUxVMHRpQlU1?oc=5"
+    },
+    {
      "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T02:09:00.000Z",
@@ -463,12 +469,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T01:24:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZzUwZFhGZkE0QXYxOHdNQUM0am5MQU02bE9JVDlXZjFVRXNTU1o5MEpoLXdRTE9ncGJIVUlZbXVBOV9rRk9JTmdwLTJIM1JQRzVDSzYtZ0J0SmRMcFBNVUxIeTh5UnRLazRBNWNsTmhPWGJoZE40ZjNaY2lvNy1CUnl2bW5PU0VKYTAyaDltYkk0T2FvQ3BjcmVB?oc=5"
-    },
-    {
-     "title": "Duke's Patrick Ngongba II believed to have suffered high ankle sprain in win",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T03:52:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmhaMGJCNWJYbXI2ZDM0UWNHZDYxT2lWMmlpWDV5eXJ1R3Jka09XMTV1b09ySEFrLTd0dy1ZVXp5ejkyS0dBNE1WX0JMcmE4Q3g1RGxiUmhCWTA2Z2lUWDNORVpRamdwVGJ2cjBWMzVLOEtoMHYtM2FBWklkOEtXdTJnWk9meG10OFdfRmYzUk5PNG9JNXB3MEJxeHkzOTY3LTFIbXRGQVhfUXpFTUhfNk5iMmJSNk0?oc=5"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Basketballer Shaw arrives back in US after release from Indonesian jail on humanitarian grounds",
-     "summary": "LONDON, Dec 16 (Reuters) - A chronically ill American basketball player jailed in Indonesia for possession of medicinal cannabis has told Reuters of his relief at landing back in the United States after being released early. Jarred Shaw's globe-trotting basketball career ‌has taken him to 20 teams across the world but a stint in Indonesia resulted in a year in jail with deteriorating ‌health afte…",
-     "pubDate": "2026-12-16T08:53:11.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-shaw-arrives-back-us-085311557.html"
+     "title": "High stakes as mini auction fever grips IPL",
+     "summary": "LSG Lead Spending Race With Rs 50.85 Cr As Ben Stokes, Deepak Chahar Headline Big-Name Hunt; Uncapped Indians Also Eye Big Deals",
+     "pubDate": "2026-12-16T09:51:00.000Z",
+     "link": "https://sports.yahoo.com/general/articles/high-stakes-mini-auction-fever-095100680.html"
     },
     {
-     "title": "Lakers rule Bronny James out with illness after JJ Redick’s message",
-     "summary": "The Los Angeles Lakers have ruled Bronny James out of their game against the Minnesota Timberwolves because of illness, handing the young guard another setback as he looks to earn more opportunities under JJ Redick. James will miss his second consecutive game after also sitting out the Lakers’ 111-103 victory over the New Orleans Pelicans.",
-     "pubDate": "2026-12-16T08:52:23.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/lakers-rule-bronny-james-illness-085223817.html"
+     "title": "'The best choice!' - Nico Paz reveals why he turned down Real Madrid and Inter to stay at Como",
+     "summary": "Nico Paz has doubled down on his decision to remain at Como despite summer transfer interest from both Real Madrid and Inter. Speaking after receiving a major individual honour, the midfielder opened up on his development under Cesc Fabregas and why staying put has proven rewarding.",
+     "pubDate": "2026-12-16T09:49:09.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/best-choice-nico-paz-reveals-094909317.html"
     },
     {
-     "title": "Who isn't nostalgic over Chip Kelly's Oregon return? Chip Kelly | Bill Oram",
-     "summary": "Indulging too much in his own history at Oregon could be the only thing that throws this sweet story off track. Kelly knows that.",
-     "pubDate": "2026-12-16T08:50:40.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/isnt-nostalgic-over-chip-kellys-221945052.html"
+     "title": "Lleyton Hewitt to have tennis court named after him, ‘I’m so proud’",
+     "summary": "The Adelaide International Centre Court is set to be re-named. The iconic court in South Australia will be named after one of the nation’s greatest-ever...",
+     "pubDate": "2026-12-16T09:47:33.000Z",
+     "link": "https://sports.yahoo.com/tennis/articles/lleyton-hewitt-tennis-court-named-094733069.html"
     },
     {
-     "title": "Last-second layup puts Beavers over the edge vs. Arizona State",
-     "summary": "A highly competitive game, played mostly within two scores, came down to Josiah Lake II making a game-winning layup with 2.2 seconds to go.",
-     "pubDate": "2026-12-16T08:50:39.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/last-second-layup-puts-beavers-073043817.html"
+     "title": "5 things that stood out from Indiana Fever's 2027 schedule release",
+     "summary": "The Indiana Fever released their 2027 schedule on Monday, Dec. 14. Here are five takeaways from the schedule.",
+     "pubDate": "2026-12-16T09:45:48.000Z",
+     "link": "https://sports.yahoo.com/wnba/articles/5-things-stood-indiana-fevers-094548221.html"
     },
     {
-     "title": "Dante Moore returning to Oregon for 2027 football season",
-     "summary": "Dante Moore, whose 2026 season ended early due to a concussion, announced he is coming back to Eugene for his fifth and final year of eligibility.",
-     "pubDate": "2026-12-16T08:50:39.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/dante-moore-returning-oregon-2027-013420303.html"
+     "title": "‘A good amount’ – Rich Paul breaks silence on Anthony Davis trade interest amid 76ers rumours",
+     "summary": "Rich Paul has offered an intriguing update on the trade interest surrounding Anthony Davis after being pressed on the subject by Max Kellerman. The Klutch Sports CEO initially tried to shut down the conversation, but eventually acknowledged that several teams are interested in the Washington Wizards big man.",
+     "pubDate": "2026-12-16T09:45:00.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/good-amount-rich-paul-breaks-094500821.html"
     },
     {
-     "title": "Derrick Henry is the first player in NFL history with 12 rushing TDs in eight seasons",
-     "summary": "Henry ran for his 12th touchdown of the season on Sunday.",
-     "pubDate": "2026-12-16T08:46:12.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/derrick-henry-first-player-nfl-084612019.html"
+     "title": "Barcelona team bus attacked before Copa del Rey clash",
+     "summary": "Several windows were smashed but no injuries were reported",
+     "pubDate": "2026-12-16T09:44:13.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/barcelona-team-bus-attacked-copa-093819257.html"
     }
    ]
   }
