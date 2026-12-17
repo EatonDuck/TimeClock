@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:28:34.291Z",
+ "generatedAt": "2026-12-17T19:16:41.417Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,22 +15,22 @@
    ],
    "items": [
     {
-     "title": "Lutnick testimony live updates: Lutnick deflects blame in hearing on Nvidia chips",
-     "summary": "Sen. Tim Scott called on Bessent and Greer to testify in the future.",
-     "pubDate": "2026-12-17T18:25:19.000Z",
-     "link": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
-    },
-    {
-     "title": "LIVE: ABC News Live",
+     "title": "LIVE: Senate passes Epstein files bill: ABC News Live",
      "summary": "24/7 coverage of breaking news and live events",
-     "pubDate": "2026-12-17T17:16:37.000Z",
+     "pubDate": "2026-12-17T19:04:43.000Z",
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "House votes to override Trump veto of 2nd Epstein Files Transparency Act",
-     "summary": "Trump's veto came shortly before the measure was set to become law.",
-     "pubDate": "2026-12-17T17:58:19.000Z",
+     "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+     "summary": "With the override votes, the bill now becomes law.",
+     "pubDate": "2026-12-17T19:03:57.000Z",
      "link": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    },
+    {
+     "title": "Lutnick testimony live updates: Lutnick deflects blame in hearing on Nvidia chips",
+     "summary": "Sen. Tim Scott called on Bessent and Greer to testify in the future.",
+     "pubDate": "2026-12-17T19:15:23.000Z",
+     "link": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
     },
     {
      "title": "Harvey Goldsmith, British music promoter behind Live Aid concert, has died at 80",
@@ -66,40 +66,40 @@
    ],
    "items": [
     {
-     "title": "Federal prosecutors use anti-terror law to combat transit violence",
-     "summary": "U.S. prosecutors have used an anti-terrorism law passed after the 9/11 attacks to bring charges this week against two people accused of violent acts on New York City’s subway system",
-     "pubDate": "2026-12-16T23:34:37.000Z",
-     "link": "https://abcnews.com/US/wireStory/after-subway-killing-federal-prosecutors-anti-terror-law-138989113"
+     "title": "US applications for jobless benefits fall to 181,000, matching a 2026 low",
+     "summary": "The number of Americans filing for unemployment benefits tumbled to a 2026 low last week as layoffs remain rare",
+     "pubDate": "2026-12-17T14:34:35.000Z",
+     "link": "https://abcnews.com/US/wireStory/us-applications-jobless-benefits-fall-181000-matching-2026-139002252"
     },
     {
-     "title": "The House Republican majority comes to a close. Turmoil was its trademark",
-     "summary": "The Republican-led House is ending its run much the way it began, namely stalled by GOP infighting and obstruction",
-     "pubDate": "2026-12-17T07:51:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/house-republican-majority-close-turmoil-trademark-138985529"
+     "title": "Owner of Massachusetts assisted-living company indicted over fire that killed 10",
+     "summary": "An assisted-living company and its owner have been indicted on manslaughter charges nearly a year and a half after a fire at a center in Massachusetts killed 10 residents and injured dozens of others",
+     "pubDate": "2026-12-17T07:39:17.000Z",
+     "link": "https://abcnews.com/US/wireStory/owner-massachusetts-assisted-living-company-indicted-fire-killed-138995384"
     },
     {
-     "title": "Alleged MS-13 members sentenced to life in prison over killings nearly 10 years ago",
-     "summary": "Three men who prosecutors say were members of the violent MS-13 gang were sentenced to life in prison this week after a jury convicted them in a series of murders",
-     "pubDate": "2026-12-17T07:51:54.000Z",
-     "link": "https://abcnews.com/US/wireStory/alleged-ms-13-members-sentenced-life-prison-killings-138985258"
+     "title": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
+     "summary": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
+     "pubDate": "2026-12-17T03:49:13.000Z",
+     "link": "https://abcnews.com/US/wireStory/aviation-safety-reform-bill-based-dc-midair-collision-138994558"
     },
     {
-     "title": "FBI says it's investigating officer who shocked a 70-year-old woman with a Taser",
-     "summary": "The FBI says it is investigating the actions of an Oklahoma police officer who pepper-sprayed a 70-year-old woman and shocked her with a Taser three times during a traffic stop earlier this month",
-     "pubDate": "2026-12-17T07:51:59.000Z",
-     "link": "https://abcnews.com/US/wireStory/fbi-investigating-officer-shocked-70-year-woman-taser-138985078"
+     "title": "House approves short-term extension of divisive national security surveillance measure",
+     "summary": "The Republican-controlled House has approved a short-term reauthorization of a divisive national security surveillance tool that the United States has relied on to prevent terrorism and catch spies",
+     "pubDate": "2026-12-17T08:02:16.000Z",
+     "link": "https://abcnews.com/US/wireStory/house-approves-short-term-extension-divisive-national-security-138994398"
     },
     {
-     "title": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
-     "summary": "A woman has reached a $400,000 legal settlement with Tennessee officials after she was fired over her social media posts about Charlie Kirk",
-     "pubDate": "2026-12-16T15:51:14.000Z",
-     "link": "https://abcnews.com/US/wireStory/tennessee-woman-fired-state-charlie-kirk-posts-reaches-138974896"
+     "title": "Ex-Venezuelan President Maduro returns to court to press sovereign immunity claims",
+     "summary": "Former Venezuelan President Nicolás Maduro and his wife, Cilia Flores, are returning to Manhattan federal court to press their claims that sovereign immunity protects them from drug trafficking and torture charges",
+     "pubDate": "2026-12-17T08:02:21.000Z",
+     "link": "https://abcnews.com/US/wireStory/venezuelan-president-nicols-maduro-returns-court-press-sovereign-138996649"
     },
     {
-     "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
-     "summary": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots",
-     "pubDate": "2026-12-16T03:19:47.000Z",
-     "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
+     "title": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free",
+     "summary": "An Oklahoma man who reached the brink of execution three times over a 1997 motel killing is set to learn whether he’ll return to prison or walk out of court a fully free man",
+     "pubDate": "2026-12-17T11:14:22.000Z",
+     "link": "https://abcnews.com/US/wireStory/oklahoma-man-meals-death-row-back-court-hopes-138996272"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "SpaceX gears up for first Florida launch of Starship-Super Heavy rocket",
-     "summary": "The first Starship booster to reach Florida was hauled to the launch pad for a fueling test in a major milestone for Elon Musk's rocket company.",
-     "pubDate": "2026-12-17T18:22:20.000Z",
-     "link": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/"
+     "title": "The AI boom is showing cracks. Here's what it means for your money.",
+     "summary": "AI spending will remain strong, but will grow more slowly next year, economists predict. Here is what that means for the rest of the economy.",
+     "pubDate": "2026-12-17T19:08:11.000Z",
+     "link": "https://www.cbsnews.com/news/ai-spending-growth-2027-economy-401k/"
     },
     {
-     "title": "Key hearing for man who was on brink of execution 3 times",
-     "summary": "Richard Glossip received nine separate execution dates and three \"last meals\" in Oklahoma before his murder conviction was thrown out in 2025.",
-     "pubDate": "2026-12-17T18:17:42.000Z",
-     "link": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/"
-    },
-    {
-     "title": "Lutnick defends his handling of Nvidia chip exports during Senate hearing",
-     "summary": "Commerce Secretary Howard Lutnick defended his handling of Nvidia chip exports in an hourslong hearing before the Senate Banking Committee. CBS News' Jo Ling Kent joins to discuss.",
-     "pubDate": "2026-12-17T18:15:00.000Z",
-     "link": "https://www.cbsnews.com/video/lutnick-defends-his-handling-of-nvidia-chip-exports-during-senate-hearing/"
-    },
-    {
-     "title": "Senator accuses Lutnick of \"dereliction of duty\" and calls for his resignation",
-     "summary": "Sen. Andy Kim slammed Commerce Secretary Howard Lutnick, accusing him of \"dereliction of duty\" and called for his resignation.",
-     "pubDate": "2026-12-17T18:02:21.000Z",
-     "link": "https://www.cbsnews.com/video/senator-accuses-lutnick-of-dereliction-of-duty-and-calls-for-his-resignation/"
-    },
-    {
-     "title": "Sen. Britt questions Lutnick about differences on Nvidia's no-sell list and federal blacklist",
-     "summary": "GOP Sen. Katie Britt questioned Commerce Secretary Howard Lutnick about the differences between the federal Entity List and Nvidia's no-sell list.",
-     "pubDate": "2026-12-17T17:52:11.000Z",
-     "link": "https://www.cbsnews.com/video/sen-britt-questions-lutnick-about-differences-on-nvidias-no-sell-list-and-federal-blacklist/"
-    },
-    {
-     "title": "House overrides Trump's veto of bill to release more Epstein files",
-     "summary": "House Republicans rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
-     "pubDate": "2026-12-17T17:49:48.000Z",
+     "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+     "summary": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
+     "pubDate": "2026-12-17T19:03:43.000Z",
      "link": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    },
+    {
+     "title": "Blanche says DOJ will challenge new Epstein files law in court",
+     "summary": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.",
+     "pubDate": "2026-12-17T19:02:30.000Z",
+     "link": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
+    },
+    {
+     "title": "Senate votes to override Trump's veto of bipartisan Epstein bill | Special Report",
+     "summary": "The Senate on Thursday voted to override President Trump's veto of a bill that would release more Epstein files. Major Garrett anchors CBS News' special report.",
+     "pubDate": "2026-12-17T18:58:23.000Z",
+     "link": "https://www.cbsnews.com/video/senate-votes-to-override-trumps-veto-of-bipartisan-epstein-bill/"
+    },
+    {
+     "title": "Congress passes bill to ban Chinese vehicles in U.S.",
+     "summary": "The Connected Vehicle Security Act of 2026 would ban connected Chinese cars from the U.S. until at least 2042.",
+     "pubDate": "2026-12-17T18:46:30.000Z",
+     "link": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/"
+    },
+    {
+     "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+     "summary": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
+     "pubDate": "2026-12-17T18:30:09.000Z",
+     "link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
     }
    ]
   },
@@ -179,10 +179,10 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1RnYU9aLURibzZMMlpDa2haMHBvRTk1alNKWmlXVVlCZ2tFYlk2YVpPRGNXT3VkOEdXeHpWY1k5YkdGRF8wMFVCNFhsT1A3NTJaNnBjYnZPQ2hKU1J2N0VEUUN0MWZfNHp1T21qbjYzcTRVUWd0TTBBSjRtSW1OVTY2NnRfQ05CeUludDJvYmFRem81Z3l4TA?oc=5"
     },
     {
-     "title": "Men's Power Rankings: Undefeated High Point joins the top 25",
+     "title": "Nuggets' Nikola Jokic, Blazers' Ja Morant fined $25K each for late-game scuffle",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T14:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpoUC03eEdpbklsd3RIeDJ3LWptMUdxZDloTTlJMmtkT0hfU1VPLXFmQ0tfb0FpdEE5Y2hpYXhmWk1mdlU0YlFRTjdldXF2ZVVIUnRsYWxvSW9SZ21JTXJ2U0RRZW15ZGE3WklsR1lTeUdJZ21SeE1nZlVFakR5Q0EwT0xYTjBUMTFzX29rNDlPemppcUhNX3gwaHlpX0g4Z095SzhaMEZHM2VhVXVlaFNEbDI?oc=5"
+     "pubDate": "2026-12-17T16:02:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkNkcWNMN3RBbWdPZVRRQ1hYcC1jWnlzeFFFb2tiSDMzNVZvaW9wSGVxOVRWQmZ0MlhzWFVYUWpaMFhXQUdBeUpxc2ZwVkhoMk45MDE5cFoxLXF4Q2F6WVJGTl9QbDYtVE5ySzJxeU5GY3ZYUnl4eFU0RU5kOFR1TGNJenVlOG12M1N4c0FNQjNzNmVVOWk5Y2tPbzR5dw?oc=5"
     },
     {
      "title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
@@ -191,22 +191,22 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVVvWG5Nb21hRVoxMWJ4d3BxOHR3U1UzUnJKRGFCWE5uRi11UGVodWExQjRfMC1zWUdTbDFBbDhHR05EMTZCOHh1UjMxNEZ2X2ozNzk3djBWMlFFRGt6d0NWRlZ3a1owNktEd3UtVlZaU2w4bjhIS3pkQ0RXX0NvRDZNVGZzU1pXUUNlcUpLeVdXQzRRdWwtUA?oc=5"
     },
     {
+     "title": "Men's Power Rankings: Undefeated High Point joins the top 25",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T14:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpoUC03eEdpbklsd3RIeDJ3LWptMUdxZDloTTlJMmtkT0hfU1VPLXFmQ0tfb0FpdEE5Y2hpYXhmWk1mdlU0YlFRTjdldXF2ZVVIUnRsYWxvSW9SZ21JTXJ2U0RRZW15ZGE3WklsR1lTeUdJZ21SeE1nZlVFakR5Q0EwT0xYTjBUMTFzX29rNDlPemppcUhNX3gwaHlpX0g4Z095SzhaMEZHM2VhVXVlaFNEbDI?oc=5"
+    },
+    {
+     "title": "What's at stake for teams and players in eligibility limbo?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T16:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0UycjRtRDM0R19RWnoxdDBpYnoxdU5Jcl8wVDZ3TnlQd2c4MlBSSDZIUVFRbXJJSG1QZkVGWVhlWGYxMW5PUUdFblMwUEFfYUdIbFFlZ2x5dUdsOW1DRW5XMEc2OW9mWGNGV0RMWF9MRHpNQ1hKVldGSGlQa2RybGZVMTdOTlFmaFljUmtvMVM5UEJrM1NiZ2hOTElDQmUz?oc=5"
+    },
+    {
      "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T14:44:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkgtTW1TM1FWQm52MXZCckl0NnJrU0NvRUVKdTVxbXV3THdyNUxCS09JTi1XbUxqNnJNcThMd1Z5ZllxZW9wM0lXbHBZaTZVOWxQNEF5RThwQ1E1QmVtWkpfY2NESXIwcHI2cERVaHZwcXhxcng5UlUtZkM5YWRFcjRqY0dUM2FpT1JkdGdZblh3QXE2LUV2U3gtZ3FZU0tMRGNfNQ?oc=5"
-    },
-    {
-     "title": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T12:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVJ6NGNLbUJFb3NnZVFXM3pqem1GOTVBb3ZGWnc1VE12RXJYNENiMzN3MlpNUFBfLXhtZG04cmJwbnJXLTVUQTBoSkZtS1ZzWW9INE1kM3FZa01rakpuSmJDVXFkMTEwX09OZFlQNWlFQkNTV3ludHhRaHJKMDZfU2hSZ2dXdXZDQklNQXZUVXZmdlRxQkpiV01qaGo2RFl0Vjl2ZQ?oc=5"
-    },
-    {
-     "title": "Belgium consider legal action over FIFA decision to clear USMNT's Balogun",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T13:15:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDhoemllQmk1cWhsU1dfdW1tbkczRTg2eGptaENwczMyWXlWa2Voc21NWXRkWkNrSVo1Tmtzb04zODJ4QndRbDkzN2p1SGIySGFUN2xINEV3d0hENTJ1YWhRdVluT3BNWHFBblZfZndWVFp3NFNrQ1hQMnFObjRFYXpVcEI2MFk?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Drink-spiking robberies trigger US alert in popular hot spot: 'Be vigilant'",
-     "summary": "The U.S. Embassy in Pretoria warns Americans of increased drink-spiking reports at South Africa bars and nightclubs, leaving victims open to robbery and assault.",
-     "pubDate": "2026-12-17T18:22:26.000Z",
-     "link": "https://www.foxnews.com/travel/drink-spiking-robberies-trigger-us-alert-popular-hot-spot-be-vigilant"
+     "title": "Senate overrides Trump's Epstein files veto as Tuberville casts lone 'no' vote",
+     "summary": "Republicans and Democrats united to override Donald Trump's veto of the Epstein Files Transparency Act II, forcing the DOJ toward release of the files.",
+     "pubDate": "2026-12-17T19:03:08.000Z",
+     "link": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote"
     },
     {
-     "title": "BetMGM Bonus Code FOXNEWS Covers Your First Chargers-49ers Bet up to $1500 on Thursday Night Football",
-     "summary": "BetMGM bonus code FOXNEWS covers new users' first Chargers vs 49ers bet up to $1,500 on Thursday Night Football at SoFi Stadium on Prime Video.",
-     "pubDate": "2026-12-17T18:21:18.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-chargers-49ers-bet-up-1500-thursday-night-football"
+     "title": "Fish pics get a dating app redemption, more wild bass tournament cheating tales & a cougar carjacking",
+     "summary": "Field Notes says fish pics are back as women on TikTok defend men holding up their catch over gym selfies, comparing the pride to thrift store finds.",
+     "pubDate": "2026-12-17T19:02:56.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/fish-pics-dating-app-redemption-wild-bass-tournament-cheating-tales-cougar-carjacking"
     },
     {
-     "title": "San Francisco 49ers look to dominate the Los Angeles Chargers on Thursday Night Football",
-     "summary": "The San Francisco 49ers host the struggling Los Angeles Chargers on Thursday Night Football as 10.5-point favorites, with the over the smart play.",
-     "pubDate": "2026-12-17T18:20:25.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/san-francisco-49ers-dominate-los-angeles-chargers-thursday-night-football"
+     "title": "9-year-old dies after being found inside HVAC system in St. Louis elementary school",
+     "summary": "St. Louis' police chief vowed that no stone will be left unturned as investigators probe death of 9-year-old Mann Elementary School student.",
+     "pubDate": "2026-12-17T18:56:17.000Z",
+     "link": "https://www.foxnews.com/us/9-year-old-dies-found-inside-hvac-system-st-louis-elementary-school"
     },
     {
-     "title": "Trump advocates for an Epstein Victims Bill of Rights after controversial veto",
-     "summary": "In the wake of his controversial veto of the Epstein Files Transparency Act II, President Donald Trump is urging Congress to pass an Epstein Victims Bill of Rights.",
-     "pubDate": "2026-12-17T18:17:38.000Z",
-     "link": "https://www.foxnews.com/politics/trump-advocates-epstein-victims-bill-rights-controversial-veto"
+     "title": "Luka Doncic says 'You wouldn't say that s--- to my face' to T-Wolves fan who had just done exactly that",
+     "summary": "Luka Doncic confronted a Timberwolves fan making the crybaby gesture in Minneapolis on Wednesday, firing back, \"You wouldn't say that s--t to my face.\"",
+     "pubDate": "2026-12-17T18:45:19.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/luka-doncic-says-wouldnt-say-that-t-wolves-fan-had-just-done-exactly-that"
     },
     {
-     "title": "Pope meets with Talarico, who said there are six sexes and compared Jesus to illegal immigrants",
-     "summary": "James Talarico called meeting and praying with Pope Leo XIV \"the highest honor\" and invited the pontiff to visit Texas, days after his Holy Family post.",
-     "pubDate": "2026-12-17T18:15:06.000Z",
-     "link": "https://www.foxnews.com/politics/pope-meets-talarico-said-six-sexes-compared-jesus-illegal-immigrants"
+     "title": "Betr Promo Code FOXNEWS Unlocks $200 Bonus + 4 Free Picks for Chargers vs 49ers on TNF",
+     "summary": "Betr promo code FOXNEWS unlocks the Betr $200 promo, with $200 in bonuses and four free picks for Chargers vs 49ers on Thursday Night Football.",
+     "pubDate": "2026-12-17T18:34:52.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-200-bonus-4-free-picks-chargers-vs-49ers-tnf"
     },
     {
-     "title": "Signal callers heading back to school is good news for fans of tradition, bad news for teams needing QBs",
-     "summary": "LaNorris Sellers, Dante Moore and Devon Dampier are spurning the NFL Draft to return to school, as NIL may be reviving loyalty in college football.",
-     "pubDate": "2026-12-17T18:07:25.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/signal-callers-heading-back-school-good-news-fans-tradition-bad-news-teams-needing-qbs"
+     "title": "Shaq recalls Hulk Hogan slamming Andre the Giant, pinch-me moment with WWE legends and AEW Revolution",
+     "summary": "NBA legend Shaquille O'Neal recalls Hulk Hogan slamming Andre the Giant and the WWF call that brought wrestling legends to his Orlando living room.",
+     "pubDate": "2026-12-17T18:32:04.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/shaq-recalls-hulk-hogan-slamming-andre-giant-pinch-me-moment-wwe-legends-aew-revolution"
     }
    ]
   },
@@ -275,8 +275,14 @@
    ],
    "items": [
     {
+     "title": "9-year-old dies after being found inside HVAC system in St. Louis elementary school",
+     "summary": "St. Louis' police chief vowed that no stone will be left unturned as investigators probe death of 9-year-old Mann Elementary School student.",
+     "pubDate": "2026-12-17T18:56:17.000Z",
+     "link": "https://www.foxnews.com/us/9-year-old-dies-found-inside-hvac-system-st-louis-elementary-school"
+    },
+    {
      "title": "5 charged in massive 'cash-for-clearance' scheme that granted hundreds access to classified info",
-     "summary": "U.S. Attorney for the District of Columbia Jeanine Pirro announced Thursday that federal authorities have arrested five people — including two civilian Department of the Navy employees — in what she called a \"massive breach\" of the nation's security clearance process that allegedly sold fraudulent sponsorships to more than 1,000 people, enabling hundreds to get secret and top-secret level clearan…",
+     "summary": "Two civilian Navy employees are among five to have allegedly run a years-long \"cash-for-clearance\" scheme that sold access to Secret and Top Secret security clearances.",
      "pubDate": "2026-12-17T18:23:34.000Z",
      "link": "https://www.foxnews.com/us/5-charged-massive-cash-clearance-scheme-granted-hundreds-access-classified-info"
     },
@@ -303,12 +309,6 @@
      "summary": "Mary Moriarty's juvenile plea deals in the Zaria McKeever murder drew a rare intervention by Gov. Tim Walz, who stripped her office of the prosecution.",
      "pubDate": "2026-12-17T11:00:34.000Z",
      "link": "https://www.foxnews.com/us/minnesota-prosecutor-charged-border-agent-drew-outrage-no-prison-plea-deals-murder-cases"
-    },
-    {
-     "title": "FBI targets violent repeat offenders in NYC subway system with new federal crackdown",
-     "summary": "FBI Director Kash Patel says \"Operation Safe Passage\" will send federal prosecutors into the New York City subway system to crush violent crime.",
-     "pubDate": "2026-12-17T07:53:33.000Z",
-     "link": "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown"
     }
    ]
   },
@@ -326,22 +326,22 @@
    ],
    "items": [
     {
-     "title": "What senators learned from Lutnick's testimony on Nvidia AI chip exports",
-     "summary": "During a Senate Banking Committee hearing, lawmakers questioned Commerce Secretary Howard Lutnick on his handling and oversight of Nvidia chip exports that may have been diverted to China. NBC News' reporters have details on what Lutnick had to say about the economic and political impact of Nvidia's dealings.",
-     "pubDate": "2026-12-17T17:34:58.000Z",
-     "link": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816"
-    },
-    {
      "title": "House votes to override Trump’s veto on Epstein files bill",
      "summary": "The House voted to override President Donald Trump’s veto of the Epstein Files Transparency Act II. The vote of 415-5 easily cleared the two-thirds majority required, sending the measure to the Senate. NBC News’ Gabe Gutierrez details what's next.",
      "pubDate": "2026-12-17T16:03:22.000Z",
      "link": "https://www.nbcnews.com/video/house-votes-to-override-trump-s-veto-on-epstein-files-bill-275448389649"
     },
     {
-     "title": "Britain’s leader lays out plan to abolish House of Lords, sparking a rare King Charles intervention",
-     "summary": "Britain will abolish its 700-year-old House of Lords, Prime Minister Andy Burnham said Thursday, a radical step that would remove the unelected parliamentary chamber whose longheld traditions have come to symbolize the country’s rich history and deep class divisions.",
-     "pubDate": "2026-12-17T12:59:28.000Z",
-     "link": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128"
+     "title": "What senators learned from Lutnick's testimony on Nvidia AI chip exports",
+     "summary": "During a Senate Banking Committee hearing, lawmakers questioned Commerce Secretary Howard Lutnick on his handling and oversight of Nvidia chip exports that may have been diverted to China. NBC News' reporters have details on what Lutnick had to say about the economic and political impact of Nvidia's dealings.",
+     "pubDate": "2026-12-17T17:34:58.000Z",
+     "link": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816"
+    },
+    {
+     "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
+     "summary": "Federal prosecutors said Thursday they had unraveled a massive scheme to sell access to America’s national security clearance apparatus.",
+     "pubDate": "2026-12-17T18:50:46.000Z",
+     "link": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145"
     },
     {
      "title": "Havana residents decry mountains of rotting trash",
@@ -407,10 +407,10 @@
      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
     },
     {
-     "title": "These at-home COVID-19 and flu tests are 40% off — stock up before you get sick",
-     "summary": "These COVID-19 and flu tests are 40% off. They detect COVID-19 within 15 minutes and come in a pack of four, so you can stock up before you need them.",
-     "pubDate": "2026-12-17T16:21:51.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/ihealth-covid-flu-test-deal-of-the-day-2026-rcna615167"
+     "title": "Dave’s Killer Bread, Nature’s Own and more recalled — here’s what you need to know",
+     "summary": "Dave’s Killer Bread, Nature’s Own and other loaves sold in 12 states may contain aluminum. See the 36 recalled products and how to get a refund.",
+     "pubDate": "2026-12-17T18:25:54.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/flowers-foods-bread-recall-2026-rcna615192"
     }
    ]
   }
@@ -441,10 +441,10 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1RnYU9aLURibzZMMlpDa2haMHBvRTk1alNKWmlXVVlCZ2tFYlk2YVpPRGNXT3VkOEdXeHpWY1k5YkdGRF8wMFVCNFhsT1A3NTJaNnBjYnZPQ2hKU1J2N0VEUUN0MWZfNHp1T21qbjYzcTRVUWd0TTBBSjRtSW1OVTY2NnRfQ05CeUludDJvYmFRem81Z3l4TA?oc=5"
     },
     {
-     "title": "Men's Power Rankings: Undefeated High Point joins the top 25",
+     "title": "Nuggets' Nikola Jokic, Blazers' Ja Morant fined $25K each for late-game scuffle",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T14:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpoUC03eEdpbklsd3RIeDJ3LWptMUdxZDloTTlJMmtkT0hfU1VPLXFmQ0tfb0FpdEE5Y2hpYXhmWk1mdlU0YlFRTjdldXF2ZVVIUnRsYWxvSW9SZ21JTXJ2U0RRZW15ZGE3WklsR1lTeUdJZ21SeE1nZlVFakR5Q0EwT0xYTjBUMTFzX29rNDlPemppcUhNX3gwaHlpX0g4Z095SzhaMEZHM2VhVXVlaFNEbDI?oc=5"
+     "pubDate": "2026-12-17T16:02:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkNkcWNMN3RBbWdPZVRRQ1hYcC1jWnlzeFFFb2tiSDMzNVZvaW9wSGVxOVRWQmZ0MlhzWFVYUWpaMFhXQUdBeUpxc2ZwVkhoMk45MDE5cFoxLXF4Q2F6WVJGTl9QbDYtVE5ySzJxeU5GY3ZYUnl4eFU0RU5kOFR1TGNJenVlOG12M1N4c0FNQjNzNmVVOWk5Y2tPbzR5dw?oc=5"
     },
     {
      "title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
@@ -453,22 +453,22 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVVvWG5Nb21hRVoxMWJ4d3BxOHR3U1UzUnJKRGFCWE5uRi11UGVodWExQjRfMC1zWUdTbDFBbDhHR05EMTZCOHh1UjMxNEZ2X2ozNzk3djBWMlFFRGt6d0NWRlZ3a1owNktEd3UtVlZaU2w4bjhIS3pkQ0RXX0NvRDZNVGZzU1pXUUNlcUpLeVdXQzRRdWwtUA?oc=5"
     },
     {
+     "title": "Men's Power Rankings: Undefeated High Point joins the top 25",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T14:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpoUC03eEdpbklsd3RIeDJ3LWptMUdxZDloTTlJMmtkT0hfU1VPLXFmQ0tfb0FpdEE5Y2hpYXhmWk1mdlU0YlFRTjdldXF2ZVVIUnRsYWxvSW9SZ21JTXJ2U0RRZW15ZGE3WklsR1lTeUdJZ21SeE1nZlVFakR5Q0EwT0xYTjBUMTFzX29rNDlPemppcUhNX3gwaHlpX0g4Z095SzhaMEZHM2VhVXVlaFNEbDI?oc=5"
+    },
+    {
+     "title": "What's at stake for teams and players in eligibility limbo?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T16:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0UycjRtRDM0R19RWnoxdDBpYnoxdU5Jcl8wVDZ3TnlQd2c4MlBSSDZIUVFRbXJJSG1QZkVGWVhlWGYxMW5PUUdFblMwUEFfYUdIbFFlZ2x5dUdsOW1DRW5XMEc2OW9mWGNGV0RMWF9MRHpNQ1hKVldGSGlQa2RybGZVMTdOTlFmaFljUmtvMVM5UEJrM1NiZ2hOTElDQmUz?oc=5"
+    },
+    {
      "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T14:44:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkgtTW1TM1FWQm52MXZCckl0NnJrU0NvRUVKdTVxbXV3THdyNUxCS09JTi1XbUxqNnJNcThMd1Z5ZllxZW9wM0lXbHBZaTZVOWxQNEF5RThwQ1E1QmVtWkpfY2NESXIwcHI2cERVaHZwcXhxcng5UlUtZkM5YWRFcjRqY0dUM2FpT1JkdGdZblh3QXE2LUV2U3gtZ3FZU0tMRGNfNQ?oc=5"
-    },
-    {
-     "title": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T12:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVJ6NGNLbUJFb3NnZVFXM3pqem1GOTVBb3ZGWnc1VE12RXJYNENiMzN3MlpNUFBfLXhtZG04cmJwbnJXLTVUQTBoSkZtS1ZzWW9INE1kM3FZa01rakpuSmJDVXFkMTEwX09OZFlQNWlFQkNTV3ludHhRaHJKMDZfU2hSZ2dXdXZDQklNQXZUVXZmdlRxQkpiV01qaGo2RFl0Vjl2ZQ?oc=5"
-    },
-    {
-     "title": "Belgium consider legal action over FIFA decision to clear USMNT's Balogun",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T13:15:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDhoemllQmk1cWhsU1dfdW1tbkczRTg2eGptaENwczMyWXlWa2Voc21NWXRkWkNrSVo1Tmtzb04zODJ4QndRbDkzN2p1SGIySGFUN2xINEV3d0hENTJ1YWhRdVluT3BNWHFBblZfZndWVFp3NFNrQ1hQMnFObjRFYXpVcEI2MFk?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
+     "title": "Giants C Bryan Hudson out for season with ankle injury",
+     "summary": "The Giants will be without a key piece of their offensive line for the rest of the year.",
+     "pubDate": "2026-12-17T18:39:17.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-c-bryan-hudson-out-for-season-with-ankle-injury"
+    },
+    {
      "title": "Todd Bowles accidentally gave the game ball to Bauer Sharp after Cade Otton's TD catch",
      "summary": "Buccaneers tight end Cade Otton earned a game ball when he caught the game-winning touchdown pass from Baker Mayfield with no time left in Sunday's win over the Ravens.",
      "pubDate": "2026-12-17T18:24:09.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-accidentally-gave-the-game-ball-to-bauer-sharp-after-cade-ottons-td-catch"
     },
     {
+     "title": "Chargers capable of keeping keep it 'uncomfortably close' against 49ers",
+     "summary": "Chris Simms and Connor Rogers assess how the 2-11 Chargers shape up against an elite 49ers squad on Thursday night, sharing why Los Angeles could keep things closer than expected.",
+     "pubDate": "2026-12-17T19:10:02.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/chris-simms-unbuttoned/chargers-capable-of-keeping-keep-it-uncomfortably-close-against-49ers"
+    },
+    {
      "title": "Trevor Lawrence remains out of Jaguars practice on Thursday",
      "summary": "Jaguars quarterback Trevor Lawrence did not practice on Wednesday and he's headed for the same listing on Thursday's injury report.",
      "pubDate": "2026-12-17T18:15:34.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-remains-out-of-jaguars-practice-on-thursday"
-    },
-    {
-     "title": "Brandon Aiyuk wasn't on the field for the open portion of Commanders practice",
-     "summary": "Brandon Aiyuk is on the Commanders' practice squad, so his participation level at daily practice sessions isn't marked on the team's injury reports.",
-     "pubDate": "2026-12-17T18:04:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-wasnt-on-the-field-for-the-open-portion-of-commanders-practice"
-    },
-    {
-     "title": "PFT's Week 15 2026 NFL picks",
-     "summary": "All games picked for Thursday, Saturday, Sunday, Monday.",
-     "pubDate": "2026-12-17T18:00:06.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-picks"
     }
    ]
   },
@@ -525,6 +525,12 @@
    ],
    "items": [
     {
+     "title": "Giants C Bryan Hudson out for season with ankle injury",
+     "summary": "The Giants will be without a key piece of their offensive line for the rest of the year.",
+     "pubDate": "2026-12-17T18:39:17.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-c-bryan-hudson-out-for-season-with-ankle-injury"
+    },
+    {
      "title": "Todd Bowles accidentally gave the game ball to Bauer Sharp after Cade Otton's TD catch",
      "summary": "Buccaneers tight end Cade Otton earned a game ball when he caught the game-winning touchdown pass from Baker Mayfield with no time left in Sunday's win over the Ravens.",
      "pubDate": "2026-12-17T18:24:09.000Z",
@@ -541,12 +547,6 @@
      "summary": "Brandon Aiyuk is on the Commanders' practice squad, so his participation level at daily practice sessions isn't marked on the team's injury reports.",
      "pubDate": "2026-12-17T18:04:39.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-wasnt-on-the-field-for-the-open-portion-of-commanders-practice"
-    },
-    {
-     "title": "PFT's Week 15 2026 NFL picks",
-     "summary": "All games picked for Thursday, Saturday, Sunday, Monday.",
-     "pubDate": "2026-12-17T18:00:06.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-picks"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "5 key matchups that will decide Rams vs. Cowboys on Sunday",
-     "summary": "Sunday's game features a lot of intriguing matchups between the Rams and Cowboys, with these five being the most important.",
-     "pubDate": "2026-12-17T18:24:02.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/5-key-matchups-decide-rams-182402058.html"
+     "title": "Nemo Washington finds new Delaware State OC in post DeSean Jackson era",
+     "summary": "New Delaware State head coach Nemo Washington is charting his path by making a major hire. Washington started his time with the Hornets as DeSean Jackson’s offensive coordinator, leading the team to immense success. Now he has hired Rahmann Lee as his offensive coordinator. Lee has a similar background to Washington, as he recently served as […] The post Nemo Washington finds new Delaware State O…",
+     "pubDate": "2026-12-17T19:07:35.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/nemo-washington-finds-delaware-state-190735497.html"
     },
     {
-     "title": "ESPN predicts the outcome of Thursday's game between Auburn and Jackson State",
-     "summary": "Will Auburn win its third-straight game on Thursday? Here is what ESPN says ahead of their Thursday matchup vs. Jackson State",
-     "pubDate": "2026-12-17T18:22:28.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/espn-predicts-outcome-thursdays-game-182228477.html"
+     "title": "76ers rumors: Philly plotting move for reunion",
+     "summary": "The Philadelphia 76ers are currently on a four-game losing streak , and they’re looking for a way to get back in the win column. The good news is that Jaylen Brown and Dean Wade could return in their next game against the Dallas Mavericks after missing several games with injuries. Outside of Brown and Wade, the 76ers want to add some more depth to […] The post 76ers rumors: Philly plotting move f…",
+     "pubDate": "2026-12-17T19:07:21.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/76ers-rumors-philly-plotting-move-190721842.html"
     },
     {
-     "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
-     "summary": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
-     "pubDate": "2026-12-17T18:21:39.000Z",
-     "link": "https://sports.yahoo.com/f1/articles/f1-dream-not-finished-indycar-182139879.html"
+     "title": "“We Ain’t on a Home Court”: Kim Mulkey Shares Candid Take Ahead of LSU’s Showdown With Geno Auriemma’s UConn",
+     "summary": "Kim Mulkey and the LSU Tigers will be going head-to-head against Geno Auriemma’s UConn on Sunday. The two coaches have faced each other nine times, all during Mulkey’s Baylor days, with Auriemma holding a 5-4 lead.",
+     "pubDate": "2026-12-17T19:06:40.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/ain-t-home-court-kim-190640805.html"
     },
     {
-     "title": "Utah head coach Morgan Scalley earns another high honor this week",
-     "summary": "Utah head coach Morgan Scalley was named the Eddie Robinson Coach of the Year.",
-     "pubDate": "2026-12-17T18:19:36.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/utah-head-coach-morgan-scalley-181936169.html"
+     "title": "Notre Dame’s Leonard Moore is now an Unanimous All-American",
+     "summary": "Leonard Moore cements his place as one of the best defensive players in the history of Notre Dame Football.",
+     "pubDate": "2026-12-17T19:04:51.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/notre-dame-leonard-moore-now-190451766.html"
     },
     {
-     "title": "Police called to Bayern Munich training ground after masked man climbs floodlight",
-     "summary": "The incident took place on Thursday, with the man reportedly desperate to speak to Bayern’s stand-in captain Joshua Kimmich",
-     "pubDate": "2026-12-17T18:19:08.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/police-called-bayern-munich-training-181908026.html"
+     "title": "The latest on the status of Tyrese Haliburton, T.J. McConnell vs. Blazers",
+     "summary": "The latest injury update on Pacers point guards Tyrese Haliburton and T.J McConnell vs Trailblazers",
+     "pubDate": "2026-12-17T19:03:47.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/latest-status-tyrese-haliburton-t-190347653.html"
     },
     {
-     "title": "LLockout Diaries: A baseball reading list",
-     "summary": "The Lookout Landing staff share some of their favorite baseball books",
-     "pubDate": "2026-12-17T18:19:03.000Z",
-     "link": "https://sports.yahoo.com/collectibles/articles/llockout-diaries-baseball-reading-list-181903291.html"
+     "title": "The latest on the status of Tyrese Haliburton, T.J. McConnell vs. Blazers",
+     "summary": "The latest injury update on Pacers point guards Tyrese Haliburton and T.J McConnell vs Trailblazers",
+     "pubDate": "2026-12-17T19:03:47.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/latest-status-tyrese-haliburton-t-190347681.html"
     }
    ]
   }
