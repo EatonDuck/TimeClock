@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-17T08:57:41.064Z",
+ "generatedAt": "2026-12-17T15:15:02.437Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Runnin' Rebels To Face SMU In Hall Of Fame Series Saturday In Phoenix",
+   "slug": "runnin-rebels-to-face-smu-in-hall-of-fame-series-saturday-in-phoenix",
+   "url": "https://unlvrebels.com/news/2026/12/17/runnin-rebels-to-face-smu-in-hall-of-fame-series-saturday-in-phoenix",
+   "publishedAt": "2026-12-17T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Lady Rebels Rally Past Washington State, 72-70, On The Road",
    "slug": "womens-basketball-lady-rebels-rally-past-washington-state-72-70-on-the-road",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Kinnebrew Named Raising Cane's Outstanding Rebel Of The Week",
+   "title": "Kinnebrew Named Raising Cane's Outstanding Rebel Of The Week, published December 16, 2026",
    "slug": "general-kinnebrew-named-raising-canes-outstanding-rebel-of-the-week",
    "url": "https://unlvrebels.com/news/2026/12/16/general-kinnebrew-named-raising-canes-outstanding-rebel-of-the-week",
    "publishedAt": "2026-12-16T20:00:00.000Z",
