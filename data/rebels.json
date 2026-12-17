@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-17T20:30:23.264Z",
+ "generatedAt": "2026-12-17T22:56:34.705Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "GAME 13: Rebels Returning To Islands For Sheraton Hawai'i Bowl",
+   "slug": "football-game-13-rebels-returning-to-islands-for-sheraton-hawai-i-bowl",
+   "url": "https://unlvrebels.com/news/2026/12/17/football-game-13-rebels-returning-to-islands-for-sheraton-hawai-i-bowl",
+   "publishedAt": "2026-12-17T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Runnin' Rebels To Face SMU In Hall Of Fame Series Saturday In Phoenix",
    "slug": "runnin-rebels-to-face-smu-in-hall-of-fame-series-saturday-in-phoenix",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Rebels Finalize 2027 Schedule",
+   "title": "Rebels Finalize 2027 Schedule, published December 16, 2026",
    "slug": "baseball-rebels-finalize-2027-schedule",
    "url": "https://unlvrebels.com/news/2026/12/16/baseball-rebels-finalize-2027-schedule",
    "publishedAt": "2026-12-16T20:00:00.000Z",

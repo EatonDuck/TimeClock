@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T22:24:23.646Z",
+ "generatedAt": "2026-12-17T22:56:51.919Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
-     "summary": "With the override votes, the bill now becomes law.",
-     "pubDate": "2026-12-17T20:13:59.000Z",
-     "link": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+     "title": "1 suspect in fatal NYC subway beating of chef to be released from custody",
+     "summary": "One of three teenage suspects arrested and charged in connection with the New York City subway beating death of Jie Cia \"Jacky\" Liang appeared in family court Thursday.",
+     "pubDate": "2026-12-17T21:20:03.000Z",
+     "link": "https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "1 suspect in fatal NYC subway beating of chef to be released from custody",
-     "summary": "One of three teenage suspects arrested and charged in connection with the New York City subway beating death of Jie Cia \"Jacky\" Liang appeared in family court Thursday.",
-     "pubDate": "2026-12-17T21:20:03.000Z",
-     "link": "https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915"
+     "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+     "summary": "With the override votes, the bill now becomes law.",
+     "pubDate": "2026-12-17T20:13:59.000Z",
+     "link": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
     },
     {
-     "title": "Multiple systems offline at State Department amid cybersecurity concerns: Official",
-     "summary": "The State Department has taken some of its systems offline following concerns about a potential data breach, according to an official familiar with the matter.",
-     "pubDate": "2026-12-17T21:27:32.000Z",
-     "link": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113"
+     "title": "California church leader arrested, accused of defrauding members",
+     "summary": "A 55-year-old church leader was arrested at his Huntington Beach home after federal authorities accused him of defrauding members of his congregation.",
+     "pubDate": "2026-12-17T22:31:42.000Z",
+     "link": "https://abcnews.com/US/matthew-wirgler-california-church-leader-arrested-accused-defrauding/story?id=139021574"
     },
     {
      "title": "WATCH: Woman paralyzed for 12 years walks again using new robotic exoskeleton",
@@ -66,16 +66,16 @@
    ],
    "items": [
     {
-     "title": "The House Republican majority comes to a close. Turmoil was its trademark",
-     "summary": "The Republican-led House is ending its run much the way it began, namely stalled by GOP infighting and obstruction",
-     "pubDate": "2026-12-17T07:51:48.000Z",
-     "link": "https://abcnews.com/US/wireStory/house-republican-majority-close-turmoil-trademark-138985529"
-    },
-    {
      "title": "Federal prosecutors use anti-terror law to combat transit violence",
      "summary": "U.S. prosecutors have used an anti-terrorism law passed after the 9/11 attacks to bring charges this week against two people accused of violent acts on New York City’s subway system",
      "pubDate": "2026-12-16T23:34:37.000Z",
      "link": "https://abcnews.com/US/wireStory/after-subway-killing-federal-prosecutors-anti-terror-law-138989113"
+    },
+    {
+     "title": "The House Republican majority comes to a close. Turmoil was its trademark",
+     "summary": "The Republican-led House is ending its run much the way it began, namely stalled by GOP infighting and obstruction",
+     "pubDate": "2026-12-17T07:51:48.000Z",
+     "link": "https://abcnews.com/US/wireStory/house-republican-majority-close-turmoil-trademark-138985529"
     },
     {
      "title": "Alleged MS-13 members sentenced to life in prison over killings nearly 10 years ago",
@@ -117,10 +117,22 @@
    ],
    "items": [
     {
-     "title": "15-year-old charged in Jacky Liang's killing to be released from custody",
+     "title": "15-year-old charged in the Jacky Liang attack to be released from custody",
      "summary": "A New York judge ruled that the 15-year-old charged in connection with the killing of Jacky Liang will be released from custody.",
-     "pubDate": "2026-12-17T22:12:34.000Z",
+     "pubDate": "2026-12-17T22:42:54.000Z",
      "link": "https://www.cbsnews.com/news/jacky-liang-murder-parole-court-hearing-teen-charged/"
+    },
+    {
+     "title": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
+     "summary": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
+     "pubDate": "2026-12-17T22:29:34.000Z",
+     "link": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/"
+    },
+    {
+     "title": "Expert explains difference between federal entity list and Nvidia no-sell list amid Lutnick hearing",
+     "summary": "Commerce Secretary Howard Lutnick claimed there is technically no difference between the federal entity list and Nvidia's no-sell list as he was grilled by senators on AI chip exports Thursday. Multiple senators from both sides of the aisle took issue with the claim. Mary Kissel, former senior advisor to Secretary of State Mike Pompeo and CEO of the Kissel Group, joins CBS News to discuss the dif…",
+     "pubDate": "2026-12-17T22:23:43.000Z",
+     "link": "https://www.cbsnews.com/video/expert-explains-the-difference-between-an-entity-list-and-a-no-sell-list-amid-lutnick-hearing/"
     },
     {
      "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
@@ -135,22 +147,10 @@
      "link": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/"
     },
     {
-     "title": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
-     "summary": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
-     "pubDate": "2026-12-17T22:06:09.000Z",
-     "link": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/"
-    },
-    {
      "title": "Why schizophrenia is often misunderstood",
      "summary": "About 3 million Americans live with schizophrenia, according to a recent JAMA Psychiatry study, yet the complex brain condition remains widely misunderstood. Board-certified psychiatric nurse practitioner Chelsie Monroe explains what people should know. (Sponsored by Teva Pharmaceuticals)",
      "pubDate": "2026-12-17T22:04:13.000Z",
      "link": "https://www.cbsnews.com/video/why-schizophrenia-is-often-misunderstood/"
-    },
-    {
-     "title": "Republican pollster shows GOP could benefit from reinstating Obamacare tax credits, Axios reports",
-     "summary": "A survey by a Republican pollster shows that the Republican Party would gain support if the government reinstated Affordable Care Act subsidies, Axios reports. CBS News contributor Marc Caputo, who co-wrote the story for Axios, has more.",
-     "pubDate": "2026-12-17T21:56:55.000Z",
-     "link": "https://www.cbsnews.com/video/republican-pollster-shows-gop-could-benefit-from-reinstating-aca-tax-credits-axios/"
     }
    ]
   },
@@ -173,10 +173,16 @@
    ],
    "items": [
     {
-     "title": "Sources - NBA proposes part of expansion draft structure",
+     "title": "Aidan Chiles returning to Northwestern for 2027 season, sources say",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T21:07:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEtUOW43T1FTM3BNbDNiYWNHVjFsS25zaXNTUHRSUVFkQVZqZXoyRkVrSUlieHlLU1pURlEzUHBuamFQQXMzanIzTWlrSFVLc2tWbExkMmt4SHVaNjlndDVVb1NNZU5WWndCa1ZJbFhBRjhadWppYVAwVE5wMk96dDk5aEprTUNYQ0dCc0xSMnV0c29BSE1CbXBNM1Y?oc=5"
+     "pubDate": "2026-12-17T21:41:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaE9SWHFGei1mMmc1djI5ZldrT1dRZl9EU2RENFA4U3ZRUDZzejF1YWQ2ek9TUnlJdGF4Q2wxSW02bDhzcDNpbW9xZzd2MGdtQW5PVlF6RUkxNHVoNTZSRXRvV21TNThvLTR6My1WdHRGemxuNGFhb0gtdHBYUVVaa050SkswQjJoNGVjQ3c5T0dwUVJnOFQ2bW1LVTlaN0hLUG9nbTQ0Vm9WenlnVzhr?oc=5"
+    },
+    {
+     "title": "Jacksonville Jaguars star Travis Hunter dives into his fish collection",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T21:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcU5KUnV6OGQ3Vk1TNEZLTmNDSkZmNklpNlFMR2ZYTm9FSFpFc3FrMXJudWxINjZ5V3Y2NjBkY1dYdTk1NGdOdVpYeXZKcXYydWFhUENyemplWGQ0QTRaSmRCbFVNUnBlNkYwWUUyMzZsWUNjS0ZSR0pJR0E0RUY3b0lveUxwSW1TbEpPTQ?oc=5"
     },
     {
      "title": "Texas Tech QB Thomas Castellanos files lawsuit vs. NCAA, seeks CFP eligibility",
@@ -191,22 +197,16 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdndLTkJQZ3FrTnpLaVRjdnFVSmYxcUlUYTVXa1lxT3lvdm5MbVdVSVhWejRuYTV2N1lSdUkxMmlZRVBDZi1kbWFGQnJ0RXVTRW1UNGxaS3JOdzY3OVFXRkZyaUQ5NTk1bGE2WWc1MXZQUEpKcFhnd2R4ZF9RUDFHNnZMX1hsV2hVZ1ZjVmpveDlmQUhUWE45b21uMVJDUQ?oc=5"
     },
     {
-     "title": "Brandon Aiyuk, on comeback trail, misses 1st practice since joining Commanders",
+     "title": "Chargers star safety Derwin James activated from IR",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T20:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1hPTm9EYVBGQTdGY1JVUHZKOEsyUTJXY1c4Yld6UWt4RGFIS2JEQ0Q2YW1iUXFDcktyODdmQlkzYXlxdEZPZXAyMmtfam5QdXNxQ3BqM1lXRFYtQ0hSd2FIUEpFMEhwN09ocEdBekFjZXdRRF9Vbjg4aDFOT0FmN0lnMjJTOGtDOEt5YjJGQWxSa3hJbF9OczBNYjNQZw?oc=5"
+     "pubDate": "2026-12-17T21:34:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUWI1ODdGbGVrSFZyYUxjRHNFVktPcENMdWk1eXVHSno3cHZGaHNla1pkbUtrYjEyVVR4bnhwbTRzUnNSdWpjT1ludzhpcGtXZEFvREFkTFo3WkoxaHI5Nng2RmQtRHdwMzRRRUZUdEhPZnZJZDI5eW1wcnpTeW5YbzFMdUdqeHFHN0JMTldQdw?oc=5"
     },
     {
      "title": "MLB lockout news: Updates on where CBA negotiations stand",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T20:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmljc2V3bllZdFFodXB3WGtTQ2N2aEY5V09UV3c2aFYyYnZGTm9HX0xLVWFGRGNQQTdBelVRb2RsZFlHOFl4VzVQclR4UWRYbVhzMUNRd3lyOGRxeXpWN09qVXllSWxfRVBBUXZ6QmZpSHRUbW5ueGRuRTVqQzhtUmRVTXU1bENIb2xRRzRtYWE?oc=5"
-    },
-    {
-     "title": "Steelers' DK Metcalf explains root of MNF sideline frustration: 'I hate losing'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T20:39:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHJNZFZhRVBqUFFyZ1JUS1F0WXNIenJsemJ5MnB4eUY0YTE5TnJnZDNxRHhpZGhCYUtwUFlydkhBZlBZY3IxYUJtTHY0WnhHQkI5aHR1THA5SkE3b3otQ3RsSWxfUEk2T3Q2TUtYQTB0NFFlWG1jXzREa09acGM1SXFMMXluU0NkRTZ1YTd1NzZUZUhXaHdscnFHUkxMTFpTbE5ONmNR?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "TNA's Mila Moore opens up about being in The Dollhouse, highlights Knockouts legend's influence",
-     "summary": "TNA Knockout Mila Moore opens up about joining Taryn Terrell's reformed Dollhouse with Harley Hudson, sharing how the faction fits their personalities.",
-     "pubDate": "2026-12-17T22:16:57.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/tna-mila-moore-opens-dollhouse-highlights-knockouts-legend-influence"
+     "title": "Alex Ovechkin takes himself out of consideration for what would be his final All-Star Game",
+     "summary": "Alex Ovechkin confirmed he asked not to be included in the NHL All-Star Game at UBS Arena, despite his 932 career goals and final season with the Capitals.",
+     "pubDate": "2026-12-17T22:40:24.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/alex-ovechkin-takes-himself-out-consideration-final-all-star-game"
     },
     {
-     "title": "Common sexual health problem linked to future cardiovascular risk, research finds",
-     "summary": "Erectile dysfunction may signal heart disease early, with American Heart Association flagging it as a risk enhancer for heart attacks and strokes.",
-     "pubDate": "2026-12-17T22:00:47.000Z",
-     "link": "https://www.foxnews.com/health/common-sexual-health-problem-linked-future-cardiovascular-risk-research-finds"
+     "title": "Illegal immigrant, 15, accused of killing girl days before her Christmas birthday as chief vows justice",
+     "summary": "Eli Emmanuel Nunez Santana, 15, was denied bond as police cite video from 17 surveillance cameras and a journal in the Shelby Township murder case.",
+     "pubDate": "2026-12-17T22:32:48.000Z",
+     "link": "https://www.foxnews.com/us/illegal-immigrant-15-accused-killing-girl-days-before-her-christmas-birthday-chief-vows-justice"
     },
     {
-     "title": "NY school district to pay mom $200K after secretly treating daughter as boy, attorney says",
-     "summary": "Jennifer Vitsaxaki accused a New York school district of secretly transitioning her daughter; the district paid $200,000, says Alliance Defending Freedom.",
-     "pubDate": "2026-12-17T22:00:42.000Z",
-     "link": "https://www.foxnews.com/media/ny-school-district-pay-mom-200k-secretly-treating-daughter-boy-attorney-says"
+     "title": "Washington Post's response to mom worried about 'toxic masculinity' in sports is absurd",
+     "summary": "Shane O'Neill defends youth sports after Carolyn Hax claimed misogyny is everywhere, citing studies linking team sports to less anxiety and better grades.",
+     "pubDate": "2026-12-17T22:27:28.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/washington-post-response-mom-worried-toxic-masculinity-sports-absurd"
     },
     {
-     "title": "Washington female wrestler fights court delay after SCOTUS denies protections from trans athletes",
-     "summary": "Kallie Keeler, who alleges a transgender opponent assaulted her during a match, warns the 9th Circuit's appeal delay could end her girls' wrestling career.",
-     "pubDate": "2026-12-17T22:00:23.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/washington-female-wrestler-fights-court-delay-scotus-denies-protections-trans-athletes"
+     "title": "Troy Aikman, Joe Buck ESPN rift ‘saddens’ Cowboys legend",
+     "summary": "Michael Irvin said he is \"saddened\" by the Troy Aikman and Joe Buck rift at ESPN, questioning why the network would break up their 25-year partnership.",
+     "pubDate": "2026-12-17T22:24:57.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/troy-aikman-joe-buck-espn-rift-saddens-cowboys-legend"
     },
     {
-     "title": "Human vs. ChatGPT NFL Week 15 betting picks: AI backs Denver as human calls Broncos’ 10-3 record ‘fraudulent’",
-     "summary": "The Broncos are 7-0 in one-score games, but they’ve won by more than six just once on the road, and the human is getting seven points with the Raiders.",
-     "pubDate": "2026-12-17T21:57:38.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/human-vs-chatgpt-nfl-week-15-betting-picks-ai-backs-denver-human-calls-broncos-10-3-record-fraudulent"
+     "title": "Israeli police blast protesters with water cannons as Netanyahu calls to 'bring down' government",
+     "summary": "Police fired water cannons and stun grenades near Jerusalem's Chords Bridge as anti-government riots erupted at 42 locations across Israel Thursday.",
+     "pubDate": "2026-12-17T22:21:46.000Z",
+     "link": "https://www.foxnews.com/world/israeli-police-blast-protesters-water-cannons-netanyahu-calls-bring-down-government"
     },
     {
-     "title": "Prosecutors say 5 teens who allegedly beat homeless man to death filmed it for social media stunt",
-     "summary": "Five Binghamton teens face adult murder and gang assault charges in Peter Bennedum's fatal beating, which was allegedly tied to a social media assault trend.",
-     "pubDate": "2026-12-17T21:51:27.000Z",
-     "link": "https://www.foxnews.com/us/prosecutors-say-5-teens-who-allegedly-beat-homeless-man-death-filmed-social-media-stunt"
+     "title": "Top airline hikes its frequent flyer requirements in major program overhaul",
+     "summary": "For 2027, American Airlines is hiking its AAdvantage elite status bars, with the Executive Platinum program now requiring 225,000 loyalty points, up from 200,000.",
+     "pubDate": "2026-12-17T22:20:12.000Z",
+     "link": "https://www.foxnews.com/travel/top-airline-hikes-frequent-flyer-requirements-major-program-overhaul"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Illegal immigrant, 15, accused of killing girl days before her Christmas birthday as chief vows justice",
+     "summary": "Eli Emmanuel Nunez Santana, 15, was denied bond as police cite video from 17 surveillance cameras and a journal in the Shelby Township murder case.",
+     "pubDate": "2026-12-17T22:32:48.000Z",
+     "link": "https://www.foxnews.com/us/illegal-immigrant-15-accused-killing-girl-days-before-her-christmas-birthday-chief-vows-justice"
+    },
     {
      "title": "Prosecutors say 5 teens who allegedly beat homeless man to death filmed it for social media stunt",
      "summary": "Five Binghamton teens face adult murder and gang assault charges in Peter Bennedum's fatal beating, which was allegedly tied to a social media assault trend.",
@@ -303,12 +309,6 @@
      "summary": "Garry Odom, accused of killing Linda Beall, called 911 twice claiming she vanished chasing their cat, according to 911 calls obtained by Fox News Digital.",
      "pubDate": "2026-12-17T19:20:25.000Z",
      "link": "https://www.foxnews.com/us/arkansas-socialite-husband-calls-911-missing-wife-charged-murder"
-    },
-    {
-     "title": "9-year-old dies after being found inside HVAC system in St. Louis elementary school",
-     "summary": "St. Louis' police chief vowed that no stone will be left unturned as investigators probe death of 9-year-old Mann Elementary School student.",
-     "pubDate": "2026-12-17T18:56:17.000Z",
-     "link": "https://www.foxnews.com/us/9-year-old-dies-found-inside-hvac-system-st-louis-elementary-school"
     }
    ]
   },
@@ -338,8 +338,14 @@
      "link": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816"
     },
     {
-     "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating released",
-     "summary": "A 15-year-old girl charged in connection with Liang ‘Jacky’ Jie Cai’s fatal subway beating is being released to the custody of her mother, a judge ruled on Thursday.",
+     "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
+     "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get you fined. NBC’s Ryan Chandler reports for TODAY.",
+     "pubDate": "2026-12-16T12:55:35.000Z",
+     "link": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991"
+    },
+    {
+     "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
+     "summary": "A 15-year-old girl charged in connection with Liang “Jacky” Jie Cai’s fatal subway beating was released to the custody of her mother after a judge’s ruling Thursday.",
      "pubDate": "2026-12-17T21:15:48.000Z",
      "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
     },
@@ -354,12 +360,6 @@
      "summary": "As heaps of rotting garbage pile up, Cubans worry about the health hazards and are skeptical a new law that allows the government to charge a fee for garbage collection will bring them relief.",
      "pubDate": "2026-12-15T04:24:20.000Z",
      "link": "https://www.nbcnews.com/video/havana-residents-decry-mountains-of-rotting-trash-275279941897"
-    },
-    {
-     "title": "New procrastination research reveals why we do it — and how to prevent it",
-     "summary": "Researchers at NYU developed a mathematical model to explore why we procrastinate, how perfectionism can result in delayed tasks and why certain habits could help.",
-     "pubDate": "2026-12-17T18:05:40.000Z",
-     "link": "https://www.nbcnews.com/health/mental-health/procrastination-study-instant-gratification-deadlines-how-improve-rcna615028"
     }
    ]
   },
@@ -377,8 +377,8 @@
    ],
    "items": [
     {
-     "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating released",
-     "summary": "A 15-year-old girl charged in connection with Liang ‘Jacky’ Jie Cai’s fatal subway beating is being released to the custody of her mother, a judge ruled on Thursday.",
+     "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
+     "summary": "A 15-year-old girl charged in connection with Liang “Jacky” Jie Cai’s fatal subway beating was released to the custody of her mother after a judge’s ruling Thursday.",
      "pubDate": "2026-12-17T21:15:48.000Z",
      "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
     },
@@ -435,10 +435,16 @@
    ],
    "items": [
     {
-     "title": "Sources - NBA proposes part of expansion draft structure",
+     "title": "Aidan Chiles returning to Northwestern for 2027 season, sources say",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T21:07:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEtUOW43T1FTM3BNbDNiYWNHVjFsS25zaXNTUHRSUVFkQVZqZXoyRkVrSUlieHlLU1pURlEzUHBuamFQQXMzanIzTWlrSFVLc2tWbExkMmt4SHVaNjlndDVVb1NNZU5WWndCa1ZJbFhBRjhadWppYVAwVE5wMk96dDk5aEprTUNYQ0dCc0xSMnV0c29BSE1CbXBNM1Y?oc=5"
+     "pubDate": "2026-12-17T21:41:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaE9SWHFGei1mMmc1djI5ZldrT1dRZl9EU2RENFA4U3ZRUDZzejF1YWQ2ek9TUnlJdGF4Q2wxSW02bDhzcDNpbW9xZzd2MGdtQW5PVlF6RUkxNHVoNTZSRXRvV21TNThvLTR6My1WdHRGemxuNGFhb0gtdHBYUVVaa050SkswQjJoNGVjQ3c5T0dwUVJnOFQ2bW1LVTlaN0hLUG9nbTQ0Vm9WenlnVzhr?oc=5"
+    },
+    {
+     "title": "Jacksonville Jaguars star Travis Hunter dives into his fish collection",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T21:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcU5KUnV6OGQ3Vk1TNEZLTmNDSkZmNklpNlFMR2ZYTm9FSFpFc3FrMXJudWxINjZ5V3Y2NjBkY1dYdTk1NGdOdVpYeXZKcXYydWFhUENyemplWGQ0QTRaSmRCbFVNUnBlNkYwWUUyMzZsWUNjS0ZSR0pJR0E0RUY3b0lveUxwSW1TbEpPTQ?oc=5"
     },
     {
      "title": "Texas Tech QB Thomas Castellanos files lawsuit vs. NCAA, seeks CFP eligibility",
@@ -453,22 +459,16 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdndLTkJQZ3FrTnpLaVRjdnFVSmYxcUlUYTVXa1lxT3lvdm5MbVdVSVhWejRuYTV2N1lSdUkxMmlZRVBDZi1kbWFGQnJ0RXVTRW1UNGxaS3JOdzY3OVFXRkZyaUQ5NTk1bGE2WWc1MXZQUEpKcFhnd2R4ZF9RUDFHNnZMX1hsV2hVZ1ZjVmpveDlmQUhUWE45b21uMVJDUQ?oc=5"
     },
     {
-     "title": "Brandon Aiyuk, on comeback trail, misses 1st practice since joining Commanders",
+     "title": "Chargers star safety Derwin James activated from IR",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T20:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1hPTm9EYVBGQTdGY1JVUHZKOEsyUTJXY1c4Yld6UWt4RGFIS2JEQ0Q2YW1iUXFDcktyODdmQlkzYXlxdEZPZXAyMmtfam5QdXNxQ3BqM1lXRFYtQ0hSd2FIUEpFMEhwN09ocEdBekFjZXdRRF9Vbjg4aDFOT0FmN0lnMjJTOGtDOEt5YjJGQWxSa3hJbF9OczBNYjNQZw?oc=5"
+     "pubDate": "2026-12-17T21:34:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUWI1ODdGbGVrSFZyYUxjRHNFVktPcENMdWk1eXVHSno3cHZGaHNla1pkbUtrYjEyVVR4bnhwbTRzUnNSdWpjT1ludzhpcGtXZEFvREFkTFo3WkoxaHI5Nng2RmQtRHdwMzRRRUZUdEhPZnZJZDI5eW1wcnpTeW5YbzFMdUdqeHFHN0JMTldQdw?oc=5"
     },
     {
      "title": "MLB lockout news: Updates on where CBA negotiations stand",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T20:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmljc2V3bllZdFFodXB3WGtTQ2N2aEY5V09UV3c2aFYyYnZGTm9HX0xLVWFGRGNQQTdBelVRb2RsZFlHOFl4VzVQclR4UWRYbVhzMUNRd3lyOGRxeXpWN09qVXllSWxfRVBBUXZ6QmZpSHRUbW5ueGRuRTVqQzhtUmRVTXU1bENIb2xRRzRtYWE?oc=5"
-    },
-    {
-     "title": "Steelers' DK Metcalf explains root of MNF sideline frustration: 'I hate losing'",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T20:39:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHJNZFZhRVBqUFFyZ1JUS1F0WXNIenJsemJ5MnB4eUY0YTE5TnJnZDNxRHhpZGhCYUtwUFlydkhBZlBZY3IxYUJtTHY0WnhHQkI5aHR1THA5SkE3b3otQ3RsSWxfUEk2T3Q2TUtYQTB0NFFlWG1jXzREa09acGM1SXFMMXluU0NkRTZ1YTd1NzZUZUhXaHdscnFHUkxMTFpTbE5ONmNR?oc=5"
     }
    ]
   },
@@ -486,6 +486,12 @@
    ],
    "items": [
     {
+     "title": "Trevor Lawrence officially DNP Thursday, Parker Washington upgraded to full",
+     "summary": "At this point in the week, things are trending toward Quinn Ewers making his first start for the Jaguars when they play the Texans on Sunday.",
+     "pubDate": "2026-12-17T22:29:23.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-officially-dnp-thursday-parker-washington-upgraded-to-full"
+    },
+    {
      "title": "49ers elevate S Jalen Stroman for Thursday vs. Chargers",
      "summary": "The 49ers have made one roster move ahead of Thursday night’s game against the Chargers.",
      "pubDate": "2026-12-17T22:13:01.000Z",
@@ -502,12 +508,6 @@
      "summary": "Lions running back Jahmyr Gibbs missed a game for the first time since his rookie season when the Lions defeated the Titans last weekend.",
      "pubDate": "2026-12-17T21:54:16.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-limited-again-in-thursday-practice-says-ankle-feels-really-good"
-    },
-    {
-     "title": "Chapter Seventy",
-     "summary": "Lonnie and Carolyn stood on the street outside Frankie Gustine’s.",
-     "pubDate": "2026-12-17T21:49:43.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-seventy"
     }
    ]
   },
@@ -525,6 +525,12 @@
    ],
    "items": [
     {
+     "title": "Trevor Lawrence officially DNP Thursday, Parker Washington upgraded to full",
+     "summary": "At this point in the week, things are trending toward Quinn Ewers making his first start for the Jaguars when they play the Texans on Sunday.",
+     "pubDate": "2026-12-17T22:29:23.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-officially-dnp-thursday-parker-washington-upgraded-to-full"
+    },
+    {
      "title": "49ers elevate S Jalen Stroman for Thursday vs. Chargers",
      "summary": "The 49ers have made one roster move ahead of Thursday night’s game against the Chargers.",
      "pubDate": "2026-12-17T22:13:01.000Z",
@@ -541,12 +547,6 @@
      "summary": "Lions running back Jahmyr Gibbs missed a game for the first time since his rookie season when the Lions defeated the Titans last weekend.",
      "pubDate": "2026-12-17T21:54:16.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-limited-again-in-thursday-practice-says-ankle-feels-really-good"
-    },
-    {
-     "title": "Chapter Seventy",
-     "summary": "Lonnie and Carolyn stood on the street outside Frankie Gustine’s.",
-     "pubDate": "2026-12-17T21:49:43.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-seventy"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Golf beyond the fairway, unusual careers and champions",
-     "summary": "Meet a mini golf champion, a professional golf ball diver, and a blind golfer redefining the sport.",
-     "pubDate": "2026-12-17T22:16:00.000Z",
-     "link": "https://sports.yahoo.com/golf/articles/golf-beyond-fairway-unusual-careers-221600167.html"
+     "title": "What Kawhi Leonard's knee surgery means for the Raptors and their trade deadline approach",
+     "summary": "Toronto had been tied on the rumor mill to some big win-now swings. What now?",
+     "pubDate": "2026-12-17T22:49:59.000Z",
+     "link": "https://sports.yahoo.com/nba/article/what-kawhi-leonards-knee-surgery-means-for-the-raptors-and-their-trade-deadline-approach-224959803.html"
     },
     {
-     "title": "Kendrick Perkins’ Lakers contender claim will catch fans’ attention",
-     "summary": "The Los Angeles Lakers are coming off arguably their best win of the season, 121-118, against the Minnesota Timberwolves on the road. With the win, the Lakers improved to 20-6 on the season, just two games back of the No. 1 seed San Antonio Spurs in the Western Conference standings. There’s been plenty of debate as to whether or not the Lakers are […] The post Kendrick Perkins’ Lakers contender c…",
-     "pubDate": "2026-12-17T22:15:18.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/kendrick-perkins-lakers-contender-claim-221518969.html"
+     "title": "Houston Astros fans are already feeling the fallout from MLB's lockout",
+     "summary": "A fan favorite dating back to the Enron Field era faces an uncertain future in 2027.",
+     "pubDate": "2026-12-17T22:49:58.000Z",
+     "link": "https://sports.yahoo.com/mlb/articles/houston-astros-fans-already-feeling-224958958.html"
     },
     {
-     "title": "10-Time All-Star shuts down trade talk after losing to Boston Celtics",
-     "summary": "The All-Star big man shut down any trade talk following his loss to the Boston Celtics on Wednesday",
-     "pubDate": "2026-12-17T22:13:40.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/10-time-star-shuts-down-221340515.html"
+     "title": "Minnesota Vikings News and Links: Huge Game This Week!",
+     "summary": "Huge game this week vs the Cowardly Lions. I have not done a deep dive into the matchup (I rarely do) but I would think just off the top of my chrome dome that the Lions will attempt to pound the rock once again. They could have some success too but hopefully not as much […]",
+     "pubDate": "2026-12-17T22:49:26.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/minnesota-vikings-news-links-huge-224926605.html"
     },
     {
-     "title": "Rams’ Sean McVay Offers Honest Look at Myles Garrett Knee Injury",
-     "summary": "Myles Garrett's knee will be managed all season, Sean McVay says, though he looks in line to play against the Cowboys. The post Rams’ Sean McVay Offers Honest Look at Myles Garrett Knee Injury appeared first on LA Sports Report.",
-     "pubDate": "2026-12-17T22:13:18.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/rams-sean-mcvay-offers-honest-221318546.html"
+     "title": "NBA reportedly proposes letting teams protect full roster from expansion draft in exchange for future second-round picks",
+     "summary": "The NBA is reportedly aiming for incoming expansion teams in Las Vegas and Seattle to begin play in the 2029-30 season.",
+     "pubDate": "2026-12-17T22:49:07.000Z",
+     "link": "https://sports.yahoo.com/nba/article/nba-reportedly-proposes-letting-teams-protect-full-roster-from-expansion-draft-in-exchange-for-future-second-round-picks-225008311.html"
     },
     {
-     "title": "World Darts Championship schedule and results",
-     "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
-     "pubDate": "2026-12-17T22:12:52.000Z",
-     "link": "https://sports.yahoo.com/general/articles/world-darts-championship-schedule-results-124647443.html"
+     "title": "Full practice for Isaiah Likely",
+     "summary": "Giants TE Isaiah Likely starts practice week with back-to-back full practices ahead of Week 15 game",
+     "pubDate": "2026-12-17T22:48:39.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/full-practice-isaiah-likely-224839512.html"
     },
     {
-     "title": "World Darts Championship 2027: Full draw, format & prize money",
-     "summary": "All the tournament details for the 2027 World Darts Championship at London's Alexandra Palace.",
-     "pubDate": "2026-12-17T22:12:41.000Z",
-     "link": "https://sports.yahoo.com/general/articles/world-darts-championship-2027-dates-063200131.html"
+     "title": "Vikings nightmare playoff scenario with 4 weeks left in 2026 NFL regular season",
+     "summary": "At 10-3, the Minnesota Vikings have virtually locked up a postseason berth, with a greater-than-99 percent chance of making the dance. Yet despite owning one of the best records in football, Kevin O’Connell’s squad enters Week 15 in third place in a loaded NFC North and holding the conference’s No. 6 seed. With four weeks left in the 2026 NFL […] The post Vikings nightmare playoff scenario with 4…",
+     "pubDate": "2026-12-17T22:48:05.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/vikings-nightmare-playoff-scenario-4-224805902.html"
     }
    ]
   }
