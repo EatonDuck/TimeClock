@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T03:09:32.711Z",
+ "generatedAt": "2026-12-17T03:48:39.001Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "9-year-old dies after being found inside HVAC system at St. Louis elementary school",
-     "summary": "A 9-year-old girl died on Wednesday after she was found inside an air heating and cooling system at Mann Elementary School in St. Louis, according to authorities.",
-     "pubDate": "2026-12-16T22:52:05.000Z",
-     "link": "https://abcnews.com/US/9-year-dies-after-found-inside-hvac-system/story?id=138987403"
+     "title": "Former Air Force secretary, 10 former intel officials sue Trump administration",
+     "summary": "The filing claims the administration's actions violate the First Amendment, the Fifth Amendment and the Administrative Procedure Act.",
+     "pubDate": "2026-12-17T03:04:14.000Z",
+     "link": "https://abcnews.com/US/former-air-force-secretary-10-former-intel-officials/story?id=138991559"
     },
     {
      "title": "Guard troops from states with new Democratic governors leave Trump's DC task force",
@@ -117,6 +117,12 @@
    ],
    "items": [
     {
+     "title": "House renews controversial spy authority for 6 months",
+     "summary": "The authority, known as FISA Section 702, lapsed this summer. National security officials are urging its immediate renewal to allow time for a judicial review before a March deadline.",
+     "pubDate": "2026-12-17T03:38:54.000Z",
+     "link": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/"
+    },
+    {
      "title": "Pilot of missing NH plane believed to have left country",
      "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
      "pubDate": "2026-12-17T02:31:19.000Z",
@@ -125,7 +131,7 @@
     {
      "title": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
      "summary": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said.",
-     "pubDate": "2026-12-17T02:24:15.000Z",
+     "pubDate": "2026-12-17T02:24:00.000Z",
      "link": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/"
     },
     {
@@ -145,12 +151,6 @@
      "summary": "Justin Timberlake is facing some backlash for comments made in his new documentary series on Apple TV. So far, the show has covered topics including his relationship with Britney Spears and the infamous 2004 Super Bowl wardrobe malfunction with Janet Jackson. SiriusXM radio host Lamar Dawson joins \"The Daily Report\" to discuss.",
      "pubDate": "2026-12-17T01:13:19.000Z",
      "link": "https://www.cbsnews.com/video/new-justin-timberlake-documentary-series-sparks-some-backlash/"
-    },
-    {
-     "title": "Vikings star Justin Jefferson hosts fashion show at Minneapolis children’s hospital",
-     "summary": "Minnesota Vikings wide receiver Justin Jefferson hosted a fashion show at the Fairview Masonic Children’s University Hospital in Minneapolis. Tony Dokoupil has the story.",
-     "pubDate": "2026-12-17T00:59:58.000Z",
-     "link": "https://www.cbsnews.com/video/vikings-star-justin-jefferson-hosts-fashion-show-at-minneapolis-childrens-hospital/"
     }
    ]
   },
@@ -179,10 +179,22 @@
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWRDRXF6cGczZWlZTVpuQzZsX01ibk5hb1F5amdmcjhFMnduWWpDUlhsMkxMeDF2cHZUMHF4dEVOS3g3X2tJcEI1YjB1VUp1bUlKZkRjcUh4SUNpalozdGFCX1RwOWsxS3MzY2hMNU5jZ3VDbHJhNXhHRWtjckFUenlnVXo4T3FhQVA5emVFWlVEcjhj?oc=5"
     },
     {
+     "title": "Timberwolves backup center Joan Beringer sidelined with left knee sprain",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T02:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1FPOV9GcUFEdWNGdlkwZDJ3a3hYTDEzY29xelo4M3RMNUFKRndqVEl2eGlHS0NDV3ZlMjlYM0FFTkFadmVhVDhwRUxZc0lpR21kakUteGI0d1p0U1R6QzRzVDBYdGZ1bEo0NkJHbENlWFloM0NmQXVLTFp5SUNMUFlnZzBHSHZXZ0hKUDJZY0M2dC0xV1Nac1NVTi1XMEQzQmlCZTYtUktibzg4dVhvdXdIVkJ0VXA4N3VN?oc=5"
+    },
+    {
      "title": "Müller: Criticism of MLS not about pro-rel, just want every game to 'matter'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T01:20:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmtaLTF4STJZOFFzOWo0LXZEcnFheXYtOWwwbjJ6N3JFaHVUTVNXUGZpVjU2d0FhbmswTE9HYmcwVkpkWmNUTXJPZlp5V2hvSGN2VE9Zb3RwWm5WUjZEdUk5RTdhNlQ1a2xlc3Q2c1hHb0haUEw3YVRoWC1PWFFURnBiOVpOcWszT3hjcDROYw?oc=5"
+    },
+    {
+     "title": "BREAKING: The Denver Nuggets are trading Aaron Gordon, Zeke...",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T03:28:16.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oS2xkSTZlbTluWmhLUUlWb2tITkZ2LTd5YWNyYnlZUjNuaWVCRDdHMllEQnI4bVZZc2pMYTRuNGFnYWdiNGZxTWFRcm1ianBfUGlDMlRMTnJ3YTc2bzRLX2t0SFEzTkp3V3ZaZ3JB?oc=5"
     },
     {
      "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays",
@@ -195,18 +207,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T23:25:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd041Q3ZIQ2Fxa0xuOTRFWmdLZERXdWZCV2U3Yi1wNFV4aHk5Z0poeDV4d2hIOVV4Xy1sRGVMeF9NZVhYbFBkSmZ3SWZWTHVxQTJIaFpjYTVNbU95VFNOSEFPbnUtUC1Zb3N4UVR1Y0JfRzJKLVphaDNjbHMxbUVnMGJ0SzNOYjA4UGZ4aTZnRHA4Z0pF?oc=5"
-    },
-    {
-     "title": "Northern Arizona vs. West Virginia (Dec 16, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T00:16:35.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aX3B0c3JJSndHTk9sSVFEWUtsRjlQb0Z4akR6d185X0NwZEl4WGF3ZzZKY1dia1BVLW95THN3OS1QcEZqRTdBRWRweVU2OGktXzVhMzJ2Q2R1QUVtYk80WEZTQ0hMZ1RzTm5uek91NERhUlBk?oc=5"
-    },
-    {
-     "title": "Purdue RB Fame Ijeboi to enter transfer portal after breakout season",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T22:54:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0hubnhTdzQ2cGNoakxOdDhqTjY3VXBjdzR4UDR2MnMwV2Y5SlRNVjJkWTR0dEF4cDRLN3ZhSXV4dXE0cnpFTVdMRkhTb1IzNUdCS3dLREFXcEZNWXFQTWtrOUtTTGZLN0puZThvbkhPNmptRl9zSVkyVnc2dlRPeHNVRW51OHdDRWJEVWozOVgzWFZrR3IzX1VGLWV0TzRxTHA1Z19SSEpZWUwt?oc=5"
     }
    ]
   },
@@ -223,6 +223,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Damian Lillard suggests reports of new blood clot were premature: ‘I’ll speak for myself’",
+     "summary": "Damian Lillard appeared to push back at premature reports about new blood clot concerns, saying on X, \"I'll speak for myself on this matter.\"",
+     "pubDate": "2026-12-17T03:13:49.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/damian-lillard-suggests-reports-new-blood-clot-premature-ill-speak-myself"
+    },
     {
      "title": "Former Giants coach Tom Coughlin relives Super Bowl XLII upset and the Week 17 game that changed everything",
      "summary": "Coughlin relives Super Bowl XLII in the new Netflix documentary \"Untold: One Giant Upset,\" sharing untold stories of the Giants' upset of the Patriots.",
@@ -252,12 +258,6 @@
      "summary": "Jason Kelce revealed on the \"New Heights\" podcast that he bought professional-grade laser tag guns for his girls, and Kylie's reaction was not festive.",
      "pubDate": "2026-12-17T01:26:16.000Z",
      "link": "https://www.foxnews.com/outkick-sports/kylie-kelce-shocked-husband-jason-kelce-christmas-gift-girls-out-mind"
-    },
-    {
-     "title": "American basketball player Jarred Shaw returns to the US after 19 months in Indonesian custody",
-     "summary": "Jarred Shaw lost 40 pounds and faced a hospital stay during 19 months in Indonesian custody over cannabis gummies he used for Crohn's disease.",
-     "pubDate": "2026-12-17T01:11:22.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/american-basketball-player-jarred-shaw-returns-us-after-19-months-indonesian-custody"
     }
    ]
   },
@@ -377,6 +377,12 @@
    ],
    "items": [
     {
+     "title": "National park visitors can now carry firearms into sites’ public facilities",
+     "summary": "Visitors to national parks can legally carry firearms in public areas of federal facilities, the National Park Service announced Wednesday.",
+     "pubDate": "2026-12-16T23:09:11.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/visitors-can-legally-carry-firearms-public-facilities-national-parks-n-rcna615036"
+    },
+    {
      "title": "Christmas clash over holiday lights",
      "summary": "In Florida, a family says they deck out their home every holiday season. This year, they received a letter from their homeowners association about the display. NBC News’ Jesse Kirsch reports on the heated battle over the lights.",
      "pubDate": "2026-12-17T01:58:16.000Z",
@@ -405,12 +411,6 @@
      "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
      "pubDate": "2026-12-15T11:00:40.000Z",
      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
-    },
-    {
-     "title": "Norovirus cases are spiking — these products (not hand sanitizer) can keep you healthy",
-     "summary": "Norovirus is on the rise, and hand sanitizer doesn’t kill it. Shop highly rated soap, disinfectants and bleach cleansers, based on CDC guidance.",
-     "pubDate": "2026-12-16T22:02:29.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/how-to-prevent-norovirus-rcna615053"
     }
    ]
   }
@@ -441,10 +441,22 @@
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWRDRXF6cGczZWlZTVpuQzZsX01ibk5hb1F5amdmcjhFMnduWWpDUlhsMkxMeDF2cHZUMHF4dEVOS3g3X2tJcEI1YjB1VUp1bUlKZkRjcUh4SUNpalozdGFCX1RwOWsxS3MzY2hMNU5jZ3VDbHJhNXhHRWtjckFUenlnVXo4T3FhQVA5emVFWlVEcjhj?oc=5"
     },
     {
+     "title": "Timberwolves backup center Joan Beringer sidelined with left knee sprain",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T02:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1FPOV9GcUFEdWNGdlkwZDJ3a3hYTDEzY29xelo4M3RMNUFKRndqVEl2eGlHS0NDV3ZlMjlYM0FFTkFadmVhVDhwRUxZc0lpR21kakUteGI0d1p0U1R6QzRzVDBYdGZ1bEo0NkJHbENlWFloM0NmQXVLTFp5SUNMUFlnZzBHSHZXZ0hKUDJZY0M2dC0xV1Nac1NVTi1XMEQzQmlCZTYtUktibzg4dVhvdXdIVkJ0VXA4N3VN?oc=5"
+    },
+    {
      "title": "Müller: Criticism of MLS not about pro-rel, just want every game to 'matter'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T01:20:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmtaLTF4STJZOFFzOWo0LXZEcnFheXYtOWwwbjJ6N3JFaHVUTVNXUGZpVjU2d0FhbmswTE9HYmcwVkpkWmNUTXJPZlp5V2hvSGN2VE9Zb3RwWm5WUjZEdUk5RTdhNlQ1a2xlc3Q2c1hHb0haUEw3YVRoWC1PWFFURnBiOVpOcWszT3hjcDROYw?oc=5"
+    },
+    {
+     "title": "BREAKING: The Denver Nuggets are trading Aaron Gordon, Zeke...",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T03:28:16.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oS2xkSTZlbTluWmhLUUlWb2tITkZ2LTd5YWNyYnlZUjNuaWVCRDdHMllEQnI4bVZZc2pMYTRuNGFnYWdiNGZxTWFRcm1ianBfUGlDMlRMTnJ3YTc2bzRLX2t0SFEzTkp3V3ZaZ3JB?oc=5"
     },
     {
      "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays",
@@ -457,18 +469,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-16T23:25:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd041Q3ZIQ2Fxa0xuOTRFWmdLZERXdWZCV2U3Yi1wNFV4aHk5Z0poeDV4d2hIOVV4Xy1sRGVMeF9NZVhYbFBkSmZ3SWZWTHVxQTJIaFpjYTVNbU95VFNOSEFPbnUtUC1Zb3N4UVR1Y0JfRzJKLVphaDNjbHMxbUVnMGJ0SzNOYjA4UGZ4aTZnRHA4Z0pF?oc=5"
-    },
-    {
-     "title": "Northern Arizona vs. West Virginia (Dec 16, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T00:16:35.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aX3B0c3JJSndHTk9sSVFEWUtsRjlQb0Z4akR6d185X0NwZEl4WGF3ZzZKY1dia1BVLW95THN3OS1QcEZqRTdBRWRweVU2OGktXzVhMzJ2Q2R1QUVtYk80WEZTQ0hMZ1RzTm5uek91NERhUlBk?oc=5"
-    },
-    {
-     "title": "Purdue RB Fame Ijeboi to enter transfer portal after breakout season",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T22:54:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0hubnhTdzQ2cGNoakxOdDhqTjY3VXBjdzR4UDR2MnMwV2Y5SlRNVjJkWTR0dEF4cDRLN3ZhSXV4dXE0cnpFTVdMRkhTb1IzNUdCS3dLREFXcEZNWXFQTWtrOUtTTGZLN0puZThvbkhPNmptRl9zSVkyVnc2dlRPeHNVRW51OHdDRWJEVWozOVgzWFZrR3IzX1VGLWV0TzRxTHA1Z19SSEpZWUwt?oc=5"
     }
    ]
   },
@@ -486,6 +486,18 @@
    ],
    "items": [
     {
+     "title": "Chapter Sixty-eight",
+     "summary": "The players made their way to the field.",
+     "pubDate": "2026-12-17T03:30:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty-eight"
+    },
+    {
+     "title": "Derek Carr is set to become a high-school football coach",
+     "summary": "Former NFL quarterback Derek Carr — who last played in 2024 and who has not yet fully closed the door on playing again — will be embarking on a new chapter in his broader football career.",
+     "pubDate": "2026-12-17T03:17:51.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derek-carr-is-set-to-become-a-high-school-football-coach"
+    },
+    {
      "title": "Steelers-Jaguars had only 13.8 million viewers for ABC/ESPN multicast",
      "summary": "Pittsburgh's two-game, post-Aaron Rodgers winning streak ended with a thud on Monday night in Jacksonville.",
      "pubDate": "2026-12-17T02:40:33.000Z",
@@ -496,18 +508,6 @@
      "summary": "Cody Campbell, the billionaire booster who also serves as the chairman of the Texas Tech University Board of Regents, said Wednesday morning that quarterback Thomas Castellanos will play in the College Football Playoff this weekend regardless of whether he receives a declaration that he's eligible to do so.",
      "pubDate": "2026-12-17T02:10:02.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cfp-says-texas-tech-will-forfeit-playoff-game-if-thomas-castellanos-plays"
-    },
-    {
-     "title": "Monday night wild-card game remains up for grabs",
-     "summary": "When the NFL added a pair of playoff teams in 2021, the wild-card round expanded to six games.",
-     "pubDate": "2026-12-17T02:28:28.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-wild-card-game-remains-up-for-grabs"
-    },
-    {
-     "title": "Quenton Nelson, DeMarcus Lawrence remained out of practice Wednesday",
-     "summary": "The Seahawks estimated that left guard Quenton Nelson and linebacker DeMarcus Lawrence would have missed practice on Tuesday and their status didn't change when the team got on the field on Wednesday.",
-     "pubDate": "2026-12-16T23:56:57.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-demarcus-lawrence-remained-out-of-practice-wednesday"
     }
    ]
   },
@@ -525,6 +525,18 @@
    ],
    "items": [
     {
+     "title": "Chapter Sixty-eight",
+     "summary": "The players made their way to the field.",
+     "pubDate": "2026-12-17T03:30:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-sixty-eight"
+    },
+    {
+     "title": "Derek Carr is set to become a high-school football coach",
+     "summary": "Former NFL quarterback Derek Carr — who last played in 2024 and who has not yet fully closed the door on playing again — will be embarking on a new chapter in his broader football career.",
+     "pubDate": "2026-12-17T03:17:51.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derek-carr-is-set-to-become-a-high-school-football-coach"
+    },
+    {
      "title": "Steelers-Jaguars had only 13.8 million viewers for ABC/ESPN multicast",
      "summary": "Pittsburgh's two-game, post-Aaron Rodgers winning streak ended with a thud on Monday night in Jacksonville.",
      "pubDate": "2026-12-17T02:40:33.000Z",
@@ -535,18 +547,6 @@
      "summary": "Cody Campbell, the billionaire booster who also serves as the chairman of the Texas Tech University Board of Regents, said Wednesday morning that quarterback Thomas Castellanos will play in the College Football Playoff this weekend regardless of whether he receives a declaration that he's eligible to do so.",
      "pubDate": "2026-12-17T02:10:02.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cfp-says-texas-tech-will-forfeit-playoff-game-if-thomas-castellanos-plays"
-    },
-    {
-     "title": "Monday night wild-card game remains up for grabs",
-     "summary": "When the NFL added a pair of playoff teams in 2021, the wild-card round expanded to six games.",
-     "pubDate": "2026-12-17T02:28:28.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-wild-card-game-remains-up-for-grabs"
-    },
-    {
-     "title": "Quenton Nelson, DeMarcus Lawrence remained out of practice Wednesday",
-     "summary": "The Seahawks estimated that left guard Quenton Nelson and linebacker DeMarcus Lawrence would have missed practice on Tuesday and their status didn't change when the team got on the field on Wednesday.",
-     "pubDate": "2026-12-16T23:56:57.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-demarcus-lawrence-remained-out-of-practice-wednesday"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Sports Media Reacts to FOS Report on Buck-Aikman Saga",
-     "summary": "The ongoing scrutiny comes as ESPN prepares for a historic milestone with its first Super Bowl broadcast. The post Sports Media Reacts to FOS Report on Buck-Aikman Saga appeared first on Barrett Media.",
-     "pubDate": "2026-12-17T03:04:05.000Z",
-     "link": "https://sports.yahoo.com/sports-business/articles/sports-media-reacts-fos-report-030405823.html"
+     "title": "Without Steph Curry, Steve Kerr's lineup experimentation can't give Warriors a spark in rough loss to Pacers",
+     "summary": "The Warriors were without Steph Curry because of an elbow issue Wednesday and were not able to hide the lineup hole his absence created in a 129-106 loss to the Indiana Pacers.",
+     "pubDate": "2026-12-17T03:45:41.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/without-steph-curry-steve-kerrs-034541901.html"
     },
     {
-     "title": "Cardinals injury report: Carson Beck, Jeremiyah Love limited after bye",
-     "summary": "The Cardinals released their first Week 15 injury report. See who didn't practice and who was limited.",
-     "pubDate": "2026-12-17T03:03:44.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/cardinals-injury-report-carson-beck-030344539.html"
+     "title": "Aaron Gordon trade grades: Who won big Nuggets-Clippers deal?",
+     "summary": "Aaron Gordon is off to L.A. in a big five-player trade. So, who won the deal: the Nuggets or the Clippers?",
+     "pubDate": "2026-12-17T03:41:32.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/aaron-gordon-trade-grades-won-034132201.html"
     },
     {
-     "title": "Wednesday's Connecticut high school sports roundup: Seymour boys basketball beats Joel Barlow",
-     "summary": "A look at the Connecticut high school sports scene for Wednesday, Dec. 16, 2026.",
-     "pubDate": "2026-12-17T03:00:58.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/wednesdays-connecticut-high-school-sports-030058831.html"
+     "title": "Sharks’ Celebrini, Stenberg set NHL mark for simultaneous points streaks for players 20 or under",
+     "summary": "LAS VEGAS (AP) — Macklin Celebrini and Ivar Stenberg of the San Jose Sharks became the first teammates ages 20 or below in NHL history with simultaneous 11-game point streaks.The pair of Sharks set the mark on Wednesday night in a game against the Vegas Golden Knights.",
+     "pubDate": "2026-12-17T03:40:32.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/sharks-celebrini-stenberg-set-nhl-034032596.html"
     },
     {
-     "title": "Belal Muhammad questions Charles Oliveira's durability at lightweight",
-     "summary": "Belal Muhammad questions whether Charles Oliveira’s weight cut made him less durable at UFC 335.",
-     "pubDate": "2026-12-17T03:00:32.000Z",
-     "link": "https://sports.yahoo.com/mma/articles/belal-muhammad-questions-charles-oliveiras-030032112.html"
+     "title": "Thunder beats the Kings 113-102 for their 3rd straight victory",
+     "summary": "OKLAHOMA CITY (AP) — Shai Gilgeous-Alexander scored 27 points in three quarters and the Oklahoma City Thunder pulled away in the second half to beat the Sacramento Kings 113-102 on Wednesday night.Rookie Aday Mara had 21 points, eight rebounds and five blocks for Oklahoma City (14-12), which won its third straight game.",
+     "pubDate": "2026-12-17T03:36:38.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/thunder-beats-kings-113-102-033638745.html"
     },
     {
-     "title": "Sophomore EDGE Devin Hyde to enter transfer portal",
-     "summary": "The Washington Huskies lost a piece of depth along their defensive line to the transfer portal on Monday.",
-     "pubDate": "2026-12-17T03:00:30.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/sophomore-edge-devin-hyde-enter-030030391.html"
+     "title": "Luka Doncic drops 31 points in first quarter of return from injury",
+     "summary": "Dave McMenamin: Luka 31, Wolves 30 Lakers up 49-30 after 1Q.",
+     "pubDate": "2026-12-17T03:36:16.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/luka-doncic-drops-31-points-033616227.html"
     },
     {
-     "title": "Live AEW Dynamite & Collision Results and Highlights: Worlds End Go-Home Show (Dec. 16, 2026)",
-     "summary": "All Elite Wrestling returns to the United States for a three-hour special episode of AEW Dynamite & Collision. The show […]",
-     "pubDate": "2026-12-17T02:59:00.000Z",
-     "link": "https://sports.yahoo.com/wrestling/articles/live-aew-dynamite-collision-results-220000280.html"
+     "title": "This is Luka Doncic's fourth 20-point quarter this season, which leads the NBA.",
+     "summary": "Dave McMenamin: This is Luka Doncic's fourth 20-point quarter this season, which leads the NBA.",
+     "pubDate": "2026-12-17T03:35:44.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/luka-doncics-fourth-20-point-033544637.html"
     }
    ]
   }
