@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T05:24:28.525Z",
+ "generatedAt": "2026-12-17T06:07:48.309Z",
  "feeds": [
   {
    "source": "ABC",
@@ -72,16 +72,16 @@
      "link": "https://abcnews.com/US/wireStory/after-subway-killing-federal-prosecutors-anti-terror-law-138989113"
     },
     {
-     "title": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
-     "summary": "A woman has reached a $400,000 legal settlement with Tennessee officials after she was fired over her social media posts about Charlie Kirk",
-     "pubDate": "2026-12-16T15:51:14.000Z",
-     "link": "https://abcnews.com/US/wireStory/tennessee-woman-fired-state-charlie-kirk-posts-reaches-138974896"
-    },
-    {
      "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
      "summary": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots",
      "pubDate": "2026-12-16T03:19:47.000Z",
      "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447"
+    },
+    {
+     "title": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
+     "summary": "A woman has reached a $400,000 legal settlement with Tennessee officials after she was fired over her social media posts about Charlie Kirk",
+     "pubDate": "2026-12-16T15:51:14.000Z",
+     "link": "https://abcnews.com/US/wireStory/tennessee-woman-fired-state-charlie-kirk-posts-reaches-138974896"
     },
     {
      "title": "House approves short-term extension of divisive national security surveillance measure",
@@ -119,7 +119,7 @@
     {
      "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
      "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
-     "pubDate": "2026-12-17T04:49:41.000Z",
+     "pubDate": "2026-12-17T05:52:57.000Z",
      "link": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
     },
     {
@@ -224,6 +224,18 @@
    ],
    "items": [
     {
+     "title": "Visitors can now carry firearms inside public areas of National Park Service buildings",
+     "summary": "The National Park Service will now allow lawfully carried firearms in visitor center lobbies and exhibit halls, although employee offices stay off limits.",
+     "pubDate": "2026-12-17T05:55:35.000Z",
+     "link": "https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings"
+    },
+    {
+     "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+     "summary": "President Donald Trump vetoed legislation seeking the release of additional unredacted Jeffrey Epstein records, calling the bill unconstitutional in a message to Congress.",
+     "pubDate": "2026-12-17T05:25:34.000Z",
+     "link": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+    },
+    {
      "title": "DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson",
      "summary": "The Department of Homeland Security is urging Georgia officials to honor an ICE detainer for Mario Escobado-Gonzalez, who is accused of setting a nursing home on fire.",
      "pubDate": "2026-12-17T05:11:34.000Z",
@@ -246,18 +258,6 @@
      "summary": "Coughlin relives Super Bowl XLII in the new Netflix documentary \"Untold: One Giant Upset,\" sharing untold stories of the Giants' upset of the Patriots.",
      "pubDate": "2026-12-17T02:52:13.000Z",
      "link": "https://www.foxnews.com/outkick-sports/former-giants-coach-tom-coughlin-relives-super-bowl-xlii-upset-week-17-game-changed-everything"
-    },
-    {
-     "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-     "summary": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
-     "pubDate": "2026-12-17T02:39:07.000Z",
-     "link": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first"
-    },
-    {
-     "title": "Kirk Cousins embraces chance to make NFL history with 18 starts, recalls Tom Brady’s advice",
-     "summary": "Kirk Cousins is on pace to become the first NFL player to start 18 games in one regular season, fueled by training tips he picked up from Tom Brady.",
-     "pubDate": "2026-12-17T02:13:03.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/kirk-cousins-embraces-chance-make-nfl-history-18-starts-recalls-tom-brady-advice"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Visitors can now carry firearms inside public areas of National Park Service buildings",
+     "summary": "The National Park Service will now allow lawfully carried firearms in visitor center lobbies and exhibit halls, although employee offices stay off limits.",
+     "pubDate": "2026-12-17T05:55:35.000Z",
+     "link": "https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings"
+    },
     {
      "title": "DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson",
      "summary": "The Department of Homeland Security is urging Georgia officials to honor an ICE detainer for Mario Escobado-Gonzalez, who is accused of setting a nursing home on fire.",
@@ -303,12 +309,6 @@
      "summary": "Surveillance video shows a barefoot man bite an inflatable snowman in Burlington, Wisconsin, on Thanksgiving Day before the display deflated.",
      "pubDate": "2026-12-16T22:27:35.000Z",
      "link": "https://www.foxnews.com/us/possible-vampire-frosty-bitten-video-barefoot-man-leaves-inflatable-christmas-snowman-deflated"
-    },
-    {
-     "title": "Feds target violent NYC subway crime as police chief warns 'the status quo is intolerable'",
-     "summary": "Daniel Evans and Alvin Suber face federal charges after a Rockefeller Center hammer attack and Bronx subway shooting as \"Operation Safe Passage\" launches.",
-     "pubDate": "2026-12-16T22:01:51.000Z",
-     "link": "https://www.foxnews.com/us/feds-target-violent-nyc-subway-crime-police-chief-warns-status-quo-intolerable"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Matt LaFleur fires ‘challenge’ back at Bills player who claimed Packers’ defense quit",
-     "summary": "The Green Bay Packers blew a 17-point lead in the second half and lost to the Buffalo Bills, 40-37, at Lambeau Field on Sunday. The Packers fell to 7-6. It was a painful loss for Green Bay, which seemed headed to a lopsided victory until Josh Allen engineered the Bills’ furious rally, including the game-winning touchdown. After the game, Alec […] The post Matt LaFleur fires ‘challenge’ back at Bi…",
-     "pubDate": "2026-12-17T05:16:07.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/matt-lafleur-fires-challenge-back-051607953.html"
+     "title": "Evans named BBC Wales Sports Personality of the Year 2026",
+     "summary": "World rally champion Elfyn Evans is the BBC Cymru Wales Sports Personality of the Year for 2026 after a stellar year of competition.",
+     "pubDate": "2026-12-17T06:00:25.000Z",
+     "link": "https://sports.yahoo.com/general/articles/evans-named-bbc-wales-sports-060025152.html"
     },
     {
-     "title": "AEW Worlds End 2026 full match card, start time, how to watch Saturday's PPV",
-     "summary": "AEW closes out its 2026 pay-per-view calendar with AEW Worlds End 2026 this Saturday, Dec. 19, at the Target Center in Minneapolis, Minnesota.",
-     "pubDate": "2026-12-17T05:13:55.000Z",
-     "link": "https://sports.yahoo.com/wrestling/article/aew-worlds-end-2026-full-match-card-start-time-how-to-watch-saturdays-ppv-051355539.html"
+     "title": "Luka Doncic Leaves Kobe Behind in Lakers History With Road Win Over Wolves",
+     "summary": "Los Angeles Lakers star Luka Doncic made history against the Minnesota Timberwolves in the first quarter, scoring a franchise-record 31 points. The post Luka Doncic Leaves Kobe Behind in Lakers History With Road Win Over Wolves appeared first on LA Sports Report.",
+     "pubDate": "2026-12-17T06:00:08.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/luka-doncic-leaves-kobe-behind-060008758.html"
     },
     {
-     "title": "UConn's Geno Auriemma questions proposed limit on international players",
-     "summary": "UConn coach Geno Auriemma criticized a proposed 20% cap on international college athletes, a provision that could affect his roster.",
-     "pubDate": "2026-12-17T05:11:27.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/uconns-geno-auriemma-questions-proposed-051127081.html"
+     "title": "Carolina Hurricanes Game 34: Lines, Notes, Goalies, and How to Watch vs. Mammoth",
+     "summary": "The Carolina Hurricanes are headed out for a few quick Western Conference matches before Christmas, starting with the Utah Mammoth […]",
+     "pubDate": "2026-12-17T06:00:00.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/carolina-hurricanes-game-34-lines-060000224.html"
     },
     {
-     "title": "Crystal Palace reach first Carabao Cup semi-final since 2012 as Quinten Timber's 25-yard strike sinks Sunderland",
-     "summary": "Quinten Timber fired home a 25-yard strike to send Crystal Palace into their first Carabao Cup semi-final since 2012 with a 1-0 victory over Sunderland. The Dutch midfielder's maiden goal for the Eagles capped a memorable evening for his family as Thomas Frank's heavily rotated side kept their Wembley dreams alive at Selhurst Park.",
-     "pubDate": "2026-12-17T05:10:11.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/crystal-palace-reach-first-carabao-051011512.html"
+     "title": "Bay Area sports calendar, Dec. 17-18",
+     "summary": "Coach Kyle Shanahan and the 49ers will face the Chargers at 5:30 p.m. Thursday. (KTVU 2, Prime Video)",
+     "pubDate": "2026-12-17T06:00:00.000Z",
+     "link": "https://sports.yahoo.com/general/articles/bay-area-sports-calendar-dec-060000870.html"
     },
     {
-     "title": "Who plays on 'Thursday Night Football' tonight? Time, TV channel, schedule, live stream for NFL Week 15 game",
-     "summary": "Here's how fans can watch \"Thursday Night Football\" this week.",
-     "pubDate": "2026-12-17T05:10:01.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/plays-thursday-night-football-tonight-051001202.html"
+     "title": "Harmanpreet Kaur's 110 a lesson for youngsters, says Smriti Mandhana after India's win",
+     "summary": "Harmanpreet's century helped India secure an 80-run win and take a 1-0 lead in the three-match series.",
+     "pubDate": "2026-12-17T06:00:00.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/harmanpreet-kaurs-110-lesson-youngsters-060000321.html"
     },
     {
-     "title": "Avalanche 5, Islanders 3 (EN): Isles can’t complete comeback in wild third period",
-     "summary": "Goals from Maccelli, Pageau, and Kessel can’t counteract the Avalanche and a wild third period.",
-     "pubDate": "2026-12-17T05:08:57.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/avalanche-5-islanders-3-en-050857266.html"
+     "title": "Fred Payne scores 18 points to lead Oregon over Southern 100-85",
+     "summary": "(AP) — Fred Payne scored 18 points to lead Oregon, and the Ducks pulled away early in the second half and beat Southern 100-85 on Wednesday night. Southern used an 11-3 surge to pull to 56-52 about four minutes into the second half.",
+     "pubDate": "2026-12-17T05:57:37.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/fred-payne-scores-18-points-055737031.html"
     }
    ]
   }

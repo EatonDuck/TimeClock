@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-17T03:09:23.928Z",
+ "generatedAt": "2026-12-17T06:07:38.148Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Rebels Collect Four Solo Victories on Day Three Of UNLV Invitational",
+   "slug": "swimming-diving-rebels-collect-four-solo-victories-on-day-three-of-unlv-invitational",
+   "url": "https://unlvrebels.com/news/2026/12/16/swimming-diving-rebels-collect-four-solo-victories-on-day-three-of-unlv-invitational",
+   "publishedAt": "2026-12-16T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Rebels Finalize 2027 Schedule",
    "slug": "baseball-rebels-finalize-2027-schedule",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Winter Grads Celebrated",
+   "title": "Winter Grads Celebrated, published December 15, 2026",
    "slug": "general-winter-grads-celebrated",
    "url": "https://unlvrebels.com/news/2026/12/15/general-winter-grads-celebrated",
    "publishedAt": "2026-12-15T20:00:00.000Z",
