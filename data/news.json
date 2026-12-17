@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:29:55.221Z",
+ "generatedAt": "2026-12-17T17:13:02.016Z",
  "feeds": [
   {
    "source": "ABC",
@@ -23,7 +23,7 @@
     {
      "title": "Lutnick testimony live updates: Lutnick suggests Alice Huang to be indicted 'soon'",
      "summary": "Lutnick is testifying before the Senate Banking Committee.",
-     "pubDate": "2026-12-17T16:17:39.000Z",
+     "pubDate": "2026-12-17T17:12:05.000Z",
      "link": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
     },
     {
@@ -47,7 +47,7 @@
     {
      "title": "WATCH: Tips on how you can save on last-minute gifts",
      "summary": "With Christmas just eight days away, ABC News' Rebecca Jarvis is here with some tips on how you can still save on your holiday shopping. Plus, the shipping deadlines you need to know.",
-     "pubDate": "2026-12-17T13:02:10.000Z",
+     "pubDate": "2026-12-17T16:42:43.000Z",
      "link": "https://abcnews.com/video/139000087/"
     }
    ]
@@ -117,10 +117,28 @@
    ],
    "items": [
     {
+     "title": "Slain woman identified over 50 years after her remains found",
+     "summary": "Advanced DNA testing helped authorities identify a woman whose remains were discovered in a shallow grave in Oklahoma in 1974.",
+     "pubDate": "2026-12-17T17:06:36.000Z",
+     "link": "https://www.cbsnews.com/news/slain-woman-identified-half-century-remains-found-oil-worker-dna/"
+    },
+    {
      "title": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
      "summary": "Commerce Secretary Howard Lutnick is defending himself under skeptical questioning from both Democrats and Republicans. Follow live updates.",
-     "pubDate": "2026-12-17T16:14:36.000Z",
+     "pubDate": "2026-12-17T17:05:01.000Z",
      "link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+    },
+    {
+     "title": "Warner tells Lutnick, \"I do not believe you at all\" in heated exchange at Senate hearing",
+     "summary": "Sen. Mark Warner, a Democrat from Virginia, pressed Commerce Secretary Howard Lutnick on his oversight of Nvidia and Megaspeed and the use of BIS agents in his personal security detail. Lutnick testified at a Senate Banking Committee hearing.",
+     "pubDate": "2026-12-17T16:48:21.000Z",
+     "link": "https://www.cbsnews.com/video/warner-tells-lutnick-do-not-believe-you-at-all-heated-exchange-senate-hearing/"
+    },
+    {
+     "title": "Watch: Tillis presses Lutnick about export licenses for advance AI chips to China",
+     "summary": "GOP Sen. Thom Tillis pressed Commerce Secretary Howard Lutnick about export licenses for advanced AI chips to China. Lutnick testified before the Senate Banking Committee on Thursday.",
+     "pubDate": "2026-12-17T16:33:01.000Z",
+     "link": "https://www.cbsnews.com/video/watch-tillis-presses-lutnick-about-export-licenses-for-advance-ai-chips-to-china/"
     },
     {
      "title": "Pilot of missing NH plane believed to have left country",
@@ -133,24 +151,6 @@
      "summary": "Howard Lutnick and Democratic Sen. Jack Reed get into a testy exchange during the commerce secretary's appearance before the Senate Banking Committee. Both accused each other of being \"not nice.\"",
      "pubDate": "2026-12-17T15:54:13.000Z",
      "link": "https://www.cbsnews.com/video/watch-lutnick-and-reed-accuse-each-other-of-being-not-nice/"
-    },
-    {
-     "title": "House overrides Trump's veto of bill to release more Epstein files",
-     "summary": "House Republicans rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
-     "pubDate": "2026-12-17T15:53:19.000Z",
-     "link": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
-    },
-    {
-     "title": "A look inside HBO's new \"Harry Potter\" series",
-     "summary": "CBS News caught up with the young actors stepping into beloved roles and the people bringing the wizarding world back to life.",
-     "pubDate": "2026-12-17T15:40:03.000Z",
-     "link": "https://www.cbsnews.com/news/hbo-new-harry-potter-series-new-generation-stars-magical-world-rebuilt/"
-    },
-    {
-     "title": "Watch: Lutnick and Warren clash over reports of his Nvidia, Megaspeed oversight",
-     "summary": "Commerce Secretary Howard Lutnick and Democratic Sen. Elizabeth Warren clashed over media reports about his oversight of Nvidia and Megaspeed. Lutnick repeatedly called the reports “false.”",
-     "pubDate": "2026-12-17T15:39:28.000Z",
-     "link": "https://www.cbsnews.com/video/watch-lutnick-and-warren-clash-over-reports-of-his-nvidia-megaspeed-oversight/"
     }
    ]
   },
@@ -179,6 +179,12 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpoUC03eEdpbklsd3RIeDJ3LWptMUdxZDloTTlJMmtkT0hfU1VPLXFmQ0tfb0FpdEE5Y2hpYXhmWk1mdlU0YlFRTjdldXF2ZVVIUnRsYWxvSW9SZ21JTXJ2U0RRZW15ZGE3WklsR1lTeUdJZ21SeE1nZlVFakR5Q0EwT0xYTjBUMTFzX29rNDlPemppcUhNX3gwaHlpX0g4Z095SzhaMEZHM2VhVXVlaFNEbDI?oc=5"
     },
     {
+     "title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T15:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVVvWG5Nb21hRVoxMWJ4d3BxOHR3U1UzUnJKRGFCWE5uRi11UGVodWExQjRfMC1zWUdTbDFBbDhHR05EMTZCOHh1UjMxNEZ2X2ozNzk3djBWMlFFRGt6d0NWRlZ3a1owNktEd3UtVlZaU2w4bjhIS3pkQ0RXX0NvRDZNVGZzU1pXUUNlcUpLeVdXQzRRdWwtUA?oc=5"
+    },
+    {
      "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T14:44:00.000Z",
@@ -189,12 +195,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T12:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVJ6NGNLbUJFb3NnZVFXM3pqem1GOTVBb3ZGWnc1VE12RXJYNENiMzN3MlpNUFBfLXhtZG04cmJwbnJXLTVUQTBoSkZtS1ZzWW9INE1kM3FZa01rakpuSmJDVXFkMTEwX09OZFlQNWlFQkNTV3ludHhRaHJKMDZfU2hSZ2dXdXZDQklNQXZUVXZmdlRxQkpiV01qaGo2RFl0Vjl2ZQ?oc=5"
-    },
-    {
-     "title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T15:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVVvWG5Nb21hRVoxMWJ4d3BxOHR3U1UzUnJKRGFCWE5uRi11UGVodWExQjRfMC1zWUdTbDFBbDhHR05EMTZCOHh1UjMxNEZ2X2ozNzk3djBWMlFFRGt6d0NWRlZ3a1owNktEd3UtVlZaU2w4bjhIS3pkQ0RXX0NvRDZNVGZzU1pXUUNlcUpLeVdXQzRRdWwtUA?oc=5"
     },
     {
      "title": "Belgium consider legal action over FIFA decision to clear USMNT's Balogun",
@@ -224,6 +224,30 @@
    ],
    "items": [
     {
+     "title": "Hikers erupt as national parks slash 2027 fee-free days, drop two major summer holidays",
+     "summary": "Hikers are pushing back online after the Department of the Interior said it's halving its national parks fee-free days for 2027, cutting Memorial Day and Independence Day.",
+     "pubDate": "2026-12-17T16:56:54.000Z",
+     "link": "https://www.foxnews.com/travel/hikers-erupt-national-parks-slash-2027-fee-free-days-drop-two-major-summer-holidays"
+    },
+    {
+     "title": "A 300-pound lineman took a handoff in a Georgia state title game and nobody on defense stood a chance",
+     "summary": "Five-star Texas Tech commit Jalen Brewster rumbled for a 31-yard touchdown run in the Georgia high school football championship game at 300 pounds.",
+     "pubDate": "2026-12-17T16:55:15.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/300-pound-lineman-took-handoff-georgia-state-title-game-nobody-defense-stood-chance"
+    },
+    {
+     "title": "Resort fees, valet parking and $28 wings: Las Vegas costs that visitors say go too far",
+     "summary": "Las Vegas travelers on Reddit are revealing what they refuse to pay for, from $12 bottled water and resort fees to 6:5 blackjack and pricey bottle service.",
+     "pubDate": "2026-12-17T16:46:27.000Z",
+     "link": "https://www.foxnews.com/outkick-culture/resort-fees-valet-parking-28-wings-las-vegas-costs-visitors-say-go-too-far"
+    },
+    {
+     "title": "Andrew Yang urges MS NOW viewers to get ‘really good’ Trump accounts",
+     "summary": "Andrew Yang urged MS NOW viewers to sign up for Trump accounts for kids, calling the $1,000 government contribution free money for families under 18.",
+     "pubDate": "2026-12-17T16:43:02.000Z",
+     "link": "https://www.foxnews.com/media/andrew-yang-urges-ms-now-viewers-get-really-good-trump-accounts"
+    },
+    {
      "title": "6 last-minute gifts for the holidays that feel intentional and thoughtful",
      "summary": "You can still shop the best last-minute gifts that feel thoughtful, including Bombas socks, Therabody face tools, coffee table books and much more. Here are six ideas.",
      "pubDate": "2026-12-17T16:22:42.000Z",
@@ -234,30 +258,6 @@
      "summary": "The State Department warns Mali, Burkina Faso and Niger they face secondary sanctions after a strategic deal with Iran, citing banking and energy risks.",
      "pubDate": "2026-12-17T16:18:16.000Z",
      "link": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations"
-    },
-    {
-     "title": "New Asheville mayor skips Pledge of Allegiance, continuing her long-standing practice",
-     "summary": "Asheville, North Carolina, Mayor Kim Roney stood, but did not place her hand over her heart or recite the Pledge of Allegiance during a city council meeting.",
-     "pubDate": "2026-12-17T16:17:20.000Z",
-     "link": "https://www.foxnews.com/politics/new-asheville-mayor-skips-pledge-allegiance-continuing-her-longstanding-practice"
-    },
-    {
-     "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
-     "summary": "Andy Burnham's \"Hope for Britain\" plan would replace the unelected Lords with a senate chosen by voters, plus free buses for teens and capped train fares.",
-     "pubDate": "2026-12-17T16:10:37.000Z",
-     "link": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament"
-    },
-    {
-     "title": "‘Baywatch’ star Hassie Harrison compares intense lifeguard training to Taylor Sheridan’s cowboy camp",
-     "summary": "Hassie Harrison opens up about the brutal \"Baywatch\" boot camp with Brooks Nader and Shay Mitchell, filming lifeguard scenes on Venice Beach.",
-     "pubDate": "2026-12-17T16:00:44.000Z",
-     "link": "https://www.foxnews.com/entertainment/baywatch-star-hassie-harrison-compares-intense-lifeguard-training-taylor-sheridans-cowboy-camp"
-    },
-    {
-     "title": "Beth Holloway describes the moment she knew Natalee 'was with God' during Aruba search",
-     "summary": "Beth Holloway recalls falling to her knees at dawn in Aruba during the 2005 search for Natalee, saying she knew instantly her daughter was with God.",
-     "pubDate": "2026-12-17T15:59:38.000Z",
-     "link": "https://www.foxnews.com/media/beth-holloway-describes-moment-she-knew-natalee-was-god-during-aruba-search"
     }
    ]
   },
@@ -332,6 +332,24 @@
      "link": "https://www.nbcnews.com/video/commerce-secretary-howard-lutnick-testifies-before-congress-on-nvidia-275363397777"
     },
     {
+     "title": "Lutnick expects Alice Huang could be indicted ‘very soon’",
+     "summary": "During testimony questioning, Commerce Secretary Howard Lutnick said he expects suspected Chinese spy Alice Huang, who had an affair with Nvidia CEO Jensen Huang, will be indicted “very, very soon.”",
+     "pubDate": "2026-12-17T15:00:38.000Z",
+     "link": "https://www.nbcnews.com/video/lutnick-expects-alice-huang-could-be-indicted-very-soon-275443781658"
+    },
+    {
+     "title": "Kennedy to Lutnick: 'So President Biden ate your homework?'",
+     "summary": "Sen. John Kennedy, R-La., pushed Commerce Secretary Howard Lutnick about his \"fake news\" claims and blame of the Biden administration during a hearing on his handling of Nvidia AI chip exports.",
+     "pubDate": "2026-12-17T15:43:39.000Z",
+     "link": "https://www.nbcnews.com/video/kennedy-confronts-lutnick-about-fake-news-claims-and-biden-blame-275446341947"
+    },
+    {
+     "title": "Warren tells Lutnick Congress will work to 'fix the damage you have caused'",
+     "summary": "Sen. Elizabeth Warren, D-Mass., criticized Commerce Secretary Howard Lutnick during her opening statement at a Senate Banking Committee hearing over concerns about his handling of Nvidia AI chip exports.",
+     "pubDate": "2026-12-17T14:20:17.000Z",
+     "link": "https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-howard-lutnick-275437637773"
+    },
+    {
      "title": "House votes to override Trump’s veto on Epstein files bill",
      "summary": "The House voted to override President Donald Trump’s veto of the Epstein Files Transparency Act II. The vote of 415-5 easily cleared the two-thirds majority required, sending the measure to the Senate. NBC News’ Gabe Gutierrez details what's next.",
      "pubDate": "2026-12-17T16:03:22.000Z",
@@ -342,24 +360,6 @@
      "summary": "Britain will abolish its 700-year-old House of Lords, Prime Minister Andy Burnham said Thursday, a radical step that would remove the unelected parliamentary chamber whose longheld traditions have come to symbolize the country’s rich history and deep class divisions.",
      "pubDate": "2026-12-17T12:59:28.000Z",
      "link": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128"
-    },
-    {
-     "title": "Warrant issued for immigration agent charged in the killing of Alex Pretti",
-     "summary": "Minnesota officials have issued a nationwide arrest warrant for the Border Patrol agent who was charged with second degree murder in the death of Alex Pretti, after being unable to locate him.",
-     "pubDate": "2026-12-16T23:39:49.000Z",
-     "link": "https://www.nbcnews.com/video/warrant-issued-for-immigration-agent-charged-in-the-killing-of-alex-pretti-275406917556"
-    },
-    {
-     "title": "What the world watched, celebrated and mourned in 2026",
-     "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
-     "pubDate": "2026-12-15T11:00:40.000Z",
-     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
-    },
-    {
-     "title": "House votes to override Trump’s veto of the Epstein files enforcement bill",
-     "summary": "The House voted Thursday to override President Donald Trump’s veto of the Epstein Files Transparency Act II, delivering another defeat to the president after the original legislation passed overwhelmingly.",
-     "pubDate": "2026-12-17T15:48:07.000Z",
-     "link": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
     }
    ]
   },
@@ -407,10 +407,10 @@
      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
     },
     {
-     "title": "Norovirus cases are spiking — these products (not hand sanitizer) can keep you healthy",
-     "summary": "Norovirus is on the rise, and hand sanitizer doesn’t kill it. Shop highly rated soap, disinfectants and bleach cleansers, based on CDC guidance.",
-     "pubDate": "2026-12-16T22:02:29.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/how-to-prevent-norovirus-rcna615053"
+     "title": "These at-home COVID-19 and flu tests are 40% off — stock up before you get sick",
+     "summary": "These COVID-19 and flu tests are 40% off. They detect COVID-19 within 15 minutes and come in a pack of four, so you can stock up before you need them.",
+     "pubDate": "2026-12-17T16:21:51.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/ihealth-covid-flu-test-deal-of-the-day-2026-rcna615167"
     }
    ]
   }
@@ -441,6 +441,12 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpoUC03eEdpbklsd3RIeDJ3LWptMUdxZDloTTlJMmtkT0hfU1VPLXFmQ0tfb0FpdEE5Y2hpYXhmWk1mdlU0YlFRTjdldXF2ZVVIUnRsYWxvSW9SZ21JTXJ2U0RRZW15ZGE3WklsR1lTeUdJZ21SeE1nZlVFakR5Q0EwT0xYTjBUMTFzX29rNDlPemppcUhNX3gwaHlpX0g4Z095SzhaMEZHM2VhVXVlaFNEbDI?oc=5"
     },
     {
+     "title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T15:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVVvWG5Nb21hRVoxMWJ4d3BxOHR3U1UzUnJKRGFCWE5uRi11UGVodWExQjRfMC1zWUdTbDFBbDhHR05EMTZCOHh1UjMxNEZ2X2ozNzk3djBWMlFFRGt6d0NWRlZ3a1owNktEd3UtVlZaU2w4bjhIS3pkQ0RXX0NvRDZNVGZzU1pXUUNlcUpLeVdXQzRRdWwtUA?oc=5"
+    },
+    {
      "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T14:44:00.000Z",
@@ -451,12 +457,6 @@
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T12:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVJ6NGNLbUJFb3NnZVFXM3pqem1GOTVBb3ZGWnc1VE12RXJYNENiMzN3MlpNUFBfLXhtZG04cmJwbnJXLTVUQTBoSkZtS1ZzWW9INE1kM3FZa01rakpuSmJDVXFkMTEwX09OZFlQNWlFQkNTV3ludHhRaHJKMDZfU2hSZ2dXdXZDQklNQXZUVXZmdlRxQkpiV01qaGo2RFl0Vjl2ZQ?oc=5"
-    },
-    {
-     "title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T15:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVVvWG5Nb21hRVoxMWJ4d3BxOHR3U1UzUnJKRGFCWE5uRi11UGVodWExQjRfMC1zWUdTbDFBbDhHR05EMTZCOHh1UjMxNEZ2X2ozNzk3djBWMlFFRGt6d0NWRlZ3a1owNktEd3UtVlZaU2w4bjhIS3pkQ0RXX0NvRDZNVGZzU1pXUUNlcUpLeVdXQzRRdWwtUA?oc=5"
     },
     {
      "title": "Belgium consider legal action over FIFA decision to clear USMNT's Balogun",
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Shedeur Sanders: Todd Monken prepared us for when headsets went out",
-     "summary": "When the league-wide headset outage struck on Sunday, the Browns' offense was on the field.",
-     "pubDate": "2026-12-17T16:22:33.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-todd-monken-prepared-us-for-when-headsets-went-out"
+     "title": "A.J. Brown's season ends with 11 catches, and the highest drop rate in the NFL",
+     "summary": "The Patriots traded for wide receiver A.J.",
+     "pubDate": "2026-12-17T16:50:16.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/a-j-browns-season-ends-with-11-catches-and-the-highest-drop-rate-in-the-nfl"
     },
     {
-     "title": "49ers have outgained opponents in all 13 games, tying the NFL's single-season streak",
-     "summary": "On Thursday night, the 12-1 49ers will visit the 2-11 Chargers.",
-     "pubDate": "2026-12-17T15:20:31.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-have-outgained-opponents-in-all-13-games-tying-the-nfls-single-season-streak"
+     "title": "Buccaneers sign S J.J. Roberts to active roster",
+     "summary": "The Buccaneers added a safety to their 53-man roster on Thursday.",
+     "pubDate": "2026-12-17T16:39:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-sign-s-j-j-roberts-to-active-roster"
     },
     {
-     "title": "Amon-Ra St. Brown is the first player to catch 90+ passes in each of his first six seasons",
-     "summary": "Lions wide receiver Amon-Ra St.",
-     "pubDate": "2026-12-17T15:13:00.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-is-the-first-player-to-catch-90-passes-in-each-of-his-first-six-seasons"
+     "title": "Matthew Stafford: Full trust and confidence in our receivers this week",
+     "summary": "Davante Adams won't be coming off of injured reserve this week and that means the Rams will have the same options at receiver against the Cowboys that they had for last Sunday's loss to the 49ers.",
+     "pubDate": "2026-12-17T16:31:04.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-full-trust-and-confidence-in-our-receivers-this-week"
     },
     {
-     "title": "NFL broadcast partners join in effort to block new damages trial in Sunday Ticket case",
-     "summary": "As the NFL tries to get an appeals court to reconsider the recent decision to order a new trial on damages in the Sunday Ticket antitrust class action, the league is getting support from the companies that pay billions for the privilege of televising pro football games.",
-     "pubDate": "2026-12-17T15:02:09.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-broadcast-partners-join-in-effort-to-block-new-damages-trial-in-sunday-ticket-case"
+     "title": "Why the Dolphins are worth backing against Packers as heavy underdog",
+     "summary": "Though the Packers enter Week 15 as the biggest favorite on the board, Jay Croucher is targeting the Dolphins going a different direction with the Dolphins at +13.5.",
+     "pubDate": "2026-12-17T17:10:03.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/why-the-dolphins-are-worth-backing-against-packers-as-heavy-underdog"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
+     "title": "A.J. Brown's season ends with 11 catches, and the highest drop rate in the NFL",
+     "summary": "The Patriots traded for wide receiver A.J.",
+     "pubDate": "2026-12-17T16:50:16.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/a-j-browns-season-ends-with-11-catches-and-the-highest-drop-rate-in-the-nfl"
+    },
+    {
+     "title": "Buccaneers sign S J.J. Roberts to active roster",
+     "summary": "The Buccaneers added a safety to their 53-man roster on Thursday.",
+     "pubDate": "2026-12-17T16:39:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-sign-s-j-j-roberts-to-active-roster"
+    },
+    {
+     "title": "Matthew Stafford: Full trust and confidence in our receivers this week",
+     "summary": "Davante Adams won't be coming off of injured reserve this week and that means the Rams will have the same options at receiver against the Cowboys that they had for last Sunday's loss to the 49ers.",
+     "pubDate": "2026-12-17T16:31:04.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-full-trust-and-confidence-in-our-receivers-this-week"
+    },
+    {
      "title": "Shedeur Sanders: Todd Monken prepared us for when headsets went out",
      "summary": "When the league-wide headset outage struck on Sunday, the Browns' offense was on the field.",
      "pubDate": "2026-12-17T16:22:33.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-todd-monken-prepared-us-for-when-headsets-went-out"
-    },
-    {
-     "title": "49ers have outgained opponents in all 13 games, tying the NFL's single-season streak",
-     "summary": "On Thursday night, the 12-1 49ers will visit the 2-11 Chargers.",
-     "pubDate": "2026-12-17T15:20:31.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-have-outgained-opponents-in-all-13-games-tying-the-nfls-single-season-streak"
-    },
-    {
-     "title": "Amon-Ra St. Brown is the first player to catch 90+ passes in each of his first six seasons",
-     "summary": "Lions wide receiver Amon-Ra St.",
-     "pubDate": "2026-12-17T15:13:00.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-is-the-first-player-to-catch-90-passes-in-each-of-his-first-six-seasons"
-    },
-    {
-     "title": "NFL broadcast partners join in effort to block new damages trial in Sunday Ticket case",
-     "summary": "As the NFL tries to get an appeals court to reconsider the recent decision to order a new trial on damages in the Sunday Ticket antitrust class action, the league is getting support from the companies that pay billions for the privilege of televising pro football games.",
-     "pubDate": "2026-12-17T15:02:09.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-broadcast-partners-join-in-effort-to-block-new-damages-trial-in-sunday-ticket-case"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Joey Votto crashes Enquirer reporter's segment in the most Votto way possible",
-     "summary": "A Cincinnati Reds legend made an unexpected appearance on the Mo Egger show.",
-     "pubDate": "2026-12-17T16:23:51.000Z",
-     "link": "https://sports.yahoo.com/mlb/articles/joey-votto-crashes-enquirer-reporters-162351770.html"
+     "title": "Week 15 NFL picks against the spread, predictions for every game: Lions beat Vikings in first meeting, but Detroit injuries are piling up",
+     "summary": "The Lions and Vikings are both trying to keep pace with the Bears in the NFC North.",
+     "pubDate": "2026-12-17T17:10:48.000Z",
+     "link": "https://sports.yahoo.com/nfl/betting/article/week-15-nfl-picks-against-the-spread-predictions-for-every-game-lions-beat-vikings-in-first-meeting-but-detroit-injuries-are-piling-up-171048123.html"
     },
     {
-     "title": "Bayern chiefs coy on discussing potential short-term Lewandowski loan",
-     "summary": "Robert Lewandowski's willingness to return to Munich seems to have convinced Bayern's bosses to consider a potential comeback.Initially, sporting director Max Eberl already expressed little optimism r...",
-     "pubDate": "2026-12-17T16:23:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/bayern-chiefs-coy-discussing-potential-162300482.html"
+     "title": "Notre Dame’s Moore a unanimous All-American for 2nd straight season",
+     "summary": "Notre Dame star cornerback Leonard Moore has officially been named a unanimous All-American for the second-straight season.",
+     "pubDate": "2026-12-17T17:09:06.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/notre-dame-moore-unanimous-american-170906138.html"
     },
     {
-     "title": "Fantasy Football Rankings: Hayden Winks' QB/TE/DEF/K Blueprint for Week 15",
-     "summary": "Fantasy football analyst Hayden Winks lays out the blueprint for the onesie positions in Week 15.",
-     "pubDate": "2026-12-17T16:21:57.000Z",
-     "link": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-qbtedefk-blueprint-for-week-15-162157493.html"
+     "title": "What Chris Mack said about Alabama basketball's Drew Fielder after loss",
+     "summary": "Why USF coach Chris Mack said Drew Fielder is \"not as good of a player as we made him\" after Alabama basketball downed the Bulls.",
+     "pubDate": "2026-12-17T17:07:54.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/chris-mack-said-alabama-basketballs-170754671.html"
     },
     {
-     "title": "Patrick Reed’s PGA Tour Comeback Confirmed After Successful 2026 Season",
-     "summary": "Patrick Reed is set to return to the PGA Tour in 2027 after securing his playing rights through an impressive campaign on the DP World Tour. The former Masters champion will make his comeback at the American Express, scheduled for January 21–24, marking his first regular PGA Tour appearance since the 2022 Memorial Tournament. The …",
-     "pubDate": "2026-12-17T16:20:53.000Z",
-     "link": "https://sports.yahoo.com/golf/articles/patrick-reed-pga-tour-comeback-162053639.html"
+     "title": "'Cap from Smriti Mandhana made it special': Prema Rawat reflects on dream India debut",
+     "summary": "Prema Rawat made her international debut, receiving her maiden ODI cap from Smriti Mandhana. India beat South Africa by 80 runs at Boland Park to take a 1-0 series lead. Harmanpreet Kaur’s 110 powered India to 286, with support from Jemimah Rodrigues and Deepti Sharma. Sree Charani and Sayali Satghare took three wickets each, while Rawat dismissed Annerie Dercksen as South Africa were all out for…",
+     "pubDate": "2026-12-17T17:07:00.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/cap-smriti-mandhana-made-special-170700100.html"
     },
     {
-     "title": "Everything Texans DE Will Anderson Jr. said of Week 15 vs. Jaguars",
-     "summary": "Here is everything about Houston Texans defensive end Will Anderson Jr. said heading into Week 15's matchup vs. the Jacksonville Jaguars.",
-     "pubDate": "2026-12-17T16:20:29.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/everything-texans-anderson-jr-said-162029100.html"
+     "title": "How Nuggets just saved $46 million with Aaron Gordon trade, plus nearly $80 million in future cost benefits",
+     "summary": "The Denver Nuggets pulled off a big trade on Wednesday evening right before the Dec. 16 re-aggregation cutoff, as Aaron Gordon was packaged with Zeke Nnaji and draft assets to the LA Clippers for Kris Dunn, Rui Hachimura, and Derrick Jones Jr. Along with a 2032 second-round pick, the Nuggets sent an unprotected 2031 first-round pick by way of the […] The post How Nuggets just saved $46 million wi…",
+     "pubDate": "2026-12-17T17:05:52.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/nuggets-just-saved-46-million-170552541.html"
     },
     {
-     "title": "Legendary Texas high school football coach Reginald Samples announces retirement",
-     "summary": "After 37 years, 375 victories and two state championships, legendary Texas high school football coach Reginald Samples is stepping away from the sidelines.",
-     "pubDate": "2026-12-17T16:19:18.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/legendary-texas-high-school-football-161918516.html"
+     "title": "Watch: Falcons DE Cameron Thomas mic'd up for return to Cleveland",
+     "summary": "Cameron Thomas was mic'd up for Falcons' Week 15 game vs. Browns",
+     "pubDate": "2026-12-17T17:05:35.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/watch-falcons-cameron-thomas-micd-170535005.html"
     }
    ]
   }
