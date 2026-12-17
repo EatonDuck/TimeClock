@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:15:13.056Z",
+ "generatedAt": "2026-12-17T15:54:28.729Z",
  "feeds": [
   {
    "source": "ABC",
@@ -23,13 +23,13 @@
     {
      "title": "Lutnick testimony live updates: Lutnick suggests Alice Huang to be indicted 'soon'",
      "summary": "Lutnick is testifying before the Senate Banking Committee.",
-     "pubDate": "2026-12-17T15:11:42.000Z",
+     "pubDate": "2026-12-17T15:52:14.000Z",
      "link": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
     },
     {
-     "title": "House to vote on overriding Trump veto on 2nd Epstein Files Transparency Act",
+     "title": "House overrides Trump veto of 2nd Epstein Files Transparency Act",
      "summary": "Trump's veto came shortly before the measure was set to become law.",
-     "pubDate": "2026-12-17T14:11:09.000Z",
+     "pubDate": "2026-12-17T15:51:40.000Z",
      "link": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
     },
     {
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
+     "title": "A look inside HBO's new \"Harry Potter\" series",
+     "summary": "CBS News caught up with the young actors stepping into beloved roles and the people bringing the wizarding world back to life.",
+     "pubDate": "2026-12-17T15:40:03.000Z",
+     "link": "https://www.cbsnews.com/news/hbo-new-harry-potter-series-new-generation-stars-magical-world-rebuilt/"
+    },
+    {
+     "title": "Watch: Lutnick and Warren clash over reports of his Nvidia, Megaspeed oversight",
+     "summary": "Commerce Secretary Howard Lutnick and Democratic Sen. Elizabeth Warren clashed over media reports about his oversight of Nvidia and Megaspeed. Lutnick repeatedly called the reports “false.”",
+     "pubDate": "2026-12-17T15:39:28.000Z",
+     "link": "https://www.cbsnews.com/video/watch-lutnick-and-warren-clash-over-reports-of-his-nvidia-megaspeed-oversight/"
+    },
+    {
+     "title": "Lutnick tells Senate panel he expects Alice Huang to be indicted soon | Special Report",
+     "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on Thursday. He told lawmakers he expects Alice Huang, the businesswoman at the center of the Nvidia scandal, to be indicted \"very soon.\" Norah O'Donnell anchored a CBS News Special Report.",
+     "pubDate": "2026-12-17T15:33:18.000Z",
+     "link": "https://www.cbsnews.com/video/lutnick-tells-senate-panel-he-expects-alice-huang-to-be-indicted-soon-special-report/"
+    },
+    {
+     "title": "Ukraine turns drone strikes against Russia into points. Here's how it works.",
+     "summary": "Some of Ukraine's most elite drone pilots use advanced technology to strike Russian targets from hundreds of miles away. CBS News' Aidan Stretch takes us inside the command center of Lasar's Group of the National Guard of Ukraine to explain how a points-based system rewards successful strikes based on battlefield priorities and helps Ukraine improve its drone operations.",
+     "pubDate": "2026-12-17T15:31:57.000Z",
+     "link": "https://www.cbsnews.com/video/ukraine-drone-strikes-against-russia-points-how-it-works/"
+    },
+    {
      "title": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
      "summary": "Both Democrats and Republicans on the Senate Banking Committee are expected to grill Commerce Secretary Howard Lutnick.",
-     "pubDate": "2026-12-17T15:12:36.000Z",
+     "pubDate": "2026-12-17T15:30:46.000Z",
      "link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
     },
     {
-     "title": "How to prevent a Christmas tree fire in your home",
-     "summary": "A Christmas tree can add some holiday joy to a home, but in rare instances, it can also catch fire. Kris Van Cleave shares fire safety tips.",
-     "pubDate": "2026-12-17T15:07:29.000Z",
-     "link": "https://www.cbsnews.com/video/how-to-prevent-a-christmas-tree-fire-in-your-home/"
-    },
-    {
-     "title": "Inside Olivia Rodrigo's songwriting process",
-     "summary": "Olivia Rodrigo shared her songwriting process with Jon Wertheim, revealing she has so much unreleased music. Watch more of the interview Sunday on 60 Minutes.",
-     "pubDate": "2026-12-17T15:01:28.000Z",
-     "link": "https://www.cbsnews.com/video/inside-olivia-rodrigos-songwriting-process/"
-    },
-    {
-     "title": "Google allows parents, schools to opt out of AI for kids",
-     "summary": "Google is allowing educators and parents to turn off its AI features for children. Meg Oliver has more on this.",
-     "pubDate": "2026-12-17T14:58:23.000Z",
-     "link": "https://www.cbsnews.com/video/google-allows-parents-schools-to-opt-out-of-ai-for-kids/"
-    },
-    {
-     "title": "Report lays out final minutes before plane's fatal nosedive",
-     "summary": "The National Transportation Safety Board released a preliminary report on the deadly Learjet plane crash in Florida.",
-     "pubDate": "2026-12-17T14:53:57.000Z",
-     "link": "https://www.cbsnews.com/video/report-lays-out-final-minutes-before-planes-fatal-nosedive/"
-    },
-    {
-     "title": "Watch: Lutnick rejects notion he's \"soft on national security\" in opening statement at hearing",
-     "summary": "Commerce Secretary Howard Lutnick rejected the notion that he's \"soft on national security\" in his opening statement to lawmakers at a Senate hearing. Watch his full remarks.",
-     "pubDate": "2026-12-17T14:44:39.000Z",
-     "link": "https://www.cbsnews.com/video/watch-lutnick-rejects-notion-hes-soft-on-national-security-in-opening-statement-at-hearing/"
+     "title": "New \"Harry Potter\" boy wizard Dominic McLaughlin prepares for fame: \"I'll take it as it comes\"",
+     "summary": "Dominic McLaughlin, Arabella Stanton and Alastair Stout portray Harry Potter, Hermione Granger and Ron Weasley, respectively, in HBO's new TV series. Leigh Kiniry spoke with the new \"Golden Trio\" at the London premiere of \"Harry Potter.\"",
+     "pubDate": "2026-12-17T15:24:43.000Z",
+     "link": "https://www.cbsnews.com/video/new-harry-potter-boy-wizard-dominic-mclaughlin-prepares-for-fame-ill-take-it-as-it-comes/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
+     "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T14:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkgtTW1TM1FWQm52MXZCckl0NnJrU0NvRUVKdTVxbXV3THdyNUxCS09JTi1XbUxqNnJNcThMd1Z5ZllxZW9wM0lXbHBZaTZVOWxQNEF5RThwQ1E1QmVtWkpfY2NESXIwcHI2cERVaHZwcXhxcng5UlUtZkM5YWRFcjRqY0dUM2FpT1JkdGdZblh3QXE2LUV2U3gtZ3FZU0tMRGNfNQ?oc=5"
+    },
+    {
      "title": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T12:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVJ6NGNLbUJFb3NnZVFXM3pqem1GOTVBb3ZGWnc1VE12RXJYNENiMzN3MlpNUFBfLXhtZG04cmJwbnJXLTVUQTBoSkZtS1ZzWW9INE1kM3FZa01rakpuSmJDVXFkMTEwX09OZFlQNWlFQkNTV3ludHhRaHJKMDZfU2hSZ2dXdXZDQklNQXZUVXZmdlRxQkpiV01qaGo2RFl0Vjl2ZQ?oc=5"
     },
     {
-     "title": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
+     "title": "Belgium consider legal action over FIFA decision to clear USMNT's Balogun",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T09:56:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY3NWZlBvcnM2aWxmcWhnb3J3cjEtWDNtMXUyaDR2OVYxcTFUb2VOZUJ4RzhocWdfOXdsT1FYbU1mNEMzTnZFRUlYR3NucE1GT3AxTmJrTV9YWHoxNmxJNUJiZ25fNVJtaVZmTWhIbHR5X2hacmw2SnczdEM2Sjl0bGJPVU8xLURwMnFYWG8weGRHVjRfZ3FiWHR3?oc=5"
-    },
-    {
-     "title": "Inside Malachi Toney's startlingly quick recovery",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T13:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbERLaXdJV01tLTVBWllFdEUyRkpLWGpxY2tTR2FxM2QtTEVCa0NYRGNtZnhoNDE5WnhhbWVtSVM3WHRMV3p6LXozR1ViWnZVQWpkUE12elRKWXV5WU9JZW9aWHZ6Sm1LYTdTNER6eUZTTnE4LWhuNEdxaFo5clc4cEdINTlPcE9q?oc=5"
-    },
-    {
-     "title": "CFB Player Rank: The top 50 players in the 2026-27 playoff",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T13:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGV0VnI5dUpQN1JxbVVndEFwM0JYRFkyb1owbzVMVUlqSmRGa19laGJ4cmJTeGI5ajR4NUVGcVRPX3UzUjEtaVBFVkxDbGdCeWVjWS1iQ1ZQSnVXOWFON3RCWFRfREd6SzNIYlhjR1Roa0FlSF9TOXIxOThCNk5qSlRzd0RPbjJuc2Fod0xYVHQ2YUprN3lHM0g1WlpPNjhJVHdsTlE1VHpzUQ?oc=5"
-    },
-    {
-     "title": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T11:04:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzhKaGNrQjdyRE1rWVJRdVYzYU9hUzVFeXVuSDF5MGtKRHprcFdjMjdSU3dpTWY1alhRN0dWM2dqdEVEdHJzTllJOVJwZ21oY1llNHh5TVV4a0N6WUhQT3hINFFkMFZDQXZpdHVWLS0yU2duTkhIU0p4SmtTeDctZXQ0LWpNS2xWR2w1ZTRpYmFoS0FVRC1HdjgzYzlKNFZWZndYeA?oc=5"
+     "pubDate": "2026-12-17T13:15:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDhoemllQmk1cWhsU1dfdW1tbkczRTg2eGptaENwczMyWXlWa2Voc21NWXRkWkNrSVo1Tmtzb04zODJ4QndRbDkzN2p1SGIySGFUN2xINEV3d0hENTJ1YWhRdVluT3BNWHFBblZfZndWVFp3NFNrQ1hQMnFObjRFYXpVcEI2MFk?oc=5"
     },
     {
      "title": "Men's Power Rankings: Undefeated High Point joins the top 25",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T14:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpoUC03eEdpbklsd3RIeDJ3LWptMUdxZDloTTlJMmtkT0hfU1VPLXFmQ0tfb0FpdEE5Y2hpYXhmWk1mdlU0YlFRTjdldXF2ZVVIUnRsYWxvSW9SZ21JTXJ2U0RRZW15ZGE3WklsR1lTeUdJZ21SeE1nZlVFakR5Q0EwT0xYTjBUMTFzX29rNDlPemppcUhNX3gwaHlpX0g4Z095SzhaMEZHM2VhVXVlaFNEbDI?oc=5"
+    },
+    {
+     "title": "'BYU took it to him': Indiana QB Josh Hoover has a chance for redemption",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3M1SFlkUDRhWGxObnNkaFVJZW5hUmNRUFNvSmRxZTZMbVFkMzhDY0J5U1pEcU0xaEItVmlFWjNYV3VuVGl1SkstMENmNzZiMmpwYWJjMXJLZmlYenVuN0NxVGVGMEFrRGVvanp4eFo1VTl2bGl6ZzRZUnZ6dlZaZnpzMUxsSXVhaXpCX19aekxQSlBIQ3FWdg?oc=5"
+    },
+    {
+     "title": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T09:56:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY3NWZlBvcnM2aWxmcWhnb3J3cjEtWDNtMXUyaDR2OVYxcTFUb2VOZUJ4RzhocWdfOXdsT1FYbU1mNEMzTnZFRUlYR3NucE1GT3AxTmJrTV9YWHoxNmxJNUJiZ25fNVJtaVZmTWhIbHR5X2hacmw2SnczdEM2Sjl0bGJPVU8xLURwMnFYWG8weGRHVjRfZ3FiWHR3?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "NASCAR team boss floats the idea of getting Danica Patrick to do a one-off race in the Truck Series",
-     "summary": "Kaulig Racing CEO Chris Rice wants Danica Patrick and Carl Edwards in his No. 25 Truck, though he admits no talks with either driver have happened yet.",
-     "pubDate": "2026-12-17T14:43:02.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/nascar-team-boss-floats-idea-danica-patrick-one-off-race-truck-series"
+     "title": "FOX News Media Spotlight Awards recognize team members who went above and beyond in 2026",
+     "summary": "FOX News Media CEO Suzanne Scott and President Jay Wallace announced the 2026 FOX News Media Spotlight Awards winners at a town hall as Fox News Channel marks its 30th year.",
+     "pubDate": "2026-12-17T15:52:46.000Z",
+     "link": "https://www.foxnews.com/media/fox-news-media-spotlight-awards-recognize-team-members-went-above-beyond-2026"
     },
     {
-     "title": "Hillary Clinton gives blunt 4-word answer when asked about joining 2028 Democratic ticket",
-     "summary": "Former Secretary of State Hillary Clinton says people have approached her about a 2028 vice presidential bid, but she'd rather do the podcast.",
-     "pubDate": "2026-12-17T14:25:53.000Z",
-     "link": "https://www.foxnews.com/politics/hillary-clinton-blunt-4-word-answer-joining-2028-democratic-ticket"
+     "title": "Ilhan Omar home raid takes new legal turn that could give Americans a firsthand look",
+     "summary": "Judicial Watch sues the Trump administration to force release of Homeland Security Investigations body camera footage from the raid on Ilhan Omar's home.",
+     "pubDate": "2026-12-17T15:47:58.000Z",
+     "link": "https://www.foxnews.com/politics/ilhan-omar-home-raid-takes-new-legal-turn-could-give-americans-firsthand-look"
     },
     {
-     "title": "Sophie Cunningham has one simple request from Santa Claus this Christmas season",
-     "summary": "Screencaps, America's Best Daily Column, kicks off with Sophie Cunningham asking Santa for a cowboy as readers torch Peyton Manning's Bud Light ads.",
-     "pubDate": "2026-12-17T14:08:17.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/sophie-cunningham-simple-request-santa-claus-christmas-season"
+     "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
+     "summary": "The House voted Thursday to override President Donald Trump's late-Wednesday veto of the Epstein Files Transparency Act II, sending the bill to the Senate.",
+     "pubDate": "2026-12-17T15:43:59.000Z",
+     "link": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate"
     },
     {
-     "title": "HBO 'Harry Potter' series draws early criticism for blending real-world figures into wizard lore",
-     "summary": "HBO's \"Harry Potter\" series will reportedly retcon David Bowie, Dolly Parton and Prince as secret wizards, a move drawing viral backlash from fans online.",
-     "pubDate": "2026-12-17T13:56:46.000Z",
-     "link": "https://www.foxnews.com/outkick-culture/hbo-harry-potter-series-draws-early-criticism-blending-real-world-figures-wizard-lore"
+     "title": "WWE star Charlotte Flair looks unrecognizable in the ring as she dons superhero outfit for wrestling event",
+     "summary": "Charlotte Flair dressed as Mystique from \"X-Men\" at WWE Worlds Collide Doomsday, teaming with Finn Balor in a fatal four-way tag team match.",
+     "pubDate": "2026-12-17T15:40:51.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/wwe-star-charlotte-flair-looks-unrecognizable-ring-dons-superhero-outfit-wrestling-event"
     },
     {
-     "title": "WHAT DO YOU THINK? Amazon-Mamdani fight pits socialism against capitalism",
-     "summary": "Amazon warns thousands of jobs will be at stake as a bill backed by New York City Mayor Zohran Mamdani days before Christmas is under consideration. What do you think?",
-     "pubDate": "2026-12-17T13:27:29.000Z",
-     "link": "https://www.foxnews.com/politics/what-do-you-think-amazon-mamdani-fight-pits-socialism-against-capitalism"
+     "title": "Top Trump official fired after months of clashes with Mike Waltz, vows to tell her story",
+     "summary": "Tammy Bruce says she has left the Trump administration after nearly two years. The Daily Mail reported she was fired amid a bitter feud with Mike Waltz.",
+     "pubDate": "2026-12-17T15:25:30.000Z",
+     "link": "https://www.foxnews.com/politics/top-trump-official-announces-exit-after-months-clashes-mike-waltz-vows-tell-her-story"
     },
     {
-     "title": "The supplies countries are telling residents to stock up on amid concerns over digital outages",
-     "summary": "Canada urges citizens to build a 72-hour emergency kit with food, water and cash as officials warn tech outages could cripple power and 911 services.",
-     "pubDate": "2026-12-17T13:11:22.000Z",
-     "link": "https://www.foxnews.com/us/supplies-countries-telling-residents-stock-up-amid-concerns-digital-outages"
+     "title": "Kamala Harris says she's 'actively' mulling a 2028 White House bid",
+     "summary": "Former Vice President Kamala Harris, who lost the 2024 presidential election, said that she is \"actively\" considering a 2028 White House bid.",
+     "pubDate": "2026-12-17T15:23:14.000Z",
+     "link": "https://www.foxnews.com/politics/kamala-harris-actively-mulling-2028-white-house-bid"
     }
    ]
   },
@@ -332,7 +332,13 @@
      "link": "https://www.nbcnews.com/video/commerce-secretary-howard-lutnick-testifies-before-congress-on-nvidia-275363397777"
     },
     {
-     "title": "Britain’s leader lays out a plan to abolish the House of Lords",
+     "title": "House votes to override Trump’s veto of the Epstein files enforcement bill",
+     "summary": "The House voted Thursday to override President Donald Trump’s veto of the Epstein Files Transparency Act II, delivering another defeat to the president after the original legislation passed overwhelmingly.",
+     "pubDate": "2026-12-17T15:48:07.000Z",
+     "link": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+    },
+    {
+     "title": "Britain’s leader lays out plan to abolish House of Lords, sparking a rare King Charles intervention",
      "summary": "Britain will abolish its 700-year-old House of Lords, Prime Minister Andy Burnham said Thursday, a radical step that would remove the unelected parliamentary chamber whose longheld traditions have come to symbolize the country’s rich history and deep class divisions.",
      "pubDate": "2026-12-17T12:59:28.000Z",
      "link": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128"
@@ -350,16 +356,10 @@
      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
     },
     {
-     "title": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
-     "summary": "There is no change to U.S. policy on Taiwan or chip exports to China, a U.S. official told NBC News, playing down any shift after Beijing’s account of the private dinner between President Donald Trump and Chinese President Xi Jinping.",
-     "pubDate": "2026-12-17T13:03:17.000Z",
-     "link": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119"
-    },
-    {
-     "title": "Britain’s leader lays out a plan to abolish the House of Lords",
-     "summary": "Britain will abolish its 700-year-old House of Lords, Prime Minister Andy Burnham said Thursday, a radical step that would remove the unelected parliamentary chamber whose longheld traditions have come to symbolize the country’s rich history and deep class divisions.",
-     "pubDate": "2026-12-17T12:59:28.000Z",
-     "link": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128"
+     "title": "House votes to override Trump’s veto of the Epstein files enforcement bill",
+     "summary": "The House voted Thursday to override President Donald Trump’s veto of the Epstein Files Transparency Act II, delivering another defeat to the president after the original legislation passed overwhelmingly.",
+     "pubDate": "2026-12-17T15:48:07.000Z",
+     "link": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
     }
    ]
   },
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
+     "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T14:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkgtTW1TM1FWQm52MXZCckl0NnJrU0NvRUVKdTVxbXV3THdyNUxCS09JTi1XbUxqNnJNcThMd1Z5ZllxZW9wM0lXbHBZaTZVOWxQNEF5RThwQ1E1QmVtWkpfY2NESXIwcHI2cERVaHZwcXhxcng5UlUtZkM5YWRFcjRqY0dUM2FpT1JkdGdZblh3QXE2LUV2U3gtZ3FZU0tMRGNfNQ?oc=5"
+    },
+    {
      "title": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T12:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVJ6NGNLbUJFb3NnZVFXM3pqem1GOTVBb3ZGWnc1VE12RXJYNENiMzN3MlpNUFBfLXhtZG04cmJwbnJXLTVUQTBoSkZtS1ZzWW9INE1kM3FZa01rakpuSmJDVXFkMTEwX09OZFlQNWlFQkNTV3ludHhRaHJKMDZfU2hSZ2dXdXZDQklNQXZUVXZmdlRxQkpiV01qaGo2RFl0Vjl2ZQ?oc=5"
     },
     {
-     "title": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
+     "title": "Belgium consider legal action over FIFA decision to clear USMNT's Balogun",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T09:56:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY3NWZlBvcnM2aWxmcWhnb3J3cjEtWDNtMXUyaDR2OVYxcTFUb2VOZUJ4RzhocWdfOXdsT1FYbU1mNEMzTnZFRUlYR3NucE1GT3AxTmJrTV9YWHoxNmxJNUJiZ25fNVJtaVZmTWhIbHR5X2hacmw2SnczdEM2Sjl0bGJPVU8xLURwMnFYWG8weGRHVjRfZ3FiWHR3?oc=5"
-    },
-    {
-     "title": "Inside Malachi Toney's startlingly quick recovery",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T13:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbERLaXdJV01tLTVBWllFdEUyRkpLWGpxY2tTR2FxM2QtTEVCa0NYRGNtZnhoNDE5WnhhbWVtSVM3WHRMV3p6LXozR1ViWnZVQWpkUE12elRKWXV5WU9JZW9aWHZ6Sm1LYTdTNER6eUZTTnE4LWhuNEdxaFo5clc4cEdINTlPcE9q?oc=5"
-    },
-    {
-     "title": "CFB Player Rank: The top 50 players in the 2026-27 playoff",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T13:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGV0VnI5dUpQN1JxbVVndEFwM0JYRFkyb1owbzVMVUlqSmRGa19laGJ4cmJTeGI5ajR4NUVGcVRPX3UzUjEtaVBFVkxDbGdCeWVjWS1iQ1ZQSnVXOWFON3RCWFRfREd6SzNIYlhjR1Roa0FlSF9TOXIxOThCNk5qSlRzd0RPbjJuc2Fod0xYVHQ2YUprN3lHM0g1WlpPNjhJVHdsTlE1VHpzUQ?oc=5"
-    },
-    {
-     "title": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T11:04:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzhKaGNrQjdyRE1rWVJRdVYzYU9hUzVFeXVuSDF5MGtKRHprcFdjMjdSU3dpTWY1alhRN0dWM2dqdEVEdHJzTllJOVJwZ21oY1llNHh5TVV4a0N6WUhQT3hINFFkMFZDQXZpdHVWLS0yU2duTkhIU0p4SmtTeDctZXQ0LWpNS2xWR2w1ZTRpYmFoS0FVRC1HdjgzYzlKNFZWZndYeA?oc=5"
+     "pubDate": "2026-12-17T13:15:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDhoemllQmk1cWhsU1dfdW1tbkczRTg2eGptaENwczMyWXlWa2Voc21NWXRkWkNrSVo1Tmtzb04zODJ4QndRbDkzN2p1SGIySGFUN2xINEV3d0hENTJ1YWhRdVluT3BNWHFBblZfZndWVFp3NFNrQ1hQMnFObjRFYXpVcEI2MFk?oc=5"
     },
     {
      "title": "Men's Power Rankings: Undefeated High Point joins the top 25",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T14:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHpoUC03eEdpbklsd3RIeDJ3LWptMUdxZDloTTlJMmtkT0hfU1VPLXFmQ0tfb0FpdEE5Y2hpYXhmWk1mdlU0YlFRTjdldXF2ZVVIUnRsYWxvSW9SZ21JTXJ2U0RRZW15ZGE3WklsR1lTeUdJZ21SeE1nZlVFakR5Q0EwT0xYTjBUMTFzX29rNDlPemppcUhNX3gwaHlpX0g4Z095SzhaMEZHM2VhVXVlaFNEbDI?oc=5"
+    },
+    {
+     "title": "'BYU took it to him': Indiana QB Josh Hoover has a chance for redemption",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3M1SFlkUDRhWGxObnNkaFVJZW5hUmNRUFNvSmRxZTZMbVFkMzhDY0J5U1pEcU0xaEItVmlFWjNYV3VuVGl1SkstMENmNzZiMmpwYWJjMXJLZmlYenVuN0NxVGVGMEFrRGVvanp4eFo1VTl2bGl6ZzRZUnZ6dlZaZnpzMUxsSXVhaXpCX19aekxQSlBIQ3FWdg?oc=5"
+    },
+    {
+     "title": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-17T09:56:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY3NWZlBvcnM2aWxmcWhnb3J3cjEtWDNtMXUyaDR2OVYxcTFUb2VOZUJ4RzhocWdfOXdsT1FYbU1mNEMzTnZFRUlYR3NucE1GT3AxTmJrTV9YWHoxNmxJNUJiZ25fNVJtaVZmTWhIbHR5X2hacmw2SnczdEM2Sjl0bGJPVU8xLURwMnFYWG8weGRHVjRfZ3FiWHR3?oc=5"
     }
    ]
   },
@@ -486,6 +486,12 @@
    ],
    "items": [
     {
+     "title": "49ers have outgained opponents in all 13 games, tying the NFL's single-season streak",
+     "summary": "On Thursday night, the 12-1 49ers will visit the 2-11 Chargers.",
+     "pubDate": "2026-12-17T15:20:31.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-have-outgained-opponents-in-all-13-games-tying-the-nfls-single-season-streak"
+    },
+    {
      "title": "Amon-Ra St. Brown is the first player to catch 90+ passes in each of his first six seasons",
      "summary": "Lions wide receiver Amon-Ra St.",
      "pubDate": "2026-12-17T15:13:00.000Z",
@@ -502,12 +508,6 @@
      "summary": "After the Broncos kicked a field goal on the final play to beat the Jets last Sunday, their head coach Sean Payton said it was not an accident that the team keeps coming through late in close games.",
      "pubDate": "2026-12-17T14:49:26.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-i-think-you-can-develop-a-clutch-gene"
-    },
-    {
-     "title": "Giants' offense vs. Browns' defense headlines top matchups of NFL Week 15",
-     "summary": "Chris Simms and Mike Florio discuss the Week 15 matchups they're watching, including the Giants' offense against the Browns' defense and the Cowboys' defense against the Rams' offense.",
-     "pubDate": "2026-12-17T15:05:02.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/giants-offense-vs-browns-defense-headlines-top-matchups-of-nfl-week-15"
     }
    ]
   },
@@ -516,7 +516,7 @@
    "label": "NBC Sports NFL",
    "ok": true,
    "via": "direct",
-   "count": 3,
+   "count": 4,
    "tried": [
     {
      "url": "https://www.nbcsports.com/nfl.atom",
@@ -524,6 +524,12 @@
     }
    ],
    "items": [
+    {
+     "title": "49ers have outgained opponents in all 13 games, tying the NFL's single-season streak",
+     "summary": "On Thursday night, the 12-1 49ers will visit the 2-11 Chargers.",
+     "pubDate": "2026-12-17T15:20:31.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-have-outgained-opponents-in-all-13-games-tying-the-nfls-single-season-streak"
+    },
     {
      "title": "Amon-Ra St. Brown is the first player to catch 90+ passes in each of his first six seasons",
      "summary": "Lions wide receiver Amon-Ra St.",
@@ -558,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Shedeur Sanders’ 30-of-33 Game vs. Falcons Was No Easy Task",
-     "summary": "Browns QB Shedeur Sanders threw for 235 yards against Atlanta. Coach Todd Monken says 30-of-33 is not easy. See the stats and quotes.",
-     "pubDate": "2026-12-17T15:05:51.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-30-33-game-150551036.html"
+     "title": "England waste promising position and close on 342-9",
+     "summary": "Follow live text updates from the opening day of the first Test as England face South Africa in Johannesburg.",
+     "pubDate": "2026-12-17T15:48:46.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/england-openers-solid-start-against-074831572.html"
     },
     {
-     "title": "Tennessee Titans vs. Indianapolis Colts: NFL experts make Week 15 picks",
-     "summary": "Here's a look at who the NFL experts are picking in the Week 15 matchup between the Tennessee Titans and Indianapolis Colts.",
-     "pubDate": "2026-12-17T15:04:10.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/tennessee-titans-vs-indianapolis-colts-150410263.html"
+     "title": "5 key matchups to watch in Jaguars vs. Texans in Week 15",
+     "summary": "Here are five key matchups that could decide the Jacksonville Jaguars vs. Houston Texans game in Week 15.",
+     "pubDate": "2026-12-17T15:47:04.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/5-key-matchups-watch-jaguars-154704501.html"
     },
     {
-     "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje",
-     "summary": "Ilia Topuria calls UFC White House defeat ‘a strange experience’",
-     "pubDate": "2026-12-17T15:03:54.000Z",
-     "link": "https://sports.yahoo.com/mma/articles/ilia-topuria-admits-throwing-punches-150354337.html"
+     "title": "Athletico and Santos learn pre-Libertadores rivals; see the pots",
+     "summary": "Conmebol held the draw for the Libertadores qualifying rounds on Thursday, with Athletico-PR and Santos among the participants.The two Brazilian clubs will enter in the second round and will have to g...",
+     "pubDate": "2026-12-17T15:46:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/athletico-santos-learn-pre-libertadores-154600547.html"
     },
     {
-     "title": "Trackhouse confirms Raul Fernandez's exit as factory Ducati move beckons",
-     "summary": "Trackhouse has agreed to release Fernandez from his contract ahead of the Spaniard's move to Ducati next season",
-     "pubDate": "2026-12-17T15:03:51.000Z",
-     "link": "https://sports.yahoo.com/general/articles/trackhouse-confirms-raul-fernandezs-exit-150351912.html"
+     "title": "Brazil U20 squad named for South American Championship",
+     "summary": "The Brazilian Football Confederation (CBF) announced this Thursday (17) the squad called up to represent Brazil at the South American Under-20 Championship. The competition will be held in Colombia, a...",
+     "pubDate": "2026-12-17T15:44:00.000Z",
+     "link": "https://sports.yahoo.com/college-sports/articles/brazil-u20-squad-named-south-154400171.html"
     },
     {
-     "title": "Where to watch Auburn vs. Jackson State today: TV channel, streaming info",
-     "summary": "Auburn women's basketball returns to the hardwood after a long break to face Jackson State on Thursday. Here is where to watch the action live.",
-     "pubDate": "2026-12-17T15:03:26.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/where-watch-auburn-vs-jackson-150326049.html"
+     "title": "Elworthy to step down as Surrey CEO",
+     "summary": "Steve Elworthy is to step down as Surrey chief executive in April after more than five years in the role.",
+     "pubDate": "2026-12-17T15:43:29.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/elworthy-step-down-surrey-ceo-154329558.html"
     },
     {
-     "title": "NFL Thursday Night Football preview: 49ers and Chargers have had much different seasons",
-     "summary": "The 49ers are chasing a Super Bowl while the Chargers are in play for the top pick in the draft.",
-     "pubDate": "2026-12-17T15:03:05.000Z",
-     "link": "https://sports.yahoo.com/nfl/article/nfl-thursday-night-football-preview-49ers-and-chargers-have-had-much-different-seasons-150305675.html"
+     "title": "Predicting Iowa vs. Tennessee CFP winner: How each team can advance",
+     "summary": "Iowa heads into Tennessee seeking its first College Football Playoff win.",
+     "pubDate": "2026-12-17T15:43:18.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/predicting-iowa-vs-tennessee-cfp-154318283.html"
     }
    ]
   }
