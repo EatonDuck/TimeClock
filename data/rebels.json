@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-18T07:12:34.134Z",
+ "generatedAt": "2026-12-18T13:53:11.732Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Rebels Cap UNLV Invitational With Four Individual Wins",
+   "slug": "swimming-diving-rebels-cap-unlv-invitational-with-four-individual-wins",
+   "url": "https://unlvrebels.com/news/2026/12/18/swimming-diving-rebels-cap-unlv-invitational-with-four-individual-wins",
+   "publishedAt": "2026-12-18T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "GAME 13: Rebels Returning To Islands For Sheraton Hawai'i Bowl",
    "slug": "football-game-13-rebels-returning-to-islands-for-sheraton-hawai-i-bowl",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Rebels Collect Four Solo Victories on Day Three Of UNLV Invitational",
+   "title": "Rebels Collect Four Solo Victories on Day Three Of UNLV Invitational, published December 16, 2026",
    "slug": "swimming-diving-rebels-collect-four-solo-victories-on-day-three-of-unlv-invitational",
    "url": "https://unlvrebels.com/news/2026/12/16/swimming-diving-rebels-collect-four-solo-victories-on-day-three-of-unlv-invitational",
    "publishedAt": "2026-12-16T20:00:00.000Z",
@@ -100,20 +107,6 @@
    "slug": "swimming-diving-rebels-set-to-host-unlv-invitational",
    "url": "https://unlvrebels.com/news/2026/12/13/swimming-diving-rebels-set-to-host-unlv-invitational",
    "publishedAt": "2026-12-13T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "Washington State Defeats Runnin' Rebels 72-66 At Jack Jones Classic, published December 12, 2026",
-   "slug": "mens-basketball-washington-state-defeats-runnin-rebels-72-66-at-jack-jones-classic",
-   "url": "https://unlvrebels.com/news/2026/12/12/mens-basketball-washington-state-defeats-runnin-rebels-72-66-at-jack-jones-classic",
-   "publishedAt": "2026-12-12T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "Kacey Bingham Steps Down As UNLV Women's Soccer Coach, published December 12, 2026",
-   "slug": "kacey-bingham-steps-down-as-unlv-womens-soccer-coach",
-   "url": "https://unlvrebels.com/news/2026/12/12/kacey-bingham-steps-down-as-unlv-womens-soccer-coach",
-   "publishedAt": "2026-12-12T20:00:00.000Z",
    "precise": false
   }
  ]
