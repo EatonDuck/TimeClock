@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-18T13:53:11.732Z",
+ "generatedAt": "2026-12-18T22:26:42.126Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Austin Rios Elevated To UNLV Women's Soccer Interim Head Coach",
+   "slug": "austin-rios-elevated-to-unlv-womens-soccer-interim-head-coach",
+   "url": "https://unlvrebels.com/news/2026/12/18/austin-rios-elevated-to-unlv-womens-soccer-interim-head-coach",
+   "publishedAt": "2026-12-18T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Rebels Cap UNLV Invitational With Four Individual Wins",
    "slug": "swimming-diving-rebels-cap-unlv-invitational-with-four-individual-wins",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Lady Rebels Rally Past Washington State, 72-70, On The Road",
+   "title": "Lady Rebels Rally Past Washington State, 72-70, On The Road, published December 17, 2026",
    "slug": "womens-basketball-lady-rebels-rally-past-washington-state-72-70-on-the-road",
    "url": "https://unlvrebels.com/news/2026/12/17/womens-basketball-lady-rebels-rally-past-washington-state-72-70-on-the-road",
    "publishedAt": "2026-12-17T20:00:00.000Z",
