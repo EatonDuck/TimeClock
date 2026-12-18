@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T01:39:40.368Z",
+ "generatedAt": "2026-12-18T07:12:45.033Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "1 suspect in fatal NYC subway beating of chef ordered released from custody",
-     "summary": "One of three teenage suspects arrested and charged in connection with the New York City subway beating death of Jie Cia \"Jacky\" Liang appeared in family court Thursday.",
-     "pubDate": "2026-12-18T00:16:01.000Z",
-     "link": "https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915"
+     "title": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
+     "summary": "Former Theranos CEO Elizabeth Holmes is asking for her fraud conviction and prison sentence to be vacated, according to a motion filed by her attorney on Thursday.",
+     "pubDate": "2026-12-18T03:11:43.000Z",
+     "link": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Multiple systems offline at State Department amid cybersecurity concerns: Official",
-     "summary": "The State Department has taken some of its systems offline following concerns about a potential data breach, according to an official familiar with the matter.",
-     "pubDate": "2026-12-17T22:39:17.000Z",
-     "link": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113"
+     "title": "DC sues to block last-minute push to approve Trump projects before new Congress",
+     "summary": "The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.",
+     "pubDate": "2026-12-18T03:30:36.000Z",
+     "link": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733"
     },
     {
-     "title": "WATCH: Holiday season is ripe for scams",
-     "summary": "Amid warm wishes and holiday cheer, fraud experts are warning consumers to watch out for scams this December.",
-     "pubDate": "2026-12-18T00:53:04.000Z",
-     "link": "https://abcnews.com/video/139023667/"
+     "title": "Major last-mile shipper abruptly suspends US shipments amid holiday peak",
+     "summary": "A last-mile shipping company called UniUni has temporarily suspended new U.S. shipments until further notice, according to a notice to retailers.",
+     "pubDate": "2026-12-18T02:24:37.000Z",
+     "link": "https://abcnews.com/US/major-mile-shipper-abruptly-suspends-us-shipments-amid/story?id=139024627"
     },
     {
      "title": "WATCH: Passenger jet nearly collides with van on runway in Australia",
@@ -66,10 +66,28 @@
    ],
    "items": [
     {
+     "title": "Man made up story of attack by Black assailant to hide college graduation lie",
+     "summary": "Police in Alabama believe a man fabricated a story about being attacked by a Black assailant to avoid telling his family he wasn't graduating from college",
+     "pubDate": "2026-12-18T01:40:51.000Z",
+     "link": "https://abcnews.com/US/wireStory/police-man-made-story-attack-black-assailant-hide-139022929"
+    },
+    {
+     "title": "House approves short-term extension of divisive national security surveillance measure",
+     "summary": "The Republican-controlled House has approved a short-term reauthorization of a divisive national security surveillance tool that the United States has relied on to prevent terrorism and catch spies",
+     "pubDate": "2026-12-17T08:02:16.000Z",
+     "link": "https://abcnews.com/US/wireStory/house-approves-short-term-extension-divisive-national-security-138994398"
+    },
+    {
      "title": "School districts and school boards sue to block rules for federal school choice tax credit",
      "summary": "The National School Boards Association and school districts in New Hampshire and Kansas have filed a lawsuit to block temporary rules for the first national school choice scholarship program",
      "pubDate": "2026-12-17T20:49:38.000Z",
      "link": "https://abcnews.com/US/wireStory/school-districts-school-boards-sue-block-rules-federal-139019054"
+    },
+    {
+     "title": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free",
+     "summary": "An Oklahoma man who reached the brink of execution three times over a 1997 motel killing is set to learn whether he’ll return to prison or walk out of court a fully free man",
+     "pubDate": "2026-12-17T11:14:22.000Z",
+     "link": "https://abcnews.com/US/wireStory/oklahoma-man-meals-death-row-back-court-hopes-138996272"
     },
     {
      "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
@@ -82,24 +100,6 @@
      "summary": "The number of Americans filing for unemployment benefits tumbled to a 2026 low last week as layoffs remain rare",
      "pubDate": "2026-12-17T14:34:35.000Z",
      "link": "https://abcnews.com/US/wireStory/us-applications-jobless-benefits-fall-181000-matching-2026-139002252"
-    },
-    {
-     "title": "Owner of Massachusetts assisted-living company indicted over fire that killed 10",
-     "summary": "An assisted-living company and its owner have been indicted on manslaughter charges nearly a year and a half after a fire at a center in Massachusetts killed 10 residents and injured dozens of others",
-     "pubDate": "2026-12-17T07:39:17.000Z",
-     "link": "https://abcnews.com/US/wireStory/owner-massachusetts-assisted-living-company-indicted-fire-killed-138995384"
-    },
-    {
-     "title": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
-     "summary": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
-     "pubDate": "2026-12-17T03:49:13.000Z",
-     "link": "https://abcnews.com/US/wireStory/aviation-safety-reform-bill-based-dc-midair-collision-138994558"
-    },
-    {
-     "title": "House approves short-term extension of divisive national security surveillance measure",
-     "summary": "The Republican-controlled House has approved a short-term reauthorization of a divisive national security surveillance tool that the United States has relied on to prevent terrorism and catch spies",
-     "pubDate": "2026-12-17T08:02:16.000Z",
-     "link": "https://abcnews.com/US/wireStory/house-approves-short-term-extension-divisive-national-security-138994398"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "House and Senate override Trump's veto of bill to release more Epstein files",
-     "summary": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
-     "pubDate": "2026-12-18T01:38:41.000Z",
-     "link": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+     "title": "Officials to reboot investigation into deadly campsite shooting",
+     "summary": "State authorities indicated they would reboot their investigation into a shooting last month at a campsite in the Florida Panhandle that killed a 19-year-old college student.",
+     "pubDate": "2026-12-18T06:38:20.000Z",
+     "link": "https://www.cbsnews.com/news/florida-campsite-shooting-investigation-rebooted-carey-vinson/"
     },
     {
-     "title": "Snowplow driver helps save baby girl's life by plowing ahead of her ambulance",
-     "summary": "A snowplow driver for the state of Idaho cleared a 50-mile stretch to help an ambulance carrying a baby girl from one hospital to another for specialized care. Tony Dokoupil has the story about the man who doesn't consider himself a hero.",
-     "pubDate": "2026-12-18T01:32:03.000Z",
-     "link": "https://www.cbsnews.com/video/snowplow-driver-helps-save-baby-girls-life-plowing-ahead-ambulance/"
+     "title": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
+     "summary": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.",
+     "pubDate": "2026-12-18T04:38:45.000Z",
+     "link": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/"
     },
     {
-     "title": "A look back at the biggest environmental news of 2026",
-     "summary": "From deadly mudslides in Nepal to President Trump's deregulation efforts, 2026 brought major environmental news. Tracy Wholf, an environmental policy expert, joins \"The Daily Report\" to discuss.",
-     "pubDate": "2026-12-18T01:29:27.000Z",
-     "link": "https://www.cbsnews.com/video/a-look-back-at-the-biggest-environmental-news-of-2026/"
+     "title": "Plane reported missing in New Hampshire found abandoned in Canada",
+     "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
+     "pubDate": "2026-12-18T04:15:00.000Z",
+     "link": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/"
     },
     {
-     "title": "DOJ charges 5 in alleged corruption scheme to sell security clearances",
-     "summary": "The Department of Justice has charged five people, including two U.S. Navy employees, in an alleged scheme to sell access to security clearances. CBS News' Sarah Lynch reports.",
-     "pubDate": "2026-12-18T01:27:32.000Z",
-     "link": "https://www.cbsnews.com/video/doj-charges-5-in-alleged-corruption-scheme-to-sell-security-clearances/"
+     "title": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
+     "summary": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting.",
+     "pubDate": "2026-12-18T03:40:07.000Z",
+     "link": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/"
     },
     {
-     "title": "Report claims Nvidia scandal was \"years in the making,\" couldn't have happened without Trump",
-     "summary": "A new report from Wired sheds light on Nvidia's effort to court the Trump administration over the years and how it played into the company's current scandal. Paresh Dave, a senior writer at Wired, joins \"The Daily Report.\"",
-     "pubDate": "2026-12-18T01:24:51.000Z",
-     "link": "https://www.cbsnews.com/video/report-claims-nvidia-scandal-was-years-in-the-making-couldnt-have-happened-without-trump/"
+     "title": "USS George H.W. Bush's deployment extended amid Iran war",
+     "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S. officials said.",
+     "pubDate": "2026-12-18T02:44:00.000Z",
+     "link": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/"
     },
     {
-     "title": "Glimmer of hope after thieves stole toys from kids in Atlanta homeless shelters",
-     "summary": "A group in Atlanta has collected toys for kids in the city's homeless shelters. But this year, just before the gifts were given, thieves broke in and took everything. Mark Strassmann has the story as well as a glimmer of hope.",
-     "pubDate": "2026-12-18T01:22:58.000Z",
-     "link": "https://www.cbsnews.com/video/glimmer-hope-after-thieves-stole-toys-kids-atlanta-homeless-shelters/"
+     "title": "OC pastor charged with wire fraud for allegedly stealing millions of donations",
+     "summary": "Matthew Luis Wirgler, 55, allegedly solicited more than $3.3 million from congregants and other donors for church ministries but ended up using most of it on personal expenses, including rent, luxury vehicles and Las Vegas hotel rooms.",
+     "pubDate": "2026-12-18T01:52:00.000Z",
+     "link": "https://www.cbsnews.com/news/orange-county-pastor-federal-charges-wire-fraud-donations/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Grambling vs. Duke (Dec 17, 2026) Live Score",
+     "title": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T08:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VbHUtWkVPSTJPUFZWOFlvdnc2NlVCMTRUblI5OERyZy1IUHBqWkNTajNOaGF1OHRMTVdJWmYzR0N4R29GQU1fblZPNFJFaVNSa0RIRjZVeW01VjA3TTFldVhUM3QyaE5CS2Myc1I4QnA2d1lS?oc=5"
+     "pubDate": "2026-12-18T06:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDhWbUhNalpQcFJfUVRlekFaa0pmYkpEbnBDTU50N2w4aGpqeVVYMnpMUTk3SG5NckttdW43dzU1Sno1MUI2elBidnRwU0xzZFFLNzhyZzJFMTVoQ09kZ0N5aEUzVUlZUGdmWUI4N2VQTmxVU1NkMlVkWnlVZ2xFNjl5NkN6NFZqSUpPZzZoLWQ2Z3ZNTEVOSGZKZ3hlY044SE40?oc=5"
     },
     {
-     "title": "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
+     "title": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T22:32:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUk9sNWlLRkZsVGM1YmhIUzNMYzh5dzZiOEE4VlJVY1FoYVo2cEhVLS1yaUZQSDZPZXgwSDdOQmFjMU5HdXZ2aUM2ZGRnYlNtUmFzemNTcEVXdWZPQ01kZnJoMjl4SmJXMjk4V1E3a05oRTdIQl91TWpCRDduMC1oOXFacmxJQmpFYkNqb2h6X0NyTm1Ia3MweFdXTHU0Z2lqZmVkSDA4MUFSUS1yUlVMaQ?oc=5"
+     "pubDate": "2026-12-18T03:15:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWG5rUHFsUW5xODViWFpjUU9yWTRCckhoeXNyWExOTU5QRXJXeTdVbVRSZmktSTQ2Tk1tWWF0bFF6cnhfdnVrV1plbERiLV9Wdm9SWXhaOExCS3phakZlSVZUNHBySW13Xy1fWjl4LURYMURncE4yWndBa3lUelZ4blg0V21RYzZCSU1GVVJNZXdQbEhzSHFmcWVxVHhXRFZvQldadVJ1ZzVZdmM?oc=5"
+    },
+    {
+     "title": "UC Davis 83-58 Idaho State (Dec 17, 2026) Final Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T03:00:35.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FZUFQcDZvcHpVa0lsZ0ZsRHQ0TjBLbTJldnlDdWprQnNDSnNqeG5TcjEzVHpyU0w0ZkwwVWhVMFN6Ym8tU3hsanl4cU5wbVpKZzIxUkxXcTZfbGk0RUVkcUlLczJaS29TZHJsSXZ3QUs0QW5f?oc=5"
+    },
+    {
+     "title": "Bethune-Cookman vs. Iowa (Dec 17, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T02:05:42.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaSU1yS2ZMXzBwT0pKc0hXUVdURlZnQ2cxd095eWc1WG5YV1NSSERBV2kwS1RkNFhUSHNKQjFsQXNCOEItamlrNl9YblFQNUUxVXRHN2VXa3ZmOHFYLUp4QUE2WVRQXzktc1hVeXZiYVc5MmJr?oc=5"
+    },
+    {
+     "title": "Youngstown State QB Beau Brungard wins second straight Walter Payton Award",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T02:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbnpZYkN0eXMycmpRQ1I0UzdLb1ZWN1NVMG1GTi1VaG12cnFoSXE0ZHNWdGROQWVsRExVVHBLMld6SkU5TkJROFBLVmVhWFowTlk1TVZpM3JOVHZuampscGNjZW1UZU1Vbi1NOVI0ZE1ubDdhWlJVSll2bXZ4LTNERkZBRE83Smc4SlZwRXhZVm5zRlpDTmFyemJDblpqVWdPWWNfMXZUaDlBRHcxU0JDQw?oc=5"
     },
     {
      "title": "Lucas Mirtl, ex-agent of motocross stars Jett, Hunter Lawrence, found guilty",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T22:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONk94YVRObXg2a1JaR0ttNTExd0lmWmVDaHdGSDE5VEZwckd3UHAxZjZySEhBTHhYbVduX2Q3RDRKdVNfTXU4QXA2MjloUTlDV3AxaXE3c3dpMlpacFpjeXFaa051dkdkajdKNWZ1TmdSNUh4VXAwSXNWNUU5N1ZRWFZHSFhmX2gyM3Z4ZzNUM1o0ZnlmRDVDckpBOW5jdFVxcVE?oc=5"
-    },
-    {
-     "title": "QB Aidan Chiles returning to Northwestern for 2027 season",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T21:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaE9SWHFGei1mMmc1djI5ZldrT1dRZl9EU2RENFA4U3ZRUDZzejF1YWQ2ek9TUnlJdGF4Q2wxSW02bDhzcDNpbW9xZzd2MGdtQW5PVlF6RUkxNHVoNTZSRXRvV21TNThvLTR6My1WdHRGemxuNGFhb0gtdHBYUVVaa050SkswQjJoNGVjQ3c5T0dwUVJnOFQ2bW1LVTlaN0hLUG9nbTQ0Vm9WenlnVzhr?oc=5"
-    },
-    {
-     "title": "Mount St. Mary's vs. Nebraska (Dec 17, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T00:02:43.000Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Wb1lQN1M0WkgtRzlqV2VPWnZCM0pSbHhrUXpKd0ozeWcxcmhVZmZrVkZ0emFSV1U2T3J2cjRYU2ppakN4WjlwUWdsRVgyVjNzZ2M4ZTA3MmdvbTdiTFlUZUJDeDVFWXdQNmVqX0p4QWZNdkZjR1FZ?oc=5"
-    },
-    {
-     "title": "Texas Tech QB Thomas Castellanos files lawsuit vs. NCAA, seeks CFP eligibility",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T19:53:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVhKdU5QcGNUNjZZbmM2ZUd1MWM0QVo3M29kY1BiQnFpazhxc1NFWXJPeVZiRGZRdFhFaGlvTkxHanJPOC1IQmVLaW5IbkpnNWV2Xy1VSzJyYkh1NmdOcGlhRENxdnJHOWhid01QbG9VbUFtS2V6UThDU09DS3RscVZSMGJmZWsxcFoxNlBsamJMc09VN21NVEV2Tl9PMGprMVlfT2RaeklPTzgyMlBJX21CTW02QQ?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "‘Beverly Hills, 90210’ star Michael Durrell dead at 87",
-     "summary": "Michael Durrell, the \"Beverly Hills, 90210\" and \"Matlock\" actor who played Dr. John Martin, died of pneumonia at Cedars-Sinai in Los Angeles at 87.",
-     "pubDate": "2026-12-18T01:27:04.000Z",
-     "link": "https://www.foxnews.com/entertainment/beverly-hills-90210-star-michael-durrell-dead-87"
+     "title": "Best College Football Betting Sites and Apps for 2026",
+     "summary": "We ranked six legal sportsbooks on how many games they price, spread and total pricing, props where state rules allow them, live betting, college football promos and the welcome offer.",
+     "pubDate": "2026-12-18T06:27:40.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/best-college-football-betting-sites-apps-2026"
     },
     {
-     "title": "High school football star Dwayne Carter III flips the script when asked about his famous father, Lil Wayne",
-     "summary": "Lil Wayne's son Dwayne Carter III scored a team-high 51 points for Gainesville and landed the first high school NIL deal with Buffalo Wild Wings.",
-     "pubDate": "2026-12-18T01:25:14.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/high-school-football-star-dwayne-carter-iii-flips-script-asked-about-famous-father-lil-wayne"
+     "title": "49ers roll past Chargers, strengthen grip on NFC's top playoff seed",
+     "summary": "Brock Purdy threw three touchdowns to reach a career-high 32 this season as the NFC-leading San Francisco 49ers dominated the Los Angeles Chargers, 31-21.",
+     "pubDate": "2026-12-18T05:20:35.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/49ers-roll-past-chargers-strengthen-grip-nfc-top-playoff-seed"
     },
     {
-     "title": "Instagram star linked to Bucky Irving addresses rumor she's pregnant with his baby",
-     "summary": "Julia Filippo says she's never even met Bucky Irving, denying rumors she talked the Tampa Bay Buccaneers running back into retiring from the NFL.",
-     "pubDate": "2026-12-18T01:00:31.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/instagram-star-linked-bucky-irving-addresses-rumor-shes-pregnant-his-baby"
+     "title": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
+     "summary": "Thomas Castellanos sued the NCAA in Lubbock County court, seeking over $1 million in damages and a TRO to reclaim his eligibility for the playoff matchup.",
+     "pubDate": "2026-12-18T03:36:53.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp"
     },
     {
-     "title": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
-     "summary": "Alexander Lukashenko says he would personally press the button on Russia's Oreshnik missile system stationed in Belarus if NATO commits aggression.",
-     "pubDate": "2026-12-18T00:57:37.000Z",
-     "link": "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit"
+     "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
+     "summary": "Young America's Foundation's \"Dirty Dozen\" report accuses universities of failing students, citing threats invoking Charlie Kirk's assassination.",
+     "pubDate": "2026-12-18T02:44:20.000Z",
+     "link": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses"
     },
     {
-     "title": "San Francisco launches new initiative after cash handout programs gain momentum nationwide",
-     "summary": "San Francisco Mayor Daniel Lurie announced Baby Boost, offering direct cash assistance to as many as 900 new and expectant mothers over three years.",
-     "pubDate": "2026-12-18T00:49:10.000Z",
-     "link": "https://www.foxnews.com/media/san-francisco-launches-new-initiative-after-cash-handout-programs-gain-momentum-nationwide"
+     "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+     "summary": "High-level planning for a potential U.S. military operation in Cuba is underway, per reports, as SOUTHCOM and special operations leaders join the effort.",
+     "pubDate": "2026-12-18T02:34:54.000Z",
+     "link": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report"
     },
     {
-     "title": "Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang",
-     "summary": "Former CIA Officer Matt Osborne says New York City subway riders should focus on \"awareness, not fear\" after a fatal Brooklyn platform beating.",
-     "pubDate": "2026-12-18T00:33:24.000Z",
-     "link": "https://www.foxnews.com/us/former-cia-officer-shares-nyc-subway-safety-playbook-fatal-attack-brooklyn-chef-jacky-liang"
+     "title": "Ex-NFL player resigns from high school football coaching job after arrest in prostitution sting: report",
+     "summary": "Former Chicago Bears fullback J.D. Runnels resigned as Mount St. Mary Catholic's head coach after his arrest in an Oklahoma City prostitution sting.",
+     "pubDate": "2026-12-18T02:23:27.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/ex-nfl-player-resigns-high-school-football-coaching-job-arrested-prostitution-ring-report"
     }
    ]
   },
@@ -328,8 +328,14 @@
     {
      "title": "Congress overrides Trump’s veto of Epstein files bill",
      "summary": "Nearly every Republican joined Democrats to override the president’s veto of a bill intended to compel the release of more Jeffrey Epstein files. The bill will now become law. NBC News’ Hallie Jackson reports.",
-     "pubDate": "2026-12-18T00:32:50.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275489861852"
+     "pubDate": "2026-12-18T02:06:01.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511"
+    },
+    {
+     "title": "New documentary raises scrutiny over then-Prince Andrew’s role in Jeffrey Epstein scandal",
+     "summary": "A new British documentary about Jeffrey Epstein is bringing fresh scrutiny to his relationship with the former Prince Andrew.",
+     "pubDate": "2026-12-17T17:04:57.000Z",
+     "link": "https://www.nbcnews.com/world/united-kingdom/prince-andrew-jeffrey-epstein-files-documentary-scrutiny-royal-family-rcna615120"
     },
     {
      "title": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling",
@@ -350,16 +356,10 @@
      "link": "https://www.nbcnews.com/nightly-news/video/wheelchair-users-face-months-of-delays-when-seeking-repairs-275490373795"
     },
     {
-     "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
-     "summary": "Federal prosecutors said Thursday they had unraveled a massive scheme to sell access to America’s national security clearance apparatus.",
-     "pubDate": "2026-12-17T18:50:46.000Z",
-     "link": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145"
-    },
-    {
-     "title": "Havana residents decry mountains of rotting trash",
-     "summary": "As heaps of rotting garbage pile up, Cubans worry about the health hazards and are skeptical a new law that allows the government to charge a fee for garbage collection will bring them relief.",
-     "pubDate": "2026-12-15T04:24:20.000Z",
-     "link": "https://www.nbcnews.com/video/havana-residents-decry-mountains-of-rotting-trash-275279941897"
+     "title": "Texas Gov.-elect Gina Hinojosa criticizes ‘expedited’ training for ICE agents",
+     "summary": "In an interview with NBC News’ Ryan Chandler Texas Gov.-elect Gina Hinojosa says ICE agents need more thorough training before being deployed. Hinojosa says “nobody is above the law” after Minnesota prosecutors charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the death of Alex Pretti in Minneapolis.",
+     "pubDate": "2026-12-18T01:36:38.000Z",
+     "link": "https://www.nbcnews.com/video/texas-gov-elect-gina-hinojosa-criticizes-expedited-training-for-ice-agents-275495493648"
     }
    ]
   },
@@ -383,10 +383,10 @@
      "link": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
     },
     {
-     "title": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’",
-     "summary": "The parents of a 4-month-old who was mauled and killed by a raccoon at a Florida daycare on Monday said in a statement they are “heartbroken over losing our beautiful baby girl.”",
-     "pubDate": "2026-12-17T19:58:25.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/parents-baby-girl-killed-pet-raccoon-florida-daycare-say-are-heartbrok-rcna615213"
+     "title": "Texas governor-elect says she’d help extradite agent charged with Alex Pretti’s murder",
+     "summary": "EDINBURG, Texas — Texas would “absolutely” assist in extraditing the federal immigration agent charged in Alex Pretti’s death if Minnesota requests the help, Gov.-elect Gina Hinojosa told NBC News in an interview Thursday.",
+     "pubDate": "2026-12-18T02:13:22.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/texas-incoming-governor-says-state-help-extradite-border-patrol-agent-rcna615270"
     },
     {
      "title": "Congress overrides Trump’s veto of Epstein files bill",
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Grambling vs. Duke (Dec 17, 2026) Live Score",
+     "title": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-16T08:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VbHUtWkVPSTJPUFZWOFlvdnc2NlVCMTRUblI5OERyZy1IUHBqWkNTajNOaGF1OHRMTVdJWmYzR0N4R29GQU1fblZPNFJFaVNSa0RIRjZVeW01VjA3TTFldVhUM3QyaE5CS2Myc1I4QnA2d1lS?oc=5"
+     "pubDate": "2026-12-18T06:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDhWbUhNalpQcFJfUVRlekFaa0pmYkpEbnBDTU50N2w4aGpqeVVYMnpMUTk3SG5NckttdW43dzU1Sno1MUI2elBidnRwU0xzZFFLNzhyZzJFMTVoQ09kZ0N5aEUzVUlZUGdmWUI4N2VQTmxVU1NkMlVkWnlVZ2xFNjl5NkN6NFZqSUpPZzZoLWQ2Z3ZNTEVOSGZKZ3hlY044SE40?oc=5"
     },
     {
-     "title": "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
+     "title": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T22:32:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUk9sNWlLRkZsVGM1YmhIUzNMYzh5dzZiOEE4VlJVY1FoYVo2cEhVLS1yaUZQSDZPZXgwSDdOQmFjMU5HdXZ2aUM2ZGRnYlNtUmFzemNTcEVXdWZPQ01kZnJoMjl4SmJXMjk4V1E3a05oRTdIQl91TWpCRDduMC1oOXFacmxJQmpFYkNqb2h6X0NyTm1Ia3MweFdXTHU0Z2lqZmVkSDA4MUFSUS1yUlVMaQ?oc=5"
+     "pubDate": "2026-12-18T03:15:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWG5rUHFsUW5xODViWFpjUU9yWTRCckhoeXNyWExOTU5QRXJXeTdVbVRSZmktSTQ2Tk1tWWF0bFF6cnhfdnVrV1plbERiLV9Wdm9SWXhaOExCS3phakZlSVZUNHBySW13Xy1fWjl4LURYMURncE4yWndBa3lUelZ4blg0V21RYzZCSU1GVVJNZXdQbEhzSHFmcWVxVHhXRFZvQldadVJ1ZzVZdmM?oc=5"
+    },
+    {
+     "title": "UC Davis 83-58 Idaho State (Dec 17, 2026) Final Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T03:00:35.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FZUFQcDZvcHpVa0lsZ0ZsRHQ0TjBLbTJldnlDdWprQnNDSnNqeG5TcjEzVHpyU0w0ZkwwVWhVMFN6Ym8tU3hsanl4cU5wbVpKZzIxUkxXcTZfbGk0RUVkcUlLczJaS29TZHJsSXZ3QUs0QW5f?oc=5"
+    },
+    {
+     "title": "Bethune-Cookman vs. Iowa (Dec 17, 2026) Live Score",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T02:05:42.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaSU1yS2ZMXzBwT0pKc0hXUVdURlZnQ2cxd095eWc1WG5YV1NSSERBV2kwS1RkNFhUSHNKQjFsQXNCOEItamlrNl9YblFQNUUxVXRHN2VXa3ZmOHFYLUp4QUE2WVRQXzktc1hVeXZiYVc5MmJr?oc=5"
+    },
+    {
+     "title": "Youngstown State QB Beau Brungard wins second straight Walter Payton Award",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T02:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbnpZYkN0eXMycmpRQ1I0UzdLb1ZWN1NVMG1GTi1VaG12cnFoSXE0ZHNWdGROQWVsRExVVHBLMld6SkU5TkJROFBLVmVhWFowTlk1TVZpM3JOVHZuampscGNjZW1UZU1Vbi1NOVI0ZE1ubDdhWlJVSll2bXZ4LTNERkZBRE83Smc4SlZwRXhZVm5zRlpDTmFyemJDblpqVWdPWWNfMXZUaDlBRHcxU0JDQw?oc=5"
     },
     {
      "title": "Lucas Mirtl, ex-agent of motocross stars Jett, Hunter Lawrence, found guilty",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-17T22:00:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONk94YVRObXg2a1JaR0ttNTExd0lmWmVDaHdGSDE5VEZwckd3UHAxZjZySEhBTHhYbVduX2Q3RDRKdVNfTXU4QXA2MjloUTlDV3AxaXE3c3dpMlpacFpjeXFaa051dkdkajdKNWZ1TmdSNUh4VXAwSXNWNUU5N1ZRWFZHSFhmX2gyM3Z4ZzNUM1o0ZnlmRDVDckpBOW5jdFVxcVE?oc=5"
-    },
-    {
-     "title": "QB Aidan Chiles returning to Northwestern for 2027 season",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T21:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaE9SWHFGei1mMmc1djI5ZldrT1dRZl9EU2RENFA4U3ZRUDZzejF1YWQ2ek9TUnlJdGF4Q2wxSW02bDhzcDNpbW9xZzd2MGdtQW5PVlF6RUkxNHVoNTZSRXRvV21TNThvLTR6My1WdHRGemxuNGFhb0gtdHBYUVVaa050SkswQjJoNGVjQ3c5T0dwUVJnOFQ2bW1LVTlaN0hLUG9nbTQ0Vm9WenlnVzhr?oc=5"
-    },
-    {
-     "title": "Mount St. Mary's vs. Nebraska (Dec 17, 2026) Live Score",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T00:02:43.000Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Wb1lQN1M0WkgtRzlqV2VPWnZCM0pSbHhrUXpKd0ozeWcxcmhVZmZrVkZ0emFSV1U2T3J2cjRYU2ppakN4WjlwUWdsRVgyVjNzZ2M4ZTA3MmdvbTdiTFlUZUJDeDVFWXdQNmVqX0p4QWZNdkZjR1FZ?oc=5"
-    },
-    {
-     "title": "Texas Tech QB Thomas Castellanos files lawsuit vs. NCAA, seeks CFP eligibility",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-17T19:53:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVhKdU5QcGNUNjZZbmM2ZUd1MWM0QVo3M29kY1BiQnFpazhxc1NFWXJPeVZiRGZRdFhFaGlvTkxHanJPOC1IQmVLaW5IbkpnNWV2Xy1VSzJyYkh1NmdOcGlhRENxdnJHOWhid01QbG9VbUFtS2V6UThDU09DS3RscVZSMGJmZWsxcFoxNlBsamJMc09VN21NVEV2Tl9PMGprMVlfT2RaeklPTzgyMlBJX21CTW02QQ?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Christian McCaffrey scores 50-yard TD after Chargers fumble opening possession",
-     "summary": "The 49ers have gotten off to a hot start on Thursday night.",
-     "pubDate": "2026-12-18T01:33:17.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-scores-50-yard-td-after-chargers-fumble-opening-possession"
+     "title": "Thursday Night Football: 49ers roll to 31-21 win over Chargers",
+     "summary": "San Francisco is now 13-1 with the inside track to the NFC's No. 1 seed for the 2026 postseason.",
+     "pubDate": "2026-12-18T04:33:27.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-49ers-roll-to-31-21-win-over-chargers"
     },
     {
-     "title": "Recent reporting resurfaces Steve Tisch’s contact with Jeffrey Epstein",
-     "summary": "Mike Florio discusses recent reporting from the New York Times on Jeffrey Epstein which includes new details on New York Giants chairman Steve Tisch's contact with Epstein.",
-     "pubDate": "2026-12-18T00:55:04.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/pft-pm/recent-reporting-resurfaces-steve-tischs-contact-with-jeffrey-epstein"
+     "title": "DK Metcalf has nothing to say about his altercation with Travis Hunter",
+     "summary": "Monday night's game between the Steelers and the Jaguars included the exchange of various pleasantries by Pittsburgh receiver DK Metcalf and Jacksonville cornerback Travis Hunter, both during and after the contest.",
+     "pubDate": "2026-12-18T04:14:10.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-has-nothing-to-say-about-his-altercation-with-travis-hunter"
     },
     {
-     "title": "Thursday Night Football: Mike Evans, Deebo Samuel active for 49ers-Chargers",
-     "summary": "While they were listed as questionable, Evans and Samuel will both play for the NFC West champion 49ers.",
-     "pubDate": "2026-12-17T23:56:49.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-mike-evans-deebo-samuel-active-for-49ers-chargers"
+     "title": "Mike Evans questionable to return with Achilles injury",
+     "summary": "The 49ers are well on their way to their 13th victory of the season.",
+     "pubDate": "2026-12-18T03:55:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-to-return-with-achilles-injury"
     },
     {
-     "title": "Quenton Nelson good to go, DeMarcus Lawrence out for Seahawks vs. Eagles",
-     "summary": "Seahawks left guard Quenton Nelson will play on Saturday against the Eagles.",
-     "pubDate": "2026-12-17T23:02:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-good-to-go-demarcus-lawrence-out-for-seahawks-vs-eagles"
+     "title": "Texas judge issues TRO allowing Texas Tech QB Thomas Castellanos to play",
+     "summary": "College football programs hate the chaos that comes from hand-picked judges who issue injunctions that subvert NCAA rules.",
+     "pubDate": "2026-12-18T03:39:06.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-judge-issues-tro-allowing-texas-tech-qb-thomas-castellanos-to-play"
     }
    ]
   },
@@ -516,7 +516,7 @@
    "label": "NBC Sports NFL",
    "ok": true,
    "via": "direct",
-   "count": 3,
+   "count": 4,
    "tried": [
     {
      "url": "https://www.nbcsports.com/nfl.atom",
@@ -525,22 +525,28 @@
    ],
    "items": [
     {
-     "title": "Christian McCaffrey scores 50-yard TD after Chargers fumble opening possession",
-     "summary": "The 49ers have gotten off to a hot start on Thursday night.",
-     "pubDate": "2026-12-18T01:33:17.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-scores-50-yard-td-after-chargers-fumble-opening-possession"
+     "title": "Thursday Night Football: 49ers roll to 31-21 win over Chargers",
+     "summary": "San Francisco is now 13-1 with the inside track to the NFC's No. 1 seed for the 2026 postseason.",
+     "pubDate": "2026-12-18T04:33:27.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-49ers-roll-to-31-21-win-over-chargers"
     },
     {
-     "title": "Thursday Night Football: Mike Evans, Deebo Samuel active for 49ers-Chargers",
-     "summary": "While they were listed as questionable, Evans and Samuel will both play for the NFC West champion 49ers.",
-     "pubDate": "2026-12-17T23:56:49.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-mike-evans-deebo-samuel-active-for-49ers-chargers"
+     "title": "DK Metcalf has nothing to say about his altercation with Travis Hunter",
+     "summary": "Monday night's game between the Steelers and the Jaguars included the exchange of various pleasantries by Pittsburgh receiver DK Metcalf and Jacksonville cornerback Travis Hunter, both during and after the contest.",
+     "pubDate": "2026-12-18T04:14:10.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-has-nothing-to-say-about-his-altercation-with-travis-hunter"
     },
     {
-     "title": "Quenton Nelson good to go, DeMarcus Lawrence out for Seahawks vs. Eagles",
-     "summary": "Seahawks left guard Quenton Nelson will play on Saturday against the Eagles.",
-     "pubDate": "2026-12-17T23:02:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-good-to-go-demarcus-lawrence-out-for-seahawks-vs-eagles"
+     "title": "Mike Evans questionable to return with Achilles injury",
+     "summary": "The 49ers are well on their way to their 13th victory of the season.",
+     "pubDate": "2026-12-18T03:55:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-to-return-with-achilles-injury"
+    },
+    {
+     "title": "Texas judge issues TRO allowing Texas Tech QB Thomas Castellanos to play",
+     "summary": "College football programs hate the chaos that comes from hand-picked judges who issue injunctions that subvert NCAA rules.",
+     "pubDate": "2026-12-18T03:39:06.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-judge-issues-tro-allowing-texas-tech-qb-thomas-castellanos-to-play"
     }
    ]
   },
@@ -558,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Lakers top NBA loyalty ranking before Christmas Day clash with 76ers",
-     "summary": "Lakers fans claimed a crown before Christmas Day, and this one measures devotion rather than wins. Bovada Sportsbook ranked Los Angeles first among all 30 NBA fan bases for loyalty, handing the Lakers a 7.51 score out of 10. Golden State followed at 6.78, while New York took third at 6.35, giving the holiday slate a clean sweep of the podium, […] The post Lakers top NBA loyalty ranking before Chr…",
-     "pubDate": "2026-12-18T01:32:28.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/lakers-top-nba-loyalty-ranking-013228626.html"
-    },
-    {
-     "title": "Jacoby Brissett makes a bold claim about Ravens' offensive weapons",
-     "summary": "Jacoby Brissett calls the Ravens' skill group the best he has played with and praises Declan Doyle's creativity.",
-     "pubDate": "2026-12-18T01:32:24.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/jacoby-brissett-makes-bold-claim-013224035.html"
+     "title": "Tottenham convinced Omar Marmoush will come good as £60m transfer obligation is revealed",
+     "summary": "Tottenham Hotspur are convinced that Omar Marmoush will prove his worth despite his slow start to the season.Spurs signed him on an initial loan deal from Manchester City, but there’s a clause that ...",
+     "pubDate": "2026-12-18T07:04:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/tottenham-convinced-omar-marmoush-come-070400520.html"
     },
     {
      "title": "What Troy Aikman allegedly told Joe Buck during their heated ESPN confrontation",
      "summary": "Troy Aikman reportedly feels betrayed by Joe Buck over ESPN contract talks. New details reveal what happened before their Super Bowl farewell.",
-     "pubDate": "2026-12-18T01:31:03.000Z",
+     "pubDate": "2026-12-18T07:01:10.000Z",
      "link": "https://sports.yahoo.com/nfl/articles/troy-aikman-allegedly-told-joe-113108130.html"
     },
     {
-     "title": "Quinyon Mitchell, Cooper DeJean get Week 15's toughest job: JSN",
-     "summary": "Jaxon Smith-Njigba flips games like Messi or Ronaldo. For Vic Fangio's game plan to work, the Eagles have to provide some resistance.",
-     "pubDate": "2026-12-18T01:30:26.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/quinyon-mitchell-cooper-dejean-week-013026216.html"
+     "title": "Where to watch Cavs vs. Pistons today: Channel, live stream, time, TV schedule for Friday NBA game",
+     "summary": "Here's everything you need to know about Cavs vs. Pistons today, including TV channel and streaming options for the NBA matchup.",
+     "pubDate": "2026-12-18T07:00:01.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/where-watch-cavs-vs-pistons-070001905.html"
     },
     {
-     "title": "One Predictive Model Suggests Texas Football Could Face Tougher Test Than Expected",
-     "summary": "AUSTIN, Texas — While Texas football enters Saturday’s College Football Playoff matchup against Boise State as a significant favorite, one analytical model paints a somewhat different picture. Bill Connelly’s SP+ ratings suggest the Broncos deserve considerable respect. Boise State Ranks Among Nation’s Top Teams The latest SP+ rankings feature the following ratings: Texas: No. 9 (23.0) Boise Stat…",
-     "pubDate": "2026-12-18T01:30:00.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/one-predictive-model-suggests-texas-013000321.html"
+     "title": "Give Fermin Lopez his flowers! Barcelona star doesn't get the credit he deserves outside of Catalunya",
+     "summary": "The all-action Spain midfielder is enjoying his finest campaign at Camp Nou yet, displaying quality and maturity well beyond his years",
+     "pubDate": "2026-12-18T07:00:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/fermin-lopez-flowers-barcelona-star-070000596.html"
     },
     {
-     "title": "Luka Doncic’s status for Timberwolves rematch in doubt after 42-point game",
-     "summary": "Luka Doncic did not need much time to shake off the rust from a two-game absence due to a calf injury. He carried the Los Angeles Lakers past the Minnesota Timberwolves , 121-118, at Target Center on Wednesday, dropping 42 points. Doncic caught fire from the get-go , scoring 31 points in the first quarter to set a franchise record and remind […] The post Luka Doncic’s status for Timberwolves rema…",
-     "pubDate": "2026-12-18T01:29:28.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/luka-doncic-status-timberwolves-rematch-012928239.html"
+     "title": "Beginning of the end of the 'Big Four?' Why the WSL is more competitive than ever",
+     "summary": "With the 'Big Four' of Arsenal, Chelsea, Manchester City and Manchester United on course to drop more points against the rest of the league than ever before, this campaign looks like the division's most even yet",
+     "pubDate": "2026-12-18T07:00:00.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/beginning-end-big-four-why-070000553.html"
+    },
+    {
+     "title": "Barcelona president takes cheeky dig at Real Madrid and Mourinho over ‘hidden cats’: ‘To those who are looking…’",
+     "summary": "Hansi Flick’s Barcelona have maintained an unstoppable pace in La Liga but have often been subjected to sly remarks by Real Madrid manager Jose Mourinho.The Portuguese tactician has found a way to b...",
+     "pubDate": "2026-12-18T07:00:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/barcelona-president-takes-cheeky-dig-070000867.html"
     }
    ]
   }
