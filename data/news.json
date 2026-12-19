@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:26:54.298Z",
+ "generatedAt": "2026-12-19T01:29:42.545Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO",
      "summary": "After admitting to stalking and killing UnitedHealthcare CEO Brian Thompson, Luigi Mangione will learn on Friday whether he could spend the rest of his life in prison.",
-     "pubDate": "2026-12-18T22:12:07.000Z",
+     "pubDate": "2026-12-18T23:37:35.000Z",
      "link": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
     },
     {
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Convictions in Delphi double murder case overturned by appeals court",
-     "summary": "Richard Allen was accused of killing Abby Williams and Libby German in 2017.",
-     "pubDate": "2026-12-18T21:34:35.000Z",
-     "link": "https://abcnews.com/US/convictions-delphi-murder-case-overturned-appeals-court/story?id=139037868"
+     "title": "Soldier who placed Polymarket bets on Maduro raid convicted of wire fraud",
+     "summary": "The U.S. special forces soldier who was accused of using classified information about the Maduro raid to win $400,000 on Polymarket was convicted of wire fraud.",
+     "pubDate": "2026-12-18T22:48:23.000Z",
+     "link": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648"
     },
     {
-     "title": "Manhunt underway for murder suspect who escaped from hospital in scrubs: Police",
-     "summary": "Eric Peppers, 20, was getting treated for gunshot wounds at Grady Memorial Hospital when he was able to escape police custody, authorities said.",
-     "pubDate": "2026-12-18T21:49:34.000Z",
-     "link": "https://abcnews.com/US/manhunt-underway-murder-suspect-escaped-hospital-scrubs-police/story?id=139045008"
+     "title": "Epstein victims sue under new law; Rep. Garcia demands additional records",
+     "summary": "Garcia is demanding more Epstein records, including documents involving Trump.",
+     "pubDate": "2026-12-18T20:19:00.000Z",
+     "link": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339"
     },
     {
      "title": "WATCH: Enslaved man’s pottery returned to his family",
@@ -66,6 +66,18 @@
    ],
    "items": [
     {
+     "title": "Rubio determines Somali refugees without permanent residence can be deported",
+     "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported",
+     "pubDate": "2026-12-19T01:05:46.000Z",
+     "link": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659"
+    },
+    {
+     "title": "2 Michigan deputies shot, critically wounded while making welfare check at home",
+     "summary": "Authorities in Michigan say two sheriff's deputies were shot and critically wounded while making a welfare check at a home",
+     "pubDate": "2026-12-19T01:04:04.000Z",
+     "link": "https://abcnews.com/US/wireStory/2-michigan-deputies-shot-critically-wounded-making-welfare-139050473"
+    },
+    {
      "title": "Customer data in 2 state health exchanges 'exposed' after cyberattack hit tech vendor",
      "summary": "Customer data was “exposed” in Illinois and Nevada in cyberattacks that hit state health exchange marketplaces, a vendor says",
      "pubDate": "2026-12-18T21:49:16.000Z",
@@ -88,18 +100,6 @@
      "summary": "President Donald Trump’s administration has designated an extremist group called the Maniac Murder Cult as a foreign terrorist organization",
      "pubDate": "2026-12-18T20:30:36.000Z",
      "link": "https://abcnews.com/US/wireStory/us-hits-online-extremist-group-maniac-murder-cult-139045565"
-    },
-    {
-     "title": "Civil rights attorney joins case of woman killed by off-duty federal officer",
-     "summary": "The family of a woman fatally shot by an off-duty federal officer in San Francisco has hired a civil rights attorney known for his work exposing police brutality",
-     "pubDate": "2026-12-18T18:49:24.000Z",
-     "link": "https://abcnews.com/US/wireStory/civil-rights-attorney-joins-case-woman-killed-off-139042410"
-    },
-    {
-     "title": "Senate passes 5-year farm bill to shore up food and agriculture support",
-     "summary": "The Senate has overwhelmingly passed a five-year farm bill that aims to shore up the federal safety net for farmers while delaying for two years looming changes to the nation’s nutrition assistance program",
-     "pubDate": "2026-12-18T16:34:20.000Z",
-     "link": "https://abcnews.com/US/wireStory/senate-nearing-passage-5-year-farm-bill-bolster-139038505"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
-     "summary": "Luigi Mangione was sentenced Friday to 35 years and five months in prison in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
-     "pubDate": "2026-12-18T22:25:46.000Z",
-     "link": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/"
+     "title": "Prison inmates help Kentucky family escape house fire",
+     "summary": "Three Kentucky inmates on a work detail spotted smoke coming from a burning house. One inmate carried out two children, while the other two helped the children's grandmother to safety. Mark Strassmann has the story.",
+     "pubDate": "2026-12-19T01:17:27.000Z",
+     "link": "https://www.cbsnews.com/video/prison-inmates-help-kentucky-family-escape-house-fire/"
     },
     {
-     "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
-     "summary": "Luigi Mangione was sentenced to 35 years in prison Friday after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
-     "pubDate": "2026-12-18T22:24:23.000Z",
-     "link": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
+     "title": "Airports prepare for holiday travel surge as severe weather threatens disruptions",
+     "summary": "Airlines are closely monitoring weather reports with millions expected to travel this holiday season. Kris Van Cleave reports and Rob Marciano has the forecast.",
+     "pubDate": "2026-12-19T01:13:39.000Z",
+     "link": "https://www.cbsnews.com/video/airports-prepare-for-holiday-travel-surge-as-severe-weather-threatens-disruptions/"
     },
     {
-     "title": "Appeals court overturns Richard Allen's convictions in Delphi murders",
-     "summary": "An Indiana appeals court has overturned Richard Allen's convictions for the 2017 murders of Libby German and Abby Williams in Delphi.",
-     "pubDate": "2026-12-18T22:23:22.000Z",
-     "link": "https://www.cbsnews.com/news/richard-allen-convictions-overturned-delphi-murders-indiana/"
+     "title": "Commerce Department adds more foreign companies to exports blacklist",
+     "summary": "The Commerce Department on Friday added 47 entities and individuals to its export blacklist. The move blocks them from getting products like Nvidia's most advanced AI chips. CBS News' Sam Vinograd has more.",
+     "pubDate": "2026-12-19T01:10:47.000Z",
+     "link": "https://www.cbsnews.com/video/commerce-department-adds-more-foreign-companies-to-blacklist/"
     },
     {
-     "title": "What happens next as Luigi Mangione is sentenced on federal charges in Brian Thompson killing",
-     "summary": "A federal court sentenced Luigi Mangione to 35 years and 5 months on Friday for stalking charges in the killing of UnitedHealthcare CEO Brian Thompson. Mangione may appeal the sentence and is facing a state murder trial in early 2027. CBS News' Anna Schecter and Jessica Levinson have more.",
-     "pubDate": "2026-12-18T22:12:54.000Z",
-     "link": "https://www.cbsnews.com/video/what-happens-next-as-luigi-mangione-is-sentenced-on-federal-charges-in-brian-thompson-killing/"
+     "title": "Appeals court tosses Richard Allen's convictions in Delphi murders case",
+     "summary": "A court has overturned Richard Allen's convictions for the 2017 murders of teen girls Libby German and Abby Williams in Delphi, Indiana. Jason Allen reports.",
+     "pubDate": "2026-12-19T01:10:11.000Z",
+     "link": "https://www.cbsnews.com/video/appeals-court-tosses-richard-allens-convictions-in-delphi-murders-case/"
     },
     {
-     "title": "Luigi Mangione sentenced to 35 years, 5 months in prison for killing Brian Thompson | Special Report",
-     "summary": "Luigi Mangione was sentenced Friday in federal court to 35 years and 5 months in prison in the killing of UnitedHealthcare CEO Brian Thompson. Mangione had pleaded guilty to stalking Thompson, which led to his death in 2024. Tony Dokoupil anchors a CBS News special report.",
-     "pubDate": "2026-12-18T21:56:48.000Z",
-     "link": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-brian-thompson/"
+     "title": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
+     "summary": "President Trump appeared to take on the role of mediator-in-chief Friday as he tried to settle a public spat over the Nvidia scandal between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick. Weijia Jiang reports.",
+     "pubDate": "2026-12-19T01:06:18.000Z",
+     "link": "https://www.cbsnews.com/video/trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal/"
     },
     {
-     "title": "Plane reported missing in NH found in Canada, pilot may be in Russia",
-     "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
-     "pubDate": "2026-12-18T21:53:16.000Z",
-     "link": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/"
+     "title": "3 men arrested in connection with shooting death of 19-year-old on Florida camping trip",
+     "summary": "Local authorities in Florida have arrested three men, and are searching for a fourth, in connection with the shooting death last month of a 19-year-old college student at a campsite. Tom Hanson has the details.",
+     "pubDate": "2026-12-19T01:03:15.000Z",
+     "link": "https://www.cbsnews.com/video/3-men-arrested-in-connection-with-shooting-death-of-19-year-old-on-florida-camping-trip/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
+     "title": "Arizona State receiver Reed Harris to enter NFL draft",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T22:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWFrSEF3elBZZnFrRElncHhERF9hVFFpUnRYSWRfNXpCWXh5M2V0VWtCSHVKdlNpaDBSLUs3eE5WZDVXbktkTURhYmhFZXlJUmYtM1p0eTNReVVOdlQwV2VncmR6b0lCX0Q3aU1DZ0ZBQ1NxRkVZdHYxTHBGbndVeUJETkRsdm9qakJXd3Q0Sl9WUFhsb19MSVh2MXNwOHVCUEVZRnhXUFF2ZlBUTk1QZHMxdw?oc=5"
+    },
+    {
+     "title": "Bengals RB Samaje Perine questionable with hip injury",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T20:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWklyQlF4aGhmSUV6THJYQzdGYTNyUjhKc3hpeW1KWnhObFBwSFlFZnZxT3NXV0o4NjdLdWd0cTQwUFBUWUxsOVNYdlpGS3MwMHVScnFCTmwxMk9qWUFjYlBFQUZ3UVdYVVY2MEJJc1ppdG5xZ3ZYUHJMQ2picDkxbHpsWXp5WGxBYjYtbUtJTW55bmhQZFQ2Vg?oc=5"
+    },
+    {
+     "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T19:10:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnByTnBGYWMxXzBhRTEwNkxUSFd5c2Y3SjhYVndRM21IYlJkZW01dHJyakcwQW1RNFJzU05tek56cnZ0R05QS3VyUjdhUk95c2ozN2pKRHBTUnJSUnZaWXNTLTZNd09FeUlGYnpQb2dwOEh2NDYzLXJCb3l4QTlGQVNCNS04OFhzN1QzYm5aeU5rdU5RNHRWQkpuRkVBNzBVaWJZdF8tVDN0LThQWFhiWg?oc=5"
+    },
+    {
      "title": "Rams' McVay downplays speculation over his future: 'There's no news there'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-18T20:49:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3duNFk2RTUxeFN5OE1KVWdwUXpZWUVZVWRLcDNuS1RuSHJydW1EdV9qNXpYVFV4MFVHbU1RWHNuMU81N1pTOTQ1ZVVEMmJKOW9LLWtla1czdEZuOEw4SlU5eUhIMzlmdzJNXzBiQ1NCcl9qaUpZaU80NU5zWWVGLTdBVUtpdTRwWTZtRldYSWQ?oc=5"
     },
     {
-     "title": "Sources -- Pacers' Haliburton (hamstring) to miss extended time",
+     "title": "Juan Carlos Amorós on shortlist for new Denver Summit FC head coach - sources",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T19:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb0Ewb0hvNWQ5QmZNS082OGNCN2o4bmdQbEJ3enhURmlMc0JlY1B0dGxtS2p0RkJ1ZVNrc25IYkp3LTkyX2pWMTBMOHhnc3NuN0hUY3BId2w2c3JVR2MzRTdjVmxwd2QtdHUtS1lEZ0V2TVFEZy1aM21sYUFEbWlIVmVudWxEZWpESkRWcTdrbUhaWXFmVjlMZEd3?oc=5"
+     "pubDate": "2026-12-18T20:50:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnhHakszV1dXQzFLRnRDbGJQMk4zN0g2NUY2UDlsTmZnZXExU0R4bE9ncmtxVWR6NGRQalhVaXJzZHd3bUk2Nnloc0RtMGlQVkZWMFllenRGaV9GdGNQT3B2czRIOFl5LUYyQTU1VExwRFYzbkhrcF9DWm82NWhIX2VIaUNzTG9JRW5mV2hZU1gyVjdHNXB1VlM5U3prVUE?oc=5"
     },
     {
-     "title": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami",
+     "title": "49ers' Mike Evans, Deebo Samuel likely not out long term",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T19:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnByTnBGYWMxXzBhRTEwNkxUSFd5c2Y3SjhYVndRM21IYlJkZW01dHJyakcwQW1RNFJzU05tek56cnZ0R05QS3VyUjdhUk95c2ozN2pKRHBTUnJSUnZaWXNTLTZNd09FeUlGYnpQb2dwOEh2NDYzLXJCb3l4QTlGQVNCNS04OFhzN1QzYm5aeU5rdU5RNHRWQkpuRkVBNzBVaWJZdF8tVDN0LThQWFhiWg?oc=5"
-    },
-    {
-     "title": "Browns RB Quinshon Judkins again ruled out after concussion",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T19:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHk5UklHMkFhSVNPNjYtMUFhRmY0cEJxV3JxUllxblFJN1RoTmdTZnJtVnFLRzFpSUZlZTlFQTB1TGRBNi1zSmhYMV82UE85V1hsQkNQalo3SWlJc3dsdHJjVDl1Y29zRTQ5NnIxcHlGbTgzSW9hTmswUHJXNURjZEdwcGhSOS1JZzBiTS1DUGhiMmw4eE5VVW93?oc=5"
-    },
-    {
-     "title": "Ravens to place Trey Hendrickson (elbow) on IR",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T20:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1I0NXpIcWpFVF9HSlpQWUp1NXNObTNOUmRXN2tPR280bEJKTDA1OWxvUVlXaXBkelhzb1VCTVBJOUM0aFN4WXQwbVplMmVTY0MzcTAydnlibEdHQjk0MTNRVlVSVGdfS2hIVXZHeHlHRmJwVlJhZkNGRGZ5NHNET1g5MENJTkZTYXZR?oc=5"
-    },
-    {
-     "title": "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T17:53:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUtLRFplWTV4bUd3Y3pQb0lMVklabHFLXzRsMHdBTS14d21HeU8xbzd0T1B3ckszbWZ3aFdoZmdZemRGNjREUkZvNDE1SEk1bk81LTVLVmJCRkhDQ1lDckN0dDRhRlk3bHFVVENhajVRUTNyVGZPX0F5bkUxV1V4M1FJSkoyNU1FaXZmc1dyMC1kcWlfbWFVZ3cyaWNiaVhFa1FwenlSQTFPTWs?oc=5"
+     "pubDate": "2026-12-18T21:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZnJRRUVQVXFhZ2NRR3FjdEhXZl9JMVU3ckhBaENxUGgxd1N2ejFfVkoyV2dtVE16cUdfeXl2NXVtYmNwSVE3RHljQmN1RGRGT1R3UXBiR3QwbTN4NFlGQ2t6YlYtOUJhbDdOeE5ocV9kLXZMUE1sQ01YNHQ5bXM0WlVwbG9DS296bHhvR3ltWkZjUkN1cU42VUp4aw?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Freaking out about your team's schedule before the transfer portal even opens feels a little silly",
-     "summary": "The SEC's 2027 football schedules are out, but with the transfer portal and coordinator hires unsettled, predicting next season's contenders is risky.",
-     "pubDate": "2026-12-18T22:16:39.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/freaking-out-about-your-teams-schedule-before-transfer-portal-even-opens-feels-little-silly"
+     "title": "Ohio State may have opted out of bowl season, but some of their fans still showed up to the Gasparilla Bowl",
+     "summary": "Ohio State Buckeyes fans showed up at the Gasparilla Bowl in Tampa despite their team skipping bowl season, spotted in gear at the Alabama-Cincinnati game.",
+     "pubDate": "2026-12-19T01:22:13.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/ohio-state-opted-out-bowl-season-fans-showed-up-gasparilla-bowl"
     },
     {
-     "title": "Potential 2028 Dem compares ICE-involved shootings to Iran regime slaughter of protesters",
-     "summary": "Kentucky Gov. Andrew Beshear sparked backlash after comparing ICE shootings to Iran killing protesters on his podcast, fueling 2028 primary buzz.",
-     "pubDate": "2026-12-18T21:49:39.000Z",
-     "link": "https://www.foxnews.com/politics/potential-2028-dem-compares-ice-involved-shootings-iran-regime-slaughter-protesters"
+     "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
+     "summary": "Brooklyn Judge Raymi Ramseur-Usher released a teenage suspect in the Jacky Liang case despite objections from the New York City Law Department.",
+     "pubDate": "2026-12-19T01:13:29.000Z",
+     "link": "https://www.foxnews.com/us/who-brooklyn-judge-who-released-15-year-old-suspect-jacky-liang-murder-case"
     },
     {
-     "title": "Rep Luna pushes for ballistics test on alleged second RFK assassination weapon: 'They got away with it'",
-     "summary": "Rep. Anna Paulina Luna says the House declassification task force faces shutdown as California refuses to release original RFK assassination bullets.",
-     "pubDate": "2026-12-18T21:29:42.000Z",
-     "link": "https://www.foxnews.com/politics/rep-luna-pushes-ballistics-test-alleged-second-rfk-assassination-weapon-they-got-away-with-it"
+     "title": "Arby's manager accused of spitting in customer's food, allegedly giving her herpes, argues saliva isn't poison",
+     "summary": "Arby's manager Amanda Hendricks is fighting a felony poisoning charge in Broken Bow, Oklahoma, arguing spitting in a customer's food isn't a felony.",
+     "pubDate": "2026-12-19T00:56:32.000Z",
+     "link": "https://www.foxnews.com/us/arbys-manager-accused-spitting-customers-food-allegedly-giving-herpes-argues-saliva-isnt-poison"
     },
     {
-     "title": "7 last-minute tech gifts your family and friends will be excited to unwrap",
-     "summary": "From sunrise alarm clocks for the adults to karaoke machines for the whole family, these last-minute gifts are sure to bring a little extra joy on Christmas morning.",
-     "pubDate": "2026-12-18T21:25:22.000Z",
-     "link": "https://www.foxnews.com/lifestyle/7-last-minute-tech-gifts-your-family-friends-excited-unwrap"
+     "title": "Fox News True Crime Newsletter: Luigi Mangione sentence, Natalee Holloway killing, Delphi murders",
+     "summary": "Stay up to date with the Fox News True Crime Newsletter, which brings you the latest cases ripped from the headlines, from crime to courts, legal and scandal.",
+     "pubDate": "2026-12-19T00:55:07.000Z",
+     "link": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-luigi-mangione-sentence-natalee-holloway-killing-delphi-murders"
     },
     {
-     "title": "WNBA celebrates partnership with foundation that backed transgender athletes in girls' sports",
-     "summary": "The WNBA honored the Minnesota Lynx for raising $19,000 for the Women's Foundation of Minnesota, a group that backs transgender athletes in girls sports.",
-     "pubDate": "2026-12-18T21:16:49.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/wnba-celebrates-partnership-foundation-backed-transgender-athletes-girls-sports"
+     "title": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
+     "summary": "Catholic Bishop Robert Barron questioned why the Minnesota legislature dropped Easter from its 2027 calendar while keeping Eid and Passover breaks.",
+     "pubDate": "2026-12-19T00:15:34.000Z",
+     "link": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks"
     },
     {
-     "title": "Natalee Holloway’s death under new investigation as Dutch authorities build case against Joran van der Sloot",
-     "summary": "Beth Holloway filed a murder complaint against Joran van der Sloot in Amsterdam, and Dutch prosecutors say the Natalee Holloway case is ongoing.",
-     "pubDate": "2026-12-18T21:15:12.000Z",
-     "link": "https://www.foxnews.com/us/natalee-holloway-death-new-investigation-dutch-authorities-build-case-joran-van-der-sloot"
+     "title": "Los Angeles Rams head coach Sean McVay shuts down retirement rumors amid disappointing season",
+     "summary": "Los Angeles Rams coach Sean McVay says \"I love coaching\" as retirement rumors swirl with the team third in the NFC West and just one game over .500.",
+     "pubDate": "2026-12-18T23:50:22.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/los-angeles-rams-head-coach-sean-mcvay-shuts-down-retirement-rumors-amid-disappointing-season"
     }
    ]
   },
@@ -275,40 +275,40 @@
    ],
    "items": [
     {
+     "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
+     "summary": "Brooklyn Judge Raymi Ramseur-Usher released a teenage suspect in the Jacky Liang case despite objections from the New York City Law Department.",
+     "pubDate": "2026-12-19T01:13:29.000Z",
+     "link": "https://www.foxnews.com/us/who-brooklyn-judge-who-released-15-year-old-suspect-jacky-liang-murder-case"
+    },
+    {
+     "title": "Arby's manager accused of spitting in customer's food, allegedly giving her herpes, argues saliva isn't poison",
+     "summary": "Arby's manager Amanda Hendricks is fighting a felony poisoning charge in Broken Bow, Oklahoma, arguing spitting in a customer's food isn't a felony.",
+     "pubDate": "2026-12-19T00:56:32.000Z",
+     "link": "https://www.foxnews.com/us/arbys-manager-accused-spitting-customers-food-allegedly-giving-herpes-argues-saliva-isnt-poison"
+    },
+    {
+     "title": "Fox News True Crime Newsletter: Luigi Mangione sentence, Natalee Holloway killing, Delphi murders",
+     "summary": "Stay up to date with the Fox News True Crime Newsletter, which brings you the latest cases ripped from the headlines, from crime to courts, legal and scandal.",
+     "pubDate": "2026-12-19T00:55:07.000Z",
+     "link": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-luigi-mangione-sentence-natalee-holloway-killing-delphi-murders"
+    },
+    {
+     "title": "Alabama mom indicted for murder amid allegations she sought attention through toddler's illness",
+     "summary": "Kaitlynn Dominick faces a murder charge after a Baldwin County grand jury indicted her in the death of her 17-month-old son, the sheriff's office said.",
+     "pubDate": "2026-12-18T23:10:18.000Z",
+     "link": "https://www.foxnews.com/us/alabama-mom-indicted-murder-allegations-sought-attention-toddler-illness"
+    },
+    {
+     "title": "136-year-old water main break in Brooklyn opens giant sinkhole, shifts building",
+     "summary": "A massive sinkhole in Brooklyn, New York, threw a Sunset Park building off center, displacing around 30 people after a 136-year-old water main burst.",
+     "pubDate": "2026-12-18T22:32:31.000Z",
+     "link": "https://www.foxnews.com/us/136-year-old-water-main-break-brooklyn-opens-giant-sinkhole-shifts-building"
+    },
+    {
      "title": "Natalee Holloway’s death under new investigation as Dutch authorities build case against Joran van der Sloot",
      "summary": "Beth Holloway filed a murder complaint against Joran van der Sloot in Amsterdam, and Dutch prosecutors say the Natalee Holloway case is ongoing.",
      "pubDate": "2026-12-18T21:15:12.000Z",
      "link": "https://www.foxnews.com/us/natalee-holloway-death-new-investigation-dutch-authorities-build-case-joran-van-der-sloot"
-    },
-    {
-     "title": "Anti-ICE protesters project image of federal agent hanging on Los Angeles detention center",
-     "summary": "DHS says anti-ICE protesters projected a 10-story image of an ICE agent hanging from a noose onto the Metropolitan Detention Center in Los Angeles.",
-     "pubDate": "2026-12-18T18:18:24.000Z",
-     "link": "https://www.foxnews.com/us/anti-ice-protesters-project-image-federal-agent-hanging-los-angeles-detention-center"
-    },
-    {
-     "title": "Richard Allen’s Delphi murders convictions tossed in killings of teen girls",
-     "summary": "The Indiana Court of Appeals ruled Richard Allen did not get a fair trial in the Delphi murders, barring prosecutors from using his prison confessions.",
-     "pubDate": "2026-12-18T17:14:24.000Z",
-     "link": "https://www.foxnews.com/us/richard-allen-delphi-murders-convictions-tossed-killings-teen-girls"
-    },
-    {
-     "title": "Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism",
-     "summary": "A mixed verdict was handed down in the Madison Brooks case after prosecutors alleged Casen Carver recorded and encouraged her alleged rape near LSU's Tigerland.",
-     "pubDate": "2026-12-18T16:48:37.000Z",
-     "link": "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism"
-    },
-    {
-     "title": "Newsom asks court for fill-in justices in last-ditch bid to clear nearly 400 from death row",
-     "summary": "Gavin Newsom asked the California Supreme Court for temporary justices after a shorthanded panel split 3-2 on his push to commute 380-plus death sentences.",
-     "pubDate": "2026-12-18T16:21:43.000Z",
-     "link": "https://www.foxnews.com/us/newsom-asks-court-fill-in-justices-last-ditch-bid-clear-nearly-400-death-row"
-    },
-    {
-     "title": "ICE arrests illegal alien accused of attacking girl under 13 after 'sanctuary politicians' ignored detainers",
-     "summary": "ICE arrested Brayan Fernando Seija-Quevedo, accused of raping a girl under 13, after DHS says Fairfax County twice refused to honor detainers.",
-     "pubDate": "2026-12-18T15:49:59.000Z",
-     "link": "https://www.foxnews.com/us/ice-arrests-illegal-alien-accused-attacking-girl-under-13-sanctuary-politicians-ignored-detainers"
     }
    ]
   },
@@ -338,28 +338,28 @@
      "link": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619"
     },
     {
+     "title": "Judge orders Trump administration to reinstate grants in blue states",
+     "summary": "A federal judge ordered the Trump administration on Friday to reinstate over $7 billion in grants that were targeted for termination because they funded projects in states that voted against President Donald Trump in 2024.",
+     "pubDate": "2026-12-19T01:09:41.000Z",
+     "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
+    },
+    {
+     "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
+     "summary": "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.",
+     "pubDate": "2026-12-18T23:42:52.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721"
+    },
+    {
      "title": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak",
      "summary": "Wisconsin is in the middle of the nation’s worst measles outbreak in more than three decades. Nonstop house calls from nurses are helping to keep some of the sickest measles patients out of the hospital. NBC News' Erika Edwards reports.",
      "pubDate": "2026-12-15T20:02:28.000Z",
      "link": "https://www.nbcnews.com/now/video/a-rare-inside-look-at-wisconsin-amish-country-s-massive-measles-outbreak-275323461564"
     },
     {
-     "title": "Wheelchair users face months of delays when seeking repairs",
-     "summary": "As part of our series “The Cost of Denial,” NBC News’ Anne Thompson reports on what’s behind the months of delays when it comes to getting wheelchairs repaired.",
-     "pubDate": "2026-12-18T00:24:10.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/wheelchair-users-face-months-of-delays-when-seeking-repairs-275490373795"
-    },
-    {
-     "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
-     "summary": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
-     "pubDate": "2026-12-18T22:00:00.000Z",
-     "link": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403"
-    },
-    {
-     "title": "‘New Age Moses’ charged with defrauding his followers out of millions",
-     "summary": "A beachfront home in the California resort city of Laguna Beach.",
-     "pubDate": "2026-12-18T21:57:14.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/new-age-moses-charged-defrauding-followers-millions-rcna615363"
+     "title": "NBC News Exclusive: How the CIA missed years of fraud and lies by a former top official",
+     "summary": "Senior Homeland Security Correspondent Julia Ainsley joins Meet the Press NOW with newly obtained photos of gold bars and watches the FBI claims it found in former CIA official David Rush’s home.",
+     "pubDate": "2026-12-18T22:01:13.000Z",
+     "link": "https://www.nbcnews.com/meet-the-press/video/nbc-news-exclusive-how-the-cia-missed-years-of-fraud-and-lies-by-a-former-top-official-275546181766"
     }
    ]
   },
@@ -389,28 +389,28 @@
      "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181"
     },
     {
-     "title": "What comes next for Luigi Mangione and his state case",
-     "summary": "NBC News' Laura Jarrett and Misty Marris explain how Luigi Mangione's on-the-record statements in his federal case can be used in his upcoming state case.",
-     "pubDate": "2026-12-18T22:08:20.000Z",
-     "link": "https://www.nbcnews.com/video/what-comes-next-for-luigi-mangione-and-his-state-case-275546181936"
+     "title": "Theranos founder Elizabeth Holmes makes new bid to be released from prison",
+     "summary": "Holmes filed a motion to have her conviction vacated based on the discovery of new evidence. Legal experts say the tactic is a long shot. NBC News’ Liz Kreutz explains.",
+     "pubDate": "2026-12-19T00:17:05.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/theranos-founder-elizabeth-holmes-makes-new-bid-to-be-released-from-prison-275557445661"
     },
     {
-     "title": "Wife and mother of UnitedHealthcare CEO gave emotional testimony at Mangione sentencing",
-     "summary": "NBC News' Stephanie Gosk reports outside the courthouse on the emotional statements made by Brian Thompson's family and how Luigi Mangione's parents reacted to their testimony.",
-     "pubDate": "2026-12-18T21:50:06.000Z",
-     "link": "https://www.nbcnews.com/video/wife-and-mother-of-unitedhealthcare-ceo-gave-emotional-testimony-at-mangione-sentencing-275545157756"
+     "title": "Convictions overturned in Delphi murder cases",
+     "summary": "An appeals court overturned the convictions of Richard Allen for the murders of teenagers of Abby Williams and Libby German. NBC News’ Maggie Vespa reports.",
+     "pubDate": "2026-12-19T00:14:22.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/convictions-overturned-in-delphi-murder-cases-275555397959"
     },
     {
-     "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO Brian Thompson",
-     "summary": "Luigi Mangione was sentenced to more than 35 years in prison by a federal judge after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York street in December 2024. NBC News' Laura Jarrett and Misty Marris explain why this outcome is a win for Mangione and his legal team.",
-     "pubDate": "2026-12-18T21:37:19.000Z",
-     "link": "https://www.nbcnews.com/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-brian-thompson-275545669585"
+     "title": "Justin Timberlake's abuse revelations",
+     "summary": "In a new docuseries, Justin Timberlake says he was abused as a young child. He describes it as an “incident that sent a shockwave” through his family. NBC News’ Chloe Melas reports.",
+     "pubDate": "2026-12-18T23:51:48.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/justin-timberlake-s-abuse-revelations-275555397775"
     },
     {
-     "title": "Mourners gather to honor Chinese immigrant chef killed on New York subway platform",
-     "summary": "Funeral services were held for Liang \"Jacky\" Jie Chai as mourners, including New York City Mayor Mamdani and Gov. Hochul, paid their respects. NBC News' Valerie Castro and legal analyst Misty Marris have details on the services and what legal consequences his attackers face.",
-     "pubDate": "2026-12-18T19:30:43.000Z",
-     "link": "https://www.nbcnews.com/now/video/mourners-gather-to-honor-chinese-immigrant-chef-killed-on-new-york-subway-platform-275535941514"
+     "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
+     "summary": "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.",
+     "pubDate": "2026-12-18T23:42:52.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
+     "title": "Arizona State receiver Reed Harris to enter NFL draft",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T22:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWFrSEF3elBZZnFrRElncHhERF9hVFFpUnRYSWRfNXpCWXh5M2V0VWtCSHVKdlNpaDBSLUs3eE5WZDVXbktkTURhYmhFZXlJUmYtM1p0eTNReVVOdlQwV2VncmR6b0lCX0Q3aU1DZ0ZBQ1NxRkVZdHYxTHBGbndVeUJETkRsdm9qakJXd3Q0Sl9WUFhsb19MSVh2MXNwOHVCUEVZRnhXUFF2ZlBUTk1QZHMxdw?oc=5"
+    },
+    {
+     "title": "Bengals RB Samaje Perine questionable with hip injury",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T20:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWklyQlF4aGhmSUV6THJYQzdGYTNyUjhKc3hpeW1KWnhObFBwSFlFZnZxT3NXV0o4NjdLdWd0cTQwUFBUWUxsOVNYdlpGS3MwMHVScnFCTmwxMk9qWUFjYlBFQUZ3UVdYVVY2MEJJc1ppdG5xZ3ZYUHJMQ2picDkxbHpsWXp5WGxBYjYtbUtJTW55bmhQZFQ2Vg?oc=5"
+    },
+    {
+     "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-18T19:10:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnByTnBGYWMxXzBhRTEwNkxUSFd5c2Y3SjhYVndRM21IYlJkZW01dHJyakcwQW1RNFJzU05tek56cnZ0R05QS3VyUjdhUk95c2ozN2pKRHBTUnJSUnZaWXNTLTZNd09FeUlGYnpQb2dwOEh2NDYzLXJCb3l4QTlGQVNCNS04OFhzN1QzYm5aeU5rdU5RNHRWQkpuRkVBNzBVaWJZdF8tVDN0LThQWFhiWg?oc=5"
+    },
+    {
      "title": "Rams' McVay downplays speculation over his future: 'There's no news there'",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-18T20:49:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3duNFk2RTUxeFN5OE1KVWdwUXpZWUVZVWRLcDNuS1RuSHJydW1EdV9qNXpYVFV4MFVHbU1RWHNuMU81N1pTOTQ1ZVVEMmJKOW9LLWtla1czdEZuOEw4SlU5eUhIMzlmdzJNXzBiQ1NCcl9qaUpZaU80NU5zWWVGLTdBVUtpdTRwWTZtRldYSWQ?oc=5"
     },
     {
-     "title": "Sources -- Pacers' Haliburton (hamstring) to miss extended time",
+     "title": "Juan Carlos Amorós on shortlist for new Denver Summit FC head coach - sources",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T19:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb0Ewb0hvNWQ5QmZNS082OGNCN2o4bmdQbEJ3enhURmlMc0JlY1B0dGxtS2p0RkJ1ZVNrc25IYkp3LTkyX2pWMTBMOHhnc3NuN0hUY3BId2w2c3JVR2MzRTdjVmxwd2QtdHUtS1lEZ0V2TVFEZy1aM21sYUFEbWlIVmVudWxEZWpESkRWcTdrbUhaWXFmVjlMZEd3?oc=5"
+     "pubDate": "2026-12-18T20:50:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnhHakszV1dXQzFLRnRDbGJQMk4zN0g2NUY2UDlsTmZnZXExU0R4bE9ncmtxVWR6NGRQalhVaXJzZHd3bUk2Nnloc0RtMGlQVkZWMFllenRGaV9GdGNQT3B2czRIOFl5LUYyQTU1VExwRFYzbkhrcF9DWm82NWhIX2VIaUNzTG9JRW5mV2hZU1gyVjdHNXB1VlM5U3prVUE?oc=5"
     },
     {
-     "title": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami",
+     "title": "49ers' Mike Evans, Deebo Samuel likely not out long term",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T19:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnByTnBGYWMxXzBhRTEwNkxUSFd5c2Y3SjhYVndRM21IYlJkZW01dHJyakcwQW1RNFJzU05tek56cnZ0R05QS3VyUjdhUk95c2ozN2pKRHBTUnJSUnZaWXNTLTZNd09FeUlGYnpQb2dwOEh2NDYzLXJCb3l4QTlGQVNCNS04OFhzN1QzYm5aeU5rdU5RNHRWQkpuRkVBNzBVaWJZdF8tVDN0LThQWFhiWg?oc=5"
-    },
-    {
-     "title": "Browns RB Quinshon Judkins again ruled out after concussion",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T19:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHk5UklHMkFhSVNPNjYtMUFhRmY0cEJxV3JxUllxblFJN1RoTmdTZnJtVnFLRzFpSUZlZTlFQTB1TGRBNi1zSmhYMV82UE85V1hsQkNQalo3SWlJc3dsdHJjVDl1Y29zRTQ5NnIxcHlGbTgzSW9hTmswUHJXNURjZEdwcGhSOS1JZzBiTS1DUGhiMmw4eE5VVW93?oc=5"
-    },
-    {
-     "title": "Ravens to place Trey Hendrickson (elbow) on IR",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T20:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1I0NXpIcWpFVF9HSlpQWUp1NXNObTNOUmRXN2tPR280bEJKTDA1OWxvUVlXaXBkelhzb1VCTVBJOUM0aFN4WXQwbVplMmVTY0MzcTAydnlibEdHQjk0MTNRVlVSVGdfS2hIVXZHeHlHRmJwVlJhZkNGRGZ5NHNET1g5MENJTkZTYXZR?oc=5"
-    },
-    {
-     "title": "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T17:53:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUtLRFplWTV4bUd3Y3pQb0lMVklabHFLXzRsMHdBTS14d21HeU8xbzd0T1B3ckszbWZ3aFdoZmdZemRGNjREUkZvNDE1SEk1bk81LTVLVmJCRkhDQ1lDckN0dDRhRlk3bHFVVENhajVRUTNyVGZPX0F5bkUxV1V4M1FJSkoyNU1FaXZmc1dyMC1kcWlfbWFVZ3cyaWNiaVhFa1FwenlSQTFPTWs?oc=5"
+     "pubDate": "2026-12-18T21:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZnJRRUVQVXFhZ2NRR3FjdEhXZl9JMVU3ckhBaENxUGgxd1N2ejFfVkoyV2dtVE16cUdfeXl2NXVtYmNwSVE3RHljQmN1RGRGT1R3UXBiR3QwbTN4NFlGQ2t6YlYtOUJhbDdOeE5ocV9kLXZMUE1sQ01YNHQ5bXM0WlVwbG9DS296bHhvR3ltWkZjUkN1cU42VUp4aw?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Cardinals list Jeremiyah Love as questionable to face Jets",
-     "summary": "Cardinals rookie running back Jeremiyah Love could make his return from injured reserve for this Sunday's game against the Jets.",
-     "pubDate": "2026-12-18T22:18:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-list-jeremiyah-love-as-questionable-to-face-jets"
+     "title": "Kyle Shanahan opens the door to working out kickers",
+     "summary": "After 49ers kicker Eddy Piñeiro missed two more kicks on Thursday night, the team has opened the door to potentially exploring alternatives.",
+     "pubDate": "2026-12-19T00:28:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-opens-the-door-to-working-out-kickers"
     },
     {
-     "title": "Seahawks elevate CB Michael Dansby, S Maxen Hook for Saturday's game",
-     "summary": "The Seahawks have added a pair of defensive backs to the roster for Saturday's game against the Eagles.",
-     "pubDate": "2026-12-18T21:46:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-elevate-cb-michael-dansby-s-maxen-hook-for-saturdays-game"
+     "title": "NCAA loses appeal of Texas Tech QB Thomas Castellanos ruling",
+     "summary": "Appeal denied.",
+     "pubDate": "2026-12-19T00:16:38.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling"
     },
     {
-     "title": "Commanders list Antonio Williams as questionable for Sunday",
-     "summary": "The Commanders are leaving the door open for rookie wide receiver Antonio Williams to return to the lineup against the Falcons.",
-     "pubDate": "2026-12-18T21:40:29.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-list-antonio-williams-as-questionable-for-sunday"
+     "title": "Micah Parsons gives Matt LaFleur a vote of confidence, says blame the players",
+     "summary": "The Packers can't win for losing, literally.",
+     "pubDate": "2026-12-18T23:47:11.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-gives-matt-lafleur-a-vote-of-confidence-says-blame-the-players"
     },
     {
-     "title": "Steelers sign K Michael Badgley to the practice squad",
-     "summary": "The Steelers added a veteran kicker to their practice squad on Friday as insurance against Chris Boswell's back injury.",
-     "pubDate": "2026-12-18T21:31:19.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-k-michael-badgley-to-the-practice-squad"
+     "title": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
+     "summary": "The Ravens are making a change at kicker for Sunday's game against the Steelers.",
+     "pubDate": "2026-12-18T22:46:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Cardinals list Jeremiyah Love as questionable to face Jets",
-     "summary": "Cardinals rookie running back Jeremiyah Love could make his return from injured reserve for this Sunday's game against the Jets.",
-     "pubDate": "2026-12-18T22:18:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-list-jeremiyah-love-as-questionable-to-face-jets"
+     "title": "Kyle Shanahan opens the door to working out kickers",
+     "summary": "After 49ers kicker Eddy Piñeiro missed two more kicks on Thursday night, the team has opened the door to potentially exploring alternatives.",
+     "pubDate": "2026-12-19T00:28:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-opens-the-door-to-working-out-kickers"
     },
     {
-     "title": "Seahawks elevate CB Michael Dansby, S Maxen Hook for Saturday's game",
-     "summary": "The Seahawks have added a pair of defensive backs to the roster for Saturday's game against the Eagles.",
-     "pubDate": "2026-12-18T21:46:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-elevate-cb-michael-dansby-s-maxen-hook-for-saturdays-game"
+     "title": "NCAA loses appeal of Texas Tech QB Thomas Castellanos ruling",
+     "summary": "Appeal denied.",
+     "pubDate": "2026-12-19T00:16:38.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling"
     },
     {
-     "title": "Commanders list Antonio Williams as questionable for Sunday",
-     "summary": "The Commanders are leaving the door open for rookie wide receiver Antonio Williams to return to the lineup against the Falcons.",
-     "pubDate": "2026-12-18T21:40:29.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-list-antonio-williams-as-questionable-for-sunday"
+     "title": "Micah Parsons gives Matt LaFleur a vote of confidence, says blame the players",
+     "summary": "The Packers can't win for losing, literally.",
+     "pubDate": "2026-12-18T23:47:11.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-gives-matt-lafleur-a-vote-of-confidence-says-blame-the-players"
     },
     {
-     "title": "Steelers sign K Michael Badgley to the practice squad",
-     "summary": "The Steelers added a veteran kicker to their practice squad on Friday as insurance against Chris Boswell's back injury.",
-     "pubDate": "2026-12-18T21:31:19.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-k-michael-badgley-to-the-practice-squad"
+     "title": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
+     "summary": "The Ravens are making a change at kicker for Sunday's game against the Steelers.",
+     "pubDate": "2026-12-18T22:46:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Chelsea to face Roma or Real Madrid in Women’s Champions League quarter-finals",
-     "summary": "A trip to Rome or Madrid beckons for the Blues",
-     "pubDate": "2026-12-18T22:19:24.000Z",
-     "link": "https://sports.yahoo.com/womens-college-basketball/articles/chelsea-face-roma-real-madrid-221924208.html"
+     "title": "BYU fans greet Indiana head coach Curt Cignetti with boos, butter ahead of CFP matchup",
+     "summary": "A Cougars fan threw a stick of butter at Cignetti as he walked into LaVell Edwards Stadium in Provo.",
+     "pubDate": "2026-12-19T01:21:59.000Z",
+     "link": "https://sports.yahoo.com/college-football/article/byu-fans-greet-indiana-head-coach-curt-cignetti-with-boos-butter-ahead-of-cfp-matchup-012159212.html"
     },
     {
-     "title": "Cleveland Browns vs. New York Giants: Week 15 Need to Know",
-     "summary": "Cleveland makes a return trip to New Jersey, this time against the Giants. Here is everything to know about the game.",
-     "pubDate": "2026-12-18T22:19:18.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-vs-york-giants-221918382.html"
+     "title": "Day before MLB banned Pride Night hats, SF Giants held holiday party at drag show",
+     "summary": "Performers led the crowd in a rendition of \"Take Me Out to the Ball Game.\"",
+     "pubDate": "2026-12-19T01:21:17.000Z",
+     "link": "https://sports.yahoo.com/mlb/articles/day-mlb-banned-pride-night-012117919.html"
     },
     {
-     "title": "Steelers top league with late win at Devils",
-     "summary": "Sheffield Steelers' Mitchell Balmas scores their shootout winner in the Welsh capital to send them top of the Elite League.",
-     "pubDate": "2026-12-18T22:18:35.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/devils-downed-elite-league-rivals-215105426.html"
+     "title": "Ajay Mitchell injury update: OKC Thunder guard carried off court after hurting left knee",
+     "summary": "Thunder guard Ajay Mitchell suffered a knee injury late in the first half at Charlotte on Friday. What we know.",
+     "pubDate": "2026-12-19T01:19:12.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/ajay-mitchell-injury-okc-thunder-011912358.html"
     },
     {
-     "title": "Packers’ Micah Parsons Doesn’t Hold Back About Matt LaFleur",
-     "summary": "At the start of the 2026 NFL season, the Green Bay Packers were viewed by many as a legitimate Super Bowl contender. Entering Week 15 action, the team isn’t viewed as anything close to that. Matt LaFleur and company have mustered up a 7-6 record through the first 14 weeks of the season. Right now, […] The post Packers’ Micah Parsons Doesn’t Hold Back About Matt LaFleur appeared first on Gridiron…",
-     "pubDate": "2026-12-18T22:18:00.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/packers-micah-parsons-doesn-t-221800962.html"
+     "title": "New Worcester Red Sox Manager Chad Epperson Has Right Reaction to Yankees Question",
+     "summary": "Epperson had a short but telling answer when asked about the Yankees during his introductory press conference.",
+     "pubDate": "2026-12-19T01:18:40.000Z",
+     "link": "https://sports.yahoo.com/mlb/articles/worcester-red-sox-manager-chad-011840057.html"
     },
     {
-     "title": "Eight-try Ulster thrash Ospreys in Belfast",
-     "summary": "Ulster cruise to a third consecutive win in all competitions as they ran in eight tries in a hugely impressive bonus-point win over Ospreys in Belfast.",
-     "pubDate": "2026-12-18T22:16:04.000Z",
-     "link": "https://sports.yahoo.com/general/articles/eight-try-ulster-thrash-ospreys-221001736.html"
+     "title": "Good news for Deebo Samuel",
+     "summary": "San Francisco 49ers WR Deebo Samuel receives good news about shoulder",
+     "pubDate": "2026-12-19T01:18:38.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/good-news-deebo-samuel-011838964.html"
     },
     {
-     "title": "Cavs Jarrett Allen selected for NBA Cares Bob Lanier Community Assist Award",
-     "summary": "Allen has been outstanding in giving back to his community.",
-     "pubDate": "2026-12-18T22:15:02.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/cavs-jarrett-allen-selected-nba-221502186.html"
+     "title": "Providence basketball gets major boost after Arkansas court ruling",
+     "summary": "Providence College's Joseph Pinion wins an injunction against the NCAA in Arkansas, clearing him to play for the Friars.",
+     "pubDate": "2026-12-19T01:12:53.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/providence-basketball-gets-major-boost-011253914.html"
     }
    ]
   }
