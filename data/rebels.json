@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-19T12:54:27.596Z",
+ "generatedAt": "2026-12-19T20:25:03.934Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Lady Rebels Welcome Vanguard For Sunday Holiday Game",
+   "slug": "womens-basketball-lady-rebels-welcome-vanguard-for-sunday-holiday-game",
+   "url": "https://unlvrebels.com/news/2026/12/19/womens-basketball-lady-rebels-welcome-vanguard-for-sunday-holiday-game",
+   "publishedAt": "2026-12-19T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Austin Rios Elevated To UNLV Women's Soccer Interim Head Coach",
    "slug": "austin-rios-elevated-to-unlv-womens-soccer-interim-head-coach",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Runnin' Rebels To Face SMU In Hall Of Fame Series Saturday In Phoenix",
+   "title": "Runnin' Rebels To Face SMU In Hall Of Fame Series Saturday In Phoenix, published December 17, 2026",
    "slug": "runnin-rebels-to-face-smu-in-hall-of-fame-series-saturday-in-phoenix",
    "url": "https://unlvrebels.com/news/2026/12/17/runnin-rebels-to-face-smu-in-hall-of-fame-series-saturday-in-phoenix",
    "publishedAt": "2026-12-17T20:00:00.000Z",
