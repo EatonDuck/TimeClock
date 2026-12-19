@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T01:29:42.545Z",
+ "generatedAt": "2026-12-19T06:50:54.101Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Soldier who placed Polymarket bets on Maduro raid convicted of wire fraud",
-     "summary": "The U.S. special forces soldier who was accused of using classified information about the Maduro raid to win $400,000 on Polymarket was convicted of wire fraud.",
-     "pubDate": "2026-12-18T22:48:23.000Z",
-     "link": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648"
+     "title": "Pentagon ramps up military planning for potential operation targeting Cuba: Officials",
+     "summary": "High-level Pentagon officials held a meeting this week to review and update plans related to a potential military operation targeting Cuba, two U.S. officials said.",
+     "pubDate": "2026-12-19T04:51:43.000Z",
+     "link": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930"
     },
     {
      "title": "Epstein victims sue under new law; Rep. Garcia demands additional records",
@@ -66,6 +66,24 @@
    ],
    "items": [
     {
+     "title": "Why NeeDoh squishies have made 'every month like Christmas' for small toy stores",
+     "summary": "NeeDoh squishies are high on many Christmas wish lists for the second year in a row",
+     "pubDate": "2026-12-19T06:36:50.000Z",
+     "link": "https://abcnews.com/US/wireStory/needoh-squishies-made-month-christmas-small-toy-stores-139056285"
+    },
+    {
+     "title": "UN extends peacekeeping mission in Congo for a year",
+     "summary": "The Security Council has voted unanimously to extend the United Nations peacekeeping mission in Congo for a year",
+     "pubDate": "2026-12-19T02:40:44.000Z",
+     "link": "https://abcnews.com/US/wireStory/extends-peacekeeping-mission-congo-year-139051886"
+    },
+    {
+     "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+     "summary": "As Nvidia now confronts a growing scandal over China’s access to its technology, the company’s fortunes have implications for 401(k) accounts nationwide and the American economy itself",
+     "pubDate": "2026-12-19T05:40:06.000Z",
+     "link": "https://abcnews.com/US/wireStory/nvidia-matter-pillar-ai-industry-wall-street-us-139056207"
+    },
+    {
      "title": "Rubio determines Somali refugees without permanent residence can be deported",
      "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported",
      "pubDate": "2026-12-19T01:05:46.000Z",
@@ -82,24 +100,6 @@
      "summary": "Customer data was “exposed” in Illinois and Nevada in cyberattacks that hit state health exchange marketplaces, a vendor says",
      "pubDate": "2026-12-18T21:49:16.000Z",
      "link": "https://abcnews.com/US/wireStory/customer-data-2-state-health-exchanges-exposed-after-139046846"
-    },
-    {
-     "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
-     "summary": "A federal judge has ruled that the Trump administration cannot use the U.S. Navy base at Guantanamo Bay to detain people with removal orders",
-     "pubDate": "2026-12-18T21:49:37.000Z",
-     "link": "https://abcnews.com/US/wireStory/federal-judge-bars-us-holding-immigrants-awaiting-deportation-139046658"
-    },
-    {
-     "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of new Congress",
-     "summary": "House Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-     "pubDate": "2026-12-18T20:30:14.000Z",
-     "link": "https://abcnews.com/US/wireStory/house-democratic-leader-jeffries-unveils-agenda-100-hours-139046269"
-    },
-    {
-     "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
-     "summary": "President Donald Trump’s administration has designated an extremist group called the Maniac Murder Cult as a foreign terrorist organization",
-     "pubDate": "2026-12-18T20:30:36.000Z",
-     "link": "https://abcnews.com/US/wireStory/us-hits-online-extremist-group-maniac-murder-cult-139045565"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Prison inmates help Kentucky family escape house fire",
-     "summary": "Three Kentucky inmates on a work detail spotted smoke coming from a burning house. One inmate carried out two children, while the other two helped the children's grandmother to safety. Mark Strassmann has the story.",
-     "pubDate": "2026-12-19T01:17:27.000Z",
-     "link": "https://www.cbsnews.com/video/prison-inmates-help-kentucky-family-escape-house-fire/"
+     "title": "Rubio says Somalis without permanent residence can be deported",
+     "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
+     "pubDate": "2026-12-19T04:29:38.000Z",
+     "link": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
     },
     {
-     "title": "Airports prepare for holiday travel surge as severe weather threatens disruptions",
-     "summary": "Airlines are closely monitoring weather reports with millions expected to travel this holiday season. Kris Van Cleave reports and Rob Marciano has the forecast.",
-     "pubDate": "2026-12-19T01:13:39.000Z",
-     "link": "https://www.cbsnews.com/video/airports-prepare-for-holiday-travel-surge-as-severe-weather-threatens-disruptions/"
+     "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+     "summary": "Luigi Mangione was sentenced Friday to 35 years and five months in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+     "pubDate": "2026-12-19T04:22:42.000Z",
+     "link": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/"
     },
     {
-     "title": "Commerce Department adds more foreign companies to exports blacklist",
-     "summary": "The Commerce Department on Friday added 47 entities and individuals to its export blacklist. The move blocks them from getting products like Nvidia's most advanced AI chips. CBS News' Sam Vinograd has more.",
-     "pubDate": "2026-12-19T01:10:47.000Z",
-     "link": "https://www.cbsnews.com/video/commerce-department-adds-more-foreign-companies-to-blacklist/"
+     "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
+     "summary": "Incoming White House press secretary Mike Waltz said the Trump administration's plans for Cuba are \"ultimately [Mr. Trump's] choice,\" but pointed to the operation to remove Nicolas Maduro from power in Venezuela as a success.",
+     "pubDate": "2026-12-19T03:36:08.000Z",
+     "link": "https://www.cbsnews.com/video/mike-waltz-says-if-u-s-decides-to-intervene-in-cuba-its-people-will-be-far-better-for-it/"
     },
     {
-     "title": "Appeals court tosses Richard Allen's convictions in Delphi murders case",
-     "summary": "A court has overturned Richard Allen's convictions for the 2017 murders of teen girls Libby German and Abby Williams in Delphi, Indiana. Jason Allen reports.",
-     "pubDate": "2026-12-19T01:10:11.000Z",
-     "link": "https://www.cbsnews.com/video/appeals-court-tosses-richard-allens-convictions-in-delphi-murders-case/"
+     "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+     "summary": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+     "pubDate": "2026-12-19T03:32:00.000Z",
+     "link": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/"
     },
     {
-     "title": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
-     "summary": "President Trump appeared to take on the role of mediator-in-chief Friday as he tried to settle a public spat over the Nvidia scandal between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick. Weijia Jiang reports.",
-     "pubDate": "2026-12-19T01:06:18.000Z",
-     "link": "https://www.cbsnews.com/video/trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal/"
+     "title": "3 inmates on work detail rescue family from burning home",
+     "summary": "Three inmates were headed to a work detail in Russellville, Kentucky, when they saw heavy flames and smoke coming from a nearby home and jumped into action.",
+     "pubDate": "2026-12-19T02:14:32.000Z",
+     "link": "https://www.cbsnews.com/news/kentucky-inmates-rescue-family-burning-home/"
     },
     {
-     "title": "3 men arrested in connection with shooting death of 19-year-old on Florida camping trip",
-     "summary": "Local authorities in Florida have arrested three men, and are searching for a fourth, in connection with the shooting death last month of a 19-year-old college student at a campsite. Tom Hanson has the details.",
-     "pubDate": "2026-12-19T01:03:15.000Z",
-     "link": "https://www.cbsnews.com/video/3-men-arrested-in-connection-with-shooting-death-of-19-year-old-on-florida-camping-trip/"
+     "title": "Why a kindergarten class sent a gingerbread man around the world",
+     "summary": "When Jerry the gingerbread man \"escaped\" from the play oven of a Missouri kindergarten class, the teacher made sure he got a trip around the world.",
+     "pubDate": "2026-12-19T02:01:20.000Z",
+     "link": "https://www.cbsnews.com/news/jerry-gingerbread-man-missouri-kindergarten-adventure-pilot-grove/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Arizona State receiver Reed Harris to enter NFL draft",
+     "title": "BYU muzzles Indiana, secures berth in CFP quarterfinals, date with Georgia",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T22:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWFrSEF3elBZZnFrRElncHhERF9hVFFpUnRYSWRfNXpCWXh5M2V0VWtCSHVKdlNpaDBSLUs3eE5WZDVXbktkTURhYmhFZXlJUmYtM1p0eTNReVVOdlQwV2VncmR6b0lCX0Q3aU1DZ0ZBQ1NxRkVZdHYxTHBGbndVeUJETkRsdm9qakJXd3Q0Sl9WUFhsb19MSVh2MXNwOHVCUEVZRnhXUFF2ZlBUTk1QZHMxdw?oc=5"
+     "pubDate": "2026-12-19T04:32:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMzlJTFdSOEIwYUFGQkVjSnlPY0dzbXlrRTFrVjlHVGZKaHY3eE9YWlNlcmlsU0FVWHJYcU5mOVIxZ08tYXVNeExRdUxqMUhVS2Q3QXk4WU5qM2JHUGhnQlNibUZXQWN3ODQ4cFdJVlVYcG1GSVVBeXpRTEVUeDNYQUEtVWZ6cklXc2pGS1RDV3lIeWRJR0tRdmljUGhzaldrMXdjMl9DZFExVDBiNUE?oc=5"
     },
     {
-     "title": "Bengals RB Samaje Perine questionable with hip injury",
+     "title": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T20:58:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWklyQlF4aGhmSUV6THJYQzdGYTNyUjhKc3hpeW1KWnhObFBwSFlFZnZxT3NXV0o4NjdLdWd0cTQwUFBUWUxsOVNYdlpGS3MwMHVScnFCTmwxMk9qWUFjYlBFQUZ3UVdYVVY2MEJJc1ppdG5xZ3ZYUHJMQ2picDkxbHpsWXp5WGxBYjYtbUtJTW55bmhQZFQ2Vg?oc=5"
+     "pubDate": "2026-12-19T04:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaktZVWx0N2VhZ3d1SHliSG1rRFBIaUNtNUoyMHVmMkFraVpSZW1VeTUxZTVfZGxlTG5EbjdRWlhrRjVKa2dLUmJnc3RmQXF3UVN1cnl5UTBnYi1HbW9rdkxYYzc1dHZtMEZUWENWTVU2dHZrWnhGa0padkNWbjZmTVpPYmxZLWxpU3pxNTdvcF9LVGFhcUk5d1RfMFVZVlZQZWlBX0dn?oc=5"
     },
     {
-     "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+     "title": "BYU trolls Curt Cignetti after beating Indiana in College Football Playoff",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T19:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnByTnBGYWMxXzBhRTEwNkxUSFd5c2Y3SjhYVndRM21IYlJkZW01dHJyakcwQW1RNFJzU05tek56cnZ0R05QS3VyUjdhUk95c2ozN2pKRHBTUnJSUnZaWXNTLTZNd09FeUlGYnpQb2dwOEh2NDYzLXJCb3l4QTlGQVNCNS04OFhzN1QzYm5aeU5rdU5RNHRWQkpuRkVBNzBVaWJZdF8tVDN0LThQWFhiWg?oc=5"
+     "pubDate": "2026-12-19T04:59:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcHY3cTB0RzJLYmJ5NWdqX1dGTHZwWE0wTHJXeUx1b0NvOU1hc3lpN1F5dlVNYzFlYlctd1p2TG9GR0plYnh3Z0p1NVhkRklxb2NYX29SQ2RRUVRCNWEyc1VfSUMyNzhXWmtMWXRsa0dWT0c0TGlzVEgtaXN2VGUwNzBJcENKMnFQY0c5cHB0amdiMlE?oc=5"
     },
     {
-     "title": "Rams' McVay downplays speculation over his future: 'There's no news there'",
+     "title": "MLB, in memo to teams, says Pride Night uniforms no longer allowed",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T20:49:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3duNFk2RTUxeFN5OE1KVWdwUXpZWUVZVWRLcDNuS1RuSHJydW1EdV9qNXpYVFV4MFVHbU1RWHNuMU81N1pTOTQ1ZVVEMmJKOW9LLWtla1czdEZuOEw4SlU5eUhIMzlmdzJNXzBiQ1NCcl9qaUpZaU80NU5zWWVGLTdBVUtpdTRwWTZtRldYSWQ?oc=5"
+     "pubDate": "2026-12-19T02:51:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGlZU0RiZlBTYVA1SEZ6YWxjUnJTZkJiVDZUVEJVbGtoaHZMRHo1S2MyMXdDYWpvN291SmNwUV9URlRTQy01Wm03SjhZcnppS09CbHJQLWJjWUJuNDVjTHF4dVBWZlJTMndBRFFJcXJYVUJKWjB2WlBfbUxZc3piUmVyUkhnYXVZSEdSanZtUEdpOUdoTWtYRElkRFMtQkZRYjZWbVJpaEtDeFpyRldCSktISzJtM2p2aFVDZHQxOHZwOHFQa254WTRn?oc=5"
     },
     {
-     "title": "Juan Carlos Amorós on shortlist for new Denver Summit FC head coach - sources",
+     "title": "Sources: Wake Forest expected to hire Fresno State's Matt Entz as next coach",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T20:50:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnhHakszV1dXQzFLRnRDbGJQMk4zN0g2NUY2UDlsTmZnZXExU0R4bE9ncmtxVWR6NGRQalhVaXJzZHd3bUk2Nnloc0RtMGlQVkZWMFllenRGaV9GdGNQT3B2czRIOFl5LUYyQTU1VExwRFYzbkhrcF9DWm82NWhIX2VIaUNzTG9JRW5mV2hZU1gyVjdHNXB1VlM5U3prVUE?oc=5"
+     "pubDate": "2026-12-19T03:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUphOU4tTHdoOXk2aDZ1NHVxVnlhQVN1N1U4VHdZZzVkSG1DZWZjYnpWTU5Ca2MyVmZ3RDlCUTZibXNxMkVHamNrT3VYXzYzZXEyRmwyZWdGVVV1cXluVHRiRHF1UVJmTVVKNzF5RmVETXVjWHFBUG1aTUJIblA3M09yZHNMTEhDbF9oUzhuUTYtaklTOXVhVE8ycEY3dmhrNVhtSVhMazJHbGRT?oc=5"
     },
     {
-     "title": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "title": "Connelly: How each CFP first-round game was won",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T21:05:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZnJRRUVQVXFhZ2NRR3FjdEhXZl9JMVU3ckhBaENxUGgxd1N2ejFfVkoyV2dtVE16cUdfeXl2NXVtYmNwSVE3RHljQmN1RGRGT1R3UXBiR3QwbTN4NFlGQ2t6YlYtOUJhbDdOeE5ocV9kLXZMUE1sQ01YNHQ5bXM0WlVwbG9DS296bHhvR3ltWkZjUkN1cU42VUp4aw?oc=5"
+     "pubDate": "2026-12-19T05:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlZVN1p3MHJrczlROFRsN2psQkJ6R3M0SU5YU0k5ZHpzb1liVWZ1ZWY1Z3B3eUktRFVIbnVMR2xjRVRMeldGNXczd1lSMzNCNXFES0d5eUhXQVZ0WHlodFV6TzY0dE9qVU41cll0R3VMdHpuVThfbVhtUkpoakpvck9aYUx1YjRYV0wzZU45VTdQOWdBS2c?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Ohio State may have opted out of bowl season, but some of their fans still showed up to the Gasparilla Bowl",
-     "summary": "Ohio State Buckeyes fans showed up at the Gasparilla Bowl in Tampa despite their team skipping bowl season, spotted in gear at the Alabama-Cincinnati game.",
-     "pubDate": "2026-12-19T01:22:13.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/ohio-state-opted-out-bowl-season-fans-showed-up-gasparilla-bowl"
+     "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
+     "summary": "Judge Zia Faruqui rebuked Justice Department prosecutors over \"irregularities\" after a Washington, D.C. grand jury declined to indict James Comey.",
+     "pubDate": "2026-12-19T06:36:04.000Z",
+     "link": "https://www.foxnews.com/us/federal-judge-rebukes-doj-prosecutors-handling-comey-grand-jury-decision"
     },
     {
-     "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
-     "summary": "Brooklyn Judge Raymi Ramseur-Usher released a teenage suspect in the Jacky Liang case despite objections from the New York City Law Department.",
-     "pubDate": "2026-12-19T01:13:29.000Z",
-     "link": "https://www.foxnews.com/us/who-brooklyn-judge-who-released-15-year-old-suspect-jacky-liang-murder-case"
+     "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+     "summary": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
+     "pubDate": "2026-12-19T04:56:30.000Z",
+     "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
     },
     {
-     "title": "Arby's manager accused of spitting in customer's food, allegedly giving her herpes, argues saliva isn't poison",
-     "summary": "Arby's manager Amanda Hendricks is fighting a felony poisoning charge in Broken Bow, Oklahoma, arguing spitting in a customer's food isn't a felony.",
-     "pubDate": "2026-12-19T00:56:32.000Z",
-     "link": "https://www.foxnews.com/us/arbys-manager-accused-spitting-customers-food-allegedly-giving-herpes-argues-saliva-isnt-poison"
+     "title": "BYU fans storm field after wild back-and-forth win over Indiana seals first CFP victory in program history",
+     "summary": "Kalani Sitake's BYU Cougars stunned Curt Cignetti's Indiana Hoosiers in frigid Provo, opening the College Football Playoff with a statement win.",
+     "pubDate": "2026-12-19T04:53:06.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/byu-fans-storm-field-wild-back-and-forth-win-indiana-seals-first-cfp-victory-program-history"
     },
     {
-     "title": "Fox News True Crime Newsletter: Luigi Mangione sentence, Natalee Holloway killing, Delphi murders",
-     "summary": "Stay up to date with the Fox News True Crime Newsletter, which brings you the latest cases ripped from the headlines, from crime to courts, legal and scandal.",
-     "pubDate": "2026-12-19T00:55:07.000Z",
-     "link": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-luigi-mangione-sentence-natalee-holloway-killing-delphi-murders"
+     "title": "Roberto Martínez poised to become US men's national team coach after Mauricio Pochettino's departure: reports",
+     "summary": "Sources say the United States Soccer Federation is finalizing a deal for Roberto Martínez to coach the USMNT, though the USSF board must still approve it.",
+     "pubDate": "2026-12-19T03:38:04.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/roberto-martinez-poised-become-us-mens-national-team-coach-after-mauricio-pochettino-departure-reports"
     },
     {
-     "title": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
-     "summary": "Catholic Bishop Robert Barron questioned why the Minnesota legislature dropped Easter from its 2027 calendar while keeping Eid and Passover breaks.",
-     "pubDate": "2026-12-19T00:15:34.000Z",
-     "link": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks"
+     "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
+     "summary": "Two Bay County Sheriff's Office deputies are in critical condition after a Bay City welfare check shooting, and Michigan State Police lead the probe.",
+     "pubDate": "2026-12-19T02:49:19.000Z",
+     "link": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response"
     },
     {
-     "title": "Los Angeles Rams head coach Sean McVay shuts down retirement rumors amid disappointing season",
-     "summary": "Los Angeles Rams coach Sean McVay says \"I love coaching\" as retirement rumors swirl with the team third in the NFC West and just one game over .500.",
-     "pubDate": "2026-12-18T23:50:22.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/los-angeles-rams-head-coach-sean-mcvay-shuts-down-retirement-rumors-amid-disappointing-season"
+     "title": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash When You Bet on Boise State vs Texas",
+     "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, when you bet on Boise State vs Texas.",
+     "pubDate": "2026-12-19T02:36:05.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-when-you-bet-boise-state-vs-texas"
     }
    ]
   },
@@ -275,40 +275,40 @@
    ],
    "items": [
     {
+     "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
+     "summary": "Judge Zia Faruqui rebuked Justice Department prosecutors over \"irregularities\" after a Washington, D.C. grand jury declined to indict James Comey.",
+     "pubDate": "2026-12-19T06:36:04.000Z",
+     "link": "https://www.foxnews.com/us/federal-judge-rebukes-doj-prosecutors-handling-comey-grand-jury-decision"
+    },
+    {
+     "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
+     "summary": "Two Bay County Sheriff's Office deputies are in critical condition after a Bay City welfare check shooting, and Michigan State Police lead the probe.",
+     "pubDate": "2026-12-19T02:49:19.000Z",
+     "link": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response"
+    },
+    {
+     "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+     "summary": "Gannon Ken Van Dyke, the Special Forces soldier who helped capture Nicolás Maduro, was convicted of wire fraud for betting on classified information.",
+     "pubDate": "2026-12-19T02:01:31.000Z",
+     "link": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster"
+    },
+    {
+     "title": "Man who sold gun to Old Dominion University ROTC terror shooter sentenced after prior crime scene sales",
+     "summary": "Kenya Mcchell Chapman, who sold the gun used in the Old Dominion University shooting, was sentenced to nearly 10 years in federal prison for straw purchases.",
+     "pubDate": "2026-12-19T01:35:13.000Z",
+     "link": "https://www.foxnews.com/us/man-sold-gun-old-dominion-university-rotc-terror-shooter-sentenced-prior-crime-scene-sales"
+    },
+    {
      "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
      "summary": "Brooklyn Judge Raymi Ramseur-Usher released a teenage suspect in the Jacky Liang case despite objections from the New York City Law Department.",
      "pubDate": "2026-12-19T01:13:29.000Z",
      "link": "https://www.foxnews.com/us/who-brooklyn-judge-who-released-15-year-old-suspect-jacky-liang-murder-case"
     },
     {
-     "title": "Arby's manager accused of spitting in customer's food, allegedly giving her herpes, argues saliva isn't poison",
-     "summary": "Arby's manager Amanda Hendricks is fighting a felony poisoning charge in Broken Bow, Oklahoma, arguing spitting in a customer's food isn't a felony.",
+     "title": "Arby's manager accused of spitting on customer's food, allegedly giving her herpes, argues saliva isn't poison",
+     "summary": "Arby's manager Amanda Hendricks fights a felony poisoning charge in Broken Bow, Oklahoma, arguing spitting in a customer's food isn't a felony.",
      "pubDate": "2026-12-19T00:56:32.000Z",
      "link": "https://www.foxnews.com/us/arbys-manager-accused-spitting-customers-food-allegedly-giving-herpes-argues-saliva-isnt-poison"
-    },
-    {
-     "title": "Fox News True Crime Newsletter: Luigi Mangione sentence, Natalee Holloway killing, Delphi murders",
-     "summary": "Stay up to date with the Fox News True Crime Newsletter, which brings you the latest cases ripped from the headlines, from crime to courts, legal and scandal.",
-     "pubDate": "2026-12-19T00:55:07.000Z",
-     "link": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-luigi-mangione-sentence-natalee-holloway-killing-delphi-murders"
-    },
-    {
-     "title": "Alabama mom indicted for murder amid allegations she sought attention through toddler's illness",
-     "summary": "Kaitlynn Dominick faces a murder charge after a Baldwin County grand jury indicted her in the death of her 17-month-old son, the sheriff's office said.",
-     "pubDate": "2026-12-18T23:10:18.000Z",
-     "link": "https://www.foxnews.com/us/alabama-mom-indicted-murder-allegations-sought-attention-toddler-illness"
-    },
-    {
-     "title": "136-year-old water main break in Brooklyn opens giant sinkhole, shifts building",
-     "summary": "A massive sinkhole in Brooklyn, New York, threw a Sunset Park building off center, displacing around 30 people after a 136-year-old water main burst.",
-     "pubDate": "2026-12-18T22:32:31.000Z",
-     "link": "https://www.foxnews.com/us/136-year-old-water-main-break-brooklyn-opens-giant-sinkhole-shifts-building"
-    },
-    {
-     "title": "Natalee Holloway’s death under new investigation as Dutch authorities build case against Joran van der Sloot",
-     "summary": "Beth Holloway filed a murder complaint against Joran van der Sloot in Amsterdam, and Dutch prosecutors say the Natalee Holloway case is ongoing.",
-     "pubDate": "2026-12-18T21:15:12.000Z",
-     "link": "https://www.foxnews.com/us/natalee-holloway-death-new-investigation-dutch-authorities-build-case-joran-van-der-sloot"
     }
    ]
   },
@@ -326,22 +326,22 @@
    ],
    "items": [
     {
-     "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO Brian Thompson",
-     "summary": "Luigi Mangione was sentenced to more than 35 years in prison by a federal judge after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York street in December 2024. NBC News' Laura Jarrett and Misty Marris explain why this outcome is a win for Mangione and his legal team.",
-     "pubDate": "2026-12-18T21:37:19.000Z",
-     "link": "https://www.nbcnews.com/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-brian-thompson-275545669585"
+     "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+     "summary": "Mangione was sentenced in federal court for charges related to the cold-blooded execution of United Healthcare CEO Brian Thompson. Thompson’s family called the sentence ‘deeply disappointing.’ NBC News’ Stephanie Gosk reports.",
+     "pubDate": "2026-12-19T01:09:11.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863"
     },
     {
-     "title": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
-     "summary": "New York Mayor Zohran Mamdani and Gov. Kathy Hochul spoke in honor of Liang 'Jacky' Jie Cai outside of his funeral, offering their sympathies to his family and community. The Chinese immigrant chef was fatally beaten on a subway platform around the Thanksgiving holiday.",
-     "pubDate": "2026-12-18T16:48:30.000Z",
-     "link": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619"
-    },
-    {
-     "title": "Judge orders Trump administration to reinstate grants in blue states",
-     "summary": "A federal judge ordered the Trump administration on Friday to reinstate over $7 billion in grants that were targeted for termination because they funded projects in states that voted against President Donald Trump in 2024.",
+     "title": "Judge orders Trump administration to reinstate grants targeting blue state",
+     "summary": "A federal judge ordered the Trump administration on Friday to reinstate a portion of some $7 billion in grants that were targeted for termination in states that voted against President Donald Trump in 2024.",
      "pubDate": "2026-12-19T01:09:41.000Z",
      "link": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
+    },
+    {
+     "title": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+     "summary": "Syracuse University’s Margaret Talev talks with Moderator of Meet the Press Kristen Welker about midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast their ballots for Democratic Senator-elect Annie Andrews in South Carolina. The focus groups were produced by Syracuse University and the research firms Engagious…",
+     "pubDate": "2026-12-19T05:11:39.000Z",
+     "link": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554"
     },
     {
      "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
@@ -350,16 +350,16 @@
      "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721"
     },
     {
+     "title": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
+     "summary": "New York Mayor Zohran Mamdani and Gov. Kathy Hochul spoke in honor of Liang 'Jacky' Jie Cai outside of his funeral, offering their sympathies to his family and community. The Chinese immigrant chef was fatally beaten on a subway platform around the Thanksgiving holiday.",
+     "pubDate": "2026-12-18T16:48:30.000Z",
+     "link": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619"
+    },
+    {
      "title": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak",
      "summary": "Wisconsin is in the middle of the nation’s worst measles outbreak in more than three decades. Nonstop house calls from nurses are helping to keep some of the sickest measles patients out of the hospital. NBC News' Erika Edwards reports.",
      "pubDate": "2026-12-15T20:02:28.000Z",
      "link": "https://www.nbcnews.com/now/video/a-rare-inside-look-at-wisconsin-amish-country-s-massive-measles-outbreak-275323461564"
-    },
-    {
-     "title": "NBC News Exclusive: How the CIA missed years of fraud and lies by a former top official",
-     "summary": "Senior Homeland Security Correspondent Julia Ainsley joins Meet the Press NOW with newly obtained photos of gold bars and watches the FBI claims it found in former CIA official David Rush’s home.",
-     "pubDate": "2026-12-18T22:01:13.000Z",
-     "link": "https://www.nbcnews.com/meet-the-press/video/nbc-news-exclusive-how-the-cia-missed-years-of-fraud-and-lies-by-a-former-top-official-275546181766"
     }
    ]
   },
@@ -389,6 +389,18 @@
      "link": "https://www.nbcnews.com/news/us-news/funeral-held-liang-jacky-jie-cai-chinese-immigrant-fatally-beaten-new-rcna615181"
     },
     {
+     "title": "Former CIA officer stole millions, bought luxury homes with taxpayer money",
+     "summary": "A former CIA officer admitted to stealing hundreds of millions in taxpayer money, buying luxury Florida properties, gold bars and expensive watches. NBC News’ Julia Ainsley investigates how the scheme went undetected for so long.",
+     "pubDate": "2026-12-19T01:33:15.000Z",
+     "link": "https://www.nbcnews.com/video/former-cia-officer-stole-millions-bought-luxury-homes-with-taxpayer-money-275561541607"
+    },
+    {
+     "title": "Rihanna home shooting suspect allegedly used ChatGPT to plan attack",
+     "summary": "Recently unsealed transcripts from a grand jury in L.A. reveal investigators found the suspect asked ChatGPT to locate the singer’s house and help source equipment for the shooting in March. NBC News’ Morgan Chesky reports.",
+     "pubDate": "2026-12-19T01:31:47.000Z",
+     "link": "https://www.nbcnews.com/video/rihanna-home-shooting-suspect-allegedly-used-chatgpt-to-plan-attack-275561541564"
+    },
+    {
      "title": "Theranos founder Elizabeth Holmes makes new bid to be released from prison",
      "summary": "Holmes filed a motion to have her conviction vacated based on the discovery of new evidence. Legal experts say the tactic is a long shot. NBC News’ Liz Kreutz explains.",
      "pubDate": "2026-12-19T00:17:05.000Z",
@@ -399,18 +411,6 @@
      "summary": "An appeals court overturned the convictions of Richard Allen for the murders of teenagers of Abby Williams and Libby German. NBC News’ Maggie Vespa reports.",
      "pubDate": "2026-12-19T00:14:22.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/convictions-overturned-in-delphi-murder-cases-275555397959"
-    },
-    {
-     "title": "Justin Timberlake's abuse revelations",
-     "summary": "In a new docuseries, Justin Timberlake says he was abused as a young child. He describes it as an “incident that sent a shockwave” through his family. NBC News’ Chloe Melas reports.",
-     "pubDate": "2026-12-18T23:51:48.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/justin-timberlake-s-abuse-revelations-275555397775"
-    },
-    {
-     "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
-     "summary": "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier was acquitted on four of the five charges.",
-     "pubDate": "2026-12-18T23:42:52.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Arizona State receiver Reed Harris to enter NFL draft",
+     "title": "BYU muzzles Indiana, secures berth in CFP quarterfinals, date with Georgia",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T22:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWFrSEF3elBZZnFrRElncHhERF9hVFFpUnRYSWRfNXpCWXh5M2V0VWtCSHVKdlNpaDBSLUs3eE5WZDVXbktkTURhYmhFZXlJUmYtM1p0eTNReVVOdlQwV2VncmR6b0lCX0Q3aU1DZ0ZBQ1NxRkVZdHYxTHBGbndVeUJETkRsdm9qakJXd3Q0Sl9WUFhsb19MSVh2MXNwOHVCUEVZRnhXUFF2ZlBUTk1QZHMxdw?oc=5"
+     "pubDate": "2026-12-19T04:32:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMzlJTFdSOEIwYUFGQkVjSnlPY0dzbXlrRTFrVjlHVGZKaHY3eE9YWlNlcmlsU0FVWHJYcU5mOVIxZ08tYXVNeExRdUxqMUhVS2Q3QXk4WU5qM2JHUGhnQlNibUZXQWN3ODQ4cFdJVlVYcG1GSVVBeXpRTEVUeDNYQUEtVWZ6cklXc2pGS1RDV3lIeWRJR0tRdmljUGhzaldrMXdjMl9DZFExVDBiNUE?oc=5"
     },
     {
-     "title": "Bengals RB Samaje Perine questionable with hip injury",
+     "title": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T20:58:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWklyQlF4aGhmSUV6THJYQzdGYTNyUjhKc3hpeW1KWnhObFBwSFlFZnZxT3NXV0o4NjdLdWd0cTQwUFBUWUxsOVNYdlpGS3MwMHVScnFCTmwxMk9qWUFjYlBFQUZ3UVdYVVY2MEJJc1ppdG5xZ3ZYUHJMQ2picDkxbHpsWXp5WGxBYjYtbUtJTW55bmhQZFQ2Vg?oc=5"
+     "pubDate": "2026-12-19T04:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaktZVWx0N2VhZ3d1SHliSG1rRFBIaUNtNUoyMHVmMkFraVpSZW1VeTUxZTVfZGxlTG5EbjdRWlhrRjVKa2dLUmJnc3RmQXF3UVN1cnl5UTBnYi1HbW9rdkxYYzc1dHZtMEZUWENWTVU2dHZrWnhGa0padkNWbjZmTVpPYmxZLWxpU3pxNTdvcF9LVGFhcUk5d1RfMFVZVlZQZWlBX0dn?oc=5"
     },
     {
-     "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+     "title": "BYU trolls Curt Cignetti after beating Indiana in College Football Playoff",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T19:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnByTnBGYWMxXzBhRTEwNkxUSFd5c2Y3SjhYVndRM21IYlJkZW01dHJyakcwQW1RNFJzU05tek56cnZ0R05QS3VyUjdhUk95c2ozN2pKRHBTUnJSUnZaWXNTLTZNd09FeUlGYnpQb2dwOEh2NDYzLXJCb3l4QTlGQVNCNS04OFhzN1QzYm5aeU5rdU5RNHRWQkpuRkVBNzBVaWJZdF8tVDN0LThQWFhiWg?oc=5"
+     "pubDate": "2026-12-19T04:59:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcHY3cTB0RzJLYmJ5NWdqX1dGTHZwWE0wTHJXeUx1b0NvOU1hc3lpN1F5dlVNYzFlYlctd1p2TG9GR0plYnh3Z0p1NVhkRklxb2NYX29SQ2RRUVRCNWEyc1VfSUMyNzhXWmtMWXRsa0dWT0c0TGlzVEgtaXN2VGUwNzBJcENKMnFQY0c5cHB0amdiMlE?oc=5"
     },
     {
-     "title": "Rams' McVay downplays speculation over his future: 'There's no news there'",
+     "title": "MLB, in memo to teams, says Pride Night uniforms no longer allowed",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T20:49:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3duNFk2RTUxeFN5OE1KVWdwUXpZWUVZVWRLcDNuS1RuSHJydW1EdV9qNXpYVFV4MFVHbU1RWHNuMU81N1pTOTQ1ZVVEMmJKOW9LLWtla1czdEZuOEw4SlU5eUhIMzlmdzJNXzBiQ1NCcl9qaUpZaU80NU5zWWVGLTdBVUtpdTRwWTZtRldYSWQ?oc=5"
+     "pubDate": "2026-12-19T02:51:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGlZU0RiZlBTYVA1SEZ6YWxjUnJTZkJiVDZUVEJVbGtoaHZMRHo1S2MyMXdDYWpvN291SmNwUV9URlRTQy01Wm03SjhZcnppS09CbHJQLWJjWUJuNDVjTHF4dVBWZlJTMndBRFFJcXJYVUJKWjB2WlBfbUxZc3piUmVyUkhnYXVZSEdSanZtUEdpOUdoTWtYRElkRFMtQkZRYjZWbVJpaEtDeFpyRldCSktISzJtM2p2aFVDZHQxOHZwOHFQa254WTRn?oc=5"
     },
     {
-     "title": "Juan Carlos Amorós on shortlist for new Denver Summit FC head coach - sources",
+     "title": "Sources: Wake Forest expected to hire Fresno State's Matt Entz as next coach",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T20:50:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnhHakszV1dXQzFLRnRDbGJQMk4zN0g2NUY2UDlsTmZnZXExU0R4bE9ncmtxVWR6NGRQalhVaXJzZHd3bUk2Nnloc0RtMGlQVkZWMFllenRGaV9GdGNQT3B2czRIOFl5LUYyQTU1VExwRFYzbkhrcF9DWm82NWhIX2VIaUNzTG9JRW5mV2hZU1gyVjdHNXB1VlM5U3prVUE?oc=5"
+     "pubDate": "2026-12-19T03:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUphOU4tTHdoOXk2aDZ1NHVxVnlhQVN1N1U4VHdZZzVkSG1DZWZjYnpWTU5Ca2MyVmZ3RDlCUTZibXNxMkVHamNrT3VYXzYzZXEyRmwyZWdGVVV1cXluVHRiRHF1UVJmTVVKNzF5RmVETXVjWHFBUG1aTUJIblA3M09yZHNMTEhDbF9oUzhuUTYtaklTOXVhVE8ycEY3dmhrNVhtSVhMazJHbGRT?oc=5"
     },
     {
-     "title": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "title": "Connelly: How each CFP first-round game was won",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-18T21:05:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZnJRRUVQVXFhZ2NRR3FjdEhXZl9JMVU3ckhBaENxUGgxd1N2ejFfVkoyV2dtVE16cUdfeXl2NXVtYmNwSVE3RHljQmN1RGRGT1R3UXBiR3QwbTN4NFlGQ2t6YlYtOUJhbDdOeE5ocV9kLXZMUE1sQ01YNHQ5bXM0WlVwbG9DS296bHhvR3ltWkZjUkN1cU42VUp4aw?oc=5"
+     "pubDate": "2026-12-19T05:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlZVN1p3MHJrczlROFRsN2psQkJ6R3M0SU5YU0k5ZHpzb1liVWZ1ZWY1Z3B3eUktRFVIbnVMR2xjRVRMeldGNXczd1lSMzNCNXFES0d5eUhXQVZ0WHlodFV6TzY0dE9qVU41cll0R3VMdHpuVThfbVhtUkpoakpvck9aYUx1YjRYV0wzZU45VTdQOWdBS2c?oc=5"
     }
    ]
   },
@@ -486,6 +486,18 @@
    ],
    "items": [
     {
+     "title": "In Week 14, Sam Darnold was third Seahawks quarterback with a perfect passer rating",
+     "summary": "As the 8-5 Seahawks make the final push for a playoff berth, their starting quarterback has worked through his early-season struggles.",
+     "pubDate": "2026-12-19T04:26:42.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-week-14-sam-darnold-was-third-seahawks-quarterback-with-a-perfect-passer-rating"
+    },
+    {
+     "title": "Chapter Seventy-two",
+     "summary": "Lonnie looked up to the stands at Forbes Field.",
+     "pubDate": "2026-12-19T02:19:35.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-seventy-two"
+    },
+    {
      "title": "Kyle Shanahan opens the door to working out kickers",
      "summary": "After 49ers kicker Eddy Piñeiro missed two more kicks on Thursday night, the team has opened the door to potentially exploring alternatives.",
      "pubDate": "2026-12-19T00:28:13.000Z",
@@ -496,18 +508,6 @@
      "summary": "Appeal denied.",
      "pubDate": "2026-12-19T00:16:38.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling"
-    },
-    {
-     "title": "Micah Parsons gives Matt LaFleur a vote of confidence, says blame the players",
-     "summary": "The Packers can't win for losing, literally.",
-     "pubDate": "2026-12-18T23:47:11.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-gives-matt-lafleur-a-vote-of-confidence-says-blame-the-players"
-    },
-    {
-     "title": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
-     "summary": "The Ravens are making a change at kicker for Sunday's game against the Steelers.",
-     "pubDate": "2026-12-18T22:46:14.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers"
     }
    ]
   },
@@ -525,6 +525,18 @@
    ],
    "items": [
     {
+     "title": "In Week 14, Sam Darnold was third Seahawks quarterback with a perfect passer rating",
+     "summary": "As the 8-5 Seahawks make the final push for a playoff berth, their starting quarterback has worked through his early-season struggles.",
+     "pubDate": "2026-12-19T04:26:42.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-week-14-sam-darnold-was-third-seahawks-quarterback-with-a-perfect-passer-rating"
+    },
+    {
+     "title": "Chapter Seventy-two",
+     "summary": "Lonnie looked up to the stands at Forbes Field.",
+     "pubDate": "2026-12-19T02:19:35.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-seventy-two"
+    },
+    {
      "title": "Kyle Shanahan opens the door to working out kickers",
      "summary": "After 49ers kicker Eddy Piñeiro missed two more kicks on Thursday night, the team has opened the door to potentially exploring alternatives.",
      "pubDate": "2026-12-19T00:28:13.000Z",
@@ -535,18 +547,6 @@
      "summary": "Appeal denied.",
      "pubDate": "2026-12-19T00:16:38.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling"
-    },
-    {
-     "title": "Micah Parsons gives Matt LaFleur a vote of confidence, says blame the players",
-     "summary": "The Packers can't win for losing, literally.",
-     "pubDate": "2026-12-18T23:47:11.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-gives-matt-lafleur-a-vote-of-confidence-says-blame-the-players"
-    },
-    {
-     "title": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
-     "summary": "The Ravens are making a change at kicker for Sunday's game against the Steelers.",
-     "pubDate": "2026-12-18T22:46:14.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "BYU fans greet Indiana head coach Curt Cignetti with boos, butter ahead of CFP matchup",
-     "summary": "A Cougars fan threw a stick of butter at Cignetti as he walked into LaVell Edwards Stadium in Provo.",
-     "pubDate": "2026-12-19T01:21:59.000Z",
-     "link": "https://sports.yahoo.com/college-football/article/byu-fans-greet-indiana-head-coach-curt-cignetti-with-boos-butter-ahead-of-cfp-matchup-012159212.html"
+     "title": "3 Takeaways as \"drowsy\" Spurs lose to Bulls",
+     "summary": "Norman Powell had 24 points and Josh Giddey logged triple-double as Chicago took down Victor Wembanyama and the surging Spurs, 111-107.",
+     "pubDate": "2026-12-19T06:42:10.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/3-takeaways-drowsy-spurs-lose-064210064.html"
     },
     {
-     "title": "Day before MLB banned Pride Night hats, SF Giants held holiday party at drag show",
-     "summary": "Performers led the crowd in a rendition of \"Take Me Out to the Ball Game.\"",
-     "pubDate": "2026-12-19T01:21:17.000Z",
-     "link": "https://sports.yahoo.com/mlb/articles/day-mlb-banned-pride-night-012117919.html"
+     "title": "Indiana's repeat CFP title bid ends after all around dominant effort from BYU",
+     "summary": "PROVO, Utah (AP) — Indiana’s hopes of winning a second straight national championship ended when BYU imposed its will on both sides of the ball. 10 Cougars won 31-21 in the first round of the College Football Playoff on Friday night by being more physical and delivering bigger plays at critical junctures.",
+     "pubDate": "2026-12-19T06:38:53.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/indianas-repeat-cfp-title-bid-063853561.html"
     },
     {
-     "title": "Ajay Mitchell injury update: OKC Thunder guard carried off court after hurting left knee",
-     "summary": "Thunder guard Ajay Mitchell suffered a knee injury late in the first half at Charlotte on Friday. What we know.",
-     "pubDate": "2026-12-19T01:19:12.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/ajay-mitchell-injury-okc-thunder-011912358.html"
+     "title": "No regrets! Xabi Alonso sends blunt message over Nicolas Jackson reunion and snubs January striker swoop",
+     "summary": "Xabi Alonso insists Chelsea have no regrets about letting Nicolas Jackson join Aston Villa and has ruled out signing a new forward in January. The Blues boss also backed Danny Welbeck to step up and praised Morgan Rogers ahead of his clash against his former club.",
+     "pubDate": "2026-12-19T06:36:41.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/no-regrets-xabi-alonso-sends-063641429.html"
     },
     {
-     "title": "New Worcester Red Sox Manager Chad Epperson Has Right Reaction to Yankees Question",
-     "summary": "Epperson had a short but telling answer when asked about the Yankees during his introductory press conference.",
-     "pubDate": "2026-12-19T01:18:40.000Z",
-     "link": "https://sports.yahoo.com/mlb/articles/worcester-red-sox-manager-chad-011840057.html"
+     "title": "Alzarri Joseph creates history as Gulf Giants storm into ILT20 final",
+     "summary": "Alzarri Joseph picked up four wickets for 31 runs to take his season tally to 22 wickets, the highest by any bowler in a single edition of the tournament. Akeal Hosein also played a key role with three wickets for just 13 runs as the Capitals were bowled out for 114 in 18.2 overs while chasing 165.",
+     "pubDate": "2026-12-19T06:34:00.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/alzarri-joseph-creates-history-gulf-063400948.html"
     },
     {
-     "title": "Good news for Deebo Samuel",
-     "summary": "San Francisco 49ers WR Deebo Samuel receives good news about shoulder",
-     "pubDate": "2026-12-19T01:18:38.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/good-news-deebo-samuel-011838964.html"
+     "title": "Steve Kerr shares what he’ll do with Steph Curry if NBA games are shortened to 40 minutes",
+     "summary": "There has been a lot of talk about reducing the duration of NBA games to protect players. The number of injuries each season has become a big concern for everyone involved in the game, so several solutions have been proposed to overcome these problems.",
+     "pubDate": "2026-12-19T06:33:52.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/steve-kerr-shares-ll-steph-063352803.html"
     },
     {
-     "title": "Providence basketball gets major boost after Arkansas court ruling",
-     "summary": "Providence College's Joseph Pinion wins an injunction against the NCAA in Arkansas, clearing him to play for the Friars.",
-     "pubDate": "2026-12-19T01:12:53.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/providence-basketball-gets-major-boost-011253914.html"
+     "title": "ONE Fight Night 50 Main Event Result: Ricardo Bravo Stops Bampara Kouyate Via Third-Round TKO",
+     "summary": "The \"Argentinian Samurai\" held down his #4 spot in the featherweight division with a gutsy display.",
+     "pubDate": "2026-12-19T06:33:18.000Z",
+     "link": "https://sports.yahoo.com/mma/articles/one-fight-night-50-main-063318616.html"
     }
    ]
   }
