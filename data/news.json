@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:04:00.445Z",
+ "generatedAt": "2026-12-20T14:30:12.828Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
-     "summary": "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturday.",
-     "pubDate": "2026-12-20T00:45:20.000Z",
-     "link": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474"
+     "title": "Sen. Reed says 'critical issues' need to be addressed after Senate fails to pass NDAA",
+     "summary": "The annual defense funding bill failed to pass in the Senate early Sunday.",
+     "pubDate": "2026-12-20T14:07:54.000Z",
+     "link": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "4 arrested in connection with fatal shooting of teen camping with friends",
-     "summary": "The victim, 19-year-old Carey Washington \"Wash\" Vinson, was camping with friends when he was struck by gunfire near the Blackwater River in Florida.",
-     "pubDate": "2026-12-19T17:45:25.000Z",
-     "link": "https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581"
+     "title": "'Violent' protests in Israel as anti-government demonstrators take to streets",
+     "summary": "Anti-government protesters took to the streets of Israel for a second Saturday night, with some descending on a house where the country's parliament speaker was staying.",
+     "pubDate": "2026-12-20T14:17:59.000Z",
+     "link": "https://abcnews.com/International/violent-protests-israel-anti-government-demonstrators-streets/story?id=139066760"
     },
     {
-     "title": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
-     "summary": "A lower-court ruling had found the ban unconstitutional.",
-     "pubDate": "2026-12-19T23:04:51.000Z",
-     "link": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064"
+     "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+     "summary": "The Senate has approved a sweeping overhaul of college sports, sending the legislation to President Donald Trump's desk for his signature",
+     "pubDate": "2026-12-20T08:28:16.000Z",
+     "link": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339"
     },
     {
      "title": "WATCH: Texas military dad surprises daughter",
@@ -66,40 +66,40 @@
    ],
    "items": [
     {
-     "title": "UN extends peacekeeping mission in Congo for a year",
-     "summary": "The Security Council has voted unanimously to extend the United Nations peacekeeping mission in Congo for a year",
-     "pubDate": "2026-12-19T02:40:44.000Z",
-     "link": "https://abcnews.com/US/wireStory/extends-peacekeeping-mission-congo-year-139051886"
+     "title": "Senate refuses to confirm Trump's nominee for critical watchdog agency",
+     "summary": "President Donald Trump's nominee to lead the Government Accountability Office has failed to secure confirmation in the final days of the Republican-controlled Senate",
+     "pubDate": "2026-12-20T13:01:49.000Z",
+     "link": "https://abcnews.com/US/wireStory/senate-refuses-confirm-trumps-nominee-critical-watchdog-agency-139071262"
     },
     {
-     "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-     "summary": "Severe weather is expected to impact the Eastern U.S. in the days leading up to Christmas",
-     "pubDate": "2026-12-19T19:38:28.000Z",
-     "link": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380"
+     "title": "A new rule bans sexual relations between US senators and staff",
+     "summary": "The Senate unanimously approved a rules change that would prohibit sexual relations between senators and staff",
+     "pubDate": "2026-12-20T10:11:31.000Z",
+     "link": "https://abcnews.com/US/wireStory/new-rule-bans-sexual-relations-us-senators-staff-139070982"
+    },
+    {
+     "title": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
+     "summary": "The Senate has failed to advance an estimated $1 trillion defense policy bill in early morning voting",
+     "pubDate": "2026-12-20T10:11:34.000Z",
+     "link": "https://abcnews.com/US/wireStory/defense-bill-fails-advance-despite-decade-streak-passage-139070796"
+    },
+    {
+     "title": "US spy powers set for temporary extension as Congress gives final approval",
+     "summary": "The Senate has approved a short-term renewal of a divisive national security surveillance tool, known as FISA",
+     "pubDate": "2026-12-20T10:11:51.000Z",
+     "link": "https://abcnews.com/US/wireStory/us-spy-powers-set-temporary-extension-congress-final-139070444"
     },
     {
      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
      "summary": "The Senate has approved a sweeping overhaul of college sports, sending the legislation to President Donald Trump's desk for his signature",
-     "pubDate": "2026-12-20T07:52:29.000Z",
+     "pubDate": "2026-12-20T08:28:16.000Z",
      "link": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339"
     },
     {
-     "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
-     "summary": "As Nvidia now confronts a growing scandal over China’s access to its technology, the company’s fortunes have implications for 401(k) accounts nationwide and the American economy itself",
-     "pubDate": "2026-12-19T05:40:06.000Z",
-     "link": "https://abcnews.com/US/wireStory/nvidia-matter-pillar-ai-industry-wall-street-us-139056207"
-    },
-    {
-     "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-     "summary": "The U.S. military says its latest attack on a small vessel in the eastern Pacific Ocean has left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America",
-     "pubDate": "2026-12-19T21:31:03.000Z",
-     "link": "https://abcnews.com/US/wireStory/3-people-survive-us-military-strike-alleged-drug-139065385"
-    },
-    {
-     "title": "Rubio determines Somali refugees without permanent residence can be deported",
-     "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported",
-     "pubDate": "2026-12-19T01:05:46.000Z",
-     "link": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659"
+     "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+     "summary": "The Senate has confirmed a package of more than 100 of President Donald Trump’s executive branch nominees",
+     "pubDate": "2026-12-20T07:52:34.000Z",
+     "link": "https://abcnews.com/US/wireStory/senate-confirms-100-trump-nominees-republican-majoritys-final-139069975"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Serbia seeks international help in explosives blast probe",
-     "summary": "Serbian officials have not ruled out sabotage as a possible explanation for the explosion.",
-     "pubDate": "2026-12-20T06:37:04.000Z",
-     "link": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
-    },
-    {
      "title": "This week on \"Sunday Morning\" (Dec. 20)",
      "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "pubDate": "2026-12-20T05:02:24.000Z",
+     "pubDate": "2026-12-20T14:25:16.000Z",
      "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/"
     },
     {
-     "title": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
-     "summary": "Four people were killed Saturday in the third U.S. military strike in as many days on an alleged drug-smuggling boat in Latin American waters, the Pentagon said.",
-     "pubDate": "2026-12-20T04:47:46.000Z",
-     "link": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/"
+     "title": "Recipe: Martha Stewart's Original Eggnog",
+     "summary": "This ultra-rich and potent holiday cocktail is a classic for good reason.",
+     "pubDate": "2026-12-20T14:23:59.000Z",
+     "link": "https://www.cbsnews.com/news/recipe-martha-stewarts-original-eggnog/"
     },
     {
-     "title": "Thousands of anti-government protesters rally in Tel Aviv",
-     "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
-     "pubDate": "2026-12-20T01:06:20.000Z",
-     "link": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/"
+     "title": "Recipe: Martha Stewart's Hazelnut Sandwich Cookies",
+     "summary": "Fruit jam or melted dark chocolate peek out from the cutouts of these cinnamon-spiced hazelnut cookies.",
+     "pubDate": "2026-12-20T14:23:39.000Z",
+     "link": "https://www.cbsnews.com/news/recipe-martha-stewarts-hazelnut-sandwich-cookies/"
     },
     {
-     "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-     "summary": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
-     "pubDate": "2026-12-19T23:56:26.000Z",
-     "link": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
+     "title": "Martha Stewart's recipes for some holiday favorites",
+     "summary": "Martha Stewart shares with \"Sunday Morning\" viewers her recipes for two holiday favorites: eggnog and Linzer torte cookies.",
+     "pubDate": "2026-12-20T14:22:14.000Z",
+     "link": "https://www.cbsnews.com/video/martha-stewarts-recipes-for-some-holiday-favorites/"
     },
     {
-     "title": "Plane reported missing in NH found in Canada, pilot may be in Russia",
-     "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
-     "pubDate": "2026-12-19T23:37:32.000Z",
-     "link": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/"
+     "title": "Almanac: December 20",
+     "summary": "\"Sunday Morning\" looks back at historical events on this date.",
+     "pubDate": "2026-12-20T14:17:02.000Z",
+     "link": "https://www.cbsnews.com/video/almanac-december-20-2026/"
+    },
+    {
+     "title": "\"Dial-A-Carol\" makes holiday cheer just a phone call away",
+     "summary": "Since 1960, for one week every December, people from around the world having been calling \"Dial-A-Carol,\" and students and volunteers at the University of Illinois in Champaign have been answering requests to sing holiday songs on their 24-hour phone line. Correspondent Lee Cowan reports on a campus tradition in which students devote some of their finals week study time to spreading comfort and j…",
+     "pubDate": "2026-12-20T14:15:11.000Z",
+     "link": "https://www.cbsnews.com/video/dial-a-carol-makes-holiday-cheer-just-a-phone-call-away/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
+     "title": "Ex-NHL goalie Antti Niemi, who helped end Blackhawks' Cup drought, dies at 43",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T13:07:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTRFVnlfeDVhOHlLaDRITURkVDNFd09kQXhlQkg5dGhMWU5WbFpFb19VaDFNLXlEZzRvT3JPRW9LTy1mVldGNjN1LXh6Ykh4c253YjhOUmJLTXNnSnF5cVU2UHJPZGRGZUtTVjAyTWJJbVVKcVlVekNVWm9FSGFGaFB4eFNMeng5bENIbzItUFk0R0c5?oc=5"
+    },
+    {
+     "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T10:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVZyMXBUWngtYjQ0SHA3LTlwcjF1MTA2OTc2SmY5RjQzMlMyTmZURV9ZdkJta2NtSE1ZcGNqU0l3cHRWZEV3NlU2Q3J6WHVXN0tVYnZ5LVZORVJWTWpoMXoyLThGQXhwUFptVnBVQUk0NHRrdEpqWk5nSVRRUFl6Q3NockZwenZzRklkajZYQ2V3TjRpa3ZEaEVGZ3VubUhXX2pJ?oc=5"
+    },
+    {
+     "title": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPam5PMEE1d1IxOFZ2eWdaOW9qYWpsbmoxY2hDcjhWZlNTQUthaDZzWlFyYkZhNTE5NnJCZmdSUFMtWWdoWF9tbHFpTms5TWdtZ1g4MVpEQWVidmpSM2pTMmlDVUREcWpYV3lMcXMwZ3ZWTlhLaUZoa2VaS0RveUNhMk5idEVMV2I2R3VuSEU4YmtKUlI1aXlkLVpaWVNNWHcxLXc?oc=5"
+    },
+    {
      "title": "Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-20T07:11:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjlOVmp1Nzc5Q3pQYkk3c0FwVnBkVkh4UjZJRmcyMUI2ZGFBZE4yZXdkRFFYQ1lKTXFsdHBLVVZENF9VNzNjb0h1UUdzanIwdWU1ZnhRblRKTk95d0ZYUlphQW9waDNxSHlUR0tpa3F3NFBEcE5OWlFnZzFqNndaZUVfYmZNU19feFF6dHQyV0dnWmFGQmp3VHlCM2wzc00tWXNrT0JCQ1JoWUsyQURQdU1qTFhLRFE?oc=5"
     },
     {
-     "title": "Devin Haney takes Liam Paro's belt, wants Ryan Garcia-Teofimo Lopez winner next",
+     "title": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T06:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzV0eGFpOXdpcldOM2ZZeUhjM3N4UnZSdlljTURxNDhVSWtpT1drOWtsNDBRdWFleGpkZHRwQzg2VE1aeFFrbFZSTEp6QWFvRDFuclNNd3AxbnZOSk1QYU1sODFzTkdwNVlxMnI2RzV5djRJeDFOSVFnLWNKOTdIRGI3WmNxcmFJXzVncC1Za1FvZGFiQkpVUTNnZU9BNDZ2emtueGI1NlVSRF82d1R0MTNB?oc=5"
+     "pubDate": "2026-12-20T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT1pVb1RpZlh5S21DT3lUUEdEaUVIY0I0V2dEVTh1REdoOXJXdkRFemYtRXgyTVVTRmR5QVNFeFI5elJaS2lHWHNydU01dVVYdDBIOUQtSUZzNDI1aDlMRC1SLUtwYzg5Yk5kQTc0X0tWM0ZGaFJLeXJMQVYzZW85Y29UOA?oc=5"
     },
     {
-     "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T06:33:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlhmWFRWdHlLNkZHeXZod05UdmNIUDlxZl80TmlwVTVhS21TVEFrZU9DVUMzZWxEcmNCMUl3YXVnNzR5eFRLZGc3QXhtYkRYSzdsc2RqckZhXzZ3WWhzVVBrYkM0RDB6dEVHZjVzd3F1UHVIV0ZSWFF6X2lBX09zMjdodXlSc0tKLVl4SGhkWlBQdE52aTB5bzNB?oc=5"
-    },
-    {
-     "title": "Shorthanded Lakers, 'a very connected group,' close road trip by topping Nuggets",
+     "title": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-20T07:03:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlBtNGVsS1JNYWIzYWEtbXpZb2NIWE5KaHJYbDV3LUNEczEtZERQbWZQNDhSQ1dzLVhqdTYyQ0xkOVZVYm5xQl9EcjlMX0ZJM2lZNW9SRFY2VTg0NWkyaU42NC1wZkdwMzFySlc0WklFSTIxWHdEa3lDaHFuS0dTOFNEVTlDZHp3R0wya0RvMEFMTUdyMzl5RFNR?oc=5"
-    },
-    {
-     "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T05:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOME4wV1QzUmlqSXJaMDVGMnFaRE5xS1VGRG9WN1h5cFBQQUhmczRtTXZHZ3JzOEdzNHU4ZUVLX19NSWdjU0xzcVlsVEQzTG1SNG0wMzVXMmNLY2pORWZ5UGNtamlpNGEzTWgwZGRxQlItT2RQZ2N1NzMzZ29wb09vVm56VENGNGhEZ0hjRFowQ3F3S1FXbnU1Yk1aMnphVXc?oc=5"
-    },
-    {
-     "title": "Lakers 114-106 Nuggets (Dec 19, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T05:14:14.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTWtsc2p3X0VkekhFMXdvSVVWaG1FOUdZSXY0d3RNOTByX2ZreTlVZldwcjU4ZTJGa2pydFotSzZSc1NKckJ5SC03TGVaNGJOdUZ4Y1J2WEMwbDg?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
-     "summary": "Sen. Ted Cruz and Maria Cantwell's Protect College Sports Act adds a five-year eligibility framework and a $200 million catastrophic injury fund.",
-     "pubDate": "2026-12-20T07:21:33.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature"
+     "title": "Miami's Mario Cristobal asked about 'Playoff Marco' nickname in wildly awkward moment on TNT postgame",
+     "summary": "Mario Cristobal led the Hurricanes past Texas Tech 35-33 in double overtime, but his awkward TNT postgame exchange with Adam Lefkoe stole the show.",
+     "pubDate": "2026-12-20T14:15:50.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/miamis-mario-cristobal-asked-about-playoff-marco-nickname-wildly-awkward-moment-tnt-postgame"
     },
     {
-     "title": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
-     "summary": "Darian Mensah and the Miami Hurricanes survived wild controversy, a fair catch call and double overtime to punch their Fiesta Bowl ticket against Utah.",
-     "pubDate": "2026-12-20T05:50:09.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/miami-hurricanes-overcome-controversial-calls-pull-off-dramatic-cfp-win-texas-tech"
+     "title": "Young Americans are right to be frustrated, but socialism isn't the answer",
+     "summary": "Former Wisconsin Gov. Scott Walker says young voters frustrated by high costs shouldn't turn to socialism, arguing free markets and less government are the path to affordability.",
+     "pubDate": "2026-12-20T14:00:48.000Z",
+     "link": "https://www.foxnews.com/opinion/young-americans-right-frustrated-socialism-isnt-answer"
     },
     {
-     "title": "Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot",
-     "summary": "The potential Super Bowl preview delivered as the Buffalo Bills-Chicago Bears thriller ended with Josh Allen's four-touchdown night and a playoff berth.",
-     "pubDate": "2026-12-20T05:10:17.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot"
+     "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
+     "summary": "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
+     "pubDate": "2026-12-20T14:00:31.000Z",
+     "link": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress"
     },
     {
-     "title": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
-     "summary": "Minnesota restored Easter to the 2027 legislative calendar after backlash, with Rep. Harry Niska crediting public outcry for the welcome reversal.",
-     "pubDate": "2026-12-20T05:09:47.000Z",
-     "link": "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash"
+     "title": "HOA ‘grinches’ squelch Florida family’s Christmas lights display and holiday traditions, homeowners say",
+     "summary": "The Garcia family says their free \"Millbrook Manor\" light display drew HOA legal threats in Viera, Florida, after charity tables and Facebook posts.",
+     "pubDate": "2026-12-20T14:00:18.000Z",
+     "link": "https://www.foxnews.com/us/hoa-grinches-squelch-florida-family-christmas-lights-display-holiday-traditions-homeowners-say"
     },
     {
-     "title": "Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting",
-     "summary": "Brandon Tatum ripped into \"groypers\" and the \"woke right\" at Turning Point USA's AmericaFest in Phoenix, while defending Erika Kirk against critics.",
-     "pubDate": "2026-12-20T03:19:41.000Z",
-     "link": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting"
+     "title": "'New Age Moses' pastor accused of blowing $2 million in church funds on cars, trips and beachfront luxury",
+     "summary": "California pastor Matthew Louis Wirgler, the self-styled \"New Age Moses,\" allegedly spent nearly $2 million in church donations on homes and Teslas.",
+     "pubDate": "2026-12-20T14:00:04.000Z",
+     "link": "https://www.foxnews.com/us/new-age-moses-pastor-accused-blowing-2-million-church-funds-cars-trips-beachfront-luxury"
     },
     {
-     "title": "Milwaukee Bucks slapped with major sanctions for cap circumvention with Gary Trent Jr deal",
-     "summary": "The Milwaukee Bucks' deal with Gary Trent Jr. backfired as the NBA levied a $15 million fine and stripped first-round draft picks over cap circumvention.",
-     "pubDate": "2026-12-20T03:00:16.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/milwaukee-bucks-slapped-major-sanctions-cap-circumvention-gary-trent-jr-deal"
+     "title": "Sydney Sweeney's racy Novig ad comes under fire from NYC lawmaker at hearing",
+     "summary": "Novig exec Adam Warrington admitted the nude Sydney Sweeney \"Just Sports\" ad was intentionally provocative as a NYC council hearing turned heated.",
+     "pubDate": "2026-12-20T13:59:18.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/sydney-sweeney-racy-novig-ad-comes-under-fire-nyc-lawmaker-hearing"
     }
    ]
   },
@@ -275,40 +275,40 @@
    ],
    "items": [
     {
-     "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
-     "summary": "U.S. Southern Command says three suspected narco-terrorists survived a strike on a drug boat in the Eastern Pacific, as Colombia led the rescue.",
-     "pubDate": "2026-12-20T00:49:03.000Z",
-     "link": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue"
+     "title": "HOA ‘grinches’ squelch Florida family’s Christmas lights display and holiday traditions, homeowners say",
+     "summary": "The Garcia family says their free \"Millbrook Manor\" light display drew HOA legal threats in Viera, Florida, after charity tables and Facebook posts.",
+     "pubDate": "2026-12-20T14:00:18.000Z",
+     "link": "https://www.foxnews.com/us/hoa-grinches-squelch-florida-family-christmas-lights-display-holiday-traditions-homeowners-say"
     },
     {
-     "title": "Florida man arrested over alleged online mass-attack threats after AK-style rifle seized: police",
-     "summary": "Sean Leonard Allen, 26, allegedly posted antisemitic threats online targeting Tampa Bay's Jewish and Black residents, with photos of an AK-style rifle.",
-     "pubDate": "2026-12-19T23:46:36.000Z",
-     "link": "https://www.foxnews.com/us/florida-man-arrested-alleged-online-mass-attack-threats-ak-style-rifle-seized-police"
+     "title": "'New Age Moses' pastor accused of blowing $2 million in church funds on cars, trips and beachfront luxury",
+     "summary": "California pastor Matthew Louis Wirgler, the self-styled \"New Age Moses,\" allegedly spent nearly $2 million in church donations on homes and Teslas.",
+     "pubDate": "2026-12-20T14:00:04.000Z",
+     "link": "https://www.foxnews.com/us/new-age-moses-pastor-accused-blowing-2-million-church-funds-cars-trips-beachfront-luxury"
     },
     {
-     "title": "Escaped Georgia murder suspect captured after returning to same hospital he fled",
-     "summary": "Murder suspect Eric Peppers, 20, was recaptured after reportedly returning for treatment at Grady Memorial Hospital in Atlanta, where he had escaped police custody.",
-     "pubDate": "2026-12-19T23:08:29.000Z",
-     "link": "https://www.foxnews.com/us/georgia-manhunt-underway-murder-suspect-flees-hospital-police-custody"
+     "title": "NYC anti-bullying official under investigation after post praising antisemitic vandalism",
+     "summary": "Diomenes Oviedo, a New York City school official paid to combat bullying, is under investigation for a comment on alleged antisemitic vandals in Queens.",
+     "pubDate": "2026-12-20T13:39:30.000Z",
+     "link": "https://www.foxnews.com/us/nyc-anti-bullying-official-investigation-post-praising-antisemitic-vandalism"
     },
     {
-     "title": "Police officer wounded in shooting near US Air Force Academy in Colorado Springs; suspected gunman dead",
-     "summary": "The Colorado Springs Police Department says a suspect died after an officer-involved shooting near the United States Air Force Academy that hurt an officer.",
-     "pubDate": "2026-12-19T21:40:06.000Z",
-     "link": "https://www.foxnews.com/us/officer-wounded-shooting-near-us-air-force-academy-colorado-springs-suspected-gunman-dead"
+     "title": "US kills four alleged narcoterrorists in strike on boat spotted on Caribbean trafficking route",
+     "summary": "Southern Command says a strike on a go-fast vessel in the Caribbean killed four alleged drug traffickers, pushing the campaign death toll to at least 257.",
+     "pubDate": "2026-12-20T13:14:56.000Z",
+     "link": "https://www.foxnews.com/us/us-kills-four-alleged-narcoterrorists-strike-boat-spotted-caribbean-trafficking-route"
     },
     {
-     "title": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
-     "summary": "A pastor says a dream from Michelle Vanek inspired a women-led Vail Mountain Rescue Group search that found her remains on Mount of the Holy Cross.",
-     "pubDate": "2026-12-19T19:00:04.000Z",
-     "link": "https://www.foxnews.com/us/colorado-mom-disappeared-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery"
+     "title": "From 'smoke object' to missile lock on thin air: 10 weirdest Pentagon UFO reports",
+     "summary": "The Department of War's UAP files include 1952 Pentagon audio of Maj. Gen. John A. Samford saying the Air Force couldn't explain roughly 20% of reports.",
+     "pubDate": "2026-12-20T12:00:07.000Z",
+     "link": "https://www.foxnews.com/us/smoke-object-missile-lock-thin-air-10-weirdest-pentagon-ufo-reports"
     },
     {
-     "title": "National Guard member injured in DC Metro fight amid calls for mass transit safety; 5 juveniles arrested",
-     "summary": "A National Guard member who intervened in a fight involving juveniles in D.C. was injured, and five juveniles were arrested, according to the Metro Transit Police.",
-     "pubDate": "2026-12-19T18:48:39.000Z",
-     "link": "https://www.foxnews.com/us/national-guard-member-injured-dc-metro-fight-mass-transit-safety-5-juveniles-arrested"
+     "title": "Spouses face criminal charges for allegedly secretly tracking their partners with GPS devices",
+     "summary": "Placing a GPS tracking device on a spouse's car can lead to criminal charges, with Texas and Florida cases carrying jail time and felony penalties.",
+     "pubDate": "2026-12-20T11:00:19.000Z",
+     "link": "https://www.foxnews.com/us/spouses-face-criminal-charges-allegedly-secretly-tracking-partners-gps-devices"
     }
    ]
   },
@@ -326,22 +326,10 @@
    ],
    "items": [
     {
-     "title": "Vance heckled in speech before conservative activists",
-     "summary": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday, a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president. NBC News’ Kelly O’Donnell reports.",
-     "pubDate": "2026-12-19T23:47:25.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560"
-    },
-    {
-     "title": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
-     "summary": "Former immigrant detainees say the water from the tap made them and their children sick and were forced to buy water at steep costs; the company and ICE deny the allegations.",
-     "pubDate": "2026-12-19T11:00:00.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168"
-    },
-    {
-     "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
-     "summary": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police said Friday.",
-     "pubDate": "2026-12-19T18:37:54.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470"
+     "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
+     "summary": "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more progress over the last couple years.” The discontent comes as Republican lawmakers overwhelmingly rejected President Donald Trump’s veto of an Epstein transparency…",
+     "pubDate": "2026-12-20T14:16:40.000Z",
+     "link": "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931"
     },
     {
      "title": "Powerful storm system threatens holiday travel rush",
@@ -350,16 +338,28 @@
      "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844"
     },
     {
+     "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+     "summary": "Timothée Chalamet used the closing moments of “Saturday Night Live” to call for guardrails on artificial intelligence.",
+     "pubDate": "2026-12-20T07:59:33.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581"
+    },
+    {
+     "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+     "summary": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police said Friday.",
+     "pubDate": "2026-12-19T18:37:54.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470"
+    },
+    {
      "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
      "summary": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt Bradley reports from Tel Aviv.",
      "pubDate": "2026-12-19T23:39:29.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963"
     },
     {
-     "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
-     "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get you fined. NBC’s Ryan Chandler reports for TODAY.",
-     "pubDate": "2026-12-16T12:55:35.000Z",
-     "link": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991"
+     "title": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
+     "summary": "Former immigrant detainees say the water from the tap made them and their children sick and were forced to buy water at steep costs; the company and ICE deny the allegations.",
+     "pubDate": "2026-12-19T11:00:00.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168"
     }
    ]
   },
@@ -377,16 +377,10 @@
    ],
    "items": [
     {
-     "title": "4 charged in deadly campsite shooting of Florida State student",
-     "summary": "Four men were charged Friday in connection with last month’s shooting death of 19-year-old Florida State University student Carey Vinson, who was on a camping trip.",
-     "pubDate": "2026-12-20T07:16:43.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564"
-    },
-    {
-     "title": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
-     "summary": "Former immigrant detainees say the water from the tap made them and their children sick and were forced to buy water at steep costs; the company and ICE deny the allegations.",
-     "pubDate": "2026-12-19T11:00:00.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168"
+     "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+     "summary": "Timothée Chalamet used the closing moments of “Saturday Night Live” to call for guardrails on artificial intelligence.",
+     "pubDate": "2026-12-20T07:59:33.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581"
     },
     {
      "title": "‘Super Saturday’ expected to break records for last-minute shoppers",
@@ -411,6 +405,12 @@
      "summary": "Holmes filed a motion to have her conviction vacated based on the discovery of new evidence. Legal experts say the tactic is a long shot. NBC News’ Liz Kreutz explains.",
      "pubDate": "2026-12-19T00:17:05.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/theranos-founder-elizabeth-holmes-makes-new-bid-to-be-released-from-prison-275557445661"
+    },
+    {
+     "title": "What the world watched, celebrated and mourned in 2026",
+     "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
+     "pubDate": "2026-12-15T11:00:40.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
+     "title": "Ex-NHL goalie Antti Niemi, who helped end Blackhawks' Cup drought, dies at 43",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T13:07:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTRFVnlfeDVhOHlLaDRITURkVDNFd09kQXhlQkg5dGhMWU5WbFpFb19VaDFNLXlEZzRvT3JPRW9LTy1mVldGNjN1LXh6Ykh4c253YjhOUmJLTXNnSnF5cVU2UHJPZGRGZUtTVjAyTWJJbVVKcVlVekNVWm9FSGFGaFB4eFNMeng5bENIbzItUFk0R0c5?oc=5"
+    },
+    {
+     "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T10:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVZyMXBUWngtYjQ0SHA3LTlwcjF1MTA2OTc2SmY5RjQzMlMyTmZURV9ZdkJta2NtSE1ZcGNqU0l3cHRWZEV3NlU2Q3J6WHVXN0tVYnZ5LVZORVJWTWpoMXoyLThGQXhwUFptVnBVQUk0NHRrdEpqWk5nSVRRUFl6Q3NockZwenZzRklkajZYQ2V3TjRpa3ZEaEVGZ3VubUhXX2pJ?oc=5"
+    },
+    {
+     "title": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPam5PMEE1d1IxOFZ2eWdaOW9qYWpsbmoxY2hDcjhWZlNTQUthaDZzWlFyYkZhNTE5NnJCZmdSUFMtWWdoWF9tbHFpTms5TWdtZ1g4MVpEQWVidmpSM2pTMmlDVUREcWpYV3lMcXMwZ3ZWTlhLaUZoa2VaS0RveUNhMk5idEVMV2I2R3VuSEU4YmtKUlI1aXlkLVpaWVNNWHcxLXc?oc=5"
+    },
+    {
      "title": "Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-20T07:11:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjlOVmp1Nzc5Q3pQYkk3c0FwVnBkVkh4UjZJRmcyMUI2ZGFBZE4yZXdkRFFYQ1lKTXFsdHBLVVZENF9VNzNjb0h1UUdzanIwdWU1ZnhRblRKTk95d0ZYUlphQW9waDNxSHlUR0tpa3F3NFBEcE5OWlFnZzFqNndaZUVfYmZNU19feFF6dHQyV0dnWmFGQmp3VHlCM2wzc00tWXNrT0JCQ1JoWUsyQURQdU1qTFhLRFE?oc=5"
     },
     {
-     "title": "Devin Haney takes Liam Paro's belt, wants Ryan Garcia-Teofimo Lopez winner next",
+     "title": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T06:13:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzV0eGFpOXdpcldOM2ZZeUhjM3N4UnZSdlljTURxNDhVSWtpT1drOWtsNDBRdWFleGpkZHRwQzg2VE1aeFFrbFZSTEp6QWFvRDFuclNNd3AxbnZOSk1QYU1sODFzTkdwNVlxMnI2RzV5djRJeDFOSVFnLWNKOTdIRGI3WmNxcmFJXzVncC1Za1FvZGFiQkpVUTNnZU9BNDZ2emtueGI1NlVSRF82d1R0MTNB?oc=5"
+     "pubDate": "2026-12-20T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT1pVb1RpZlh5S21DT3lUUEdEaUVIY0I0V2dEVTh1REdoOXJXdkRFemYtRXgyTVVTRmR5QVNFeFI5elJaS2lHWHNydU01dVVYdDBIOUQtSUZzNDI1aDlMRC1SLUtwYzg5Yk5kQTc0X0tWM0ZGaFJLeXJMQVYzZW85Y29UOA?oc=5"
     },
     {
-     "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T06:33:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlhmWFRWdHlLNkZHeXZod05UdmNIUDlxZl80TmlwVTVhS21TVEFrZU9DVUMzZWxEcmNCMUl3YXVnNzR5eFRLZGc3QXhtYkRYSzdsc2RqckZhXzZ3WWhzVVBrYkM0RDB6dEVHZjVzd3F1UHVIV0ZSWFF6X2lBX09zMjdodXlSc0tKLVl4SGhkWlBQdE52aTB5bzNB?oc=5"
-    },
-    {
-     "title": "Shorthanded Lakers, 'a very connected group,' close road trip by topping Nuggets",
+     "title": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-20T07:03:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlBtNGVsS1JNYWIzYWEtbXpZb2NIWE5KaHJYbDV3LUNEczEtZERQbWZQNDhSQ1dzLVhqdTYyQ0xkOVZVYm5xQl9EcjlMX0ZJM2lZNW9SRFY2VTg0NWkyaU42NC1wZkdwMzFySlc0WklFSTIxWHdEa3lDaHFuS0dTOFNEVTlDZHp3R0wya0RvMEFMTUdyMzl5RFNR?oc=5"
-    },
-    {
-     "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T05:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOME4wV1QzUmlqSXJaMDVGMnFaRE5xS1VGRG9WN1h5cFBQQUhmczRtTXZHZ3JzOEdzNHU4ZUVLX19NSWdjU0xzcVlsVEQzTG1SNG0wMzVXMmNLY2pORWZ5UGNtamlpNGEzTWgwZGRxQlItT2RQZ2N1NzMzZ29wb09vVm56VENGNGhEZ0hjRFowQ3F3S1FXbnU1Yk1aMnphVXc?oc=5"
-    },
-    {
-     "title": "Lakers 114-106 Nuggets (Dec 19, 2026) Game Recap",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T05:14:14.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTWtsc2p3X0VkekhFMXdvSVVWaG1FOUdZSXY0d3RNOTByX2ZreTlVZldwcjU4ZTJGa2pydFotSzZSc1NKckJ5SC03TGVaNGJOdUZ4Y1J2WEMwbDg?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Joe Milton on his ankle injury: \"I'm going to try my best to get back out there\"",
-     "summary": "Eagles quarterback Joe Milton III exited Saturday's loss to the Seahawks in the fourth quarter, after being sacked on a fourth-down play by Seattle defensive tackle Byron Murphy II.",
-     "pubDate": "2026-12-20T06:02:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-on-his-ankle-injury-im-going-to-try-my-best-to-get-back-out-there"
+     "title": "Jimmy Haslam's basketball team gets whacked for circumventing salary cap",
+     "summary": "People need to stop saying \"the Browns is the Browns.\"",
+     "pubDate": "2026-12-20T14:20:24.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jimmy-haslams-basketball-team-gets-whacked-for-circumventing-salary-cap"
     },
     {
-     "title": "Chapter Seventy-five",
-     "summary": "Lonnie sat in the chair in his room, watching a modest flatscreen TV atop his dresser.",
-     "pubDate": "2026-12-20T05:45:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-seventy-five"
+     "title": "The Protect College Sports Act makes it through Congress",
+     "summary": "The fat cats in college sports have finally got their long-coveted meal — an antitrust exemption that allows them to restrict player pay and mobility.",
+     "pubDate": "2026-12-20T13:52:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-protect-college-sports-act-makes-it-through-congress"
     },
     {
-     "title": "Josh Allen: DJ Moore may have had 'added motivation' against former team",
-     "summary": "Josh Allen commends DJ Moore for a strong showing on Saturday night and says that he may have had \"added motivation\" against a team that traded him away in the Chicago Bears.",
-     "pubDate": "2026-12-20T06:25:01.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/josh-allen-dj-moore-may-have-had-added-motivation-against-former-team"
+     "title": "Bills finish 4-0 against the NFC North, rest of NFL is 4-31",
+     "summary": "The NFC North is the best division in the NFL.",
+     "pubDate": "2026-12-20T11:29:40.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-finish-4-0-against-the-nfc-north-rest-of-nfl-is-4-31"
     },
     {
-     "title": "Nick Sirianni on being eliminated: \"I fight until the very end\"",
-     "summary": "The Eagles had qualified for the postseason in each of coach Nick Sirianni's first five seasons, with a pair of Super Bowl appearances and one NFL championship.",
-     "pubDate": "2026-12-20T05:50:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-being-eliminated-i-fight-until-the-very-end"
+     "title": "Ben Johnson defends onside kick decision: Gave us the opportunity to control the game",
+     "summary": "Less than 10 percent of onside kicks are recovered in the NFL, which makes them a last-gasp, desperation play.",
+     "pubDate": "2026-12-20T10:26:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game"
     }
    ]
   },
@@ -516,7 +516,7 @@
    "label": "NBC Sports NFL",
    "ok": true,
    "via": "direct",
-   "count": 3,
+   "count": 4,
    "tried": [
     {
      "url": "https://www.nbcsports.com/nfl.atom",
@@ -525,22 +525,28 @@
    ],
    "items": [
     {
-     "title": "Joe Milton on his ankle injury: \"I'm going to try my best to get back out there\"",
-     "summary": "Eagles quarterback Joe Milton III exited Saturday's loss to the Seahawks in the fourth quarter, after being sacked on a fourth-down play by Seattle defensive tackle Byron Murphy II.",
-     "pubDate": "2026-12-20T06:02:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-on-his-ankle-injury-im-going-to-try-my-best-to-get-back-out-there"
+     "title": "Jimmy Haslam's basketball team gets whacked for circumventing salary cap",
+     "summary": "People need to stop saying \"the Browns is the Browns.\"",
+     "pubDate": "2026-12-20T14:20:24.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jimmy-haslams-basketball-team-gets-whacked-for-circumventing-salary-cap"
     },
     {
-     "title": "Chapter Seventy-five",
-     "summary": "Lonnie sat in the chair in his room, watching a modest flatscreen TV atop his dresser.",
-     "pubDate": "2026-12-20T05:45:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-seventy-five"
+     "title": "The Protect College Sports Act makes it through Congress",
+     "summary": "The fat cats in college sports have finally got their long-coveted meal — an antitrust exemption that allows them to restrict player pay and mobility.",
+     "pubDate": "2026-12-20T13:52:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-protect-college-sports-act-makes-it-through-congress"
     },
     {
-     "title": "Nick Sirianni on being eliminated: \"I fight until the very end\"",
-     "summary": "The Eagles had qualified for the postseason in each of coach Nick Sirianni's first five seasons, with a pair of Super Bowl appearances and one NFL championship.",
-     "pubDate": "2026-12-20T05:50:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-being-eliminated-i-fight-until-the-very-end"
+     "title": "Bills finish 4-0 against the NFC North, rest of NFL is 4-31",
+     "summary": "The NFC North is the best division in the NFL.",
+     "pubDate": "2026-12-20T11:29:40.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-finish-4-0-against-the-nfc-north-rest-of-nfl-is-4-31"
+    },
+    {
+     "title": "Ben Johnson defends onside kick decision: Gave us the opportunity to control the game",
+     "summary": "Less than 10 percent of onside kicks are recovered in the NFL, which makes them a last-gasp, desperation play.",
+     "pubDate": "2026-12-20T10:26:30.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game"
     }
    ]
   },
@@ -558,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "We will improve fan experience during IPL 2027: BCCI secy Saikia",
-     "summary": "Ahmedabad: The BCCI, it seems, has finally realised the value of the fans who ultimately make cricket massively popular in India. BCCI secretary Devajit Saikia has promised to improve the spectator experience in the 13 venues of IPL 2027.",
-     "pubDate": "2026-12-20T08:00:00.000Z",
-     "link": "https://sports.yahoo.com/cricket/articles/improve-fan-experience-during-ipl-080000928.html"
+     "title": "The Days Of Massive SEC Coaching Buyouts Could Be Numbered Following Overnight Senate Vote",
+     "summary": "While much of the attention surrounding the Protect College Sports Act has centered on NIL and the transfer portal, another significant provision could dramatically reshape the SEC coaching carousel. The Senate approved the landmark legislation early Sunday morning, sending the bill to President Donald Trump’s desk. Among its most notable provisions are substantial restrictions on coaching buyout…",
+     "pubDate": "2026-12-20T14:25:49.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/days-massive-sec-coaching-buyouts-142549621.html"
     },
     {
-     "title": "“Josh Heupel Needs To Be Fired Today,” “Worst Game Management”: Tennessee Fans Call for HC’s Exit After “Disaster Class” vs. Iowa",
-     "summary": "Tennessee Volunteers head coach Josh Heupel came under fire after a heartbreaking 25-24 loss to the Iowa Hawkeyes at Neyland Stadium on Saturday. The loss eliminated the Vols from the College Football Playoff in the first round, while Iowa booked a date against Notre Dame in the upcoming Cotton Bowl Classic.",
-     "pubDate": "2026-12-20T07:57:09.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/josh-heupel-needs-fired-today-075709184.html"
+     "title": "Josh Heupel Admits Regret Over Costly Decision In Tennessee’s Playoff Loss",
+     "summary": "Tennessee’s heartbreaking 25-24 loss to Iowa featured several pivotal moments, but one coaching decision will undoubtedly generate discussion throughout the offseason. With Tennessee trailing 16-7 late in the second quarter, placekicker Cooper Ranvier converted a 47-yard field goal. However, a defensive holding penalty against Iowa presented head coach Josh Heupel with a difficult decision. Heupe…",
+     "pubDate": "2026-12-20T14:22:45.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/josh-heupel-admits-regret-over-142245763.html"
     },
     {
-     "title": "Gauld reveals 36-hour illness before MLS Cup glory - gossip",
-     "summary": "Scotland midfielder Ryan Gauld has revealed he had been feeling under the weather for 36 hours before captaining Vancouver Whitecaps to victory over New England Revoloution in the MLS Cup final, during which he came off at half time due to illness. (The Herald) Read Sunday's Scottish Gossip in full.",
-     "pubDate": "2026-12-20T07:56:17.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/gauld-reveals-36-hour-illness-075617307.html"
+     "title": "Is Arsenal vs Man United on TV? Channel, kick-off time and how to watch Premier League clash",
+     "summary": "Mauricio Pochettino’s side could go bottom of the Premier League for Christmas as they travel to the leaders",
+     "pubDate": "2026-12-20T14:20:58.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/arsenal-vs-man-united-tv-184612653.html"
     },
     {
-     "title": "What Rui Hachimura did after LA Lakers players ignored him vs Nuggets",
-     "summary": "The Los Angeles Lakers faced the Denver Nuggets in their latest game, and they came across a familiar face in Rui Hachimura. Rui Hachimura spent four seasons with the Los Angeles Lakers before moving to the Denver Nuggets this season.",
-     "pubDate": "2026-12-20T07:55:21.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/rui-hachimura-did-la-lakers-075521152.html"
+     "title": "Jimmy Haslam's basketball team gets whacked for circumventing salary cap",
+     "summary": "People need to stop saying \"the Browns is the Browns.\"",
+     "pubDate": "2026-12-20T14:20:24.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/jimmy-haslams-basketball-team-gets-142024644.html"
     },
     {
-     "title": "'Celtic would want to recoup fee to sell Hassan' - gossip",
-     "summary": "Celtic will only sell Haissem Hassan in January if the opportunity emerges to recoup the £9m they paid Real Oviedo for the 24-year-old and that is likely to be too much for Al Ahly, who have been linked with the winger. (Football Insider) Mexico right-back Julian Araujo is set to join Monterrey on a six-month loan with an option to buy, the 25-year-old having been out of the picture with Bournemo…",
-     "pubDate": "2026-12-20T07:53:54.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/celtic-want-recoup-fee-sell-075354553.html"
+     "title": "Carson Beck likely to serve as backup",
+     "summary": "Carson Beck expected to back up Kedon Slovis against Jets",
+     "pubDate": "2026-12-20T14:20:08.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/carson-beck-likely-serve-backup-142008761.html"
     },
     {
-     "title": "Protect College Sports Act passes Senate vote, set to become law",
-     "summary": "After months of trying to push the Protect College Sports Act through Congress, it is officially set to become law.",
-     "pubDate": "2026-12-20T07:52:21.000Z",
-     "link": "https://sports.yahoo.com/college-sports/articles/protect-college-sports-act-passes-075221815.html"
+     "title": "Dave Portnoy Takes Aim At Nick Saban After Tennessee’s College Football Playoff Loss",
+     "summary": "Barstool Sports founder Dave Portnoy did not hold back following Tennessee’s 25-24 loss to Iowa in the opening round of the College Football Playoff on Saturday. Portnoy took exception to former Alabama head coach Nick Saban’s emphatic prediction that the Volunteers would physically overpower the Hawkeyes at Neyland Stadium. Nick Saban’s Prediction Backfires During ESPN’s College GameDay, Saban e…",
+     "pubDate": "2026-12-20T14:19:36.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/dave-portnoy-takes-aim-nick-141936742.html"
     }
    ]
   }
