@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T02:05:15.834Z",
+ "generatedAt": "2026-12-20T08:04:00.445Z",
  "feeds": [
   {
    "source": "ABC",
@@ -33,22 +33,22 @@
      "link": "https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581"
     },
     {
-     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-     "summary": "There were drone attacks on three commercial vessels in the Black Sea.",
-     "pubDate": "2026-12-19T18:02:27.000Z",
-     "link": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
+     "title": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
+     "summary": "A lower-court ruling had found the ban unconstitutional.",
+     "pubDate": "2026-12-19T23:04:51.000Z",
+     "link": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064"
+    },
+    {
+     "title": "WATCH: Texas military dad surprises daughter",
+     "summary": "David Aylor, a soldier stationed at a military base in Washington state, surprised his 6-year-old daughter, Leilani, at her school library after they had not seen each other since last Christmas.",
+     "pubDate": "2026-12-20T01:43:39.000Z",
+     "link": "https://abcnews.com/video/139059635/"
     },
     {
      "title": "WATCH: Toys you can still order in time for Christmas",
      "summary": "Lifestyle and parenting expert Amanda Mushro shares some great toys you can still order in time for Christmas.",
      "pubDate": "2026-12-20T01:46:38.000Z",
      "link": "https://abcnews.com/video/139059735/"
-    },
-    {
-     "title": "WATCH: DOT expects busiest holiday air travel season in 20 years",
-     "summary": "Travelers should be prepared to deal with messy winter weather, which can lead to delays or cancelations.",
-     "pubDate": "2026-12-20T01:51:21.000Z",
-     "link": "https://abcnews.com/video/139061427/"
     }
    ]
   },
@@ -78,6 +78,12 @@
      "link": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380"
     },
     {
+     "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+     "summary": "The Senate has approved a sweeping overhaul of college sports, sending the legislation to President Donald Trump's desk for his signature",
+     "pubDate": "2026-12-20T07:52:29.000Z",
+     "link": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339"
+    },
+    {
      "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
      "summary": "As Nvidia now confronts a growing scandal over China’s access to its technology, the company’s fortunes have implications for 401(k) accounts nationwide and the American economy itself",
      "pubDate": "2026-12-19T05:40:06.000Z",
@@ -94,12 +100,6 @@
      "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported",
      "pubDate": "2026-12-19T01:05:46.000Z",
      "link": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659"
-    },
-    {
-     "title": "Why NeeDoh squishies have made 'every month like Christmas' for small toy stores",
-     "summary": "NeeDoh squishies are high on many Christmas wish lists for the second year in a row",
-     "pubDate": "2026-12-19T06:36:50.000Z",
-     "link": "https://abcnews.com/US/wireStory/needoh-squishies-made-month-christmas-small-toy-stores-139056285"
     }
    ]
   },
@@ -117,10 +117,22 @@
    ],
    "items": [
     {
+     "title": "Serbia seeks international help in explosives blast probe",
+     "summary": "Serbian officials have not ruled out sabotage as a possible explanation for the explosion.",
+     "pubDate": "2026-12-20T06:37:04.000Z",
+     "link": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
+    },
+    {
      "title": "This week on \"Sunday Morning\" (Dec. 20)",
      "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "pubDate": "2026-12-20T01:29:57.000Z",
+     "pubDate": "2026-12-20T05:02:24.000Z",
      "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/"
+    },
+    {
+     "title": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
+     "summary": "Four people were killed Saturday in the third U.S. military strike in as many days on an alleged drug-smuggling boat in Latin American waters, the Pentagon said.",
+     "pubDate": "2026-12-20T04:47:46.000Z",
+     "link": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/"
     },
     {
      "title": "Thousands of anti-government protesters rally in Tel Aviv",
@@ -139,18 +151,6 @@
      "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
      "pubDate": "2026-12-19T23:37:32.000Z",
      "link": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/"
-    },
-    {
-     "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-     "summary": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
-     "pubDate": "2026-12-19T22:20:01.000Z",
-     "link": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/"
-    },
-    {
-     "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-     "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
-     "pubDate": "2026-12-19T22:19:15.000Z",
-     "link": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Eagles' Saquon Barkley suffers another stinger, exits early in loss to Seahawks",
+     "title": "Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-19T23:51:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelVBWC14dHl0WHQtdWVibkxGRHQyVkZ5cS00MVlnaFBfTTNwMW5zbF9QZGdha0JiOTJBclIwQzU3emJZV1BFWE5xSXVtZThVTTJyQXRNbzRKNG5FMF9xUjJHX0oxR0luLWc0RWQ1VEViM3A3d3NCSUhoT1NvR0laZklSRVQxZmY2YkpzMktnOURud3M?oc=5"
+     "pubDate": "2026-12-20T07:11:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjlOVmp1Nzc5Q3pQYkk3c0FwVnBkVkh4UjZJRmcyMUI2ZGFBZE4yZXdkRFFYQ1lKTXFsdHBLVVZENF9VNzNjb0h1UUdzanIwdWU1ZnhRblRKTk95d0ZYUlphQW9waDNxSHlUR0tpa3F3NFBEcE5OWlFnZzFqNndaZUVfYmZNU19feFF6dHQyV0dnWmFGQmp3VHlCM2wzc00tWXNrT0JCQ1JoWUsyQURQdU1qTFhLRFE?oc=5"
     },
     {
-     "title": "Sources: Knicks coaches, staffers have now all received rings",
+     "title": "Devin Haney takes Liam Paro's belt, wants Ryan Garcia-Teofimo Lopez winner next",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-19T22:08:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFVEVElDUjlybVhneS1mMG1BYjNPUTNyX1N3MGpxX1JZSEQ3SzFGVlpDV1gtbjJhOXBtUzE5Qkp4ekczdnN1T3BJUzZWYUV1NkhzQmpxMlpDWkRNOHU5Z0ZOZDFuNUxwYmFqcXZOYXNBTWtFZ2VwRzZRSGVvenJ6d3A5NmxtM25KQUQzQWhPdkFlUk9uVi1jVkY2cndVSzdB?oc=5"
+     "pubDate": "2026-12-20T06:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzV0eGFpOXdpcldOM2ZZeUhjM3N4UnZSdlljTURxNDhVSWtpT1drOWtsNDBRdWFleGpkZHRwQzg2VE1aeFFrbFZSTEp6QWFvRDFuclNNd3AxbnZOSk1QYU1sODFzTkdwNVlxMnI2RzV5djRJeDFOSVFnLWNKOTdIRGI3WmNxcmFJXzVncC1Za1FvZGFiQkpVUTNnZU9BNDZ2emtueGI1NlVSRF82d1R0MTNB?oc=5"
     },
     {
-     "title": "Barcelona 3-0 Real Sociedad (Dec 19, 2026) Game Analysis",
+     "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T01:18:45.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sNGdvT1lsNHVxem9ablI1TUdZLXdPVTFvd29JX2laSUs3SXpzN0FSYS1rSUIzLXBBNnZBcGFUckczRVBfdkNZUlpwM1NtdUc5bW84cVJicVZORUdueXpmMkpDSQ?oc=5"
+     "pubDate": "2026-12-20T06:33:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlhmWFRWdHlLNkZHeXZod05UdmNIUDlxZl80TmlwVTVhS21TVEFrZU9DVUMzZWxEcmNCMUl3YXVnNzR5eFRLZGc3QXhtYkRYSzdsc2RqckZhXzZ3WWhzVVBrYkM0RDB6dEVHZjVzd3F1UHVIV0ZSWFF6X2lBX09zMjdodXlSc0tKLVl4SGhkWlBQdE52aTB5bzNB?oc=5"
     },
     {
-     "title": "Iowa trolls Tennessee after College Football Playoff win in Knoxville",
+     "title": "Shorthanded Lakers, 'a very connected group,' close road trip by topping Nuggets",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-19T23:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1hfbHF6X3dCWkpxNm9YOVBrU29VaGNqaVpTWkdFbkg4NFNyTTVKa21IRG9vcTV3OWFZUTdYSFRTTk40N2d4VVozRWJjTlBWeDZ6WnNicmJueTk0NGpjUXdMME9QaGxVZkxTWUtXVmh0aFVKQ05lbXV6SFoyQTdzWWRJblpnejd4ZFhwaTNiU0tRM0otWTZibE1kY1RDWlI4M3pSSDVR?oc=5"
+     "pubDate": "2026-12-20T07:03:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlBtNGVsS1JNYWIzYWEtbXpZb2NIWE5KaHJYbDV3LUNEczEtZERQbWZQNDhSQ1dzLVhqdTYyQ0xkOVZVYm5xQl9EcjlMX0ZJM2lZNW9SRFY2VTg0NWkyaU42NC1wZkdwMzFySlc0WklFSTIxWHdEa3lDaHFuS0dTOFNEVTlDZHp3R0wya0RvMEFMTUdyMzl5RFNR?oc=5"
     },
     {
-     "title": "Boise State quarterback Maddux Madsen injured in first half against Texas",
+     "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-19T22:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlJpQzllQUlfZjFkR3BMMVFvd1Z1d1QyRHYwRjFVOHhWUXRVTUctSVZRM2pXN2NKMWhsUUdwV0taQWFjMXAzVmM3ZXRPTHIzNGR6UzVZNnNRVE02WUZnbi1XSW1jZTdFQVg0S2puSWViQ3NZb1lUdU5oX2F0TzdfZmgyTG5XRzBJWmJfX2pLNmNZYjVWc044bURzTF83Y0JrZ3Q4ZDhRVW1MbjF1UVE?oc=5"
+     "pubDate": "2026-12-20T05:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOME4wV1QzUmlqSXJaMDVGMnFaRE5xS1VGRG9WN1h5cFBQQUhmczRtTXZHZ3JzOEdzNHU4ZUVLX19NSWdjU0xzcVlsVEQzTG1SNG0wMzVXMmNLY2pORWZ5UGNtamlpNGEzTWgwZGRxQlItT2RQZ2N1NzMzZ29wb09vVm56VENGNGhEZ0hjRFowQ3F3S1FXbnU1Yk1aMnphVXc?oc=5"
     },
     {
-     "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+     "title": "Lakers 114-106 Nuggets (Dec 19, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T01:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnl5QTA2NFZydGpWY25CdVF3RGtmT3JxakthNEhZbzNUNzFHVXF2dV92VmtNQmpoR21XYS01WGk5SEtaTGt0WWRVdFlsZTBoWU1kRGxGS18yVWJFQVZQYmlwM3ZjRDBNTEY0aEJMaUp5TDBTd0FSTUZ1d05FemZ5YVJOSEttUHVYMlJv?oc=5"
+     "pubDate": "2026-12-20T05:14:14.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTWtsc2p3X0VkekhFMXdvSVVWaG1FOUdZSXY0d3RNOTByX2ZreTlVZldwcjU4ZTJGa2pydFotSzZSc1NKckJ5SC03TGVaNGJOdUZ4Y1J2WEMwbDg?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
-     "summary": "Tel Aviv Saturday saw Benjamin Netanyahu supporters clash with police, block the Ayalon Highway and face water cannons and tear gas, police say.",
-     "pubDate": "2026-12-20T01:56:42.000Z",
-     "link": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
+     "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+     "summary": "Sen. Ted Cruz and Maria Cantwell's Protect College Sports Act adds a five-year eligibility framework and a $200 million catastrophic injury fund.",
+     "pubDate": "2026-12-20T07:21:33.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature"
     },
     {
-     "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
-     "summary": "France arrested 662 protesters as 70,000 officers policed cost of living protests on the last Saturday before Christmas, with 5,500 gathering in Paris.",
-     "pubDate": "2026-12-20T01:48:46.000Z",
-     "link": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest"
+     "title": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
+     "summary": "Darian Mensah and the Miami Hurricanes survived wild controversy, a fair catch call and double overtime to punch their Fiesta Bowl ticket against Utah.",
+     "pubDate": "2026-12-20T05:50:09.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/miami-hurricanes-overcome-controversial-calls-pull-off-dramatic-cfp-win-texas-tech"
     },
     {
-     "title": "Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention",
-     "summary": "Jaxon Smith-Njigba set a Seahawks franchise record with his 15th touchdown catch of the season as the Seattle Seahawks rallied late to beat the Philadelphia Eagles.",
-     "pubDate": "2026-12-20T01:33:02.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/seahawks-rally-critical-win-remain-playoff-position-officially-eliminate-eagles-contention"
+     "title": "Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot",
+     "summary": "The potential Super Bowl preview delivered as the Buffalo Bills-Chicago Bears thriller ended with Josh Allen's four-touchdown night and a playoff berth.",
+     "pubDate": "2026-12-20T05:10:17.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot"
     },
     {
-     "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
-     "summary": "Heather Locklear reveals on her \"What Do You Want?\" podcast that she hid in a closet to avoid a young Tom Cruise, who showed up with a stuffed raccoon.",
-     "pubDate": "2026-12-20T01:09:22.000Z",
-     "link": "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise"
+     "title": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
+     "summary": "Minnesota restored Easter to the 2027 legislative calendar after backlash, with Rep. Harry Niska crediting public outcry for the welcome reversal.",
+     "pubDate": "2026-12-20T05:09:47.000Z",
+     "link": "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash"
     },
     {
-     "title": "Arch Manning throws 3 TD passes as Texas rolls past Boise State 44-18 in CFP opening round",
-     "summary": "Arch Manning threw three touchdown passes to Ryan Wingo as Texas pulled away from Boise State, 44-18, and now heads to the Rose Bowl to face Wake Forest.",
-     "pubDate": "2026-12-20T00:52:02.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/arch-manning-throws-three-td-passes-ryan-wingo-texas-rolls-past-boise-state-44-18"
+     "title": "Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting",
+     "summary": "Brandon Tatum ripped into \"groypers\" and the \"woke right\" at Turning Point USA's AmericaFest in Phoenix, while defending Erika Kirk against critics.",
+     "pubDate": "2026-12-20T03:19:41.000Z",
+     "link": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting"
     },
     {
-     "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
-     "summary": "U.S. Southern Command says three suspected narco-terrorists survived a strike on a drug boat in the Eastern Pacific, as Colombia led the rescue.",
-     "pubDate": "2026-12-20T00:49:03.000Z",
-     "link": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue"
+     "title": "Milwaukee Bucks slapped with major sanctions for cap circumvention with Gary Trent Jr deal",
+     "summary": "The Milwaukee Bucks' deal with Gary Trent Jr. backfired as the NBA levied a $15 million fine and stripped first-round draft picks over cap circumvention.",
+     "pubDate": "2026-12-20T03:00:16.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/milwaukee-bucks-slapped-major-sanctions-cap-circumvention-gary-trent-jr-deal"
     }
    ]
   },
@@ -287,8 +287,8 @@
      "link": "https://www.foxnews.com/us/florida-man-arrested-alleged-online-mass-attack-threats-ak-style-rifle-seized-police"
     },
     {
-     "title": "Georgia manhunt underway after murder suspect flees hospital while in police custody",
-     "summary": "Eric Peppers, 20, fled Grady Memorial Hospital in Atlanta while in DeKalb County police custody, wearing blue scrubs before donning a black hoodie.",
+     "title": "Escaped Georgia murder suspect captured after returning to same hospital he fled",
+     "summary": "Murder suspect Eric Peppers, 20, was recaptured after reportedly returning for treatment at Grady Memorial Hospital in Atlanta, where he had escaped police custody.",
      "pubDate": "2026-12-19T23:08:29.000Z",
      "link": "https://www.foxnews.com/us/georgia-manhunt-underway-murder-suspect-flees-hospital-police-custody"
     },
@@ -344,22 +344,22 @@
      "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470"
     },
     {
-     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-     "summary": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt Bradley reports from Tel Aviv.",
-     "pubDate": "2026-12-19T23:39:29.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963"
-    },
-    {
      "title": "Powerful storm system threatens holiday travel rush",
      "summary": "A powerful cross-country storm system is threatening to disrupt the holiday travel rush just in time for Christmas week. NBC News’ Ryan Chandler reports.",
      "pubDate": "2026-12-20T00:13:08.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844"
     },
     {
-     "title": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
-     "summary": "Oklahoma officers resign en masse, Britain’s prime minister announces a radical plan, and runners compete in an unusual marathon.",
-     "pubDate": "2026-12-19T10:15:00.000Z",
-     "link": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228"
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "summary": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt Bradley reports from Tel Aviv.",
+     "pubDate": "2026-12-19T23:39:29.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963"
+    },
+    {
+     "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
+     "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get you fined. NBC’s Ryan Chandler reports for TODAY.",
+     "pubDate": "2026-12-16T12:55:35.000Z",
+     "link": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991"
     }
    ]
   },
@@ -377,10 +377,10 @@
    ],
    "items": [
     {
-     "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
-     "summary": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police said Friday.",
-     "pubDate": "2026-12-19T18:37:54.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470"
+     "title": "4 charged in deadly campsite shooting of Florida State student",
+     "summary": "Four men were charged Friday in connection with last month’s shooting death of 19-year-old Florida State University student Carey Vinson, who was on a camping trip.",
+     "pubDate": "2026-12-20T07:16:43.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564"
     },
     {
      "title": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Eagles' Saquon Barkley suffers another stinger, exits early in loss to Seahawks",
+     "title": "Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-19T23:51:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelVBWC14dHl0WHQtdWVibkxGRHQyVkZ5cS00MVlnaFBfTTNwMW5zbF9QZGdha0JiOTJBclIwQzU3emJZV1BFWE5xSXVtZThVTTJyQXRNbzRKNG5FMF9xUjJHX0oxR0luLWc0RWQ1VEViM3A3d3NCSUhoT1NvR0laZklSRVQxZmY2YkpzMktnOURud3M?oc=5"
+     "pubDate": "2026-12-20T07:11:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjlOVmp1Nzc5Q3pQYkk3c0FwVnBkVkh4UjZJRmcyMUI2ZGFBZE4yZXdkRFFYQ1lKTXFsdHBLVVZENF9VNzNjb0h1UUdzanIwdWU1ZnhRblRKTk95d0ZYUlphQW9waDNxSHlUR0tpa3F3NFBEcE5OWlFnZzFqNndaZUVfYmZNU19feFF6dHQyV0dnWmFGQmp3VHlCM2wzc00tWXNrT0JCQ1JoWUsyQURQdU1qTFhLRFE?oc=5"
     },
     {
-     "title": "Sources: Knicks coaches, staffers have now all received rings",
+     "title": "Devin Haney takes Liam Paro's belt, wants Ryan Garcia-Teofimo Lopez winner next",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-19T22:08:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFVEVElDUjlybVhneS1mMG1BYjNPUTNyX1N3MGpxX1JZSEQ3SzFGVlpDV1gtbjJhOXBtUzE5Qkp4ekczdnN1T3BJUzZWYUV1NkhzQmpxMlpDWkRNOHU5Z0ZOZDFuNUxwYmFqcXZOYXNBTWtFZ2VwRzZRSGVvenJ6d3A5NmxtM25KQUQzQWhPdkFlUk9uVi1jVkY2cndVSzdB?oc=5"
+     "pubDate": "2026-12-20T06:13:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzV0eGFpOXdpcldOM2ZZeUhjM3N4UnZSdlljTURxNDhVSWtpT1drOWtsNDBRdWFleGpkZHRwQzg2VE1aeFFrbFZSTEp6QWFvRDFuclNNd3AxbnZOSk1QYU1sODFzTkdwNVlxMnI2RzV5djRJeDFOSVFnLWNKOTdIRGI3WmNxcmFJXzVncC1Za1FvZGFiQkpVUTNnZU9BNDZ2emtueGI1NlVSRF82d1R0MTNB?oc=5"
     },
     {
-     "title": "Barcelona 3-0 Real Sociedad (Dec 19, 2026) Game Analysis",
+     "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T01:18:45.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sNGdvT1lsNHVxem9ablI1TUdZLXdPVTFvd29JX2laSUs3SXpzN0FSYS1rSUIzLXBBNnZBcGFUckczRVBfdkNZUlpwM1NtdUc5bW84cVJicVZORUdueXpmMkpDSQ?oc=5"
+     "pubDate": "2026-12-20T06:33:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlhmWFRWdHlLNkZHeXZod05UdmNIUDlxZl80TmlwVTVhS21TVEFrZU9DVUMzZWxEcmNCMUl3YXVnNzR5eFRLZGc3QXhtYkRYSzdsc2RqckZhXzZ3WWhzVVBrYkM0RDB6dEVHZjVzd3F1UHVIV0ZSWFF6X2lBX09zMjdodXlSc0tKLVl4SGhkWlBQdE52aTB5bzNB?oc=5"
     },
     {
-     "title": "Iowa trolls Tennessee after College Football Playoff win in Knoxville",
+     "title": "Shorthanded Lakers, 'a very connected group,' close road trip by topping Nuggets",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-19T23:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1hfbHF6X3dCWkpxNm9YOVBrU29VaGNqaVpTWkdFbkg4NFNyTTVKa21IRG9vcTV3OWFZUTdYSFRTTk40N2d4VVozRWJjTlBWeDZ6WnNicmJueTk0NGpjUXdMME9QaGxVZkxTWUtXVmh0aFVKQ05lbXV6SFoyQTdzWWRJblpnejd4ZFhwaTNiU0tRM0otWTZibE1kY1RDWlI4M3pSSDVR?oc=5"
+     "pubDate": "2026-12-20T07:03:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlBtNGVsS1JNYWIzYWEtbXpZb2NIWE5KaHJYbDV3LUNEczEtZERQbWZQNDhSQ1dzLVhqdTYyQ0xkOVZVYm5xQl9EcjlMX0ZJM2lZNW9SRFY2VTg0NWkyaU42NC1wZkdwMzFySlc0WklFSTIxWHdEa3lDaHFuS0dTOFNEVTlDZHp3R0wya0RvMEFMTUdyMzl5RFNR?oc=5"
     },
     {
-     "title": "Boise State quarterback Maddux Madsen injured in first half against Texas",
+     "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-19T22:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlJpQzllQUlfZjFkR3BMMVFvd1Z1d1QyRHYwRjFVOHhWUXRVTUctSVZRM2pXN2NKMWhsUUdwV0taQWFjMXAzVmM3ZXRPTHIzNGR6UzVZNnNRVE02WUZnbi1XSW1jZTdFQVg0S2puSWViQ3NZb1lUdU5oX2F0TzdfZmgyTG5XRzBJWmJfX2pLNmNZYjVWc044bURzTF83Y0JrZ3Q4ZDhRVW1MbjF1UVE?oc=5"
+     "pubDate": "2026-12-20T05:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOME4wV1QzUmlqSXJaMDVGMnFaRE5xS1VGRG9WN1h5cFBQQUhmczRtTXZHZ3JzOEdzNHU4ZUVLX19NSWdjU0xzcVlsVEQzTG1SNG0wMzVXMmNLY2pORWZ5UGNtamlpNGEzTWgwZGRxQlItT2RQZ2N1NzMzZ29wb09vVm56VENGNGhEZ0hjRFowQ3F3S1FXbnU1Yk1aMnphVXc?oc=5"
     },
     {
-     "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+     "title": "Lakers 114-106 Nuggets (Dec 19, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T01:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnl5QTA2NFZydGpWY25CdVF3RGtmT3JxakthNEhZbzNUNzFHVXF2dV92VmtNQmpoR21XYS01WGk5SEtaTGt0WWRVdFlsZTBoWU1kRGxGS18yVWJFQVZQYmlwM3ZjRDBNTEY0aEJMaUp5TDBTd0FSTUZ1d05FemZ5YVJOSEttUHVYMlJv?oc=5"
+     "pubDate": "2026-12-20T05:14:14.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iTWtsc2p3X0VkekhFMXdvSVVWaG1FOUdZSXY0d3RNOTByX2ZreTlVZldwcjU4ZTJGa2pydFotSzZSc1NKckJ5SC03TGVaNGJOdUZ4Y1J2WEMwbDg?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation",
-     "summary": "On Monday night, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter had an on-field scuffle.",
-     "pubDate": "2026-12-20T01:54:42.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-travis-hunter-draw-no-fines-for-their-monday-night-altercation"
+     "title": "Joe Milton on his ankle injury: \"I'm going to try my best to get back out there\"",
+     "summary": "Eagles quarterback Joe Milton III exited Saturday's loss to the Seahawks in the fourth quarter, after being sacked on a fourth-down play by Seattle defensive tackle Byron Murphy II.",
+     "pubDate": "2026-12-20T06:02:54.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-on-his-ankle-injury-im-going-to-try-my-best-to-get-back-out-there"
     },
     {
-     "title": "Bears lead 14-0 after Caleb Williams' first rushing TD since Week 1",
-     "summary": "Caleb Williams had two rushing touchdowns in the season opener against the Panthers.",
-     "pubDate": "2026-12-20T01:53:56.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lead-14-0-after-caleb-williams-first-rushing-td-since-week-1"
+     "title": "Chapter Seventy-five",
+     "summary": "Lonnie sat in the chair in his room, watching a modest flatscreen TV atop his dresser.",
+     "pubDate": "2026-12-20T05:45:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-seventy-five"
     },
     {
-     "title": "Bears DB Kyler Gordon ruled out after injuring hamstring in pregame warmups",
-     "summary": "Bears defensive back Kyler Gordon was not among the team's inactives, but he will not play tonight.",
-     "pubDate": "2026-12-20T01:44:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-db-kyler-gordon-ruled-out-after-being-injured-in-pregame-warmups"
+     "title": "Josh Allen: DJ Moore may have had 'added motivation' against former team",
+     "summary": "Josh Allen commends DJ Moore for a strong showing on Saturday night and says that he may have had \"added motivation\" against a team that traded him away in the Chicago Bears.",
+     "pubDate": "2026-12-20T06:25:01.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/josh-allen-dj-moore-may-have-had-added-motivation-against-former-team"
     },
     {
-     "title": "Patrick Mahomes has no injury designation for Monday night",
-     "summary": "Late in Kansas City's Week 14 loss to the Bengals, Chiefs quarterback Patrick Mahomes grabbed at his hamstring.",
-     "pubDate": "2026-12-20T01:39:52.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-has-no-injury-designation-for-monday-night"
+     "title": "Nick Sirianni on being eliminated: \"I fight until the very end\"",
+     "summary": "The Eagles had qualified for the postseason in each of coach Nick Sirianni's first five seasons, with a pair of Super Bowl appearances and one NFL championship.",
+     "pubDate": "2026-12-20T05:50:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-being-eliminated-i-fight-until-the-very-end"
     }
    ]
   },
@@ -516,7 +516,7 @@
    "label": "NBC Sports NFL",
    "ok": true,
    "via": "direct",
-   "count": 4,
+   "count": 3,
    "tried": [
     {
      "url": "https://www.nbcsports.com/nfl.atom",
@@ -525,28 +525,22 @@
    ],
    "items": [
     {
-     "title": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation",
-     "summary": "On Monday night, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter had an on-field scuffle.",
-     "pubDate": "2026-12-20T01:54:42.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-travis-hunter-draw-no-fines-for-their-monday-night-altercation"
+     "title": "Joe Milton on his ankle injury: \"I'm going to try my best to get back out there\"",
+     "summary": "Eagles quarterback Joe Milton III exited Saturday's loss to the Seahawks in the fourth quarter, after being sacked on a fourth-down play by Seattle defensive tackle Byron Murphy II.",
+     "pubDate": "2026-12-20T06:02:54.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-on-his-ankle-injury-im-going-to-try-my-best-to-get-back-out-there"
     },
     {
-     "title": "Bears lead 14-0 after Caleb Williams' first rushing TD since Week 1",
-     "summary": "Caleb Williams had two rushing touchdowns in the season opener against the Panthers.",
-     "pubDate": "2026-12-20T01:53:56.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lead-14-0-after-caleb-williams-first-rushing-td-since-week-1"
+     "title": "Chapter Seventy-five",
+     "summary": "Lonnie sat in the chair in his room, watching a modest flatscreen TV atop his dresser.",
+     "pubDate": "2026-12-20T05:45:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-seventy-five"
     },
     {
-     "title": "Bears DB Kyler Gordon ruled out after injuring hamstring in pregame warmups",
-     "summary": "Bears defensive back Kyler Gordon was not among the team's inactives, but he will not play tonight.",
-     "pubDate": "2026-12-20T01:44:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-db-kyler-gordon-ruled-out-after-being-injured-in-pregame-warmups"
-    },
-    {
-     "title": "Patrick Mahomes has no injury designation for Monday night",
-     "summary": "Late in Kansas City's Week 14 loss to the Bengals, Chiefs quarterback Patrick Mahomes grabbed at his hamstring.",
-     "pubDate": "2026-12-20T01:39:52.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-has-no-injury-designation-for-monday-night"
+     "title": "Nick Sirianni on being eliminated: \"I fight until the very end\"",
+     "summary": "The Eagles had qualified for the postseason in each of coach Nick Sirianni's first five seasons, with a pair of Super Bowl appearances and one NFL championship.",
+     "pubDate": "2026-12-20T05:50:13.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-being-eliminated-i-fight-until-the-very-end"
     }
    ]
   },
@@ -564,40 +558,40 @@
    ],
    "items": [
     {
-     "title": "Toumani Camara's eight points in OT help Trail Blazers end Hornets' 4-game win streak, 119-108",
-     "summary": "(AP) — Ja Morant scored a season-high 31 points, Toumani Camara scored eight of his 23 points in overtime and the Portland Trail Blazers overcame a 12-point second-half deficit and beat the Charlotte Hornets 119-108 on Saturday night.Deni Avdija just missed a triple-double, finishing with 16 points, 12 rebounds and nine assists for the Blazers (17-11), who outscored the Hornets 13-2 in overtime.",
-     "pubDate": "2026-12-20T02:00:36.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/toumani-camaras-eight-points-ot-020036565.html"
+     "title": "We will improve fan experience during IPL 2027: BCCI secy Saikia",
+     "summary": "Ahmedabad: The BCCI, it seems, has finally realised the value of the fans who ultimately make cricket massively popular in India. BCCI secretary Devajit Saikia has promised to improve the spectator experience in the 13 venues of IPL 2027.",
+     "pubDate": "2026-12-20T08:00:00.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/improve-fan-experience-during-ipl-080000928.html"
     },
     {
-     "title": "Every player from Connecticut to play for the Brooklyn Nets - Rick Mahorn",
-     "summary": "Our focus in this article is Rick Mahorn.",
-     "pubDate": "2026-12-20T02:00:23.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/every-player-connecticut-play-brooklyn-020023986.html"
+     "title": "“Josh Heupel Needs To Be Fired Today,” “Worst Game Management”: Tennessee Fans Call for HC’s Exit After “Disaster Class” vs. Iowa",
+     "summary": "Tennessee Volunteers head coach Josh Heupel came under fire after a heartbreaking 25-24 loss to the Iowa Hawkeyes at Neyland Stadium on Saturday. The loss eliminated the Vols from the College Football Playoff in the first round, while Iowa booked a date against Notre Dame in the upcoming Cotton Bowl Classic.",
+     "pubDate": "2026-12-20T07:57:09.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/josh-heupel-needs-fired-today-075709184.html"
     },
     {
-     "title": "Houston Rockets jersey history No. 54 - Patrick Patterson (2010-13)",
-     "summary": "During his time suiting up for the Rockets, Patterson wore only jersey No. 54 and put up 8.4 points and 4.3 rebounds per game.",
-     "pubDate": "2026-12-20T02:00:17.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/houston-rockets-jersey-history-no-020017204.html"
+     "title": "Gauld reveals 36-hour illness before MLS Cup glory - gossip",
+     "summary": "Scotland midfielder Ryan Gauld has revealed he had been feeling under the weather for 36 hours before captaining Vancouver Whitecaps to victory over New England Revoloution in the MLS Cup final, during which he came off at half time due to illness. (The Herald) Read Sunday's Scottish Gossip in full.",
+     "pubDate": "2026-12-20T07:56:17.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/gauld-reveals-36-hour-illness-075617307.html"
     },
     {
-     "title": "Lions will face whole new challenge in Vikings rematch against Kirk Cousins-led offense",
-     "summary": "One of the biggest games on the Week 15 slate puts two dominant NFC North foes against each other when the Detroit Lions head to Minnesota to take on the Vikings on Sunday Night Football. Both the Lions and Vikings enter this game sitting at 10-3 on the season, so the stakes in the standings couldn’t be higher. Both teams trail the Chicago Bears by […] The post Lions will face whole new challenge…",
-     "pubDate": "2026-12-20T01:58:57.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/lions-face-whole-challenge-vikings-015857926.html"
+     "title": "What Rui Hachimura did after LA Lakers players ignored him vs Nuggets",
+     "summary": "The Los Angeles Lakers faced the Denver Nuggets in their latest game, and they came across a familiar face in Rui Hachimura. Rui Hachimura spent four seasons with the Los Angeles Lakers before moving to the Denver Nuggets this season.",
+     "pubDate": "2026-12-20T07:55:21.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/rui-hachimura-did-la-lakers-075521152.html"
     },
     {
-     "title": "Devin Haney vs Liam Paro: Live blog, round-by-round and results",
-     "summary": "Devin Haney and Liam Paro meet in a welterweight title unification!",
-     "pubDate": "2026-12-20T01:57:23.000Z",
-     "link": "https://sports.yahoo.com/boxing/articles/devin-haney-vs-liam-paro-083000764.html"
+     "title": "'Celtic would want to recoup fee to sell Hassan' - gossip",
+     "summary": "Celtic will only sell Haissem Hassan in January if the opportunity emerges to recoup the £9m they paid Real Oviedo for the 24-year-old and that is likely to be too much for Al Ahly, who have been linked with the winger. (Football Insider) Mexico right-back Julian Araujo is set to join Monterrey on a six-month loan with an option to buy, the 25-year-old having been out of the picture with Bournemo…",
+     "pubDate": "2026-12-20T07:53:54.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/celtic-want-recoup-fee-sell-075354553.html"
     },
     {
-     "title": "Instant analysis of Eagles' 25-17 loss to Seahawks in Week 15",
-     "summary": "Instant analysis of Philadelphia's 25-17 loss to Seattle as the Eagles surrendered 16 unanswered points and were eliminated from the playoffs",
-     "pubDate": "2026-12-20T01:56:49.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/instant-analysis-eagles-25-17-015649751.html"
+     "title": "Protect College Sports Act passes Senate vote, set to become law",
+     "summary": "After months of trying to push the Protect College Sports Act through Congress, it is officially set to become law.",
+     "pubDate": "2026-12-20T07:52:21.000Z",
+     "link": "https://sports.yahoo.com/college-sports/articles/protect-college-sports-act-passes-075221815.html"
     }
    ]
   }
