@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T14:30:12.828Z",
+ "generatedAt": "2026-12-20T18:45:11.149Z",
  "feeds": [
   {
    "source": "ABC",
@@ -16,8 +16,8 @@
    "items": [
     {
      "title": "Sen. Reed says 'critical issues' need to be addressed after Senate fails to pass NDAA",
-     "summary": "The annual defense funding bill failed to pass in the Senate early Sunday.",
-     "pubDate": "2026-12-20T14:07:54.000Z",
+     "summary": "The annual proposed defense policy bill failed to pass in the Senate early Sunday.",
+     "pubDate": "2026-12-20T15:55:00.000Z",
      "link": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938"
     },
     {
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "'Violent' protests in Israel as anti-government demonstrators take to streets",
-     "summary": "Anti-government protesters took to the streets of Israel for a second Saturday night, with some descending on a house where the country's parliament speaker was staying.",
-     "pubDate": "2026-12-20T14:17:59.000Z",
-     "link": "https://abcnews.com/International/violent-protests-israel-anti-government-demonstrators-streets/story?id=139066760"
+     "title": "Intended as rallying cry, Vance's Turning Point USA speech derailed by boos",
+     "summary": "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturday.",
+     "pubDate": "2026-12-20T11:17:31.000Z",
+     "link": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474"
     },
     {
-     "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-     "summary": "The Senate has approved a sweeping overhaul of college sports, sending the legislation to President Donald Trump's desk for his signature",
-     "pubDate": "2026-12-20T08:28:16.000Z",
-     "link": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339"
+     "title": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
+     "summary": "A lower-court ruling had found the ban unconstitutional.",
+     "pubDate": "2026-12-19T23:04:51.000Z",
+     "link": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064"
     },
     {
      "title": "WATCH: Texas military dad surprises daughter",
@@ -66,16 +66,16 @@
    ],
    "items": [
     {
-     "title": "Senate refuses to confirm Trump's nominee for critical watchdog agency",
-     "summary": "President Donald Trump's nominee to lead the Government Accountability Office has failed to secure confirmation in the final days of the Republican-controlled Senate",
-     "pubDate": "2026-12-20T13:01:49.000Z",
-     "link": "https://abcnews.com/US/wireStory/senate-refuses-confirm-trumps-nominee-critical-watchdog-agency-139071262"
+     "title": "UN extends peacekeeping mission in Congo for a year",
+     "summary": "The Security Council has voted unanimously to extend the United Nations peacekeeping mission in Congo for a year",
+     "pubDate": "2026-12-19T02:40:44.000Z",
+     "link": "https://abcnews.com/US/wireStory/extends-peacekeeping-mission-congo-year-139051886"
     },
     {
-     "title": "A new rule bans sexual relations between US senators and staff",
-     "summary": "The Senate unanimously approved a rules change that would prohibit sexual relations between senators and staff",
-     "pubDate": "2026-12-20T10:11:31.000Z",
-     "link": "https://abcnews.com/US/wireStory/new-rule-bans-sexual-relations-us-senators-staff-139070982"
+     "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+     "summary": "Severe weather is expected to impact the Eastern U.S. in the days leading up to Christmas",
+     "pubDate": "2026-12-19T19:38:28.000Z",
+     "link": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380"
     },
     {
      "title": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
@@ -84,10 +84,10 @@
      "link": "https://abcnews.com/US/wireStory/defense-bill-fails-advance-despite-decade-streak-passage-139070796"
     },
     {
-     "title": "US spy powers set for temporary extension as Congress gives final approval",
-     "summary": "The Senate has approved a short-term renewal of a divisive national security surveillance tool, known as FISA",
-     "pubDate": "2026-12-20T10:11:51.000Z",
-     "link": "https://abcnews.com/US/wireStory/us-spy-powers-set-temporary-extension-congress-final-139070444"
+     "title": "Senate refuses to confirm Trump's nominee for critical watchdog agency",
+     "summary": "President Donald Trump's nominee to lead the Government Accountability Office has failed to secure confirmation in the final days of the Republican-controlled Senate",
+     "pubDate": "2026-12-20T13:01:49.000Z",
+     "link": "https://abcnews.com/US/wireStory/senate-refuses-confirm-trumps-nominee-critical-watchdog-agency-139071262"
     },
     {
      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
@@ -96,10 +96,10 @@
      "link": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339"
     },
     {
-     "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
-     "summary": "The Senate has confirmed a package of more than 100 of President Donald Trump’s executive branch nominees",
-     "pubDate": "2026-12-20T07:52:34.000Z",
-     "link": "https://abcnews.com/US/wireStory/senate-confirms-100-trump-nominees-republican-majoritys-final-139069975"
+     "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+     "summary": "As Nvidia now confronts a growing scandal over China’s access to its technology, the company’s fortunes have implications for 401(k) accounts nationwide and the American economy itself",
+     "pubDate": "2026-12-19T05:40:06.000Z",
+     "link": "https://abcnews.com/US/wireStory/nvidia-matter-pillar-ai-industry-wall-street-us-139056207"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "This week on \"Sunday Morning\" (Dec. 20)",
-     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "pubDate": "2026-12-20T14:25:16.000Z",
-     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/"
+     "title": "Senate approves spy authority while defense bill falls short",
+     "summary": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
+     "pubDate": "2026-12-20T18:30:19.000Z",
+     "link": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/"
     },
     {
-     "title": "Recipe: Martha Stewart's Original Eggnog",
-     "summary": "This ultra-rich and potent holiday cocktail is a classic for good reason.",
-     "pubDate": "2026-12-20T14:23:59.000Z",
-     "link": "https://www.cbsnews.com/news/recipe-martha-stewarts-original-eggnog/"
+     "title": "Transcript: Sen. John Kennedy on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+     "summary": "The following is the transcript of the interview with Sen. John Kennedy, Republican of Louisiana, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 20, 2026.",
+     "pubDate": "2026-12-20T17:50:14.000Z",
+     "link": "https://www.cbsnews.com/news/john-kennedy-louisiana-republican-face-the-nation-transcript-12-20-2026/"
     },
     {
-     "title": "Recipe: Martha Stewart's Hazelnut Sandwich Cookies",
-     "summary": "Fruit jam or melted dark chocolate peek out from the cutouts of these cinnamon-spiced hazelnut cookies.",
-     "pubDate": "2026-12-20T14:23:39.000Z",
-     "link": "https://www.cbsnews.com/news/recipe-martha-stewarts-hazelnut-sandwich-cookies/"
+     "title": "Wisconsin Health Secretary says she believes the state's measles cases are being undercounted",
+     "summary": "As Wisconsin surged to the highest number of measles cases in the country, the state's Health Secretary Kirsten Johnson told \"Face the Nation with Margaret Brennan\" that she believes the number of measles cases are being undercounted, adding that \"our number one strategy is, we absolutely need people to be vaccinated.\"",
+     "pubDate": "2026-12-20T17:48:07.000Z",
+     "link": "https://www.cbsnews.com/video/wisconsin-health-secretary-says-she-believes-the-states-measles-cases-are-being-undercounted/"
     },
     {
-     "title": "Martha Stewart's recipes for some holiday favorites",
-     "summary": "Martha Stewart shares with \"Sunday Morning\" viewers her recipes for two holiday favorites: eggnog and Linzer torte cookies.",
-     "pubDate": "2026-12-20T14:22:14.000Z",
-     "link": "https://www.cbsnews.com/video/martha-stewarts-recipes-for-some-holiday-favorites/"
+     "title": "Transcript: Scott Gottlieb on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+     "summary": "The following is the transcript of the interview with Dr. Scott Gottlieb, who is on the boards of Pfizer and UnitedHealthCare, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 20, 2026.",
+     "pubDate": "2026-12-20T17:43:33.000Z",
+     "link": "https://www.cbsnews.com/news/scott-gottlieb-face-the-nation-transcript-12-20-2026/"
     },
     {
-     "title": "Almanac: December 20",
-     "summary": "\"Sunday Morning\" looks back at historical events on this date.",
-     "pubDate": "2026-12-20T14:17:02.000Z",
-     "link": "https://www.cbsnews.com/video/almanac-december-20-2026/"
+     "title": "Transcript: Virginia Gov. Abigail Spanberger on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+     "summary": "The following is the transcript of the interview with Virginia Gov. Abigail Spanberger, a Democrat, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 20, 2026.",
+     "pubDate": "2026-12-20T17:38:15.000Z",
+     "link": "https://www.cbsnews.com/news/abigail-spanberger-virginia-governor-face-the-nation-transcript-12-20-2026/"
     },
     {
-     "title": "\"Dial-A-Carol\" makes holiday cheer just a phone call away",
-     "summary": "Since 1960, for one week every December, people from around the world having been calling \"Dial-A-Carol,\" and students and volunteers at the University of Illinois in Champaign have been answering requests to sing holiday songs on their 24-hour phone line. Correspondent Lee Cowan reports on a campus tradition in which students devote some of their finals week study time to spreading comfort and j…",
-     "pubDate": "2026-12-20T14:15:11.000Z",
-     "link": "https://www.cbsnews.com/video/dial-a-carol-makes-holiday-cheer-just-a-phone-call-away/"
+     "title": "Transcript: Sen. Bernie Sanders on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+     "summary": "The following is the transcript of the interview with Sen. Bernie Sanders, Independent of Vermont, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 20, 2026.",
+     "pubDate": "2026-12-20T17:28:03.000Z",
+     "link": "https://www.cbsnews.com/news/bernie-sanders-face-the-nation-transcript-12-20-2026/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
+     "title": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T16:56:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNenJjZ1VwU2JKRnl5NlJqTUJlc1NpQmp2aERva3VqMWxUTlJsaXBEVFltbFNreTFVZ3J5QVhHVWZBRElNMkwwa3dzU0tqYW93VzE0dXIySnJEaXdlTEFUSTg1dmZla0JrbDBGNUV3UUpodmppTGhZLXB1VzNCdzdUOGdYWTR6STdzRFZwMTVCSzJBRG05N0VHNDY4a1RTWXFRaWEzWGkxWFJyMzZ4ekE?oc=5"
+    },
+    {
+     "title": "So, what does the Protect College Sports Act actually do?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T14:37:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVGV0NWpqekpja2t5UHFpakxlVVVVeUYzZVBhQVFuaTRCQ2dLT0YyTWIwMzFSQlhVeGU3c2dFamNfaHNyMDdUS1c1dFZ1ODNKbGt1YjF4b2pwdExqZTdwWERJQkd3QWlmWm1ERkJtNUpyMm1RNl81eUo3RDV1TkJmRjRvbEFNdjBkOU0xZzZIemphT0FzSjFF?oc=5"
+    },
+    {
      "title": "Ex-NHL goalie Antti Niemi, who helped end Blackhawks' Cup drought, dies at 43",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-20T13:07:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTRFVnlfeDVhOHlLaDRITURkVDNFd09kQXhlQkg5dGhMWU5WbFpFb19VaDFNLXlEZzRvT3JPRW9LTy1mVldGNjN1LXh6Ykh4c253YjhOUmJLTXNnSnF5cVU2UHJPZGRGZUtTVjAyTWJJbVVKcVlVekNVWm9FSGFGaFB4eFNMeng5bENIbzItUFk0R0c5?oc=5"
     },
     {
-     "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+     "title": "Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T10:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVZyMXBUWngtYjQ0SHA3LTlwcjF1MTA2OTc2SmY5RjQzMlMyTmZURV9ZdkJta2NtSE1ZcGNqU0l3cHRWZEV3NlU2Q3J6WHVXN0tVYnZ5LVZORVJWTWpoMXoyLThGQXhwUFptVnBVQUk0NHRrdEpqWk5nSVRRUFl6Q3NockZwenZzRklkajZYQ2V3TjRpa3ZEaEVGZ3VubUhXX2pJ?oc=5"
+     "pubDate": "2026-12-20T16:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZGxCRVAzYW5OVlpxcjZ2ZkR2ZFVHbWJOckdnQVd5MkFVeWVOU3NqZmtzS3pmTEhnQ3drOTdLX1luRW9zaVdENW91NlJSTVFwdzl4UEdUTDZMZjRNMnN5ZUV2TDhWNEI0VzJMbTJ5NnJJbDB2Mm9RVVFtc05zUWRSZFBnN3lSSTR0YzRDREZsZnB4TzVKeDltOQ?oc=5"
     },
     {
-     "title": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
+     "title": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T11:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPam5PMEE1d1IxOFZ2eWdaOW9qYWpsbmoxY2hDcjhWZlNTQUthaDZzWlFyYkZhNTE5NnJCZmdSUFMtWWdoWF9tbHFpTms5TWdtZ1g4MVpEQWVidmpSM2pTMmlDVUREcWpYV3lMcXMwZ3ZWTlhLaUZoa2VaS0RveUNhMk5idEVMV2I2R3VuSEU4YmtKUlI1aXlkLVpaWVNNWHcxLXc?oc=5"
+     "pubDate": "2026-12-20T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3dwZEM2S2tmMlJVOVM3ZUY1cE05MFZEOWx3M3hSYjAwdkFINDdQTGJTbmQyVjZrbFFoRWFiZjBudGJnc0tYTi00SGdXdFFBYk1pTUlabW9EMk5CWXhuT1AyMV9FZnNGaXZTSmdwY2R4c2RiYmIyRVJ0Tkhyc0hkSnNaVXUyZ2x5Q05zc3JqbUZ6ekEwWmlRa3JrQkM?oc=5"
     },
     {
-     "title": "Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
+     "title": "Réal Bamako vs. Black Bulls (Dec 20, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T07:11:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjlOVmp1Nzc5Q3pQYkk3c0FwVnBkVkh4UjZJRmcyMUI2ZGFBZE4yZXdkRFFYQ1lKTXFsdHBLVVZENF9VNzNjb0h1UUdzanIwdWU1ZnhRblRKTk95d0ZYUlphQW9waDNxSHlUR0tpa3F3NFBEcE5OWlFnZzFqNndaZUVfYmZNU19feFF6dHQyV0dnWmFGQmp3VHlCM2wzc00tWXNrT0JCQ1JoWUsyQURQdU1qTFhLRFE?oc=5"
-    },
-    {
-     "title": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T11:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT1pVb1RpZlh5S21DT3lUUEdEaUVIY0I0V2dEVTh1REdoOXJXdkRFemYtRXgyTVVTRmR5QVNFeFI5elJaS2lHWHNydU01dVVYdDBIOUQtSUZzNDI1aDlMRC1SLUtwYzg5Yk5kQTc0X0tWM0ZGaFJLeXJMQVYzZW85Y29UOA?oc=5"
-    },
-    {
-     "title": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T07:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlBtNGVsS1JNYWIzYWEtbXpZb2NIWE5KaHJYbDV3LUNEczEtZERQbWZQNDhSQ1dzLVhqdTYyQ0xkOVZVYm5xQl9EcjlMX0ZJM2lZNW9SRFY2VTg0NWkyaU42NC1wZkdwMzFySlc0WklFSTIxWHdEa3lDaHFuS0dTOFNEVTlDZHp3R0wya0RvMEFMTUdyMzl5RFNR?oc=5"
+     "pubDate": "2026-12-20T16:11:15.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KWjFzdm9UVjQxMzl6UEl6R2trdUpfZTdWd3I1U0c1S0JLR2RvQTQ0MjJOSTlHcUNBTVNZZ2xIUkFkSDhfd040Z2xxbU5KNE9XRFc3Ny1RSVVUZTFfM3JVV2FR?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Miami's Mario Cristobal asked about 'Playoff Marco' nickname in wildly awkward moment on TNT postgame",
-     "summary": "Mario Cristobal led the Hurricanes past Texas Tech 35-33 in double overtime, but his awkward TNT postgame exchange with Adam Lefkoe stole the show.",
-     "pubDate": "2026-12-20T14:15:50.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/miamis-mario-cristobal-asked-about-playoff-marco-nickname-wildly-awkward-moment-tnt-postgame"
+     "title": "Bears defensive back suffers concussion on questionable interception that left NFL legend JJ Watt baffled",
+     "summary": "Dillon Thieneman's interception against the Buffalo Bills sparked fresh NFL catch rule debate after he landed hard, lost the ball and was ruled out.",
+     "pubDate": "2026-12-20T17:54:39.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/bears-defensive-back-suffers-concussion-questionable-interception-left-nfl-legend-jj-watt-baffled"
     },
     {
-     "title": "Young Americans are right to be frustrated, but socialism isn't the answer",
-     "summary": "Former Wisconsin Gov. Scott Walker says young voters frustrated by high costs shouldn't turn to socialism, arguing free markets and less government are the path to affordability.",
-     "pubDate": "2026-12-20T14:00:48.000Z",
-     "link": "https://www.foxnews.com/opinion/young-americans-right-frustrated-socialism-isnt-answer"
+     "title": "Senate extends surveillance power without new safeguards for Americans",
+     "summary": "The Senate's 73–25 vote reauthorizes FISA Section 702 without FBI warrant protections, sending the surveillance extension to Donald Trump's desk.",
+     "pubDate": "2026-12-20T17:46:44.000Z",
+     "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans"
     },
     {
-     "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
-     "summary": "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
-     "pubDate": "2026-12-20T14:00:31.000Z",
-     "link": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress"
+     "title": "Cooper Flagg trolls Mavericks fans amid chants to check back into game with hilarious move on bench",
+     "summary": "Cooper Flagg fooled the Dallas crowd with a bench fake after dropping 48 points on the Chicago Bulls, teasing a return for a 50-point night.",
+     "pubDate": "2026-12-20T17:46:27.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/cooper-flagg-trolls-mavericks-fans-amid-chants-check-back-game-hilarious-move-bench"
     },
     {
-     "title": "HOA ‘grinches’ squelch Florida family’s Christmas lights display and holiday traditions, homeowners say",
-     "summary": "The Garcia family says their free \"Millbrook Manor\" light display drew HOA legal threats in Viera, Florida, after charity tables and Facebook posts.",
-     "pubDate": "2026-12-20T14:00:18.000Z",
-     "link": "https://www.foxnews.com/us/hoa-grinches-squelch-florida-family-christmas-lights-display-holiday-traditions-homeowners-say"
+     "title": "Costco's prepared foods ranked best to worst — and dead last is an oily comfort-food flop",
+     "summary": "Kirkland Signature Rotisserie Chicken earns a near-perfect 9.5 score from two chefs in a Food & Wine taste test that ranked 11 Costco prepared foods. In dead last was an oily comfort food.",
+     "pubDate": "2026-12-20T17:34:52.000Z",
+     "link": "https://www.foxnews.com/food-drink/costco-prepared-foods-ranked-best-worst-dead-last-oily-comfort-food-flop"
     },
     {
-     "title": "'New Age Moses' pastor accused of blowing $2 million in church funds on cars, trips and beachfront luxury",
-     "summary": "California pastor Matthew Louis Wirgler, the self-styled \"New Age Moses,\" allegedly spent nearly $2 million in church donations on homes and Teslas.",
-     "pubDate": "2026-12-20T14:00:04.000Z",
-     "link": "https://www.foxnews.com/us/new-age-moses-pastor-accused-blowing-2-million-church-funds-cars-trips-beachfront-luxury"
+     "title": "Shocked truck driver says he didn’t get much sleep after seeing a Bigfoot in Michigan",
+     "summary": "Tis the season for Bigfoot sightings: James Hall says a huge hairy figure stood in truck lights at a Michigan facility before walking off like a man.",
+     "pubDate": "2026-12-20T17:25:41.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/shocked-truck-driver-says-didnt-get-much-sleep-after-seeing-bigfoot-michigan"
     },
     {
-     "title": "Sydney Sweeney's racy Novig ad comes under fire from NYC lawmaker at hearing",
-     "summary": "Novig exec Adam Warrington admitted the nude Sydney Sweeney \"Just Sports\" ad was intentionally provocative as a NYC council hearing turned heated.",
-     "pubDate": "2026-12-20T13:59:18.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/sydney-sweeney-racy-novig-ad-comes-under-fire-nyc-lawmaker-hearing"
+     "title": "Staunch Trump ally Mike Johnson reveals why he voted to override president’s Epstein veto",
+     "summary": "Mike Johnson said he voted to override Trump's veto of the Epstein Files Transparency Act II to uphold Congress' Article I duty as a co-equal branch.",
+     "pubDate": "2026-12-20T17:25:40.000Z",
+     "link": "https://www.foxnews.com/media/staunch-trump-ally-mike-johnson-reveals-why-voted-override-presidents-epstein-veto"
     }
    ]
   },
@@ -326,6 +326,18 @@
    ],
    "items": [
     {
+     "title": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
+     "summary": "In an exclusive interview with Meet the Press, Sen. Tim Scott (R-S.C.) says his vote to override President Trump’s Epstein bill veto was about “restoring trust” and responding to his “bosses” in South Carolina.",
+     "pubDate": "2026-12-20T14:16:58.000Z",
+     "link": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942"
+    },
+    {
+     "title": "Pro-Netanyahu Protests Turn Violent in Israel, Dozens Arrested",
+     "summary": "Thousands of people took to the streets of Tel Aviv Saturday night in protest of new Prime Minister Gadi Eisenkot. Police officers were injured and dozens of people were arrested as the demonstrations turned violent. Former Prime Minister Benjamin Netanyahu encouraged protesters to continue, claiming some members of the new government want to destroy Israel.",
+     "pubDate": "2026-12-20T14:19:02.000Z",
+     "link": "https://www.today.com/video/netanyahu-urges-violent-protests-to-continue-against-eisenkot-275611717986"
+    },
+    {
      "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
      "summary": "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more progress over the last couple years.” The discontent comes as Republican lawmakers overwhelmingly rejected President Donald Trump’s veto of an Epstein transparency…",
      "pubDate": "2026-12-20T14:16:40.000Z",
@@ -348,18 +360,6 @@
      "summary": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police said Friday.",
      "pubDate": "2026-12-19T18:37:54.000Z",
      "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470"
-    },
-    {
-     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-     "summary": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt Bradley reports from Tel Aviv.",
-     "pubDate": "2026-12-19T23:39:29.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963"
-    },
-    {
-     "title": "‘Afraid to drink’: Immigrant families detained in Dilley sue CoreCivic over water costs",
-     "summary": "Former immigrant detainees say the water from the tap made them and their children sick and were forced to buy water at steep costs; the company and ICE deny the allegations.",
-     "pubDate": "2026-12-19T11:00:00.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168"
     }
    ]
   },
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
+     "title": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T16:56:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNenJjZ1VwU2JKRnl5NlJqTUJlc1NpQmp2aERva3VqMWxUTlJsaXBEVFltbFNreTFVZ3J5QVhHVWZBRElNMkwwa3dzU0tqYW93VzE0dXIySnJEaXdlTEFUSTg1dmZla0JrbDBGNUV3UUpodmppTGhZLXB1VzNCdzdUOGdYWTR6STdzRFZwMTVCSzJBRG05N0VHNDY4a1RTWXFRaWEzWGkxWFJyMzZ4ekE?oc=5"
+    },
+    {
+     "title": "So, what does the Protect College Sports Act actually do?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-20T14:37:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVGV0NWpqekpja2t5UHFpakxlVVVVeUYzZVBhQVFuaTRCQ2dLT0YyTWIwMzFSQlhVeGU3c2dFamNfaHNyMDdUS1c1dFZ1ODNKbGt1YjF4b2pwdExqZTdwWERJQkd3QWlmWm1ERkJtNUpyMm1RNl81eUo3RDV1TkJmRjRvbEFNdjBkOU0xZzZIemphT0FzSjFF?oc=5"
+    },
+    {
      "title": "Ex-NHL goalie Antti Niemi, who helped end Blackhawks' Cup drought, dies at 43",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-20T13:07:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTRFVnlfeDVhOHlLaDRITURkVDNFd09kQXhlQkg5dGhMWU5WbFpFb19VaDFNLXlEZzRvT3JPRW9LTy1mVldGNjN1LXh6Ykh4c253YjhOUmJLTXNnSnF5cVU2UHJPZGRGZUtTVjAyTWJJbVVKcVlVekNVWm9FSGFGaFB4eFNMeng5bENIbzItUFk0R0c5?oc=5"
     },
     {
-     "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+     "title": "Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T10:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVZyMXBUWngtYjQ0SHA3LTlwcjF1MTA2OTc2SmY5RjQzMlMyTmZURV9ZdkJta2NtSE1ZcGNqU0l3cHRWZEV3NlU2Q3J6WHVXN0tVYnZ5LVZORVJWTWpoMXoyLThGQXhwUFptVnBVQUk0NHRrdEpqWk5nSVRRUFl6Q3NockZwenZzRklkajZYQ2V3TjRpa3ZEaEVGZ3VubUhXX2pJ?oc=5"
+     "pubDate": "2026-12-20T16:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZGxCRVAzYW5OVlpxcjZ2ZkR2ZFVHbWJOckdnQVd5MkFVeWVOU3NqZmtzS3pmTEhnQ3drOTdLX1luRW9zaVdENW91NlJSTVFwdzl4UEdUTDZMZjRNMnN5ZUV2TDhWNEI0VzJMbTJ5NnJJbDB2Mm9RVVFtc05zUWRSZFBnN3lSSTR0YzRDREZsZnB4TzVKeDltOQ?oc=5"
     },
     {
-     "title": "Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes",
+     "title": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T11:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPam5PMEE1d1IxOFZ2eWdaOW9qYWpsbmoxY2hDcjhWZlNTQUthaDZzWlFyYkZhNTE5NnJCZmdSUFMtWWdoWF9tbHFpTms5TWdtZ1g4MVpEQWVidmpSM2pTMmlDVUREcWpYV3lMcXMwZ3ZWTlhLaUZoa2VaS0RveUNhMk5idEVMV2I2R3VuSEU4YmtKUlI1aXlkLVpaWVNNWHcxLXc?oc=5"
+     "pubDate": "2026-12-20T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3dwZEM2S2tmMlJVOVM3ZUY1cE05MFZEOWx3M3hSYjAwdkFINDdQTGJTbmQyVjZrbFFoRWFiZjBudGJnc0tYTi00SGdXdFFBYk1pTUlabW9EMk5CWXhuT1AyMV9FZnNGaXZTSmdwY2R4c2RiYmIyRVJ0Tkhyc0hkSnNaVXUyZ2x5Q05zc3JqbUZ6ekEwWmlRa3JrQkM?oc=5"
     },
     {
-     "title": "Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
+     "title": "Réal Bamako vs. Black Bulls (Dec 20, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T07:11:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjlOVmp1Nzc5Q3pQYkk3c0FwVnBkVkh4UjZJRmcyMUI2ZGFBZE4yZXdkRFFYQ1lKTXFsdHBLVVZENF9VNzNjb0h1UUdzanIwdWU1ZnhRblRKTk95d0ZYUlphQW9waDNxSHlUR0tpa3F3NFBEcE5OWlFnZzFqNndaZUVfYmZNU19feFF6dHQyV0dnWmFGQmp3VHlCM2wzc00tWXNrT0JCQ1JoWUsyQURQdU1qTFhLRFE?oc=5"
-    },
-    {
-     "title": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T11:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT1pVb1RpZlh5S21DT3lUUEdEaUVIY0I0V2dEVTh1REdoOXJXdkRFemYtRXgyTVVTRmR5QVNFeFI5elJaS2lHWHNydU01dVVYdDBIOUQtSUZzNDI1aDlMRC1SLUtwYzg5Yk5kQTc0X0tWM0ZGaFJLeXJMQVYzZW85Y29UOA?oc=5"
-    },
-    {
-     "title": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-20T07:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlBtNGVsS1JNYWIzYWEtbXpZb2NIWE5KaHJYbDV3LUNEczEtZERQbWZQNDhSQ1dzLVhqdTYyQ0xkOVZVYm5xQl9EcjlMX0ZJM2lZNW9SRFY2VTg0NWkyaU42NC1wZkdwMzFySlc0WklFSTIxWHdEa3lDaHFuS0dTOFNEVTlDZHp3R0wya0RvMEFMTUdyMzl5RFNR?oc=5"
+     "pubDate": "2026-12-20T16:11:15.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KWjFzdm9UVjQxMzl6UEl6R2trdUpfZTdWd3I1U0c1S0JLR2RvQTQ0MjJOSTlHcUNBTVNZZ2xIUkFkSDhfd040Z2xxbU5KNE9XRFc3Ny1RSVVUZTFfM3JVV2FR?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Jimmy Haslam's basketball team gets whacked for circumventing salary cap",
-     "summary": "People need to stop saying \"the Browns is the Browns.\"",
-     "pubDate": "2026-12-20T14:20:24.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jimmy-haslams-basketball-team-gets-whacked-for-circumventing-salary-cap"
+     "title": "Carnell Tate heads to locker room with ankle injury",
+     "summary": "Tate was injured while making his third catch of the game.",
+     "pubDate": "2026-12-20T18:38:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-heads-to-locker-room-with-ankle-injury"
     },
     {
-     "title": "The Protect College Sports Act makes it through Congress",
-     "summary": "The fat cats in college sports have finally got their long-coveted meal — an antitrust exemption that allows them to restrict player pay and mobility.",
-     "pubDate": "2026-12-20T13:52:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-protect-college-sports-act-makes-it-through-congress"
+     "title": "Tee Higgins, Bengals answer Panthers with long TD",
+     "summary": "Tee Higgins answered Tetairoa McMillan with a long touchdown of his own.",
+     "pubDate": "2026-12-20T18:29:54.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tee-higgins-bengals-answer-panthers-with-long-td"
     },
     {
-     "title": "Bills finish 4-0 against the NFC North, rest of NFL is 4-31",
-     "summary": "The NFC North is the best division in the NFL.",
-     "pubDate": "2026-12-20T11:29:40.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-finish-4-0-against-the-nfc-north-rest-of-nfl-is-4-31"
+     "title": "Titans force fumble, increase lead to 14-0",
+     "summary": "The Colts have run one offensive play in Nashville and find themselves down 14-0.",
+     "pubDate": "2026-12-20T18:22:16.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-force-fumble-increase-lead-to-14-0"
     },
     {
-     "title": "Ben Johnson defends onside kick decision: Gave us the opportunity to control the game",
-     "summary": "Less than 10 percent of onside kicks are recovered in the NFL, which makes them a last-gasp, desperation play.",
-     "pubDate": "2026-12-20T10:26:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game"
+     "title": "Panthers take early 7-0 lead on Bengals",
+     "summary": "Panthers receiver Tetairoa McMillan has the longest catch of his career, and it likely was the easiest touchdown he's ever had.",
+     "pubDate": "2026-12-20T18:21:26.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-take-early-7-0-lead-on-bengals"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Jimmy Haslam's basketball team gets whacked for circumventing salary cap",
-     "summary": "People need to stop saying \"the Browns is the Browns.\"",
-     "pubDate": "2026-12-20T14:20:24.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jimmy-haslams-basketball-team-gets-whacked-for-circumventing-salary-cap"
+     "title": "Carnell Tate heads to locker room with ankle injury",
+     "summary": "Tate was injured while making his third catch of the game.",
+     "pubDate": "2026-12-20T18:38:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-heads-to-locker-room-with-ankle-injury"
     },
     {
-     "title": "The Protect College Sports Act makes it through Congress",
-     "summary": "The fat cats in college sports have finally got their long-coveted meal — an antitrust exemption that allows them to restrict player pay and mobility.",
-     "pubDate": "2026-12-20T13:52:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-protect-college-sports-act-makes-it-through-congress"
+     "title": "Tee Higgins, Bengals answer Panthers with long TD",
+     "summary": "Tee Higgins answered Tetairoa McMillan with a long touchdown of his own.",
+     "pubDate": "2026-12-20T18:29:54.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tee-higgins-bengals-answer-panthers-with-long-td"
     },
     {
-     "title": "Bills finish 4-0 against the NFC North, rest of NFL is 4-31",
-     "summary": "The NFC North is the best division in the NFL.",
-     "pubDate": "2026-12-20T11:29:40.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-finish-4-0-against-the-nfc-north-rest-of-nfl-is-4-31"
+     "title": "Titans force fumble, increase lead to 14-0",
+     "summary": "The Colts have run one offensive play in Nashville and find themselves down 14-0.",
+     "pubDate": "2026-12-20T18:22:16.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-force-fumble-increase-lead-to-14-0"
     },
     {
-     "title": "Ben Johnson defends onside kick decision: Gave us the opportunity to control the game",
-     "summary": "Less than 10 percent of onside kicks are recovered in the NFL, which makes them a last-gasp, desperation play.",
-     "pubDate": "2026-12-20T10:26:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game"
+     "title": "Panthers take early 7-0 lead on Bengals",
+     "summary": "Panthers receiver Tetairoa McMillan has the longest catch of his career, and it likely was the easiest touchdown he's ever had.",
+     "pubDate": "2026-12-20T18:21:26.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-take-early-7-0-lead-on-bengals"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "The Days Of Massive SEC Coaching Buyouts Could Be Numbered Following Overnight Senate Vote",
-     "summary": "While much of the attention surrounding the Protect College Sports Act has centered on NIL and the transfer portal, another significant provision could dramatically reshape the SEC coaching carousel. The Senate approved the landmark legislation early Sunday morning, sending the bill to President Donald Trump’s desk. Among its most notable provisions are substantial restrictions on coaching buyout…",
-     "pubDate": "2026-12-20T14:25:49.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/days-massive-sec-coaching-buyouts-142549621.html"
+     "title": "NY Giants vs. Cleveland Browns, Week 15: Live updates, discussion, highlights, news",
+     "summary": "Follow and discuss Sunday’s Giants-Brown action right here.",
+     "pubDate": "2026-12-20T18:37:45.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/ny-giants-vs-cleveland-browns-152714418.html"
     },
     {
-     "title": "Josh Heupel Admits Regret Over Costly Decision In Tennessee’s Playoff Loss",
-     "summary": "Tennessee’s heartbreaking 25-24 loss to Iowa featured several pivotal moments, but one coaching decision will undoubtedly generate discussion throughout the offseason. With Tennessee trailing 16-7 late in the second quarter, placekicker Cooper Ranvier converted a 47-yard field goal. However, a defensive holding penalty against Iowa presented head coach Josh Heupel with a difficult decision. Heupe…",
-     "pubDate": "2026-12-20T14:22:45.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/josh-heupel-admits-regret-over-142245763.html"
+     "title": "Defensive back Phoenix Evans welcomed to the 2027 Navy All-American Bowl",
+     "summary": "Defensive back Phoenix Evans (Bradenton, Florida/ IMG Academy) was officially honored as a 2027 Navy All-American during a virtual jersey presentation as part of the Road to the Dome tour.",
+     "pubDate": "2026-12-20T18:36:42.000Z",
+     "link": "https://sports.yahoo.com/high-school-sports/articles/defensive-back-phoenix-evans-welcomed-183642838.html"
     },
     {
-     "title": "Is Arsenal vs Man United on TV? Channel, kick-off time and how to watch Premier League clash",
-     "summary": "Mauricio Pochettino’s side could go bottom of the Premier League for Christmas as they travel to the leaders",
-     "pubDate": "2026-12-20T14:20:58.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/arsenal-vs-man-united-tv-184612653.html"
+     "title": "The Protect College Sports Act set to become law",
+     "summary": "The Protect College Sports Act has been passed, and will soon be law. Here's how it will affect the Kentucky Wildcats.",
+     "pubDate": "2026-12-20T18:36:23.000Z",
+     "link": "https://sports.yahoo.com/college-sports/articles/protect-college-sports-act-set-183623623.html"
     },
     {
-     "title": "Jimmy Haslam's basketball team gets whacked for circumventing salary cap",
-     "summary": "People need to stop saying \"the Browns is the Browns.\"",
-     "pubDate": "2026-12-20T14:20:24.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/jimmy-haslams-basketball-team-gets-142024644.html"
+     "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+     "summary": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+     "pubDate": "2026-12-20T18:34:54.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/guimaraes-shines-off-day-mount-183454917.html"
     },
     {
-     "title": "Carson Beck likely to serve as backup",
-     "summary": "Carson Beck expected to back up Kedon Slovis against Jets",
-     "pubDate": "2026-12-20T14:20:08.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/carson-beck-likely-serve-backup-142008761.html"
+     "title": "COPPA ITALIA: ROSSONERE THROUGH AFTER BEATING PARMA ON PENS",
+     "summary": "AC Milan went the distance to close out the year. The Rossonere ended 2026 by beating a resilient Parma side on penalties to advance in the Coppa Italia Women. Following a 1-1 draw after 90 minutes, w...",
+     "pubDate": "2026-12-20T18:34:00.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/coppa-italia-rossonere-beating-parma-183400475.html"
     },
     {
-     "title": "Dave Portnoy Takes Aim At Nick Saban After Tennessee’s College Football Playoff Loss",
-     "summary": "Barstool Sports founder Dave Portnoy did not hold back following Tennessee’s 25-24 loss to Iowa in the opening round of the College Football Playoff on Saturday. Portnoy took exception to former Alabama head coach Nick Saban’s emphatic prediction that the Volunteers would physically overpower the Hawkeyes at Neyland Stadium. Nick Saban’s Prediction Backfires During ESPN’s College GameDay, Saban e…",
-     "pubDate": "2026-12-20T14:19:36.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/dave-portnoy-takes-aim-nick-141936742.html"
+     "title": "Gotō sends Freiburg second as Stuttgart slain, Union in deep trouble",
+     "summary": "Freiburg surged up to second in the Bundesliga after Japan's Keisuke Gotō scored in stoppage time to grab a 2-1 win at home to regional rivals VfB Stuttgart on Sunday. At the other end, second-bottom Union Berlin's woes worsened with a 5-1 home humiliation at the hands of Hoffenheim, with basement side Borussia Mönchengladbach visiting lowly Schalke in the late match.",
+     "pubDate": "2026-12-20T18:33:38.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/got-sends-freiburg-second-stuttgart-183338258.html"
     }
    ]
   }
