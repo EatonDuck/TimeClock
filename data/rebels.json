@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-19T20:25:03.934Z",
+ "generatedAt": "2026-12-20T02:05:05.866Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Runnin' Rebels Fall To SMU 73-68 In Hall Of Fame Series Phoenix",
+   "slug": "mens-basketball-runnin-rebels-fall-to-smu-73-68-in-hall-of-fame-series-phoenix",
+   "url": "https://unlvrebels.com/news/2026/12/19/mens-basketball-runnin-rebels-fall-to-smu-73-68-in-hall-of-fame-series-phoenix",
+   "publishedAt": "2026-12-19T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Lady Rebels Welcome Vanguard For Sunday Holiday Game",
    "slug": "womens-basketball-lady-rebels-welcome-vanguard-for-sunday-holiday-game",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "GAME 13: Rebels Returning To Islands For Sheraton Hawai'i Bowl",
+   "title": "GAME 13: Rebels Returning To Islands For Sheraton Hawai'i Bowl, published December 17, 2026",
    "slug": "football-game-13-rebels-returning-to-islands-for-sheraton-hawai-i-bowl",
    "url": "https://unlvrebels.com/news/2026/12/17/football-game-13-rebels-returning-to-islands-for-sheraton-hawai-i-bowl",
    "publishedAt": "2026-12-17T20:00:00.000Z",
