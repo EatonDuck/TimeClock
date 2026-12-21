@@ -1,25 +1,32 @@
 {
- "generatedAt": "2026-12-20T21:57:33.961Z",
+ "generatedAt": "2026-12-21T00:56:03.317Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
   {
-   "title": "Runnin' Rebels Fall To SMU 73-68 In Hall Of Fame Series Phoenix, published December 19, 2026",
+   "title": "Lady Rebels Dominate Over Vanguard",
+   "slug": "womens-basketball-lady-rebels-dominate-over-vanguard",
+   "url": "https://unlvrebels.com/news/2026/12/20/womens-basketball-lady-rebels-dominate-over-vanguard",
+   "publishedAt": "2026-12-20T20:00:00.000Z",
+   "precise": false
+  },
+  {
+   "title": "Runnin' Rebels Fall To SMU 73-68 In Hall Of Fame Series Phoenix",
    "slug": "mens-basketball-runnin-rebels-fall-to-smu-73-68-in-hall-of-fame-series-phoenix",
    "url": "https://unlvrebels.com/news/2026/12/19/mens-basketball-runnin-rebels-fall-to-smu-73-68-in-hall-of-fame-series-phoenix",
    "publishedAt": "2026-12-19T20:00:00.000Z",
    "precise": false
   },
   {
-   "title": "Lady Rebels Welcome Vanguard For Sunday Holiday Game, published December 19, 2026",
+   "title": "Lady Rebels Welcome Vanguard For Sunday Holiday Game",
    "slug": "womens-basketball-lady-rebels-welcome-vanguard-for-sunday-holiday-game",
    "url": "https://unlvrebels.com/news/2026/12/19/womens-basketball-lady-rebels-welcome-vanguard-for-sunday-holiday-game",
    "publishedAt": "2026-12-19T20:00:00.000Z",
    "precise": false
   },
   {
-   "title": "Austin Rios Elevated To UNLV Women's Soccer Interim Head Coach, published December 18, 2026",
+   "title": "Austin Rios Elevated To UNLV Women's Soccer Interim Head Coach",
    "slug": "austin-rios-elevated-to-unlv-womens-soccer-interim-head-coach",
    "url": "https://unlvrebels.com/news/2026/12/18/austin-rios-elevated-to-unlv-womens-soccer-interim-head-coach",
    "publishedAt": "2026-12-18T20:00:00.000Z",
