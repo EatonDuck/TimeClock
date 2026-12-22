@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-22T18:16:21.073Z",
+ "generatedAt": "2026-12-22T23:25:16.239Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Vazquez Tabbed Mountain West Men’s Diver Of The Week A Second Time",
+   "slug": "swimming-diving-vazquez-tabbed-mountain-west-mens-diver-of-the-week-a-second-time",
+   "url": "https://unlvrebels.com/news/2026/12/22/swimming-diving-vazquez-tabbed-mountain-west-mens-diver-of-the-week-a-second-time",
+   "publishedAt": "2026-12-22T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "UNLV Softball 2027 Tournament And Mountain West Schedule Announced",
    "slug": "unlv-softball-2027-tournament-and-mountain-west-schedule-announced",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Runnin' Rebels Fall To SMU 73-68 In Hall Of Fame Series Phoenix",
+   "title": "Runnin' Rebels Fall To SMU 73-68 In Hall Of Fame Series Phoenix, published December 19, 2026",
    "slug": "mens-basketball-runnin-rebels-fall-to-smu-73-68-in-hall-of-fame-series-phoenix",
    "url": "https://unlvrebels.com/news/2026/12/19/mens-basketball-runnin-rebels-fall-to-smu-73-68-in-hall-of-fame-series-phoenix",
    "publishedAt": "2026-12-19T20:00:00.000Z",

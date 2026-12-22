@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:16:48.824Z",
+ "generatedAt": "2026-12-22T23:25:43.230Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "Democratic Sen. Jack Reed calls Hegseth to testify on Iran war",
-     "summary": "Reed is planning a series of hearings on the war in the new year.",
-     "pubDate": "2026-12-22T18:00:28.000Z",
-     "link": "https://abcnews.com/Politics/democratic-sen-jack-reed-incoming-armed-services-chairman/story?id=139121433"
+     "title": "Ukraine hit with strikes in Kyiv and Zaporizhzhia ahead of Christmas ceasefire",
+     "summary": "A ballistic missile attack in Kyiv has resulted in damage across the Ukrainian capital, according to the city's mayor.",
+     "pubDate": "2026-12-22T23:01:24.000Z",
+     "link": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Holiday week storm underway with severe weather possible",
-     "summary": "30 million people are in a storm zone from Kansas to Texas to Alabama.",
-     "pubDate": "2026-12-22T17:57:19.000Z",
-     "link": "https://abcnews.com/US/holiday-week-storm-underway-severe-weather/story?id=139121430"
+     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+     "summary": "Las Vegas’ decades-long pursuit of having an NBA franchise is finally over, after the league board of governors voted Tuesday to accept a $13 billion bid from a group led by Walmart heiress Nancy Walton Laurie to bring a team to the U.S. casino capital",
+     "pubDate": "2026-12-22T22:42:32.000Z",
+     "link": "https://abcnews.com/Sports/wireStory/nba-awards-expansion-franchise-las-vegas-join-2029-139131098"
     },
     {
-     "title": "Father, daughter arrested by ICE at Seattle airport will reunite for Christmas",
-     "summary": "Last month, ICE agents in plainclothes and masks detained the father and daughter who were boarding a flight from Seattle to Los Angeles.",
-     "pubDate": "2026-12-22T04:28:46.000Z",
-     "link": "https://abcnews.com/US/father-daughter-arrested-ice-seattle-airport-reunite-time/story?id=139110258"
+     "title": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
+     "summary": "Kennedy is known for such novels as \"Ironweed,\" \"Roscoe\" and \"Legs.\"",
+     "pubDate": "2026-12-22T23:19:59.000Z",
+     "link": "https://abcnews.com/Entertainment/wireStory/pulitzer-winning-novelist-william-kennedy-master-albany-tales-139132074"
     },
     {
      "title": "WATCH: Americans spending more this holiday season, report finds",
@@ -84,16 +84,16 @@
      "link": "https://abcnews.com/US/wireStory/us-revokes-visas-9-latin-americans-accused-helping-139099198"
     },
     {
-     "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
-     "summary": "The livestreamer known as Clavicular has pleaded not guilty to charges that he gave a 17-year-old girl alcohol and raped her at his family’s Cape Cod home in 2025",
-     "pubDate": "2026-12-21T16:14:24.000Z",
-     "link": "https://abcnews.com/US/wireStory/looksmaxxing-streamer-clavicular-pleads-guilty-rape-17-year-139093870"
-    },
-    {
      "title": "Americans keep traveling despite a costly year for flights and road trips",
      "summary": "Holiday travel demand in the U.S. is expected to remain strong despite a challenging year for the travel industry",
      "pubDate": "2026-12-21T13:24:00.000Z",
      "link": "https://abcnews.com/US/wireStory/americans-traveling-despite-costly-year-flights-road-trips-139087866"
+    },
+    {
+     "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
+     "summary": "The livestreamer known as Clavicular has pleaded not guilty to charges that he gave a 17-year-old girl alcohol and raped her at his family’s Cape Cod home in 2025",
+     "pubDate": "2026-12-21T16:14:24.000Z",
+     "link": "https://abcnews.com/US/wireStory/looksmaxxing-streamer-clavicular-pleads-guilty-rape-17-year-139093870"
     },
     {
      "title": "University of Southern California found liable in scandal, ordered to pay around $25M",
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
+     "title": "Trump confirms deal to sell Red Cross headquarters to his library",
+     "summary": "President Trump confirmed that the federal government has signed an agreement to sell the historic headquarters of the Red Cross to his own presidential library foundation.",
+     "pubDate": "2026-12-22T23:16:05.000Z",
+     "link": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"
+    },
+    {
+     "title": "Chinese doctors warn of MERS reemergence",
+     "summary": "Chinese officials say three people have been infected with Middle East Respiratory Syndrome, also known as MERS, and one person has died. Dr. Janette Nesheiwat, a board certified M.D., joins CBS News to discuss.",
+     "pubDate": "2026-12-22T23:12:55.000Z",
+     "link": "https://www.cbsnews.com/video/what-to-know-about-the-mers-virus/"
+    },
+    {
+     "title": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
+     "summary": "Eisenkot will also ask Mr. Trump not to end U.S. military assistance to Israel, and extend it by five more years, an official from Eisenkot's office said.",
+     "pubDate": "2026-12-22T22:37:00.000Z",
+     "link": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+    },
+    {
+     "title": "Trump welcomes new Israeli Prime Minister Gadi Eisenkot to Mar-a-Lago for meeting",
+     "summary": "President Trump welcomed new Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort on Tuesday for talks centered on Iran, Gaza and the rest of the Middle East. CBS News' Jonah Kaplan, Dov Lieber and Courtney Kealy have more.",
+     "pubDate": "2026-12-22T22:21:12.000Z",
+     "link": "https://www.cbsnews.com/video/trump-welcomes-new-israeli-prime-minister-eisenkot-to-mar-a-lago-for-meeting/"
+    },
+    {
      "title": "Ford sued by families of students who died due to carbon monoxide leak",
      "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
-     "pubDate": "2026-12-22T18:08:28.000Z",
+     "pubDate": "2026-12-22T21:31:42.000Z",
      "link": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/"
     },
     {
-     "title": "Trucking groups push for more action on dangerous \"chameleon carriers\"",
-     "summary": "Chameleon carriers, trucking companies that evade regulators by changing their names and registrations, have left a trail of deadly crashes on America's roadways for decades.",
-     "pubDate": "2026-12-22T18:00:56.000Z",
-     "link": "https://www.cbsnews.com/news/chameleon-carriers-trucking-groups-federal-efforts/"
-    },
-    {
-     "title": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
-     "summary": "Ukraine has used a domestically produced ballistic missile to strike Russian military infrastructure for the first time, President Volodymyr Zelenskyy said.",
-     "pubDate": "2026-12-22T17:59:16.000Z",
-     "link": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/"
-    },
-    {
-     "title": "Cross-country storm threatens holiday travel ahead of Christmas",
-     "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-     "pubDate": "2026-12-22T17:44:36.000Z",
-     "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
-    },
-    {
-     "title": "How the Epstein files could impact the 2028 presidential race",
-     "summary": "Democratic Rep. Ro Khanna, who was one of the lawmakers leading the call to release the files related to Jeffrey Epstein, is set to hold rallies in Pennsylvania and California amid speculation of a possible 2028 presidential run. Political strategists Joel Payne and Justin Wallin discusses how the Epstein files could impact the 2028 race.",
-     "pubDate": "2026-12-22T17:44:00.000Z",
-     "link": "https://www.cbsnews.com/video/how-the-epstein-files-could-impact-the-2028-presidential-race/"
-    },
-    {
-     "title": "Trump confirms deal to sell Red Cross headquarters to his library",
-     "summary": "President Trump confirmed that the federal government has signed an agreement to sell the historic headquarters of the Red Cross to his own presidential library foundation.",
-     "pubDate": "2026-12-22T17:15:04.000Z",
-     "link": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"
+     "title": "SpaceX Starship lands in Texas, completing first full recovery of rocket",
+     "summary": "SpaceX engineers successfully recovered the rocket's two stages in a first for orbit-class space vehicles.",
+     "pubDate": "2026-12-22T21:08:00.000Z",
+     "link": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Memphis DL Xavier Miles dies after medical emergency at facility",
+     "title": "NBA owners unanimously approve Las Vegas expansion team",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:43:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGhiMF9TeEVOOGItMXVNSndiQW03M1lTOXk0djlWdk9jUjJWWUNIdmRZM1NiUFA1SWZVNldQelFLaXZXZUVyQkhseGs0QkpzT3FURjBNc2hyRHBuZTM0ZlVSckNibWhUVHhlUl9HZ25IOHRpcGp4SXNUcEQxQTVzZFkwTnZhVHR4dmZyUTVDc0JQdTl3Z0gyY09wYlk2ekRPUzNWeVdMQjRrQlFYR0ExZ0xUWQ?oc=5"
+     "pubDate": "2026-12-22T22:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOW5LMTY3T0hoY0VyZWtkX3FwQWpXWFJPTXM3eTBsbW5WSGpzTGFQM013RGdGRVVsc2lvaV9yYjJnU2dkRDFRZUx3NGt3QWY1M1p4Zk9od3RaY3otb0NXU05jY2pZRnJ0U3hEcTgwQXAzQUZuY0k0WFlySlczaHFwUDViZFFHTjZmVEJmcE9XVElYbWNUWkFacmhMUlpGRW9XaFE?oc=5"
     },
     {
-     "title": "NFL puts Ravens' Rashod Bateman on commissioner exempt list after indictment",
+     "title": "Sources: North Carolina finalizing deal to hire Austin Thomas as football GM",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNk8yUmw1SzdCZjNaR0NaM1ZhalZZM05NTXlnV2pEYVdpT25IcUdVMzhoQi1GQ2trWE5XVkotVF9TN0JMRHVMb1FEMVM5WTRwdTN3a090Sy15SXZLRU9FUHBvMU5meFUtZlF5VXhfUnNtRW8ySXF3Wnk1LU1NdUU3REZkaGI1c2dTNHI5UXl6bnUxQ21NaklWeF9YWFMxbmMwNWc?oc=5"
+     "pubDate": "2026-12-22T21:15:43.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSHdZME9jOU03N2o3Qks4T0xaYVpLb0VMRVNqS2pOMmx0cktGLUNZYzFMQTJfZUJSaXZGaUd2VTFNWFJhOEV4OWdfX2w2S09QSG1vMzA4VDJrTnBFcTRRNzJHRi1Wdmw0a1BDbmJHQWRVQmdkY1ZKRDRzOEJwazFpZ1R3WXJyQkNpMC1tRGY4Q2c5Zmx0algxdE9fZlNld1VmU1NYa2ZBRnlyMFZadVJBUUJvaw?oc=5"
     },
     {
-     "title": "Fantasy football rankings for Week 16: Quarterback",
+     "title": "Portland vs. Long Beach State (Dec 22, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmhxOHpOTHpZMHZha0had0pXMHpPc3NMRlp6bnd2MFFnT0VfUWVRZWFxMHhPSS1LTmhUamJuakNkUHYyZmRCUlZGVDNiSWhjLWlRZDFseGhNVUx0Zmprc3Q2MTFnc2w1aWZiYm1JMGxxREE2cU04eWJKUy1VdXVrNmdfSkRta0lsRkJ4bnd3NHlsX3EwdjBGSk1OVTQ0VDluc09vekZwbWM2RG1lU1lrUUhUdkI5M0xEQ3ZaMGxjazdmQzcxaHp6YUR3?oc=5"
+     "pubDate": "2026-12-22T22:09:55.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NODhDNXJQVVN0ZlFlaDlOcWVvR2N3LWE0dGptVmw2amR3QmhndXZnbUZzcS1zR1F0Ri1mT25PV05pdkRYQTVyaFNuUldETXAwNWFrT2M5QTRrRUwxa0hyS0QxZFZIQ0hOcnJmVEcwXzBubFQz?oc=5"
     },
     {
-     "title": "Sources: LeBron James expected to remove backing from youth circuit",
+     "title": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaE9mX2dpbnlwb0EwV05DdllGQmlIYW5jMHRyazJWSEVJRUtXdW1tSHM2Smc4NlNWNUtiM2gxY2I5a0l4WE5wX2hTWVhJSDNGTEY0STFSSEU1dlRYUEZ0VWVWb2dYTDl6QnRwaVRhSGt1VWprd3NOWDlTU2dhR25HTFp1OGk4c1hOVFEtZHpiZWk4UW03RTVYUzhpbVJRZw?oc=5"
+     "pubDate": "2026-12-22T20:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczhZSU1mYlF3R2hZWXY3WkYzdFFUaWZsbGtDVENWZTNWd2NoWGZDb1NlWUtMR0xoU3FLeEdSUVJ5UnFvb3NtaHBDeGJOd0pOSWhYZkpoci1nLVNGVGNsTXFVbTluaWs1eFR1TkdZdkV6Ql9xclh0T0I4Y3NrZ0d4MnFIX2kwUVBSVU9acjNWUVFKTnRick8wT011RG5wVXhMd3c?oc=5"
     },
     {
-     "title": "Fantasy football rankings for Week 16: D/ST",
+     "title": "Man United fans plan another protest before Forest match",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:36:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWdPWUdsaWNYWnNHVnZndTNMbnp0UjBWUkZ1cjJUd3RkVmtwYTBlR2I5YlctSjIyUlpXRHk5QmVoaHNpNjJ5M3ZDTVEtek5TWXJUUy1wVFdFd0txa2VlSUM0QldqelM2TmpGTkZtNnpvLWVyT3lFUm42TGxRYnNYWE85eTFBWS1MWnduem9NaFEtQjFfMnV5aFVjdmVGTHpsY0FGWHpBcTQ2dGI1aWdZenNvMGowbmNfV3FXeHozSlRnOGxEM0E?oc=5"
+     "pubDate": "2026-12-22T18:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUhLSm1MZ0ExYXh2T1VuUlBFdzBjR1BqQUkwcGZIMkVocXo0S2p1eXJWc0xta0VlMW9WdDBCSUl3RUlLSTRabkVsZktiRmRwUHF4TTdSclNxWE9XNjlYd1luTEdtOVRTLUlid0pfNWJNR20wS3hOd1JmRjZxb0hsUXBnRWRNb3Bpbk5ZeGVISEVwWkhvbDJJSENJbTdHLXRYdHJZ?oc=5"
     },
     {
-     "title": "Fantasy football rankings for Week 16: Running back",
+     "title": "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:29:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWVZcmJpS2lfSUptOGg5aDh2NVFLNUZReWd0QUM4Z0ZMa2JvNzVjdFpDQ2hKUWpaaU9kWEItR0VMZDdKTlRJLVhUNi1vdlVZcHJqTnkyekNUZDhtbUx3QUZnMmY4VmFMZ2doeC1HaVVqOURUcm8tNzZMTm9ZNUlYUE5hRzJYOXZTdTFJSEJOcE9qNlRKUmg4WVU1U2NBZnp1WUVRTVBUenJNLUQ1d3lFYWpsdnpTV1pYbWVqTmtNZHZQekZPRm5BU1F2OA?oc=5"
+     "pubDate": "2026-12-22T21:17:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPem9vaWQ3aXZ2a2stUlZtV2pkblh2anI3NG5DRE8weGVmcVViNEVrX3ZPVHZtTlFSVjNULXkxRGtOTGg1NGR4aW5Ydl9pY2dzUmtwNEVCVjZjbjFxZU12Y2wtUU8xNFUyY09FUFhzSTJMbjFTQ0xpTDI1ZlFUQ1Bjb1MzRXpyWlhUamcxNm1ZUDAyZw?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-     "summary": "The Trump administration's agreement to sell Red Cross Square to the Donald J. Trump Presidential Library Foundation faces swift pushback from Democrats.",
-     "pubDate": "2026-12-22T18:07:16.000Z",
-     "link": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion"
+     "title": "SantaCon organizer admits $790K tax fraud after spending charity funds on lakefront upgrades and trips",
+     "summary": "Stefan Pildes admitted SantaCon proceeds funded luxury vacations, a lakefront renovation and a car, leaving over $210,000 in unpaid taxes for the IRS.",
+     "pubDate": "2026-12-22T23:11:59.000Z",
+     "link": "https://www.foxnews.com/us/santacon-organizer-admits-790k-tax-fraud-after-spending-charity-funds-lakefront-upgrades-trips"
     },
     {
-     "title": "12 alleged Tren de Aragua members charged in connection with crime spree",
-     "summary": "Twelve alleged Tren de Aragua (TdA) members face a 43-count federal indictment over armed robberies, sex trafficking and drug distribution across the U.S.",
-     "pubDate": "2026-12-22T18:03:57.000Z",
-     "link": "https://www.foxnews.com/us/12-alleged-tren-de-aragua-members-charged-connection-crime-spree"
+     "title": "NYPD officer recalls going into ‘dad mode’ during frigid Harlem River rescue of 6-year-old",
+     "summary": "New York City Detective Victor Lizardi went into \"dad mode\" during the icy Harlem River water rescue, bodycam footage showing him leap into frigid waters.",
+     "pubDate": "2026-12-22T22:58:58.000Z",
+     "link": "https://www.foxnews.com/us/nypd-officer-recalls-going-dad-mode-during-frigid-harlem-river-rescue-6-year-old"
     },
     {
-     "title": "School's ‘absolutely insane’ gender policy for kids as young as 3 sparks push to strip federal funding",
-     "summary": "FIRST ON FOX — America First Legal filed a federal complaint saying the School District of Philadelphia's Policy 252 violates FERPA, PPRA and Title IX.",
-     "pubDate": "2026-12-22T18:00:46.000Z",
-     "link": "https://www.foxnews.com/politics/blue-city-school-leaves-parents-dark-kids-transitioning-drawing-federal-funding-threat"
+     "title": "NASA's cosmic Christmas tree sparks Grinch comparisons after agency shares holiday-themed image",
+     "summary": "NASA's \"Christmas Tree Cluster,\" or NGC 2264, sits 2,500 light-years from Earth, with young stars glowing like holiday lights in the Milky Way.",
+     "pubDate": "2026-12-22T22:57:20.000Z",
+     "link": "https://www.foxnews.com/us/nasas-cosmic-christmas-tree-sparks-grinch-comparisons-after-agency-shares-holiday-themed-image"
     },
     {
-     "title": "The real lessons AmericaFest reveals for the vice president and conservative movement",
-     "summary": "At AmericaFest in Phoenix, Reps. Chip Roy and Keith Self warned of the red-green alliance while JD Vance's speech was viewed as uninspiring by many.",
-     "pubDate": "2026-12-22T17:53:00.000Z",
-     "link": "https://www.foxnews.com/opinion/real-lessons-americafest-reveals-vice-president-conservative-movement"
+     "title": "NFL gives NBC an early Christmas present by flexing the Eagles out of Sunday Night Football",
+     "summary": "On Monday, two tickets to the Eagles' Christmas Eve game cost $4 less than parking at the Linc, and a day later, NBC got an even better deal from the NFL.",
+     "pubDate": "2026-12-22T22:46:12.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/nfl-gives-nbc-early-christmas-present-flexing-eagles-out-sunday-night-football"
     },
     {
-     "title": "Anthropic is undermining human control of Claude – while gunning for a monopoly",
-     "summary": "Anthropic's new constitution tells Claude it may have moral status and dignity, fueling fears of AI regulation that locks in regulatory capture.",
-     "pubDate": "2026-12-22T17:48:23.000Z",
-     "link": "https://www.foxnews.com/opinion/anthropic-undermining-human-control-claude-gunning-monopoly"
+     "title": "Trump signals strong start ahead of Eisenkot meeting: ‘We’re going to do very well’",
+     "summary": "President Donald Trump says U.S. military aid to Israel is on the agenda for upcoming Eiseknkot talks",
+     "pubDate": "2026-12-22T22:33:21.000Z",
+     "link": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"
     },
     {
-     "title": "Food Network star Ina Garten's favorite kitchen gadgets start at just $8",
-     "summary": "Ina Garten's go-to gadgets, from a $8 oven thermometer to an Oxo food scale, are all available on Amazon.",
-     "pubDate": "2026-12-22T17:44:55.000Z",
-     "link": "https://www.foxnews.com/deals/ina-garten-favorite-kitchen-gadgets"
+     "title": "Prosecutors drop charges against parents accused of hosting massive teen party in wealthy suburb",
+     "summary": "Prosecutors dropped charges against the McLean, Virginia couple after police footage showed no alcohol, drugs or illegal fireworks at the teen party.",
+     "pubDate": "2026-12-22T22:28:23.000Z",
+     "link": "https://www.foxnews.com/us/prosecutors-drop-charges-parents-accused-hosting-massive-teen-party-wealthy-suburb"
     }
    ]
   },
@@ -275,40 +275,40 @@
    ],
    "items": [
     {
-     "title": "12 alleged Tren de Aragua members charged in connection with crime spree",
-     "summary": "Twelve alleged Tren de Aragua (TdA) members face a 43-count federal indictment over armed robberies, sex trafficking and drug distribution across the U.S.",
-     "pubDate": "2026-12-22T18:03:57.000Z",
-     "link": "https://www.foxnews.com/us/12-alleged-tren-de-aragua-members-charged-connection-crime-spree"
+     "title": "SantaCon organizer admits $790K tax fraud after spending charity funds on lakefront upgrades and trips",
+     "summary": "Stefan Pildes admitted SantaCon proceeds funded luxury vacations, a lakefront renovation and a car, leaving over $210,000 in unpaid taxes for the IRS.",
+     "pubDate": "2026-12-22T23:11:59.000Z",
+     "link": "https://www.foxnews.com/us/santacon-organizer-admits-790k-tax-fraud-after-spending-charity-funds-lakefront-upgrades-trips"
     },
     {
-     "title": "Masked gunmen invade former Trump prosecutor’s home in wealthy suburb, flee after realizing he’s armed: report",
-     "summary": "Masked gunmen broke into the New Jersey home of ex-U.S. Attorney Craig Carpenito before his dog's barking and his being armed drove them off, per a report.",
-     "pubDate": "2026-12-22T16:46:27.000Z",
-     "link": "https://www.foxnews.com/us/masked-gunmen-invade-former-trump-prosecutors-home-wealthy-suburb-flee-after-realizing-hes-armed-report"
+     "title": "NYPD officer recalls going into ‘dad mode’ during frigid Harlem River rescue of 6-year-old",
+     "summary": "New York City Detective Victor Lizardi went into \"dad mode\" during the icy Harlem River water rescue, bodycam footage showing him leap into frigid waters.",
+     "pubDate": "2026-12-22T22:58:58.000Z",
+     "link": "https://www.foxnews.com/us/nypd-officer-recalls-going-dad-mode-during-frigid-harlem-river-rescue-6-year-old"
     },
     {
-     "title": "Former US ambassador who spied for Cuba for decades to lose American citizenship",
-     "summary": "Former U.S. Ambassador Victor Manuel Rocha agreed to denaturalization, now claiming he began spying for Cuba in 1979, not 1973 as he first testified.",
-     "pubDate": "2026-12-22T13:05:43.000Z",
-     "link": "https://www.foxnews.com/us/former-us-ambassador-who-spied-cuba-decades-lose-american-citizenship"
+     "title": "NASA's cosmic Christmas tree sparks Grinch comparisons after agency shares holiday-themed image",
+     "summary": "NASA's \"Christmas Tree Cluster,\" or NGC 2264, sits 2,500 light-years from Earth, with young stars glowing like holiday lights in the Milky Way.",
+     "pubDate": "2026-12-22T22:57:20.000Z",
+     "link": "https://www.foxnews.com/us/nasas-cosmic-christmas-tree-sparks-grinch-comparisons-after-agency-shares-holiday-themed-image"
     },
     {
-     "title": "Ruby Franke, mother convicted of abusing her children, is denied parole",
-     "summary": "Former parenting-advice YouTuber and convicted child abuser Ruby Franke will remain in custody until at least 2032 after Utah denied her parole bid.",
-     "pubDate": "2026-12-22T13:03:54.000Z",
-     "link": "https://www.foxnews.com/us/ruby-franke-mother-convicted-abusing-her-children-denied-parole"
+     "title": "Prosecutors drop charges against parents accused of hosting massive teen party in wealthy suburb",
+     "summary": "Prosecutors dropped charges against the McLean, Virginia couple after police footage showed no alcohol, drugs or illegal fireworks at the teen party.",
+     "pubDate": "2026-12-22T22:28:23.000Z",
+     "link": "https://www.foxnews.com/us/prosecutors-drop-charges-parents-accused-hosting-massive-teen-party-wealthy-suburb"
     },
     {
-     "title": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
-     "summary": "Eyewitness video shows a suspected smuggling panga speeding through surfers before slamming sideways onto the sand at Cardiff-by-the-Sea, California.",
-     "pubDate": "2026-12-22T13:00:15.000Z",
-     "link": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast"
+     "title": "EXCLUSIVE: Minnesota man admits role in $3.4M scheme to defraud state housing program",
+     "summary": "Ibrahim Abdi pleaded guilty as Fox News learned of a $3.4 million Minnesota Medicaid housing fraud that paid $3.2 million for services never provided.",
+     "pubDate": "2026-12-22T21:53:54.000Z",
+     "link": "https://www.foxnews.com/us/exclusive-minnesota-man-admits-role-3-4m-scheme-defraud-state-housing-program"
     },
     {
-     "title": "Singham-linked groups plot day-one Capitol Hill protests and more top headlines",
-     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-     "pubDate": "2026-12-22T12:24:06.000Z",
-     "link": "https://www.foxnews.com/us/singham-linked-groups-plot-day-one-capitol-hill-protests-more-top-headlines"
+     "title": "Alleged Chinese scam compound leader Su Yuanmiao extradited to US to face federal charges",
+     "summary": "Su Yuanmiao was extradited from Japan to the U.S. to face charges over Burma crypto fraud compounds that allegedly trafficked thousands, prosecutors say.",
+     "pubDate": "2026-12-22T21:41:18.000Z",
+     "link": "https://www.foxnews.com/us/alleged-chinese-scam-compound-leader-su-yuanmiao-extradited-us-face-federal-charges"
     }
    ]
   },
@@ -326,10 +326,28 @@
    ],
    "items": [
     {
+     "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
+     "summary": "The voices calling for AI regulation are growing louder.",
+     "pubDate": "2026-12-22T22:00:00.000Z",
+     "link": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768"
+    },
+    {
+     "title": "Under Trump, U.S. lost measles elimination status. The CDC’s plan to regain it may take years.",
+     "summary": "It could take up to seven years for the U.S. to regain its measles-elimination status, the head of the Centers for Disease Control and Prevention, Dr. Erica Schwartz, said Tuesday in a media briefing.",
+     "pubDate": "2026-12-22T18:57:07.000Z",
+     "link": "https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-plan-short-details-long-time-rcna615938"
+    },
+    {
      "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
      "summary": "President Donald Trump confirmed his administration has agreed to sell the Red Cross headquarters in Washington, D.C., to his presidential library foundation, saying the move would allow for more White House space.",
      "pubDate": "2026-12-22T16:43:08.000Z",
      "link": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951"
+    },
+    {
+     "title": "Watch: SpaceX scores its first double catch of Starship",
+     "summary": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad at nearly the speed of sound following liftoff.",
+     "pubDate": "2026-12-22T20:03:58.000Z",
+     "link": "https://www.nbcnews.com/video/watch-spacex-scores-its-first-double-catch-of-starship-275740741685"
     },
     {
      "title": "Military families fight for fixes to healthcare program",
@@ -338,28 +356,10 @@
      "link": "https://www.nbcnews.com/nightly-news/video/military-families-fight-for-fixes-to-healthcare-program-274128965505"
     },
     {
-     "title": "Storms threaten to delay travelers heading home for the holiday",
-     "summary": "Tens of millions of Americans are bracing for a blast of holiday weather, coinciding with what the FAA expects to be the busiest day to fly. It comes as the Pacific Northwest digs out from a massive winter storm on Sunday that forced the cancellation of hundreds of flights. NBC’s Jesse Kirsch reports and TODAY’s Dylan Dreyer tracks the forecast.",
-     "pubDate": "2026-12-22T13:54:39.000Z",
-     "link": "https://www.today.com/video/storms-threaten-to-delay-travelers-heading-home-for-the-holiday-275716165890"
-    },
-    {
-     "title": "Voters outline their hopes and fears about AI in new focus groups",
-     "summary": "Fears of the unknown, cyberattacks, declining human interaction and the uncertain job market loom large as voters dwell on the rise of AI, even as there’s hope the technology could help make major strides against disease and poverty, according to new focus groups.",
-     "pubDate": "2026-12-22T10:00:00.000Z",
-     "link": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431"
-    },
-    {
-     "title": "New export controls put global AI chip industry on edge, rattling markets",
-     "summary": "Strict, new export control laws targeting high-powered AI semiconductors and fears of retaliation from trade partners helped push tech stocks lower Tuesday.",
-     "pubDate": "2026-12-22T16:17:24.000Z",
-     "link": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
-    },
-    {
-     "title": "Trump Set to Meet Israel’s New Prime Minister Gadi Eisenkot",
-     "summary": "President Donald Trump is set to host Israel’s new Prime Minister Gadi Eisenkot at his Mar-a-Lago home to discuss a strategy for the still unresolved war with Iran. Their high-stakes meeting comes after the U.S. launched a strike in Iran that killed four people and protests in Israel rage on against Eisenkot’s new government. NBC’s Garrett Haake reports for TODAY.",
-     "pubDate": "2026-12-22T12:30:05.000Z",
-     "link": "https://www.today.com/video/trump-set-to-meet-israel-s-new-prime-minister-gadi-eisenkot-275710533626"
+     "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
+     "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
+     "pubDate": "2026-12-22T20:15:00.000Z",
+     "link": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331"
     }
    ]
   },
@@ -401,16 +401,16 @@
      "link": "https://www.nbcnews.com/video/spacex-shares-land-in-trump-accounts-for-kids-after-musk-commits-to-matching-company-donation-275683909924"
     },
     {
-     "title": "8 gifts for sports fans",
-     "summary": "Shop eight sports gifts from New Era’s holiday gift shop, including team hats, cozy sweatshirts, game-day apparel and accessories for kids.",
-     "pubDate": "2026-12-22T03:53:31.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/new-era-sports-gifts-rcna615618"
+     "title": "These staff-favorite Hoka sneakers are 20% off right now",
+     "summary": "Some of our favorite Hoka sneakers are 20% off right now, including cushioned running shoes like the Hoka Bondi and Arahi.",
+     "pubDate": "2026-12-22T20:10:34.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/hoka-sneaker-sale-december-2026-rcna616018"
     },
     {
-     "title": "Reading on the go? These mini e-readers will fit in your pocket",
-     "summary": "Looking for a small e-reader? These pocket-size picks fit in a jacket or bag, hold your whole library and let you read anywhere without phone distractions.",
-     "pubDate": "2026-12-21T22:52:40.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/best-pocket-e-readers-rcna615823"
+     "title": "What did everyone buy in 2026? These 20 products topped our list",
+     "summary": "From teeth whitening strips to everyday sneakers and cleaners, these are the products NBC Selected readers clicked on and bought most in 2026.",
+     "pubDate": "2026-12-22T18:15:41.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/bestselling-products-2026-rcna615979"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Memphis DL Xavier Miles dies after medical emergency at facility",
+     "title": "NBA owners unanimously approve Las Vegas expansion team",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:43:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGhiMF9TeEVOOGItMXVNSndiQW03M1lTOXk0djlWdk9jUjJWWUNIdmRZM1NiUFA1SWZVNldQelFLaXZXZUVyQkhseGs0QkpzT3FURjBNc2hyRHBuZTM0ZlVSckNibWhUVHhlUl9HZ25IOHRpcGp4SXNUcEQxQTVzZFkwTnZhVHR4dmZyUTVDc0JQdTl3Z0gyY09wYlk2ekRPUzNWeVdMQjRrQlFYR0ExZ0xUWQ?oc=5"
+     "pubDate": "2026-12-22T22:24:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOW5LMTY3T0hoY0VyZWtkX3FwQWpXWFJPTXM3eTBsbW5WSGpzTGFQM013RGdGRVVsc2lvaV9yYjJnU2dkRDFRZUx3NGt3QWY1M1p4Zk9od3RaY3otb0NXU05jY2pZRnJ0U3hEcTgwQXAzQUZuY0k0WFlySlczaHFwUDViZFFHTjZmVEJmcE9XVElYbWNUWkFacmhMUlpGRW9XaFE?oc=5"
     },
     {
-     "title": "NFL puts Ravens' Rashod Bateman on commissioner exempt list after indictment",
+     "title": "Sources: North Carolina finalizing deal to hire Austin Thomas as football GM",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNk8yUmw1SzdCZjNaR0NaM1ZhalZZM05NTXlnV2pEYVdpT25IcUdVMzhoQi1GQ2trWE5XVkotVF9TN0JMRHVMb1FEMVM5WTRwdTN3a090Sy15SXZLRU9FUHBvMU5meFUtZlF5VXhfUnNtRW8ySXF3Wnk1LU1NdUU3REZkaGI1c2dTNHI5UXl6bnUxQ21NaklWeF9YWFMxbmMwNWc?oc=5"
+     "pubDate": "2026-12-22T21:15:43.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSHdZME9jOU03N2o3Qks4T0xaYVpLb0VMRVNqS2pOMmx0cktGLUNZYzFMQTJfZUJSaXZGaUd2VTFNWFJhOEV4OWdfX2w2S09QSG1vMzA4VDJrTnBFcTRRNzJHRi1Wdmw0a1BDbmJHQWRVQmdkY1ZKRDRzOEJwazFpZ1R3WXJyQkNpMC1tRGY4Q2c5Zmx0algxdE9fZlNld1VmU1NYa2ZBRnlyMFZadVJBUUJvaw?oc=5"
     },
     {
-     "title": "Fantasy football rankings for Week 16: Quarterback",
+     "title": "Portland vs. Long Beach State (Dec 22, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmhxOHpOTHpZMHZha0had0pXMHpPc3NMRlp6bnd2MFFnT0VfUWVRZWFxMHhPSS1LTmhUamJuakNkUHYyZmRCUlZGVDNiSWhjLWlRZDFseGhNVUx0Zmprc3Q2MTFnc2w1aWZiYm1JMGxxREE2cU04eWJKUy1VdXVrNmdfSkRta0lsRkJ4bnd3NHlsX3EwdjBGSk1OVTQ0VDluc09vekZwbWM2RG1lU1lrUUhUdkI5M0xEQ3ZaMGxjazdmQzcxaHp6YUR3?oc=5"
+     "pubDate": "2026-12-22T22:09:55.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NODhDNXJQVVN0ZlFlaDlOcWVvR2N3LWE0dGptVmw2amR3QmhndXZnbUZzcS1zR1F0Ri1mT25PV05pdkRYQTVyaFNuUldETXAwNWFrT2M5QTRrRUwxa0hyS0QxZFZIQ0hOcnJmVEcwXzBubFQz?oc=5"
     },
     {
-     "title": "Sources: LeBron James expected to remove backing from youth circuit",
+     "title": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:10:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaE9mX2dpbnlwb0EwV05DdllGQmlIYW5jMHRyazJWSEVJRUtXdW1tSHM2Smc4NlNWNUtiM2gxY2I5a0l4WE5wX2hTWVhJSDNGTEY0STFSSEU1dlRYUEZ0VWVWb2dYTDl6QnRwaVRhSGt1VWprd3NOWDlTU2dhR25HTFp1OGk4c1hOVFEtZHpiZWk4UW03RTVYUzhpbVJRZw?oc=5"
+     "pubDate": "2026-12-22T20:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczhZSU1mYlF3R2hZWXY3WkYzdFFUaWZsbGtDVENWZTNWd2NoWGZDb1NlWUtMR0xoU3FLeEdSUVJ5UnFvb3NtaHBDeGJOd0pOSWhYZkpoci1nLVNGVGNsTXFVbTluaWs1eFR1TkdZdkV6Ql9xclh0T0I4Y3NrZ0d4MnFIX2kwUVBSVU9acjNWUVFKTnRick8wT011RG5wVXhMd3c?oc=5"
     },
     {
-     "title": "Fantasy football rankings for Week 16: D/ST",
+     "title": "Man United fans plan another protest before Forest match",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:36:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWdPWUdsaWNYWnNHVnZndTNMbnp0UjBWUkZ1cjJUd3RkVmtwYTBlR2I5YlctSjIyUlpXRHk5QmVoaHNpNjJ5M3ZDTVEtek5TWXJUUy1wVFdFd0txa2VlSUM0QldqelM2TmpGTkZtNnpvLWVyT3lFUm42TGxRYnNYWE85eTFBWS1MWnduem9NaFEtQjFfMnV5aFVjdmVGTHpsY0FGWHpBcTQ2dGI1aWdZenNvMGowbmNfV3FXeHozSlRnOGxEM0E?oc=5"
+     "pubDate": "2026-12-22T18:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUhLSm1MZ0ExYXh2T1VuUlBFdzBjR1BqQUkwcGZIMkVocXo0S2p1eXJWc0xta0VlMW9WdDBCSUl3RUlLSTRabkVsZktiRmRwUHF4TTdSclNxWE9XNjlYd1luTEdtOVRTLUlid0pfNWJNR20wS3hOd1JmRjZxb0hsUXBnRWRNb3Bpbk5ZeGVISEVwWkhvbDJJSENJbTdHLXRYdHJZ?oc=5"
     },
     {
-     "title": "Fantasy football rankings for Week 16: Running back",
+     "title": "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T16:29:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWVZcmJpS2lfSUptOGg5aDh2NVFLNUZReWd0QUM4Z0ZMa2JvNzVjdFpDQ2hKUWpaaU9kWEItR0VMZDdKTlRJLVhUNi1vdlVZcHJqTnkyekNUZDhtbUx3QUZnMmY4VmFMZ2doeC1HaVVqOURUcm8tNzZMTm9ZNUlYUE5hRzJYOXZTdTFJSEJOcE9qNlRKUmg4WVU1U2NBZnp1WUVRTVBUenJNLUQ1d3lFYWpsdnpTV1pYbWVqTmtNZHZQekZPRm5BU1F2OA?oc=5"
+     "pubDate": "2026-12-22T21:17:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPem9vaWQ3aXZ2a2stUlZtV2pkblh2anI3NG5DRE8weGVmcVViNEVrX3ZPVHZtTlFSVjNULXkxRGtOTGg1NGR4aW5Ydl9pY2dzUmtwNEVCVjZjbjFxZU12Y2wtUU8xNFUyY09FUFhzSTJMbjFTQ0xpTDI1ZlFUQ1Bjb1MzRXpyWlhUamcxNm1ZUDAyZw?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Texans are out of contention, but in prime time next two weeks vs. Eagles and Packers",
-     "summary": "The NFL tries to schedule late-season, prime time games that feature playoff contenders.",
-     "pubDate": "2026-12-22T18:01:31.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-are-out-of-contention-but-in-prime-time-next-two-weeks-vs-eagles-and-packers"
+     "title": "Cardinals place TE Teagan Quitoriano on IR",
+     "summary": "The Cardinals placed tight end Teagan Quitoriano on injured reserve Tuesday, ending his season.",
+     "pubDate": "2026-12-22T23:18:26.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-te-teagan-quitoriano-on-ir"
     },
     {
-     "title": "Chapter Eighty-one",
-     "summary": "Music pulsated.",
-     "pubDate": "2026-12-22T17:53:42.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-eighty-one"
+     "title": "Bills list Greg Rousseau as limited in practice",
+     "summary": "The Bills have played their last two games without linebacker Greg Rousseau and they said he would have remained a limited practice participant on Tuesday.",
+     "pubDate": "2026-12-22T23:09:47.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-limited-in-practice"
     },
     {
-     "title": "Memphis defensive lineman Xavier Miles dies after medical emergency at practice facility",
-     "summary": "Xavier Miles, a defensive lineman on the University of Memphis football team, has died after suffering a medical emergency at the team's practice facility.",
-     "pubDate": "2026-12-22T17:46:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/memphis-defensive-lineman-xavier-miles-dies-after-medical-emergency-at-practice-facility"
+     "title": "Stefon Diggs, Frankie Luvu listed as out of Commanders practice Tuesday",
+     "summary": "The Commanders listed a number of players as out of practice on Tuesday's injury report, including wide receiver Stefon Diggs.",
+     "pubDate": "2026-12-22T22:54:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-frankie-luvu-listed-as-out-of-commanders-practice-tuesday"
     },
     {
-     "title": "The Chiefs' passing offense is struggling, mainly due to blocking issues",
-     "summary": "The Chiefs still look like the Chiefs.",
-     "pubDate": "2026-12-22T17:00:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-chiefs-passing-offense-is-struggling-mainly-due-to-blocking-issues"
+     "title": "Dolphins sign OT Alan Herron off Saints' practice squad",
+     "summary": "The Dolphins signed offensive tackle Alan Herron off the Saints' practice squad, the team announced Tuesday.",
+     "pubDate": "2026-12-22T22:42:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-ot-alan-herron-off-saints-practice-squad"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Texans are out of contention, but in prime time next two weeks vs. Eagles and Packers",
-     "summary": "The NFL tries to schedule late-season, prime time games that feature playoff contenders.",
-     "pubDate": "2026-12-22T18:01:31.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-are-out-of-contention-but-in-prime-time-next-two-weeks-vs-eagles-and-packers"
+     "title": "Cardinals place TE Teagan Quitoriano on IR",
+     "summary": "The Cardinals placed tight end Teagan Quitoriano on injured reserve Tuesday, ending his season.",
+     "pubDate": "2026-12-22T23:18:26.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-te-teagan-quitoriano-on-ir"
     },
     {
-     "title": "Chapter Eighty-one",
-     "summary": "Music pulsated.",
-     "pubDate": "2026-12-22T17:53:42.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-eighty-one"
+     "title": "Bills list Greg Rousseau as limited in practice",
+     "summary": "The Bills have played their last two games without linebacker Greg Rousseau and they said he would have remained a limited practice participant on Tuesday.",
+     "pubDate": "2026-12-22T23:09:47.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-limited-in-practice"
     },
     {
-     "title": "Memphis defensive lineman Xavier Miles dies after medical emergency at practice facility",
-     "summary": "Xavier Miles, a defensive lineman on the University of Memphis football team, has died after suffering a medical emergency at the team's practice facility.",
-     "pubDate": "2026-12-22T17:46:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/memphis-defensive-lineman-xavier-miles-dies-after-medical-emergency-at-practice-facility"
+     "title": "Stefon Diggs, Frankie Luvu listed as out of Commanders practice Tuesday",
+     "summary": "The Commanders listed a number of players as out of practice on Tuesday's injury report, including wide receiver Stefon Diggs.",
+     "pubDate": "2026-12-22T22:54:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-frankie-luvu-listed-as-out-of-commanders-practice-tuesday"
     },
     {
-     "title": "The Chiefs' passing offense is struggling, mainly due to blocking issues",
-     "summary": "The Chiefs still look like the Chiefs.",
-     "pubDate": "2026-12-22T17:00:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-chiefs-passing-offense-is-struggling-mainly-due-to-blocking-issues"
+     "title": "Dolphins sign OT Alan Herron off Saints' practice squad",
+     "summary": "The Dolphins signed offensive tackle Alan Herron off the Saints' practice squad, the team announced Tuesday.",
+     "pubDate": "2026-12-22T22:42:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-ot-alan-herron-off-saints-practice-squad"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Jerry Jones Admits Schottenheimer Era Was A Risky Mistake",
-     "summary": "Jerry Jones dropped hints about Brian Schottenheimer's future on Tuesday, admitting the lack of head coaching experience was a known risk for the Dallas Cowboys.",
-     "pubDate": "2026-12-22T18:08:23.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/jerry-jones-admits-schottenheimer-era-180823639.html"
+     "title": "Sunderland want Amad return - Wednesday's gossip",
+     "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
+     "pubDate": "2026-12-22T23:16:01.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/sunderland-want-amad-return-wednesdays-212934392.html"
     },
     {
-     "title": "NASCAR mileage chart for 2026 makes you wonder how Kyle Larson won the championship",
-     "summary": "The chart tells us how many miles each driver drove this past NASCAR season. You might not believe the numbers.",
-     "pubDate": "2026-12-22T18:08:09.000Z",
-     "link": "https://sports.yahoo.com/nascar/articles/nascar-mileage-chart-2026-makes-180809221.html"
+     "title": "Report: Nets reluctant to trade for Kings' Domantas Sabonis' contract",
+     "summary": "The Brooklyn Nets have been reluctant to take on Sacramento Kings center Domantas Sabonis' contract, according to NBA insider Michael Scotto.",
+     "pubDate": "2026-12-22T23:15:30.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/report-nets-reluctant-trade-kings-231530324.html"
     },
     {
-     "title": "Frustration with Mike McCarthy growing inside Steelers locker room",
-     "summary": "The Steelers’ patience with Mike McCarthy is wearing very thin.",
-     "pubDate": "2026-12-22T18:07:39.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/frustration-mike-mccarthy-growing-inside-180739327.html"
+     "title": "Pitt vs James Madison Prediction: Fenway Bowl",
+     "summary": "In a season that turned sour for both Pitt and James Madison, who will close with something positive in the Fenway Bowl? Here's the CFN preview and prediction.",
+     "pubDate": "2026-12-22T23:15:19.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/pitt-vs-james-madison-prediction-231519862.html"
     },
     {
-     "title": "Gladiators star hospitalised after suffering painful injury on live tour",
-     "summary": "Athlete suffered a ‘double rupture’ and ‘full thickness tear’ to the shoulder and bicep",
-     "pubDate": "2026-12-22T18:07:18.000Z",
-     "link": "https://sports.yahoo.com/general/articles/gladiators-star-hospitalised-suffering-painful-180718365.html"
+     "title": "The 49ers bring in 3 kickers for tryouts with Eddy Pineiro struggling",
+     "summary": "(AP) — The San Francisco 49ers brought three kickers in for tryouts as the team searches for possible options with Eddy Pineiro struggling.The 49ers gave tryouts to NFL veterans Nick Folk, Dustin Hopkins and Younghoe Koo on Tuesday after Pineiro missed two more kicks last week to give him an NFL-worst 12 on the season.",
+     "pubDate": "2026-12-22T23:14:34.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/49ers-bring-3-kickers-tryouts-231434178.html"
     },
     {
-     "title": "House Divided: A lifelong Virginia fan’s guide to Northwestern’s Pinstripe Bowl opponent",
-     "summary": "From empty road sections to epic finishes, the Pinstripe Bowl is a matchup between two unexpected mirror-image schools.",
-     "pubDate": "2026-12-22T18:06:58.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/house-divided-lifelong-virginia-fan-180658283.html"
+     "title": "Marcus Johnson, Camden Heide both drop 20 in South Carolina's 98-62 win over North Carolina Central",
+     "summary": "(AP) — Marcus Johnson and Camden Heide each put up 20 points to put South Carolina over North Carolina Central 98-62 on Tuesday. South Carolina (11-2) has won six of its last seven games.",
+     "pubDate": "2026-12-22T23:13:19.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/marcus-johnson-camden-heide-both-231319324.html"
     },
     {
-     "title": "Rockets’ Jabari Smith Jr. to miss time with right ankle sprain",
-     "summary": "Jabari Smith Jr. is set to miss at least one game for the Rockets due to the right ankle sprain that he suffered during Sunday’s game at Toronto.",
-     "pubDate": "2026-12-22T18:05:37.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/rockets-jabari-smith-jr-miss-180537599.html"
+     "title": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme",
+     "summary": "MILWAUKEE (AP) — Jon Horst has been fired as Milwaukee’s general manager, three days after the NBA suspended him for his role in a salary cap circumvention scheme that cost the Bucks a $15 million fine and two first-round picks.“After careful consideration, we have relieved Jon Horst of his duties as general manager.",
+     "pubDate": "2026-12-22T23:11:02.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/bucks-fired-gm-jon-horst-231102093.html"
     }
    ]
   }
