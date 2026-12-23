@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:28:57.986Z",
+ "generatedAt": "2026-12-23T10:41:51.073Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
      "summary": "Clint Eastwood has died at 96, ABC News confirmed.",
-     "pubDate": "2026-12-23T03:24:07.000Z",
+     "pubDate": "2026-12-23T03:40:42.000Z",
      "link": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733"
     },
     {
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "'We'll see': Trump noncommittal on signing chip export control bill",
-     "summary": "The bill will create two tiers of chips based on metrics established by Congress",
-     "pubDate": "2026-12-22T23:59:10.000Z",
-     "link": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+     "title": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+     "summary": "A ballistic missile attack in Kyiv resulted in damage across the Ukrainian capital, according to the city's mayor.",
+     "pubDate": "2026-12-23T10:29:15.000Z",
+     "link": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
     },
     {
-     "title": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
-     "summary": "Kennedy is known for such novels as \"Ironweed,\" \"Roscoe\" and \"Legs.\"",
-     "pubDate": "2026-12-22T23:19:59.000Z",
-     "link": "https://abcnews.com/Entertainment/wireStory/pulitzer-winning-novelist-william-kennedy-master-albany-tales-139132074"
+     "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
+     "summary": "A Japanese rail operator says a commuter train derailment in eastern Tokyo has injured at least five passengers, including one seriously",
+     "pubDate": "2026-12-23T09:46:13.000Z",
+     "link": "https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129"
     },
     {
      "title": "WATCH: Film icon and Oscar-winning director Clint Eastwood dies at 96",
@@ -66,16 +66,10 @@
    ],
    "items": [
     {
-     "title": "SantaCon boss accused of looting $1.4M in donations is set to plead guilty",
-     "summary": "The man behind New York City’s drunken, debauched SantaCon bar crawl is getting ready to tell a federal judge he’s been a naughty boy — but not as naughty as prosecutors alleged",
-     "pubDate": "2026-12-22T07:35:22.000Z",
-     "link": "https://abcnews.com/US/wireStory/coal-stocking-santacon-boss-accused-looting-14m-donations-139113160"
-    },
-    {
-     "title": "Red Cross says it will meet with White House following report its HQ will be sold",
-     "summary": "The head of the American Red Cross says the organization plans to meet with the White House following a report that its century-old Washington headquarters will be sold to President Donald Trump's library foundation",
-     "pubDate": "2026-12-22T08:34:16.000Z",
-     "link": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501"
+     "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+     "summary": "The U.S. military says it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America",
+     "pubDate": "2026-12-23T09:27:06.000Z",
+     "link": "https://abcnews.com/US/wireStory/us-military-kills-2-strike-alleged-drug-boat-139138444"
     },
     {
      "title": "US and Brazil recognize each other's ambassadors, easing recent tensions",
@@ -84,16 +78,22 @@
      "link": "https://abcnews.com/US/wireStory/us-brazil-recognize-ambassadors-easing-recent-tensions-139133265"
     },
     {
+     "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel",
+     "summary": "Authorities in Texas say one person was killed after severe weather ripped through a community near the Louisiana border",
+     "pubDate": "2026-12-23T09:25:27.000Z",
+     "link": "https://abcnews.com/US/wireStory/storms-texas-leave-1-dead-severe-weather-arrives-139125082"
+    },
+    {
      "title": "Ohio legislative seat flips to a Democrat after recounts of overlooked ballots",
      "summary": "Democrats have flipped an Ohio state House seat following recounts after it was discovered that more than 2,500 votes had not been included in the original election tally",
      "pubDate": "2026-12-22T15:49:27.000Z",
      "link": "https://abcnews.com/US/wireStory/ohio-legislative-seat-flips-democrat-after-recounts-overlooked-139120623"
     },
     {
-     "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
-     "summary": "A former U.S. ambassador has agreed to give up his American citizenship after decades of spying for Cuba",
-     "pubDate": "2026-12-22T09:22:15.000Z",
-     "link": "https://abcnews.com/US/wireStory/former-us-ambassador-spied-cuba-agrees-stripped-american-139110534"
+     "title": "Red Cross says it will meet with White House following report its HQ will be sold",
+     "summary": "The head of the American Red Cross says the organization plans to meet with the White House following a report that its century-old Washington headquarters will be sold to President Donald Trump's library foundation",
+     "pubDate": "2026-12-22T08:34:16.000Z",
+     "link": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501"
     },
     {
      "title": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
+     "title": "The U.S. is deporting detainees despite serious health risks",
+     "summary": "As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at risk of serious health complications in transit.",
+     "pubDate": "2026-12-23T10:00:18.000Z",
+     "link": "https://www.cbsnews.com/news/ice-deportations-medical-care-investigation/"
+    },
+    {
+     "title": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
+     "summary": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
+     "pubDate": "2026-12-23T09:46:16.000Z",
+     "link": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/"
+    },
+    {
+     "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+     "summary": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
+     "pubDate": "2026-12-23T09:38:46.000Z",
+     "link": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/"
+    },
+    {
      "title": "Cross-country storm threatens holiday travel ahead of Christmas",
      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-     "pubDate": "2026-12-23T03:15:36.000Z",
+     "pubDate": "2026-12-23T08:33:19.000Z",
      "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
     },
     {
      "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
      "summary": "Actor and filmmaker Clint Eastwood, one of Hollywood's most enduring stars, who won four Academy Awards, has died at the age of 96.",
-     "pubDate": "2026-12-23T02:28:00.000Z",
+     "pubDate": "2026-12-23T07:51:06.000Z",
      "link": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
     },
     {
-     "title": "Clint Eastwood, Hollywood icon, dies at 96 | Special Report",
-     "summary": "Clint Eastwood, the film icon famous for Spaghetti Westerns and Oscar-winning directorial work, has died at 96. Jessi Mitchell anchors a CBS News special report.",
-     "pubDate": "2026-12-23T02:16:04.000Z",
-     "link": "https://www.cbsnews.com/video/clint-eastwood-hollywood-icon-dies-at-96-special-report/"
-    },
-    {
-     "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-     "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-     "pubDate": "2026-12-23T01:36:07.000Z",
-     "link": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
-    },
-    {
-     "title": "Eisenkot holds first face-to-face meeting with Trump",
-     "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel.",
-     "pubDate": "2026-12-23T01:14:00.000Z",
-     "link": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
-    },
-    {
-     "title": "Trump addresses reporters after Eisenkot meeting",
-     "summary": "President Trump addressed reporters Tuesday after meeting with new Israeli Prime Minister Gadi Eisenkot. Following the president's remarks, CBS News' Courtney Kealy provided further context.",
-     "pubDate": "2026-12-23T00:44:27.000Z",
-     "link": "https://www.cbsnews.com/video/trump-addresses-reporters-after-eisenkot-meeting/"
+     "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+     "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
+     "pubDate": "2026-12-23T04:34:00.000Z",
+     "link": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "How renting a theater has become a Bengals holiday tradition",
+     "title": "Islanders' Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T02:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa29TZjRoNlZWOG5rSUhPRXZ2bmFWcVBuQ1NTNWxKdklpckplR3BSWE9nVkt2cVdVTy1fSC14MU9mWjIxWnZZbV9XS093WG9IR1k0S01iZ0xCMlFxWnJVWmVjX18tQ1E0U3pKX3N2R2dMakZaTWNMcXowV29OYWFIU3VCQWgwMFBpbnFUSmZkZ3RyUQ?oc=5"
+     "pubDate": "2026-12-23T04:21:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFJpU1JYbnZ1WTdGQ1MxWnJBVzdyTktNV1NBMmdyVkNCSXNXQnprUjhuZVlWUkhyZzdrTEdrSzVqeHRleEZCOFZwSFdjYTB0UEZFZDhvbV9wN0dkRzdNXzBIZG1BREl5a0hrWEV3aWs2ZVJyaS1mRnBmbFpCMXdMTU5rdlVIbnpyRkZIV082Wl80bTREdVdBcG96TFNtQ1U?oc=5"
     },
     {
-     "title": "Maryland DE Zion Elee plans to enter transfer portal, agents say",
+     "title": "Red Wings 6-3 Maple Leafs (Dec 22, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T00:19:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUmM2YkxUdDRVQlZYSTR3bXpkaFYwQ3JJM0hDdHhvbUI3VFptMVpxX0xwdXFFdGYzSjdYUFBab2JSMEdKNEZ4eXhnY0ZwQWZucEptLUJORlF0UXJ4LVo3MFpyaFl0REFSdVFMczRzaXM3UXJ2Vy1ET3hnelBpV01yM2NuRm1vOW9vNzlsYTVzOEZxMGtwTnNHR0xBVktkYTU1T0k5cWpzY1hYUWpVN2p6ekQxSGo0MUlrbFkteFhRTmNHTzBEM3B2Ng?oc=5"
+     "pubDate": "2026-12-23T02:51:37.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sX1VlY05Ta1p2VzRWWVVVazVoa3RRWlZBSTZra1R3b3BWRXNoTWozVF9OVmUwRUxqOHJGZzFyYVhGUUFkTmdZYjBMaEZBYlVxUklpekY4MDZ0b2s?oc=5"
     },
     {
-     "title": "NCAA says PCSA clears disputed athletes to play fifth year",
+     "title": "Iowa returning TE Vonnahme, other draft-eligible team stars for '27",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T23:16:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZElVUXlJX3piM1p3YWh0WS14ekgydk9oZVZsRUFzc21IN3Z6TVVkQzJNNHNqX0paZU91Y2hUOENCYjgyVXpDczRBTm9COXNsQTdhOGJyNEc2aFpHcHV3S3lzUTM2bDdla3prT2lQYTVFeGNKZDRnTHF4WkExSXVzc1hwQnBTMWV0Y1NjQnFxLVFwdjB2ZG0zTUprX0F5U0V5dWR0WE02TnFUdm1ncG14SQ?oc=5"
+     "pubDate": "2026-12-23T03:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVRwTlpHdVFmNDZKUTNEY3VQV2hQOFJnT0d6RHRzeDdick5kb3hjczlYb3hZejFSUklGai1vSE1YZHd0R1lLVGc1cWVNZzNOTWUyS3RFTi1mcTVIR1pRVXg5NHJJeEx4NEZkNE9iYUw4RmtPU2xONFBmV2lLcXRmR0t5cTFXdHplRzQ0TjZ0UDB5NTdCM0pwU19femVDcFU1Q3Mtdkx5cw?oc=5"
     },
     {
-     "title": "Bucks fire GM Horst in wake of suspension over Trent deal",
+     "title": "South Dakota AD apologizes for message blasting football players' transfer plans",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T22:58:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTWJoTGxGSi1xbDdWRHgxUnRMOFliVEl0VVVaczR1VHlLa3N6dHAtbmJMMExWX3VpSEQ5OHRXVG9GcXpoMUVSMUE3ck1sSlZJdGFraXRVUkpGU2xEajVnWUtzNnFOaG5PZVAxZExZN1RLVHl1V19VY2dOeVp1STVHYkJiSFZLUFZaRUl6V3hTRDJrMWNtTkE?oc=5"
+     "pubDate": "2026-12-23T04:17:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUmdJQ0J1VU5qMUVlVExKWlk2SDZnMG1xUDJFcGJmTDdwclNIS21NNDEta2I5WFVLUDRTSnpMLU9zTUtyYXJ2SDVfenNwS281ZnI4NFVDZ2hiNUx4dVpYNHhBUmd0bnEyNG5xSnlLRVlMZy11NDhFeEZlN3IyZDdxbEtPaURQb2lDb0J2c2tTV0E5T01yNE8takhMYkx0dEtBWFlPbkx1TWsxd1c2Z3A5TzRFckFvVFVCYlBRT29zUEROQjdzTDFLT0FsTU91YWpPUzVaanZGSQ?oc=5"
     },
     {
-     "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
+     "title": "Notre Dame's Logan Saldate faces misdemeanor charges following OWI arrest",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T00:49:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbnJiNUR5dXZBUU9sTElKXzZaRDhweUI0eDlITFRHaGJ6d0NnSDdfT0lhZVBfWTIzWUlKMU1iMzhKa3ItU1JCRU1QT3F1Q3ExRmJncmJNY0xwWEkzNjhHeGo1WE5zSHZzaTVRRlpJRUw4eVhuTENsWTUyd3NUTF9NbkIwQTU0UUxhdnc?oc=5"
+     "pubDate": "2026-12-23T03:27:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3lQZUViQXNqWHBwSGJHaURTcG9VemQ0TmRfZjRYQzVVWmQ1N1NrUnVOMWlyUXdGTHN5TVBCU0RRZGhXS0sxckpmcWExbkhCVUJDYVlvN1B2Zlk3MUZtQTZxVEJJMVA3SzkzYW1lWFlrQ2htVm5Qc2FrWi1NandDeWZ0R210MDY1SnBjNlhkUE5FbVptOUNUelRGd0JVZ2phbktSUEg0SldOdlFhQlV1NmpB?oc=5"
     },
     {
-     "title": "NBA owners unanimously approve Las Vegas expansion team",
+     "title": "Stars forward Jason Robertson exits win in first period with lower-body injury",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T22:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOW5LMTY3T0hoY0VyZWtkX3FwQWpXWFJPTXM3eTBsbW5WSGpzTGFQM013RGdGRVVsc2lvaV9yYjJnU2dkRDFRZUx3NGt3QWY1M1p4Zk9od3RaY3otb0NXU05jY2pZRnJ0U3hEcTgwQXAzQUZuY0k0WFlySlczaHFwUDViZFFHTjZmVEJmcE9XVElYbWNUWkFacmhMUlpGRW9XaFE?oc=5"
+     "pubDate": "2026-12-23T02:53:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0ZzX2ZNaG53QXFYUW9QOS1JS1lrTldCV21fODNtbEd3Q0tRM0Z5MmFRa0loVWQ3ZUtKWWtpVTA1ZW9CQ1VoVzFGUU9pbEZad21RSjNrTGI5VlljYkZFTTBZNUVHeXZQMVp2MVRVeE9xNXVrRVM4eXZydzA2MjdEbkc1dU9INnpSTW9ndmNrVVZweWZ6OTJ3d1pB?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "After yet another home loss, the SEC's preferential treatment needs to end | Ian Miller",
-     "summary": "Nick Saban says winning titles doesn't prove a league's strength, yet the SEC has earned 11 playoff bids in the 12-team era, more than any rival.",
-     "pubDate": "2026-12-23T03:09:05.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/sec-preferential-treatment-needs-end-ian-miller"
+     "title": "Where's the beef? Philadelphia police investigate string of meat truck thefts",
+     "summary": "Philadelphia police are investigating at least seven meat and seafood truck thefts since September, involving more than $100,000 in stolen cargo.",
+     "pubDate": "2026-12-23T10:19:14.000Z",
+     "link": "https://www.foxnews.com/us/wheres-beef-philadelphia-police-investigate-string-meat-truck-thefts"
     },
     {
-     "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
-     "summary": "Democrat David Dillie was kicked out of his Georgia House race after a judge ruled he voted in Nevada's June primary, voiding the District 161 results.",
-     "pubDate": "2026-12-23T02:54:42.000Z",
-     "link": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop"
+     "title": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
+     "summary": "The Office of the Director of National Intelligence released a ruling finding FBI searches of intercepted communications broke FISA Section 702 rules.",
+     "pubDate": "2026-12-23T10:08:24.000Z",
+     "link": "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows"
     },
     {
-     "title": "Former NFL star Chris Johnson joins Titans' Ring of Honor in private ceremony at his home amid ALS battle",
-     "summary": "The Tennessee Titans honored Chris Johnson at his Florida home as the star battles ALS, celebrating his 2,006-yard 2009 season and CJ2K legacy.",
-     "pubDate": "2026-12-23T02:48:59.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/former-nfl-star-chris-johnson-joins-titans-ring-honor-private-ceremony-home-amid-als-battle"
+     "title": "Midterm success gives Democrats only one big obstacle to fix pricey power bills",
+     "summary": "Pennsylvania Democrats split on permitting reform as the BAAJA aims to cut electricity costs, but a state climate push threatens to reverse the gains.",
+     "pubDate": "2026-12-23T10:00:41.000Z",
+     "link": "https://www.foxnews.com/opinion/midterm-success-gives-democrats-one-big-obstacle-fix-pricey-power-bills"
     },
     {
-     "title": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
-     "summary": "Rep. James Gallagher says two Chico City Council members who stayed seated for the Pledge of Allegiance don't belong in public office, sparking a feud.",
-     "pubDate": "2026-12-23T02:31:03.000Z",
-     "link": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm"
+     "title": "Social media acts like a funhouse mirror for Gen Z’s warped view of US economy",
+     "summary": "Gen Z's doubts about capitalism are shaped by social media algorithms that reward outrage, while inflation and record home prices fuel real anxiety.",
+     "pubDate": "2026-12-23T10:00:24.000Z",
+     "link": "https://www.foxnews.com/opinion/social-media-acts-like-funhouse-mirror-gen-z-warped-view-us-economy"
     },
     {
-     "title": "Alleged ‘conman’ tapped as ‘useful channel’ in US-Iran deal talks, White House confirms",
-     "summary": "Gaurav Srivastava, a discredited ex-FBI informant, acted as an unofficial backchannel between the United States and Iran, the White House confirmed.",
-     "pubDate": "2026-12-23T02:10:15.000Z",
-     "link": "https://www.foxnews.com/world/alleged-conman-tapped-useful-channel-us-iran-deal-talks-white-house-confirms"
+     "title": "Americans pulled together in nation’s darkest hour in 1776. Have we lost that spirit?",
+     "summary": "In 1776, with the United States near collapse, Thomas Paine scrawled \"The American Crisis\" on a drum head, and the words revived a fading revolution.",
+     "pubDate": "2026-12-23T10:00:11.000Z",
+     "link": "https://www.foxnews.com/opinion/americans-pulled-together-nations-darkest-hour-1776-lost-spirit"
     },
     {
-     "title": "Clint Eastwood, Oscar-winning actor and director, dies at 96",
-     "summary": "Clint Eastwood, who rose from television cowboy and action star to Oscar-winning director, died at 96 at his Carmel, California, home, according to a family spokeswoman.",
-     "pubDate": "2026-12-23T01:56:56.000Z",
-     "link": "https://www.foxnews.com/entertainment/clint-eastwood-oscar-winning-actor-director-dies-96"
+     "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
+     "summary": "ICE officer David Brouillette faced an incomplete background check and a database probe before the fatal Biddeford traffic stop shooting, sources told Fox News.",
+     "pubDate": "2026-12-23T09:13:22.000Z",
+     "link": "https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop"
     }
    ]
   },
@@ -274,6 +274,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Where's the beef? Philadelphia police investigate string of meat truck thefts",
+     "summary": "Philadelphia police are investigating at least seven meat and seafood truck thefts since September, involving more than $100,000 in stolen cargo.",
+     "pubDate": "2026-12-23T10:19:14.000Z",
+     "link": "https://www.foxnews.com/us/wheres-beef-philadelphia-police-investigate-string-meat-truck-thefts"
+    },
+    {
+     "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
+     "summary": "ICE officer David Brouillette faced an incomplete background check and a database probe before the fatal Biddeford traffic stop shooting, sources told Fox News.",
+     "pubDate": "2026-12-23T09:13:22.000Z",
+     "link": "https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop"
+    },
     {
      "title": "SantaCon organizer admits $790K tax fraud after spending charity funds on lakefront upgrades and trips",
      "summary": "Stefan Pildes admitted SantaCon proceeds funded luxury vacations, a lakefront renovation and a car, leaving over $210,000 in unpaid taxes for the IRS.",
@@ -297,18 +309,6 @@
      "summary": "Prosecutors dropped charges against the McLean, Virginia couple after police footage showed no alcohol, drugs or illegal fireworks at the teen party.",
      "pubDate": "2026-12-22T22:28:23.000Z",
      "link": "https://www.foxnews.com/us/prosecutors-drop-charges-parents-accused-hosting-massive-teen-party-wealthy-suburb"
-    },
-    {
-     "title": "EXCLUSIVE: Minnesota man admits role in $3.4M scheme to defraud state housing program",
-     "summary": "Ibrahim Abdi pleaded guilty as Fox News learned of a $3.4 million Minnesota Medicaid housing fraud that paid $3.2 million for services never provided.",
-     "pubDate": "2026-12-22T21:53:54.000Z",
-     "link": "https://www.foxnews.com/us/exclusive-minnesota-man-admits-role-3-4m-scheme-defraud-state-housing-program"
-    },
-    {
-     "title": "Alleged Chinese scam compound leader Su Yuanmiao extradited to US to face federal charges",
-     "summary": "Su Yuanmiao was extradited from Japan to the U.S. to face charges over Burma crypto fraud compounds that allegedly trafficked thousands, prosecutors say.",
-     "pubDate": "2026-12-22T21:41:18.000Z",
-     "link": "https://www.foxnews.com/us/alleged-chinese-scam-compound-leader-su-yuanmiao-extradited-us-face-federal-charges"
     }
    ]
   },
@@ -326,12 +326,6 @@
    ],
    "items": [
     {
-     "title": "Clint Eastwood dead at 96: Looking back at his acting career and legacy",
-     "summary": "Actor and director Clint Eastwood, who portrayed loners and tough guys in “The Good, the Bad and the Ugly,” “Dirty Harry” and more, won four Academy Awards during his career. NBC News' Joe Fryer reports.",
-     "pubDate": "2026-12-23T02:17:15.000Z",
-     "link": "https://www.nbcnews.com/video/clint-eastwood-dead-at-96-looking-back-on-his-acting-career-and-legacy-275769925587"
-    },
-    {
      "title": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
      "summary": "President Trump told reporters that he and newly elected Israeli Prime Minister Gadi Eisenkot spoke about Iran, Hamas and Hezbollah during their meeting at Mar-a-Lago in Palm Beach, Florida.",
      "pubDate": "2026-12-22T23:47:09.000Z",
@@ -344,22 +338,28 @@
      "link": "https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825"
     },
     {
+     "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+     "summary": "Clint Eastwood, leading man turned Oscar winning director of 'The Unforgiven' and 'Million Dollar Baby,' has died.",
+     "pubDate": "2026-12-23T01:54:16.000Z",
+     "link": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300"
+    },
+    {
      "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
      "summary": "The voices calling for AI regulation are growing louder.",
      "pubDate": "2026-12-22T22:00:00.000Z",
      "link": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768"
     },
     {
-     "title": "Under Trump, U.S. lost measles elimination status. The CDC’s plan to regain it may take years.",
-     "summary": "It could take up to seven years for the U.S. to regain its measles-elimination status, the head of the Centers for Disease Control and Prevention, Dr. Erica Schwartz, said Tuesday in a media briefing.",
-     "pubDate": "2026-12-22T18:57:07.000Z",
-     "link": "https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-plan-short-details-long-time-rcna615938"
+     "title": "SpaceX makes historic rocket catch",
+     "summary": "It was a double catch today for Elon Musk’s SpaceX when the Starship rocket was caught by steel launch pad arms just a day after the rocket’s booster was also caught. The double catch is considered a major step forward for spaceship reusability. NBC News’ Tom Costello reports on what the feat means for the future of space travel.",
+     "pubDate": "2026-12-22T23:41:22.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/spacex-makes-historic-rocket-catch-275755589572"
     },
     {
-     "title": "‘We need more space’: Trump says Red Cross building would be used to expand White House",
-     "summary": "President Donald Trump says he would like to use the Red Cross headquarters in Washington, D.C., to expand the White House, calling it a “great place to pick up some additional space for the White House.”",
-     "pubDate": "2026-12-23T00:25:28.000Z",
-     "link": "https://www.nbcnews.com/video/trump-says-red-cross-building-would-be-used-to-expand-white-house-275756613585"
+     "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
+     "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
+     "pubDate": "2026-12-22T20:15:00.000Z",
+     "link": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331"
     }
    ]
   },
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "How renting a theater has become a Bengals holiday tradition",
+     "title": "Islanders' Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T02:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa29TZjRoNlZWOG5rSUhPRXZ2bmFWcVBuQ1NTNWxKdklpckplR3BSWE9nVkt2cVdVTy1fSC14MU9mWjIxWnZZbV9XS093WG9IR1k0S01iZ0xCMlFxWnJVWmVjX18tQ1E0U3pKX3N2R2dMakZaTWNMcXowV29OYWFIU3VCQWgwMFBpbnFUSmZkZ3RyUQ?oc=5"
+     "pubDate": "2026-12-23T04:21:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFJpU1JYbnZ1WTdGQ1MxWnJBVzdyTktNV1NBMmdyVkNCSXNXQnprUjhuZVlWUkhyZzdrTEdrSzVqeHRleEZCOFZwSFdjYTB0UEZFZDhvbV9wN0dkRzdNXzBIZG1BREl5a0hrWEV3aWs2ZVJyaS1mRnBmbFpCMXdMTU5rdlVIbnpyRkZIV082Wl80bTREdVdBcG96TFNtQ1U?oc=5"
     },
     {
-     "title": "Maryland DE Zion Elee plans to enter transfer portal, agents say",
+     "title": "Red Wings 6-3 Maple Leafs (Dec 22, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T00:19:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUmM2YkxUdDRVQlZYSTR3bXpkaFYwQ3JJM0hDdHhvbUI3VFptMVpxX0xwdXFFdGYzSjdYUFBab2JSMEdKNEZ4eXhnY0ZwQWZucEptLUJORlF0UXJ4LVo3MFpyaFl0REFSdVFMczRzaXM3UXJ2Vy1ET3hnelBpV01yM2NuRm1vOW9vNzlsYTVzOEZxMGtwTnNHR0xBVktkYTU1T0k5cWpzY1hYUWpVN2p6ekQxSGo0MUlrbFkteFhRTmNHTzBEM3B2Ng?oc=5"
+     "pubDate": "2026-12-23T02:51:37.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sX1VlY05Ta1p2VzRWWVVVazVoa3RRWlZBSTZra1R3b3BWRXNoTWozVF9OVmUwRUxqOHJGZzFyYVhGUUFkTmdZYjBMaEZBYlVxUklpekY4MDZ0b2s?oc=5"
     },
     {
-     "title": "NCAA says PCSA clears disputed athletes to play fifth year",
+     "title": "Iowa returning TE Vonnahme, other draft-eligible team stars for '27",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T23:16:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZElVUXlJX3piM1p3YWh0WS14ekgydk9oZVZsRUFzc21IN3Z6TVVkQzJNNHNqX0paZU91Y2hUOENCYjgyVXpDczRBTm9COXNsQTdhOGJyNEc2aFpHcHV3S3lzUTM2bDdla3prT2lQYTVFeGNKZDRnTHF4WkExSXVzc1hwQnBTMWV0Y1NjQnFxLVFwdjB2ZG0zTUprX0F5U0V5dWR0WE02TnFUdm1ncG14SQ?oc=5"
+     "pubDate": "2026-12-23T03:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVRwTlpHdVFmNDZKUTNEY3VQV2hQOFJnT0d6RHRzeDdick5kb3hjczlYb3hZejFSUklGai1vSE1YZHd0R1lLVGc1cWVNZzNOTWUyS3RFTi1mcTVIR1pRVXg5NHJJeEx4NEZkNE9iYUw4RmtPU2xONFBmV2lLcXRmR0t5cTFXdHplRzQ0TjZ0UDB5NTdCM0pwU19femVDcFU1Q3Mtdkx5cw?oc=5"
     },
     {
-     "title": "Bucks fire GM Horst in wake of suspension over Trent deal",
+     "title": "South Dakota AD apologizes for message blasting football players' transfer plans",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T22:58:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTWJoTGxGSi1xbDdWRHgxUnRMOFliVEl0VVVaczR1VHlLa3N6dHAtbmJMMExWX3VpSEQ5OHRXVG9GcXpoMUVSMUE3ck1sSlZJdGFraXRVUkpGU2xEajVnWUtzNnFOaG5PZVAxZExZN1RLVHl1V19VY2dOeVp1STVHYkJiSFZLUFZaRUl6V3hTRDJrMWNtTkE?oc=5"
+     "pubDate": "2026-12-23T04:17:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUmdJQ0J1VU5qMUVlVExKWlk2SDZnMG1xUDJFcGJmTDdwclNIS21NNDEta2I5WFVLUDRTSnpMLU9zTUtyYXJ2SDVfenNwS281ZnI4NFVDZ2hiNUx4dVpYNHhBUmd0bnEyNG5xSnlLRVlMZy11NDhFeEZlN3IyZDdxbEtPaURQb2lDb0J2c2tTV0E5T01yNE8takhMYkx0dEtBWFlPbkx1TWsxd1c2Z3A5TzRFckFvVFVCYlBRT29zUEROQjdzTDFLT0FsTU91YWpPUzVaanZGSQ?oc=5"
     },
     {
-     "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
+     "title": "Notre Dame's Logan Saldate faces misdemeanor charges following OWI arrest",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T00:49:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbnJiNUR5dXZBUU9sTElKXzZaRDhweUI0eDlITFRHaGJ6d0NnSDdfT0lhZVBfWTIzWUlKMU1iMzhKa3ItU1JCRU1QT3F1Q3ExRmJncmJNY0xwWEkzNjhHeGo1WE5zSHZzaTVRRlpJRUw4eVhuTENsWTUyd3NUTF9NbkIwQTU0UUxhdnc?oc=5"
+     "pubDate": "2026-12-23T03:27:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3lQZUViQXNqWHBwSGJHaURTcG9VemQ0TmRfZjRYQzVVWmQ1N1NrUnVOMWlyUXdGTHN5TVBCU0RRZGhXS0sxckpmcWExbkhCVUJDYVlvN1B2Zlk3MUZtQTZxVEJJMVA3SzkzYW1lWFlrQ2htVm5Qc2FrWi1NandDeWZ0R210MDY1SnBjNlhkUE5FbVptOUNUelRGd0JVZ2phbktSUEg0SldOdlFhQlV1NmpB?oc=5"
     },
     {
-     "title": "NBA owners unanimously approve Las Vegas expansion team",
+     "title": "Stars forward Jason Robertson exits win in first period with lower-body injury",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-22T22:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOW5LMTY3T0hoY0VyZWtkX3FwQWpXWFJPTXM3eTBsbW5WSGpzTGFQM013RGdGRVVsc2lvaV9yYjJnU2dkRDFRZUx3NGt3QWY1M1p4Zk9od3RaY3otb0NXU05jY2pZRnJ0U3hEcTgwQXAzQUZuY0k0WFlySlczaHFwUDViZFFHTjZmVEJmcE9XVElYbWNUWkFacmhMUlpGRW9XaFE?oc=5"
+     "pubDate": "2026-12-23T02:53:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0ZzX2ZNaG53QXFYUW9QOS1JS1lrTldCV21fODNtbEd3Q0tRM0Z5MmFRa0loVWQ3ZUtKWWtpVTA1ZW9CQ1VoVzFGUU9pbEZad21RSjNrTGI5VlljYkZFTTBZNUVHeXZQMVp2MVRVeE9xNXVrRVM4eXZydzA2MjdEbkc1dU9INnpSTW9ndmNrVVZweWZ6OTJ3d1pB?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Free ebooks are coming your way for Christmas",
-     "summary": "Contrary to those who may regard me as a Grinch or a no-days-off Scrooge, I love Christmas.",
-     "pubDate": "2026-12-23T03:11:15.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-ebooks-are-coming-your-way-for-christmas"
+     "title": "Texans have lost an NFL-high eight games they were favored to win",
+     "summary": "Sunday's loss to the Jaguars was the latest game the Texans lost when they were favored to win.",
+     "pubDate": "2026-12-23T09:16:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-have-lost-an-nfl-high-eight-games-they-were-favored-to-win"
     },
     {
-     "title": "Seahawks estimate RB Zach Charbonnet, CB Josh Jobe as non-participants",
-     "summary": "The Seahawks began preparations for Friday's game against the Rams with a walkthrough Tuesday.",
-     "pubDate": "2026-12-23T02:49:56.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-estimate-rb-zach-charbonnet-cb-josh-jobe-as-non-participants"
+     "title": "Chapter Eighty-six",
+     "summary": "Carolyn stopped at the double doors.",
+     "pubDate": "2026-12-23T06:04:20.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-eighty-six"
     },
     {
-     "title": "Chapter Eighty-four",
-     "summary": "Lonnie removed the wrap from his left knee.",
-     "pubDate": "2026-12-23T02:42:51.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-eighty-four"
+     "title": "Chapter Eighty-five",
+     "summary": "The car dropped Jack at the curb.",
+     "pubDate": "2026-12-23T06:05:00.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-eighty-five"
     },
     {
-     "title": "Davante Adams listed as limited participant in his return",
-     "summary": "Rams wide receiver Davante Adams returned to practice as a limited participant on Tuesday.",
-     "pubDate": "2026-12-23T02:25:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-listed-as-limited-participant-in-his-return"
+     "title": "Steelers worked out QBs Mark Gronowski, Seth Henigan",
+     "summary": "The Steelers had four quarterbacks on the active roster for much of the season.",
+     "pubDate": "2026-12-23T04:40:34.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-worked-out-qbs-mark-gronowski-seth-henigan"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Seahawks estimate RB Zach Charbonnet, CB Josh Jobe as non-participants",
-     "summary": "The Seahawks began preparations for Friday's game against the Rams with a walkthrough Tuesday.",
-     "pubDate": "2026-12-23T02:49:56.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-estimate-rb-zach-charbonnet-cb-josh-jobe-as-non-participants"
+     "title": "Texans have lost an NFL-high eight games they were favored to win",
+     "summary": "Sunday's loss to the Jaguars was the latest game the Texans lost when they were favored to win.",
+     "pubDate": "2026-12-23T09:16:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-have-lost-an-nfl-high-eight-games-they-were-favored-to-win"
     },
     {
-     "title": "Chapter Eighty-four",
-     "summary": "Lonnie removed the wrap from his left knee.",
-     "pubDate": "2026-12-23T02:42:51.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-eighty-four"
+     "title": "Chapter Eighty-six",
+     "summary": "Carolyn stopped at the double doors.",
+     "pubDate": "2026-12-23T06:04:20.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-eighty-six"
     },
     {
-     "title": "Davante Adams listed as limited participant in his return",
-     "summary": "Rams wide receiver Davante Adams returned to practice as a limited participant on Tuesday.",
-     "pubDate": "2026-12-23T02:25:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-listed-as-limited-participant-in-his-return"
+     "title": "Chapter Eighty-five",
+     "summary": "The car dropped Jack at the curb.",
+     "pubDate": "2026-12-23T06:05:00.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/quarterback-of-the-future/news/chapter-eighty-five"
     },
     {
-     "title": "Tommy DeVito's father: Message to \"tone it down\" came from me",
-     "summary": "The return of quarterback Tommy DeVito to a role of temporary NFL prominence has brought back to the forefront agent Sean Stellato, a real-life cartoon character who had ESPN cameras cutting to him throughout Monday night's game between the Patriots and the Chiefs.",
-     "pubDate": "2026-12-23T02:23:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devitos-father-message-to-tone-it-done-came-from-me"
+     "title": "Steelers worked out QBs Mark Gronowski, Seth Henigan",
+     "summary": "The Steelers had four quarterbacks on the active roster for much of the season.",
+     "pubDate": "2026-12-23T04:40:34.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-worked-out-qbs-mark-gronowski-seth-henigan"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Nolan Winter scores 14 points, Wisconsin beats Purdue Fort Wayne 71-40",
-     "summary": "(AP) — Nolan Winter scored 14 points, Braeden Carrington added 10 points and Wisconsin defeated Purdue Fort Wayne 71-40 on Tuesday night. Winter has scored in double figures in seven of his past eight games.",
-     "pubDate": "2026-12-23T03:18:30.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/nolan-winter-scores-14-points-031830826.html"
+     "title": "Fast & Furious! Joane Gadou takes off at Dortmund",
+     "summary": "At just 19, Joane Gadou has already come a remarkable way. A product of PSG’s academy, the Frenchman gained his first international experience in Salzburg before joining Borussia Dortmund in the sum...",
+     "pubDate": "2026-12-23T10:37:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/fast-furious-joane-gadou-takes-103700444.html"
     },
     {
-     "title": "Patriots Force Patrick Mahomes Into Stunning Career Low",
-     "summary": "New England accomplished something against the Kansas City Chiefs quarterback that no other NFL defense had managed in a game he started and finished.",
-     "pubDate": "2026-12-23T03:17:20.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/patriots-force-patrick-mahomes-stunning-031720189.html"
+     "title": "'I've caught the bug!' - Walter Samuel gears up to launch managerial career after leaving Lionel Scaloni's Argentina staff",
+     "summary": "Walter Samuel has confirmed his intention to become a head coach after stepping down from Lionel Scaloni's Argentina backroom team following eight successful years. The former defender admitted he has \"caught the bug\" for management and is now calmly waiting for his first solo opportunity.",
+     "pubDate": "2026-12-23T10:32:58.000Z",
+     "link": "https://sports.yahoo.com/general/articles/ive-caught-bug-walter-samuel-103258191.html"
     },
     {
-     "title": "Awesome Blossom girls use fast start to beat TCU",
-     "summary": "Dec. 22— The Blooming Prairie girls basketball team beat Tri-City United (1-7 overall) 77-40 in BP Tuesday night. BP (6-1 overall) did all of the work it needed to in the first half as it led 55-17 at the break. BP scoring: Emmerson Nelson, 22; Elaine Schwarz, 16; Ellie Stoen, 14; Gracelyn Anderson, 8; Ava Lee, 8; Haley McIntosh, 4; Addison Helmen, 3; Aubrey Klocke, 2 Story Tags Blooming ...",
-     "pubDate": "2026-12-23T03:17:00.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/awesome-blossom-girls-fast-start-031700396.html"
+     "title": "Vancouver Whitecaps make history as record-breaking MLS Cup victory over New England Revolution marks new era for league",
+     "summary": "Vancouver Whitecaps captured their first MLS Cup with a 1-0 victory over New England Revolution, and the showpiece outperformed last year's Lionel Messi final on television. Powered by Mathias Laborda's decisive strike and a huge Canadian audience, the 2026 decider proved the league's growing pull even without Inter Miami's talisman.",
+     "pubDate": "2026-12-23T10:32:46.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/vancouver-whitecaps-history-record-breaking-103246981.html"
     },
     {
-     "title": "AAA wrestler Centella dead at 25 after car accident in Mexico",
-     "summary": "Centella, an up-and-coming Mexican wrestler who worked for Lucha Libre AAA, died Tuesday after a car accident in Mexico, the promotion announced.",
-     "pubDate": "2026-12-23T03:16:57.000Z",
-     "link": "https://sports.yahoo.com/wrestling/articles/aaa-wrestler-centella-dead-25-031657113.html"
+     "title": "Wolves to re-sign Rudy Gobert?",
+     "summary": "It is more likely, league sources say, that the Wolves will seek to re-sign Rudy Gobert to a new deal that goes beyond next season before Gobert",
+     "pubDate": "2026-12-23T10:32:27.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/wolves-sign-rudy-gobert-103227041.html"
     },
     {
-     "title": "Notre Dame backup receiver faces multiple misdemeanor charges following OWI arrest in Indiana",
-     "summary": "(AP) — Notre Dame backup receiver Logan Saldate was arrested Saturday in Whitley County, Indiana, and charged with operating a vehicle while intoxicated, endangering a person.Saldate also has been charged with operating a vehicle with a Schedule I or II controlled substance or its metabolite in his blood.",
-     "pubDate": "2026-12-23T03:16:39.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/notre-dame-backup-receiver-faces-031639273.html"
+     "title": "Many rival execs believe the Wizards will eventually find a palatable deal. But they may have to get more realistic about what they can get",
+     "summary": "Many rival execs believe the Wizards will eventually find a palatable deal. But they may have to get more realistic about what they can get back.",
+     "pubDate": "2026-12-23T10:31:54.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/many-rival-execs-believe-wizards-103154128.html"
     },
     {
-     "title": "Watch Wizards’ Trae Young hit a major scoring milestone during Raptors game",
-     "summary": "Anxious to break free from the Eastern Conference cellar, the Washington Wizards slipped into old habits and signed Trae Young to a massive contract extension that could constrict their long-term plans. The star point guard has accomplished plenty in his NBA career, however, and he just reached an impressive milestone during Tuesday’s home game […] The post Watch Wizards’ Trae Young hit a major s…",
-     "pubDate": "2026-12-23T03:16:28.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/watch-wizards-trae-young-hit-031628620.html"
+     "title": "Caleb Williams rises in Pro Bowl voting after Lions' fan's sneaky plan",
+     "summary": "A Lions fan is having some fun with a campaign to get rival Bears' QB Caleb Williams a Pro Bowl honor that could affect Chicago's salary cap next season.",
+     "pubDate": "2026-12-23T10:31:32.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/caleb-williams-rises-pro-bowl-103132083.html"
     }
    ]
   }

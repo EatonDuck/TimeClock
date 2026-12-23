@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-22T23:25:16.239Z",
+ "generatedAt": "2026-12-23T10:41:43.873Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Runnin' Rebels Snap Three-Game Streak With 92-89 Victory Over Cal Poly",
+   "slug": "mens-basketball-runnin-rebels-snap-three-game-streak-with-92-89-victory-over-cal-poly",
+   "url": "https://unlvrebels.com/news/2026/12/22/mens-basketball-runnin-rebels-snap-three-game-streak-with-92-89-victory-over-cal-poly",
+   "publishedAt": "2026-12-22T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Vazquez Tabbed Mountain West Men’s Diver Of The Week A Second Time",
    "slug": "swimming-diving-vazquez-tabbed-mountain-west-mens-diver-of-the-week-a-second-time",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Lady Rebels Dominate Over Vanguard",
+   "title": "Lady Rebels Dominate Over Vanguard, published December 20, 2026",
    "slug": "womens-basketball-lady-rebels-dominate-over-vanguard",
    "url": "https://unlvrebels.com/news/2026/12/20/womens-basketball-lady-rebels-dominate-over-vanguard",
    "publishedAt": "2026-12-20T20:00:00.000Z",
@@ -58,27 +65,6 @@
    "slug": "swimming-diving-rebels-cap-unlv-invitational-with-four-individual-wins",
    "url": "https://unlvrebels.com/news/2026/12/18/swimming-diving-rebels-cap-unlv-invitational-with-four-individual-wins",
    "publishedAt": "2026-12-18T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "GAME 13: Rebels Returning To Islands For Sheraton Hawai'i Bowl, published December 17, 2026",
-   "slug": "football-game-13-rebels-returning-to-islands-for-sheraton-hawai-i-bowl",
-   "url": "https://unlvrebels.com/news/2026/12/17/football-game-13-rebels-returning-to-islands-for-sheraton-hawai-i-bowl",
-   "publishedAt": "2026-12-17T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "Runnin' Rebels To Face SMU In Hall Of Fame Series Saturday In Phoenix, published December 17, 2026",
-   "slug": "runnin-rebels-to-face-smu-in-hall-of-fame-series-saturday-in-phoenix",
-   "url": "https://unlvrebels.com/news/2026/12/17/runnin-rebels-to-face-smu-in-hall-of-fame-series-saturday-in-phoenix",
-   "publishedAt": "2026-12-17T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "Lady Rebels Rally Past Washington State, 72-70, On The Road, published December 17, 2026",
-   "slug": "womens-basketball-lady-rebels-rally-past-washington-state-72-70-on-the-road",
-   "url": "https://unlvrebels.com/news/2026/12/17/womens-basketball-lady-rebels-rally-past-washington-state-72-70-on-the-road",
-   "publishedAt": "2026-12-17T20:00:00.000Z",
    "precise": false
   }
  ]
