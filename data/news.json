@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:40:17.154Z",
+ "generatedAt": "2026-12-24T09:22:45.734Z",
  "feeds": [
   {
    "source": "ABC",
@@ -33,10 +33,10 @@
      "link": "https://abcnews.com/US/utah-woman-traveling-home-christmas-fatally-shot-oregon/story?id=139152688"
     },
     {
-     "title": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
-     "summary": "An officer who used a Taser a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency",
-     "pubDate": "2026-12-24T00:54:57.000Z",
-     "link": "https://abcnews.com/US/wireStory/officer-shocked-70-year-woman-taser-training-fully-139158052"
+     "title": "Arkansas lawyers facing suspension amid bar exam scandal sue state's Supreme Court",
+     "summary": "On Wednesday, it was announced that impacted lawyers' licenses will now be suspended effective Feb. 16, delaying the date by a month.",
+     "pubDate": "2026-12-24T04:19:08.000Z",
+     "link": "https://abcnews.com/US/arkansas-lawyers-facing-suspension-amid-bar-exam-scandal/story?id=139159433"
     },
     {
      "title": "WATCH: ABC News Live tech manager spreads Christmas cheer to New Jersey children",
@@ -72,9 +72,15 @@
      "link": "https://abcnews.com/US/wireStory/arizona-host-rapid-response-sterile-fly-facility-fight-139154039"
     },
     {
+     "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
+     "summary": "Holiday travelers in the central and eastern U.S. are bracing for a stormy Christmas Eve",
+     "pubDate": "2026-12-24T08:38:41.000Z",
+     "link": "https://abcnews.com/US/wireStory/christmas-eve-travelers-expect-heavy-rain-snow-eastern-139162547"
+    },
+    {
      "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
      "summary": "Authorities say a warehouse under construction in Texas has collapsed, killing three people and injuring three others",
-     "pubDate": "2026-12-23T23:47:11.000Z",
+     "pubDate": "2026-12-24T06:58:14.000Z",
      "link": "https://abcnews.com/US/wireStory/3-killed-3-injured-texas-after-warehouse-construction-139156888"
     },
     {
@@ -94,12 +100,6 @@
      "summary": "The U.S. government says an Afghan American contractor who had been missing for more than four years is dead",
      "pubDate": "2026-12-23T15:46:17.000Z",
      "link": "https://abcnews.com/US/wireStory/us-confirms-death-missing-afghan-american-businessman-after-139147463"
-    },
-    {
-     "title": "Ohio gov urges reforms after review finds 13 reports alleging abuse of 16 siblings",
-     "summary": "Ohio governor urges reforms after review finds authorities received 13 reports alleging family abuse of 16 siblings",
-     "pubDate": "2026-12-23T22:58:58.000Z",
-     "link": "https://abcnews.com/US/wireStory/ohio-governor-urges-reforms-after-review-finds-13-139154978"
     }
    ]
   },
@@ -116,6 +116,12 @@
     }
    ],
    "items": [
+    {
+     "title": "ICE fires officer who fatally shot man in Maine",
+     "summary": "ICE has fired the deportation officer who fatally shot a Colombian immigrant in Maine this summer, citing other alleged violations, two Department of Homeland Security officials tell CBS News.",
+     "pubDate": "2026-12-24T05:37:51.000Z",
+     "link": "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/"
+    },
     {
      "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
@@ -145,21 +151,15 @@
      "summary": "It's the first farm bill to be signed into law since 2018.",
      "pubDate": "2026-12-24T01:20:20.000Z",
      "link": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
-    },
-    {
-     "title": "Boy organizes toy donations for other children at his former adoption agency",
-     "summary": "Twelve-year-old Jayden Wagaman was adopted about 10 years ago, and now he's helping kids from the very same adoption agency that once helped him. Tony Dokoupil has more on his toy donation efforts.",
-     "pubDate": "2026-12-24T00:43:23.000Z",
-     "link": "https://www.cbsnews.com/video/boy-organizes-toy-donations-other-children-former-adoption-agency/"
     }
    ]
   },
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": true,
-   "via": "google-news",
-   "count": 6,
+   "ok": false,
+   "via": "failed",
+   "count": 0,
    "tried": [
     {
      "url": "https://www.espn.com/espn/rss/news",
@@ -168,47 +168,11 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": true
+     "ok": false,
+     "error": "HTTP 429"
     }
    ],
-   "items": [
-    {
-     "title": "Liberty GM Kolb charged in incident with delivery driver",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T00:29:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaV9MXzA5TnhjY3lsLS0xNk5BNzM5dGFHTnJIeGNzczY1VEZYbWZrcEw4WkxEVkdtdTdzTW1yRlJmLTlqRGNORzN2WmxEdmNvR2tBeXRBVEJ0TGpjWmhZV29VOXZ1ak53eXFtTUlFV0doMnBnQ2JnRXd2OHFlSjlHN01tb2llcWVyVTRqcklLRkdkMndyVHVQb2V3?oc=5"
-    },
-    {
-     "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T01:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDJ0R2VHQ3ZqR1hRNnlRVkl3YWs4OW5pblNkaFpOcGw5RWJCTV9fUWlCTVp3TGE3MngtLUNMWVB4NnVPTnhOMGtqZ09IM2FUbkFBZFpDck5QeWpWSDJtLVI4SGNKbDBxa205NmoxWkJMOEJmU1ctTmxUVUl1enNMNTd5cF9uRjRpLUF6Zll3?oc=5"
-    },
-    {
-     "title": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T22:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05OV8ta2NULWFIZUo4UFR5OHpiME1qbFlWZy16LW5IYTE2MGJPZ3Z0R0Nka1FQYXVsRTJuUXJocE5qVU1LbDFDRXJrNjJzOXNIWDB2eG00OVI5WExiQ0gwMmlHUkZFdlVKNjZfbW42a0cwR0VnZjJSRU1jc3F4QWc?oc=5"
-    },
-    {
-     "title": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T21:09:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWdtU3o0a0NQSXBOeEJ3cUlqOG9VNXlsMWRiVm82U01KbTZrbTFLampITnZEa3pEdHh6eXlSVEZMMGNCX3FPMkpBeUhMVEl2WlhrNUpYS050RkczUU9mWnIyVDJIeXFOdzRWT0VOakdLalhvbTF0RktRV2xkTU5PZGVySHlzYWQ1dGstMWVDblBZNnJvT1MxYmd0WQ?oc=5"
-    },
-    {
-     "title": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T00:45:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUThGekpDQTVhVkZZb2NSY0l5OUp0ZGFObUxqaHpUMlpIbzdOQ2xQZ0ppQ01sSDMzQ3hJYmFxQk9FTGZENUd4dmtaS19kU003cXkxYmdMakpIdVpON3dIU2NkempyZUxWcnhFd3BSejVEWDFsT1NUSkRhblZhU29fX21zaFc0REFuS2VRcnA5TQ?oc=5"
-    },
-    {
-     "title": "Tiger Woods to use exemption in '27, opening the door for more tournament play",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T20:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdG5zelpKeXI5a0hsUHIxT0dXc1FWV082a3hjRk1OcnBxdUtaQWw2dk5xRVhVc1R6ZEVSZlNIajBTdTRReU4td0ZVTjNibXIyQ1lGdzAzR2xGWGY1RHJOUEFVRHl3UDA0YVVoUkU5NHV5NDMwOTE3czFrb194aDVkOFdXQ25iNGtFRW1ENVlhZ01TUGhFRjMwRnBYWW9qQW1C?oc=5"
-    }
-   ]
+   "items": []
   },
   {
    "source": "FOX",
@@ -224,40 +188,40 @@
    ],
    "items": [
     {
+     "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+     "summary": "US District Judge Rodolfo Ruiz tossed a challenge to Trump's proposed downtown Miami presidential library, noting plans remain in preliminary stages.",
+     "pubDate": "2026-12-24T08:04:08.000Z",
+     "link": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed"
+    },
+    {
+     "title": "Alabama man, 78, sentenced to life for beating wife allegedly sought hitman from jail to 'finish the job'",
+     "summary": "Phillip Loper allegedly tried to hire a hitman from jail to kill his wife, prosecutors say, and now faces solicitation of murder charges after his life sentence.",
+     "pubDate": "2026-12-24T05:52:59.000Z",
+     "link": "https://www.foxnews.com/us/alabama-man-phillip-loper-alleged-hitman-plot"
+    },
+    {
+     "title": "LeBron James sells Futures Basketball League stake, says 'nothing is changing with Nike and me'",
+     "summary": "LeBron James has divested from the Futures Basketball League and will remain a lifetime Nike athlete after Nike cut ties with Kevin Durant this week.",
+     "pubDate": "2026-12-24T04:00:21.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/lebron-james-sells-futures-basketball-league-stake-nothing-changing-nike"
+    },
+    {
+     "title": "SEC's College Football Playoff problems against the Big Ten are even worse than they look | Ian Miller",
+     "summary": "The Big Ten has won five straight games against the SEC, including Iowa's road win at Tennessee's Neyland Stadium, as the dominance debate rages on.",
+     "pubDate": "2026-12-24T03:19:22.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/secs-college-football-playoff-problems-against-big-ten-worse-than-they-look-ian-miller"
+    },
+    {
+     "title": "NYC hospital criminally probed over pregnancy drug consent allegations",
+     "summary": "Letitia James launched a criminal probe of a New York City hospital after allegations 46 pregnant women, including minors, got medications without consent.",
+     "pubDate": "2026-12-24T03:05:12.000Z",
+     "link": "https://www.foxnews.com/us/nyc-hospital-criminally-probed-over-pregnancy-drug-consent-allegations"
+    },
+    {
      "title": "Cowboys star CeeDee Lamb says he has been fined over $200,000 for his 'appearance' on the field",
      "summary": "CeeDee Lamb said the NFL has fined him every game this season for cleats, socks and celebrations, with the Dallas Cowboys star paying well over $200,000.",
      "pubDate": "2026-12-24T01:54:10.000Z",
      "link": "https://www.foxnews.com/outkick-sports/cowboys-star-ceedee-lamb-fined-over-200000-appearance-field"
-    },
-    {
-     "title": "US to deploy more than 50 million sterile flies weekly from new facility to fight flesh-eating parasite",
-     "summary": "A new Arizona dispersal center will release more than 50 million sterile flies weekly to fight the New World screwworm threatening livestock, wildlife and pets.",
-     "pubDate": "2026-12-24T01:53:32.000Z",
-     "link": "https://www.foxnews.com/us/us-deploy-50-million-sterile-flies-weekly-new-facility-fight-flesh-eating-parasite"
-    },
-    {
-     "title": "Traveler accidentally flushes valuable item down plane toilet, triggering scramble to save it",
-     "summary": "A Delta Air Lines passenger accidentally flushed his wedding ring down an airplane toilet in the middle of a flight, prompting pilots to alert ground crews before landing in Atlanta.",
-     "pubDate": "2026-12-24T01:15:58.000Z",
-     "link": "https://www.foxnews.com/travel/traveler-accidentally-flushes-valuable-item-down-plane-toilet-triggering-scramble-save"
-    },
-    {
-     "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
-     "summary": "President Donald Trump says the Christmas ceasefire between Russia and Ukraine is in effect through Dec. 26, with New Year's and Orthodox Christmas pauses ahead.",
-     "pubDate": "2026-12-24T01:07:52.000Z",
-     "link": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"
-    },
-    {
-     "title": "Will Howard's girlfriend Skyler Skoglund shares her NFL highlights ahead of Steelers quarterback's first start",
-     "summary": "Will Howard makes his first NFL start for the Steelers against the Carolina Panthers, chasing a playoff run after Rodgers' exit and Rudolph's injury.",
-     "pubDate": "2026-12-24T00:58:52.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/will-howard-girlfriend-skyler-skoglund-shares-nfl-highlights-ahead-steelers-quarterback-first-start"
-    },
-    {
-     "title": "UCLA basketball's Mick Cronin says Protect College Sports Act's international roster cap 'sold out' players",
-     "summary": "UCLA's Mick Cronin calls the Protect College Sports Act's 20% cap on international players \"clearly discriminatory,\" saying Congress added it to win votes.",
-     "pubDate": "2026-12-24T00:44:08.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/ucla-basketball-mick-cronin-protect-college-sports-act-international-roster-cap-sold-out-players"
     }
    ]
   },
@@ -274,6 +238,18 @@
     }
    ],
    "items": [
+    {
+     "title": "Alabama man, 78, sentenced to life for beating wife allegedly sought hitman from jail to 'finish the job'",
+     "summary": "Phillip Loper allegedly tried to hire a hitman from jail to kill his wife, prosecutors say, and now faces solicitation of murder charges after his life sentence.",
+     "pubDate": "2026-12-24T05:52:59.000Z",
+     "link": "https://www.foxnews.com/us/alabama-man-phillip-loper-alleged-hitman-plot"
+    },
+    {
+     "title": "NYC hospital criminally probed over pregnancy drug consent allegations",
+     "summary": "Letitia James launched a criminal probe of a New York City hospital after allegations 46 pregnant women, including minors, got medications without consent.",
+     "pubDate": "2026-12-24T03:05:12.000Z",
+     "link": "https://www.foxnews.com/us/nyc-hospital-criminally-probed-over-pregnancy-drug-consent-allegations"
+    },
     {
      "title": "US to deploy more than 50 million sterile flies weekly from new facility to fight flesh-eating parasite",
      "summary": "A new Arizona dispersal center will release more than 50 million sterile flies weekly to fight the New World screwworm threatening livestock, wildlife and pets.",
@@ -297,18 +273,6 @@
      "summary": "Six suspects are in custody after Panama's National Police arrested them in the fatal shootings of Evelyn Mary Bishop and Desiree Gilliam Wells.",
      "pubDate": "2026-12-23T19:56:46.000Z",
      "link": "https://www.foxnews.com/us/panama-police-arrest-6-suspects-execution-2-american-women-cacao-farm"
-    },
-    {
-     "title": "Suspect charged in murder of Michigan teen is illegal immigrant released by Biden admin, sources say",
-     "summary": "Sources told Fox News that Eli Emmanuel Nunez Santana, charged in Grecia Paola Sandoval Najera's murder, was caught at the U.S. border and released.",
-     "pubDate": "2026-12-23T18:57:33.000Z",
-     "link": "https://www.foxnews.com/us/suspect-charged-murder-michigan-teen-illegal-immigrant-released-biden-admin-sources-say"
-    },
-    {
-     "title": "Former NYPD Joint Terrorism Task Force member details ‘proper steps’ for safety at Christmas, New Year events",
-     "summary": "Retired NYPD detective Tom Smith urges situational awareness at Christmas markets and New Year's Eve events after safety warnings were issued for Europe.",
-     "pubDate": "2026-12-23T18:28:28.000Z",
-     "link": "https://www.foxnews.com/us/former-nypd-joint-terrorism-task-force-member-details-proper-steps-safety-christmas-new-years-events"
     }
    ]
   },
@@ -326,16 +290,16 @@
    ],
    "items": [
     {
-     "title": "Watch: Texas warehouse collapses with workers inside",
-     "summary": "Video captures the moment a warehouse collapsed in seconds in Laredo, Texas. Several are dead and the injured have been taken to hospital. The cause of the collapse is unknown.",
-     "pubDate": "2026-12-23T22:26:15.000Z",
-     "link": "https://www.nbcnews.com/video/watch-texas-warehouse-collapses-with-workers-inside-275812421589"
-    },
-    {
      "title": "Major winter storm disrupts peak U.S. holiday travel",
      "summary": "A sprawling storm system is wreaking havoc coast to coast as holiday travel hits its peak, bringing heavy snow, high winds and tornadoes across the country. NBC News’ Maggie Vespa reports.",
      "pubDate": "2026-12-23T23:57:30.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/major-winter-storm-disrupts-peak-u-s-holiday-travel-275816005670"
+    },
+    {
+     "title": "Watch: Texas warehouse collapses with workers inside",
+     "summary": "Video captures the moment a warehouse collapsed in seconds in Laredo, Texas. Several are dead and the injured have been taken to hospital. The cause of the collapse is unknown.",
+     "pubDate": "2026-12-23T22:26:15.000Z",
+     "link": "https://www.nbcnews.com/video/watch-texas-warehouse-collapses-with-workers-inside-275812421589"
     },
     {
      "title": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
@@ -350,16 +314,16 @@
      "link": "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097"
     },
     {
-     "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
-     "summary": "A group of United Arab Emirates investors led by the country’s national security adviser have left their position in the Trump family’s crypto group, as scrutiny of the president’s crypto dealings is expected to ramp up.",
-     "pubDate": "2026-12-23T17:58:35.000Z",
-     "link": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162"
-    },
-    {
      "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
      "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get you fined. NBC’s Ryan Chandler reports for TODAY.",
      "pubDate": "2026-12-16T12:55:35.000Z",
      "link": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991"
+    },
+    {
+     "title": "Massachusetts Gov. Maura Healey opts in to Trump-backed school tax credit program",
+     "summary": "Massachusetts Gov. Maura Healey said Wednesday she would opt her state in to President Donald Trump’s federal scholarship program — but not until 2028.",
+     "pubDate": "2026-12-23T23:00:59.000Z",
+     "link": "https://www.nbcnews.com/politics/trump-administration/massachusetts-gov-maura-healey-opts-trump-backed-school-tax-credit-pro-rcna616215"
     }
    ]
   },
@@ -407,10 +371,10 @@
      "link": "https://www.nbcnews.com/nightly-news/video/deadly-warehouse-collapse-in-south-texas-kills-three-275816005575"
     },
     {
-     "title": "11 shampoos that won’t irritate kids’ sensitive skin or eyes",
-     "summary": "The best kids’ shampoos are tear-free, hypoallergenic and free of harsh cleansers. Shop expert-approved recommendations from brands like Aveeno and The Honest Company.",
-     "pubDate": "2025-03-03T19:22:16.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/best-kids-shampoo-rcna194517"
+     "title": "I test dozens of women’s walking shoes every year — these are the best ones for every foot type",
+     "summary": "NBC Select staffers put dozens of women's walking shoes to the test. Here are the options that came out on top from Hoka, NoBull, Saucony and more.",
+     "pubDate": "2026-02-06T20:58:51.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/best-womens-walking-shoes-rcna257697"
     }
    ]
   }
@@ -435,40 +399,40 @@
    ],
    "items": [
     {
-     "title": "Liberty GM Kolb charged in incident with delivery driver",
+     "title": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T00:29:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaV9MXzA5TnhjY3lsLS0xNk5BNzM5dGFHTnJIeGNzczY1VEZYbWZrcEw4WkxEVkdtdTdzTW1yRlJmLTlqRGNORzN2WmxEdmNvR2tBeXRBVEJ0TGpjWmhZV29VOXZ1ak53eXFtTUlFV0doMnBnQ2JnRXd2OHFlSjlHN01tb2llcWVyVTRqcklLRkdkMndyVHVQb2V3?oc=5"
+     "pubDate": "2026-12-24T06:19:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkRHa256Rlhnd1FRbzZHOVMwWXJPRnVuamNTVnkxbFpmX3oyTTRPaHp6UmtNel9VdEpCYkcyTVlYVjBpQWlrWEY3MHh6T3JYMkZMNkpxSFluNzc5WkZnaUJPRXotUURWNHlOOFAxS1h3WWhneXdGNE5BWm1ya2tZdXVEQVFlN3k5dFM3SkRJaFpDb2pqWndyaVhzLW9mZWtDRVVMZw?oc=5"
     },
     {
-     "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
+     "title": "Lakers' Luka Doncic injures right quad against Nuggets",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T01:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDJ0R2VHQ3ZqR1hRNnlRVkl3YWs4OW5pblNkaFpOcGw5RWJCTV9fUWlCTVp3TGE3MngtLUNMWVB4NnVPTnhOMGtqZ09IM2FUbkFBZFpDck5QeWpWSDJtLVI4SGNKbDBxa205NmoxWkJMOEJmU1ctTmxUVUl1enNMNTd5cF9uRjRpLUF6Zll3?oc=5"
+     "pubDate": "2026-12-24T05:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMTN3ZlNReU9HdFlvQWdrTHNOUHNJQVlGVkZWZDExZTB3c1hRRUZkQy1QMUJVUGxJajMtcmFlLVNYSXptRU4wRzNWMnpudnB1SlJ5ZElITzlNZlk0XzVDQXlMT1RMN2p5NHRZdVV6X2lLVFdIVlNFYWdIYWNaZVZONkk2SW1ZQTA4SFplRFFOdk1mckJB?oc=5"
     },
     {
-     "title": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
+     "title": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T22:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05OV8ta2NULWFIZUo4UFR5OHpiME1qbFlWZy16LW5IYTE2MGJPZ3Z0R0Nka1FQYXVsRTJuUXJocE5qVU1LbDFDRXJrNjJzOXNIWDB2eG00OVI5WExiQ0gwMmlHUkZFdlVKNjZfbW42a0cwR0VnZjJSRU1jc3F4QWc?oc=5"
+     "pubDate": "2026-12-24T04:22:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUy1ySjBBTjZ4R3FpbzhYeDVILXZhaXE1cU04U05xVERpTUtuZVBnOEZVTlkxYU9ZZERldWlWVmh1VHJQbC1ETW4tYTNqUVN1d2RZcTNUVWhhSF85bDJ0b2xOTVUxQ2JfbThPNnFDeVNxZ0ZDclZabDU1UWdKV0lPS0FhTHp1eXFaTXFZdFZWOExWNDJXeXNxNXR0bmp6R2M1UEE?oc=5"
     },
     {
-     "title": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
+     "title": "Heat say dancer awake and alert after medical emergency during halftime performance",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T21:09:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWdtU3o0a0NQSXBOeEJ3cUlqOG9VNXlsMWRiVm82U01KbTZrbTFLampITnZEa3pEdHh6eXlSVEZMMGNCX3FPMkpBeUhMVEl2WlhrNUpYS050RkczUU9mWnIyVDJIeXFOdzRWT0VOakdLalhvbTF0RktRV2xkTU5PZGVySHlzYWQ1dGstMWVDblBZNnJvT1MxYmd0WQ?oc=5"
+     "pubDate": "2026-12-24T04:54:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbC1lX0NVSUJ0eWo1SnVBYnFUd2g2U3g3Y19jaFBmNTYyV296LWd3c003VjhlWGVDVDY3UXRuV1Iyemk2OTJSLXk0clU5SFhSd2g3Y2w5aTNmS2VLb0NHMUZ5UFRXSm9HVUlsSE9FbkJJZjZzRlFZekJyUjNxdUlyTGdPS1ZJZWVWVTRDNnlQbmxRSS1KcjlSVEhxakVMd3dkSVE?oc=5"
     },
     {
-     "title": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+     "title": "Pacers 111-82 Suns (Dec 23, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T00:45:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUThGekpDQTVhVkZZb2NSY0l5OUp0ZGFObUxqaHpUMlpIbzdOQ2xQZ0ppQ01sSDMzQ3hJYmFxQk9FTGZENUd4dmtaS19kU003cXkxYmdMakpIdVpON3dIU2NkempyZUxWcnhFd3BSejVEWDFsT1NUSkRhblZhU29fX21zaFc0REFuS2VRcnA5TQ?oc=5"
+     "pubDate": "2026-12-24T04:32:08.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZ3UtQ20yUjdFSjlkLUhEeGJwMGRSTUxPWElLNkp0b1VFS2FvV1MxNnNmOWR4WWFaSzkySUpHUVd1ekFVdzlvSG5KNkFRcFNCRXFaMmhrZDVuTUU?oc=5"
     },
     {
-     "title": "Tiger Woods to use exemption in '27, opening the door for more tournament play",
+     "title": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-23T20:59:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdG5zelpKeXI5a0hsUHIxT0dXc1FWV082a3hjRk1OcnBxdUtaQWw2dk5xRVhVc1R6ZEVSZlNIajBTdTRReU4td0ZVTjNibXIyQ1lGdzAzR2xGWGY1RHJOUEFVRHl3UDA0YVVoUkU5NHV5NDMwOTE3czFrb194aDVkOFdXQ25iNGtFRW1ENVlhZ01TUGhFRjMwRnBYWW9qQW1C?oc=5"
+     "pubDate": "2026-12-24T06:36:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXk0SU16dXFUVWFuVG8yX29ZZXZOZWZ0bUwtQWczMGdxSmM4SHhyOWdpWnQ0NWJXWWRGelZ5OGc0enZUTGVzS21EQk9EWUNuOHo5M2YyU2lFcElBUk1kVUI1RldvVWJMZ045bFU3Vi1pYjNZY1pFN1ItMi1wcU5zQVJTSkRnVGNSaDNsWkh0STFLVU5rMlE?oc=5"
     }
    ]
   },
@@ -486,28 +450,28 @@
    ],
    "items": [
     {
+     "title": "Josh Allen closing in on 6,000 career rushing yards",
+     "summary": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
+     "pubDate": "2026-12-24T09:11:57.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-closing-in-on-6-000-career-rushing-yards"
+    },
+    {
+     "title": "Jaxson Dart returns to practice field, but 2026 return remains a \"stretch\"",
+     "summary": "Dart suffered a knee injury on September 21.",
+     "pubDate": "2026-12-24T05:50:50.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-returns-to-practice-field-but-2026-return-remains-a-stretch"
+    },
+    {
+     "title": "Packers LB Ty'Ron Hopper got his teeth fixed, vows to wear mouthguard",
+     "summary": "All Packers linebacker Ty'Ron Hopper wanted was his two front teeth.",
+     "pubDate": "2026-12-24T04:04:12.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lb-tyron-hopper-got-his-teeth-fixed-vows-to-wear-mouthguard"
+    },
+    {
      "title": "Kelvin Sheppard: Jack Campbell has his eyes set on a certain goal",
      "summary": "Mike Tirico, NBC's play-by-play announcer for Sunday Night Football, updated Jack Campbell's recovery during the Lions-Vikings game.",
      "pubDate": "2026-12-24T02:30:23.000Z",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kelvin-sheppard-jack-campbell-has-his-eyes-set-on-a-certain-goal"
-    },
-    {
-     "title": "PFT Live takes a break, but multiple episodes of PFTPM are coming",
-     "summary": "The Christmas holiday has arrived.",
-     "pubDate": "2026-12-24T02:21:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pft-live-takes-a-break-but-multiple-episodes-of-pftpm-are-coming"
-    },
-    {
-     "title": "Carson Beck ready for a second chance to start",
-     "summary": "Carson Beck was named the Cardinals' starter in Week 10 and was expected to start the team's final eight games.",
-     "pubDate": "2026-12-24T02:05:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ready-for-a-second-chance-to-start"
-    },
-    {
-     "title": "Patriots-Chiefs delivers a season-high 23.4 million viewers for Monday Night Football",
-     "summary": "Monday night's upset of the Chiefs by the Patriots delivered for the umpteen Disney networks that televised the game.",
-     "pubDate": "2026-12-24T01:57:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-chiefs-delivers-a-season-high-23-4-million-viewers-for-monday-night-football"
     }
    ]
   },
@@ -525,28 +489,28 @@
    ],
    "items": [
     {
-     "title": "Carson Beck ready for a second chance to start",
-     "summary": "Carson Beck was named the Cardinals' starter in Week 10 and was expected to start the team's final eight games.",
-     "pubDate": "2026-12-24T02:05:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ready-for-a-second-chance-to-start"
+     "title": "Josh Allen closing in on 6,000 career rushing yards",
+     "summary": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
+     "pubDate": "2026-12-24T09:11:57.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-closing-in-on-6-000-career-rushing-yards"
     },
     {
-     "title": "Patriots-Chiefs delivers a season-high 23.4 million viewers for Monday Night Football",
-     "summary": "Monday night's upset of the Chiefs by the Patriots delivered for the umpteen Disney networks that televised the game.",
-     "pubDate": "2026-12-24T01:57:35.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-chiefs-delivers-a-season-high-23-4-million-viewers-for-monday-night-football"
+     "title": "Jaxson Dart returns to practice field, but 2026 return remains a \"stretch\"",
+     "summary": "Dart suffered a knee injury on September 21.",
+     "pubDate": "2026-12-24T05:50:50.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-returns-to-practice-field-but-2026-return-remains-a-stretch"
     },
     {
-     "title": "Kyle Shanahan doesn't rule out adding a kicker to the practice squad, given Eddy Piñeiro's struggles",
-     "summary": "The 49ers have fired a shot across the bow at kicker Eddy Piñeiro, working out three kickers (Nick Folk, Dustin Hopkins, Younghoe Koo) but for now signing none of them.",
-     "pubDate": "2026-12-24T01:16:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-doesnt-rule-out-adding-a-kicker-to-the-practice-squad-given-eddy-pineiros-struggles"
+     "title": "Packers LB Ty'Ron Hopper got his teeth fixed, vows to wear mouthguard",
+     "summary": "All Packers linebacker Ty'Ron Hopper wanted was his two front teeth.",
+     "pubDate": "2026-12-24T04:04:12.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lb-tyron-hopper-got-his-teeth-fixed-vows-to-wear-mouthguard"
     },
     {
-     "title": "Lions WR Amon-Ra St. Brown says it's too early to know if he will play Monday",
-     "summary": "Lions wide receiver Amon-Ra St.",
-     "pubDate": "2026-12-24T01:11:11.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-amon-ra-st-brown-says-its-too-early-to-know-if-he-will-play-monday"
+     "title": "Kelvin Sheppard: Jack Campbell has his eyes set on a certain goal",
+     "summary": "Mike Tirico, NBC's play-by-play announcer for Sunday Night Football, updated Jack Campbell's recovery during the Lions-Vikings game.",
+     "pubDate": "2026-12-24T02:30:23.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kelvin-sheppard-jack-campbell-has-his-eyes-set-on-a-certain-goal"
     }
    ]
   },
@@ -564,40 +528,40 @@
    ],
    "items": [
     {
-     "title": "For 49ers WR Mike Evans' Achilles, rest only goes so far: ‘He'll be better ... but he won't be right'",
-     "summary": "What version of Mike Evans can the San Francisco 49ers expect once he returns from what will likely be his second extended stint on the sidelines? A surgeon explains the possibilities.",
-     "pubDate": "2026-12-24T02:33:35.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/49ers-wr-mike-evans-achilles-023335548.html"
+     "title": "Jaylen Brown tries to fix 76ers amid brutal slump with vocabulary lesson",
+     "summary": "Jaylen Brown’s first season with the Philadelphia 76ers has not been going the way fans anticipated. On Wednesday, the 76ers dropped to 19-11 on the season after beginning their season with an 18-5 record. Their latest 124-97 loss against the Houston Rockets prompted Brown to address the team’s disappointing slump, though he delivered his message […] The post Jaylen Brown tries to fix 76ers amid…",
+     "pubDate": "2026-12-24T09:17:49.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/jaylen-brown-tries-fix-76ers-091749738.html"
     },
     {
-     "title": "Kelvin Sheppard: Jack Campbell has his eyes set on a certain goal",
-     "summary": "Mike Tirico, NBC's play-by-play announcer for Sunday Night Football, updated Jack Campbell's recovery during the Lions-Vikings game.",
-     "pubDate": "2026-12-24T02:30:23.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/kelvin-sheppard-jack-campbell-eyes-023023866.html"
+     "title": "Josh Allen closing in on 6,000 career rushing yards",
+     "summary": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
+     "pubDate": "2026-12-24T09:11:57.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/josh-allen-closing-6-000-091157688.html"
     },
     {
-     "title": "Patriots’ Tommy DeVito Has Remarkable Monday Night Football Coincidence",
-     "summary": "The New England quarterback's latest NFL honor comes with an incredible connection to his rookie season.",
-     "pubDate": "2026-12-24T02:26:27.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/patriots-tommy-devito-remarkable-monday-022627192.html"
+     "title": "Fabrizio Romano drops important Rio Ngumoha update on Thursday morning",
+     "summary": "Liverpool have yet to receive an official bid from Bayern Munich for Rio Ngumoha, reports Fabrizio Romano.The Reds remain locked in talks with the player and his camp over the prospect of a contract e...",
+     "pubDate": "2026-12-24T09:09:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/fabrizio-romano-drops-important-rio-090900952.html"
     },
     {
-     "title": "MSU football to retain key, starting linebacker for 2027 season",
-     "summary": "Michigan State football has picked up another big retention victory",
-     "pubDate": "2026-12-24T02:25:17.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/msu-football-retain-key-starting-022517225.html"
+     "title": "Barcelona set to activate €2.5 million purchase option for 19-year-old on-loan talent – report",
+     "summary": "According to reports in Ecuador, as relayed by SPORT, Barcelona are expected to make Josue Caicedo’s loan move permanent by activating their €2.5 million purchase option for the young left-back.Th...",
+     "pubDate": "2026-12-24T09:05:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/barcelona-set-activate-2-5-090500413.html"
     },
     {
-     "title": "Matthew Stafford logs full practice on Wednesday",
-     "summary": "Los Angeles Rams QB Matthew Stafford fully practices Wednesday",
-     "pubDate": "2026-12-24T02:23:09.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/matthew-stafford-logs-full-practice-022309747.html"
+     "title": "“Dallas Cowboys Need to Hire Nick Saban”: Former Heisman Winner Urges NFC Franchise to Make Bold Move Amid Brian Schottenheimer Firing Buzz",
+     "summary": "After the Dallas Cowboys were eliminated from playoff contention following their loss to the Los Angeles Rams on Sunday, speculation is running wild about the potential firing of head coach Brian Schottenheimer. The buzz on Schottenheimer intensified after the Cowboys lost 30-23 and dropped to a 5-9 record on the season.",
+     "pubDate": "2026-12-24T09:04:28.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-hire-nick-saban-090428686.html"
     },
     {
-     "title": "LeBron James after Kevin Durant fallout: 'Nothing is changing with Nike and me'",
-     "summary": "Two days after Nike announced that it was terminating what had been billed as a lifetime contract with Kevin Durant, James wrote on social media that his relationship with the apparel giant will remain the same.",
-     "pubDate": "2026-12-24T02:23:06.000Z",
-     "link": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-after-kevin-durant-fallout-nothing-is-changing-with-nike-and-me-022306971.html"
+     "title": "‘That’s a Lack of Football IQ,’ ‘You Can’t Control Your Own Emotions’ — Cowboys Legend Calls Out OT for Getting ‘Baited’ Into Costly Penalty Vs. Rams",
+     "summary": "The Dallas Cowboys entered their Week 15 matchup against the Los Angeles Rams with their slim playoff hopes still alive. However, they left SoFi Stadium with a 30-23 defeat and a 5-9 record, one that officially eliminated them from postseason contention, bringing another frustrating season to a close.",
+     "pubDate": "2026-12-24T09:03:44.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/lack-football-iq-t-control-090344845.html"
     }
    ]
   }
