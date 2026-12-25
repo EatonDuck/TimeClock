@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-24T16:42:30.641Z",
+ "generatedAt": "2026-12-25T01:49:17.446Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Vazquez Named Raising Cane's Outstanding Rebel Of The Week",
+   "slug": "general-vazquez-named-raising-canes-outstanding-rebel-of-the-week",
+   "url": "https://unlvrebels.com/news/2026/12/24/general-vazquez-named-raising-canes-outstanding-rebel-of-the-week",
+   "publishedAt": "2026-12-24T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Runnin' Rebels Snap Three-Game Streak With 92-89 Victory Over Cal Poly",
    "slug": "mens-basketball-runnin-rebels-snap-three-game-streak-with-92-89-victory-over-cal-poly",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Runnin' Rebels Return Home To Host Cal Poly Tuesday",
+   "title": "Runnin' Rebels Return Home To Host Cal Poly Tuesday, published December 21, 2026",
    "slug": "mens-basketball-runnin-rebels-return-home-to-host-cal-poly-tuesday",
    "url": "https://unlvrebels.com/news/2026/12/21/mens-basketball-runnin-rebels-return-home-to-host-cal-poly-tuesday",
    "publishedAt": "2026-12-21T20:00:00.000Z",
