@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:49:23.606Z",
+ "generatedAt": "2026-12-25T08:28:19.196Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
      "summary": "President Trump said Thursday that he will sign the chip export control bill passed unanimously by Congress while fielding calls from children on Christmas Eve.",
-     "pubDate": "2026-12-25T00:50:09.000Z",
+     "pubDate": "2026-12-25T05:50:25.000Z",
      "link": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
     },
     {
@@ -29,7 +29,7 @@
     {
      "title": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
      "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
-     "pubDate": "2026-12-24T21:54:32.000Z",
+     "pubDate": "2026-12-25T05:49:26.000Z",
      "link": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
     },
     {
@@ -117,6 +117,24 @@
    ],
    "items": [
     {
+     "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+     "summary": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+     "pubDate": "2026-12-25T05:56:53.000Z",
+     "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+    },
+    {
+     "title": "Judge rules ICE agents who arrested man at airport violated his rights",
+     "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing.",
+     "pubDate": "2026-12-25T04:37:02.000Z",
+     "link": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/"
+    },
+    {
+     "title": "Trump says he will sign export controls bill into law",
+     "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
+     "pubDate": "2026-12-25T02:09:17.000Z",
+     "link": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+    },
+    {
      "title": "Urgent Christmas Eve spacewalk begins space station repair",
      "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
      "pubDate": "2026-12-25T01:42:59.000Z",
@@ -133,24 +151,6 @@
      "summary": "Food banks have become a lifeline for more families struggling to get by, especially during the holidays. But with inflation up, and some government benefits down, food banks have also been forced to tighten their own belts to make ends meet. Jason Allen reports.",
      "pubDate": "2026-12-25T01:09:56.000Z",
      "link": "https://www.cbsnews.com/video/food-banks-struggling-to-keep-up-with-spiking-demand/"
-    },
-    {
-     "title": "Miami Heat says dancer is \"awake and alert\" after collapsing during halftime show",
-     "summary": "A dancer collapsed Wednesday while she was performing at halftime of the Miami Heat's game against the Chicago Bulls. The Heat says the dancer is \"awake and alert\" and undergoing further evaluation. Skyler Henry reports.",
-     "pubDate": "2026-12-25T01:07:55.000Z",
-     "link": "https://www.cbsnews.com/video/miami-heat-says-dancer-is-awake-and-alert-after-collapsing-during-halftime-show/"
-    },
-    {
-     "title": "Cuban ambassador on talks with U.S., potential military action",
-     "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action.",
-     "pubDate": "2026-12-25T00:59:17.000Z",
-     "link": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/"
-    },
-    {
-     "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
-     "summary": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations about the bill because he said it would provoke a large-scale trade war with China. Jonah Kaplan reports.",
-     "pubDate": "2026-12-25T00:56:06.000Z",
-     "link": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/"
     }
    ]
   },
@@ -173,10 +173,10 @@
    ],
    "items": [
     {
-     "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+     "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T23:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0VESFF0QlNpN3JRUHoyaTQyMHY0R3lkRTAxamo5NUJLVzMxSkJOYmpDTDdtR0hQdFpXN0RHMnNfbzRMUVJTSUZuRnBSQkxrbDk0VFJqQVBJek41cmxOQTdaYVZCUkp6bVFRRDNiOXA1RjVjcXVYbjNQYThkZlJsajU4OTdycXZtaDNZYWVRSk1mNnZieEdSdnVTbDE4NVZ3Rnc?oc=5"
+     "pubDate": "2026-12-25T01:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3JfUXI2Xy0zakg4a3JoVnpPczVWaFg4S3R0OWliYW5EYjZFOXFTaWVQWmlpTzlHekdiMUVTeXRGLVFTblZfOWQxMnhDWFlVeEhaaXJCb05WanBCdzlEei1Kajh5a1lGeGhyMk82MDQ0VGc2SnMxV3laMm5paF93RTVpTWZzVkM1T3NxanQxYVFGUENrMHBXWUhlNA?oc=5"
     },
     {
      "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
@@ -185,28 +185,28 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUk4UThjYzl4Vl9nREVyTjBXa2I2cUVvejJkLXFKTzF3enpFeG1OejhxbzJtWHVMeTVzWlpYNEY2UmFOOEFIMU1lc3Z0bVh2WnRjbnFaempVWU1aNmJ5dXB1VUFtRlJKZ2syeVNua2Y2QzAxbU1vMGNXdFYxdnR0TWlCc0xwVW4wVldjNnVSUnVuZWZ6VHpHeGc4NDRPdw?oc=5"
     },
     {
+     "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-24T23:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0VESFF0QlNpN3JRUHoyaTQyMHY0R3lkRTAxamo5NUJLVzMxSkJOYmpDTDdtR0hQdFpXN0RHMnNfbzRMUVJTSUZuRnBSQkxrbDk0VFJqQVBJek41cmxOQTdaYVZCUkp6bVFRRDNiOXA1RjVjcXVYbjNQYThkZlJsajU4OTdycXZtaDNZYWVRSk1mNnZieEdSdnVTbDE4NVZ3Rnc?oc=5"
+    },
+    {
+     "title": "BREAKING: New York Knicks All-Star Karl-Anthony Towns has...",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-24T23:49:16.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01eW90NUxYM0NLMjhmQ0FIb09VLUd0VG52WW5kaXNfZ1ExZ3ZDWU54YVNSX1NDYlRJVVZET2xqMTM4bWVfckEzaGJLa0hYckdXRFVBTWN2aGZkQXFVbXhSMmZPMlJhekw4c3FaN1dB?oc=5"
+    },
+    {
      "title": "Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-24T23:03:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0xock9URzIzQl9XVmJVVC01VG5pY0h2UWU0ZmctaHg0NXMzcWMxai1faHpHRjlETkJRMTRBa1FIR3dDYWN4eFE3LW05dG5odTdwMHBtTEI1VHEzdHdtRE1ZYVY5U0poZG9PWE1kY1NwY3BlSjdvamg4dmc2YTdBVFZnVF9FM3RnaWs0cUhJeEpReVg4LXFiaGw4TXB3OUsxNXlaYnNB?oc=5"
     },
     {
-     "title": "TCU hires New Mexico defensive coordinator Spence Nowinsky",
+     "title": "Lions' Amon-Ra St. Brown hopes to play through broken rib against Giants",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T20:48:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckpSX2RCMXJ0LWlER2hyRTE5anFCZEJlNDNseTdvcVlOTEh5VC0zZ1F1OHVIZVV1eXV3S0x1NmpHdUQ2bXBOMS1wWkE0Z3dFVmNGLTI5UzZRaEwwMFl1WVFrU1N1NGFsckpPMThSMHF2d09qMDVrenZQZEJUVnN3VjNYYVhPQW82S3RqNjI1cllGbmJ1WHREY3N1blBzZmVJVldFOXlSV0oyMUpFR1dlMGFWd2JLNzg?oc=5"
-    },
-    {
-     "title": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T20:43:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcTl2X2ZwNEg1SEpvZ05EU2NObHp1LVpqZmtROV9ZbmNabmFlTUhuaHF3djMyN3pKeE9qdkNybzJNS2JyT3RCcmxLMzlIU3RJblliUnJmc3l5SWhQdVk5MFZhNzdhY3JYd3p3a2w2OVFRUzBaam5uc1J1SFplVTZXa2gycktJWFVOalhka1V4dGFCeE9QYURINW9UNA?oc=5"
-    },
-    {
-     "title": "Tulsa's Brent Moss released after ICE detention for overstaying visa",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T20:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSng5V0g4WFV1WjVyNUh1TktQSi1oZDdDQWJvZEQyUWQwc0VNYjFvV1cxM1ZhYjJDb3piZXVkVC1wWGIxRi1MNHpfLUY1OTV4aU51cENPTks1NUpiWXFZWkUzZGxJZzBPVmo5VGU5eEw1c3pwRVl0ZE5va25jMmprUmFpMnV2TlRzQWNmUXdvNm1BRWJBX0czSUkwTXVYcHhGWHVtR2NqOUJ5WnRtU29Qd3p3?oc=5"
+     "pubDate": "2026-12-24T22:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTQ2ckEtR0tWQUZXYVdhUWFhOTE2R2Q4WGZOZGlZTlViUGtkX0cxV3MxQjZ4ekhKUVM3TFF4dkNlSjZMSDEtOHkzalZ2R0cxUjVsZVk1UnNwbFZnc3hCTkNINUhYWUxEcDJ4Y2xQb05lRnhfS1RiOFEza0RIaXd1R2RQWW9JbldQY3dycWNzQkdUQWFEVTB6VGZfTm5PN2hk?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Former Miami Dolphins, Chargers coach Mike McDaniel set to join Netflix's Christmas Day NFL broadcast",
-     "summary": "Mike McDaniel pivots to broadcasting after the Los Angeles Chargers fired him, joining Netflix's desk for the Chicago Bears' Christmas Day matchup.",
-     "pubDate": "2026-12-25T01:38:54.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/former-miami-dolphins-chargers-coach-mike-mcdaniel-join-netflix-christmas-day-nfl-broadcast"
+     "title": "Clint Eastwood's son breaks silence following legendary actor's death",
+     "summary": "Scott Eastwood broke his silence on social media on Christmas Eve after his father Clint Eastwood died at 96, thanking fans for the support his family has received.",
+     "pubDate": "2026-12-25T06:21:08.000Z",
+     "link": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death"
     },
     {
-     "title": "Bucky Irving fuels return speculation with Instagram changes, hopeful message: 'Rainy days don’t last forever'",
-     "summary": "Bucky Irving broke his silence on Instagram with a hopeful message as his Tampa Bay Buccaneers status remains unchanged ahead of Week 16 vs the Falcons.",
-     "pubDate": "2026-12-25T01:06:17.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/bucky-irving-fuels-return-speculation-instagram-changes-hopeful-message-rainy-days-dont-last-forever"
+     "title": "Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve",
+     "summary": "The Philadelphia Eagles fell 17-13 to the Houston Texans as Tanner McKee threw 119 yards with no touchdowns and Saquon Barkley's season ended on IR.",
+     "pubDate": "2026-12-25T04:46:18.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/texans-top-injury-depleted-eagles-cj-stroud-throws-two-touchdowns-christmas-eve"
     },
     {
-     "title": "Savannah Guthrie marks Christmas with 'Bring her home' plea as Nancy Guthrie remains missing",
-     "summary": "Savannah Guthrie shared a Christmas Eve tribute to missing mother Nancy Guthrie, writing \"Bring her home,\" as the Arizona abduction case nears 11 months.",
-     "pubDate": "2026-12-25T00:48:18.000Z",
-     "link": "https://www.foxnews.com/us/savannah-guthrie-marks-christmas-bring-her-home-plea-nancy-guthrie-remains-missing"
+     "title": "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time",
+     "summary": "Rob Gronkowski revealed why \"Home Alone\" is his yearly Christmas tradition, while other current and former pros dish their go-to Christmas films.",
+     "pubDate": "2026-12-25T04:04:51.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/shaquille-oneal-rob-gronkowski-share-go-to-christmas-movies-all-time"
     },
     {
-     "title": "Ticket prices continue to plunge just before Eagles, Texans kick off on Christmas Eve",
-     "summary": "Philadelphia Eagles Christmas Eve tickets vs. the Houston Texans are selling for just $19, the cheapest ever on TickPick for a regular-season game.",
-     "pubDate": "2026-12-25T00:15:01.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/ticket-prices-continue-plunge-eagles-texans-kick-off-christmas-eve"
+     "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says",
+     "summary": "The College Football Playoff expansion to 24 teams in 2027 will almost certainly lead to most non-College Football Playoff bowl games being canceled.",
+     "pubDate": "2026-12-25T03:42:44.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says"
     },
     {
-     "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
-     "summary": "Florida Democratic Rep. Jared Moskowitz said President Donald Trump is trying to bait Democrats into impeaching him, urging his party to focus on affordability.",
-     "pubDate": "2026-12-25T00:00:56.000Z",
-     "link": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns"
+     "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+     "summary": "The investors reportedly relinquished stakes in two companies connected to World Liberty Financial as congressional Democrats prepare to examine the deal.",
+     "pubDate": "2026-12-25T03:10:26.000Z",
+     "link": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms"
     },
     {
-     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-     "summary": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats.",
-     "pubDate": "2026-12-24T23:59:05.000Z",
-     "link": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+     "title": "Best Sportsbook Promos for Christmas Day NFL: $2000+ up for Grabs for Bears-Packers, Broncos-Bills, Seahawks-R",
+     "summary": "The best sportsbook promos for Christmas Day NFL, with more than $2,000 in bonuses for Bears-Packers, Bills-Broncos and Rams-Seahawks from BetMGM, Fanatics, FanDuel, bet365 and Betr.",
+     "pubDate": "2026-12-25T02:51:21.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-christmas-day-nfl-2000-up-grabs-bears-packers-broncos-bills-seahawks-r"
     }
    ]
   },
@@ -332,16 +332,16 @@
      "link": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800"
     },
     {
-     "title": "Winter storm delays thousands of flights on Christmas Eve",
-     "summary": "With a winter storm packing snow and ice, a Delta plane slid off the taxiway at Minneapolis-Saint Paul International Airport, delaying flights for hours. Adding to the misery, thousands of flights were delayed and hundreds cancelled nationwide, according to FlightAware. NBC News’ Jesse Kirsch reports.",
-     "pubDate": "2026-12-24T23:37:14.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/winter-storm-delays-thousands-of-flights-on-christmas-eve-275872837560"
+     "title": "Powerful storm brings severe flooding on Christmas Eve",
+     "summary": "Millions from the Jersey Shore to the Deep South are under flood and wind alerts as heavy rain inundates neighborhoods and washes out roads, while snow is expected to pile up across parts of the Great Lakes. NBC News’ Sam Brock reports.",
+     "pubDate": "2026-12-25T03:21:59.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275880005531"
     },
     {
-     "title": "Megaspeed is facing criminal charges in Singapore",
-     "summary": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair with a woman suspected of being a Chinese intelligence asset.",
-     "pubDate": "2026-12-24T12:40:02.000Z",
-     "link": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278"
+     "title": "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
+     "summary": "Emma Heming Willis is calling for a national dementia registry modeled on those for other diseases, saying her husband Bruce Willis’ battle with frontotemporal dementia (FTD) has underscored the need for a federal resource.",
+     "pubDate": "2026-12-25T02:00:00.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365"
     },
     {
      "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
@@ -350,16 +350,16 @@
      "link": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267"
     },
     {
-     "title": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
-     "summary": "Watch live as Santa Claus treks around the globe with Rudolph and crew, courtesy of the North American Aerospace Defense Command (NORAD).",
-     "pubDate": "2026-12-24T16:30:46.000Z",
-     "link": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932"
-    },
-    {
      "title": "Watching the NFL and NBA this Christmas weekend? We got you covered",
      "summary": "The NBA and the NFL will once again duel on Christmas, as both leagues are offering some heavy-hitting matchups to commemorate Santa’s slide down your chimney.",
      "pubDate": "2026-12-24T11:07:39.000Z",
      "link": "https://www.nbcnews.com/sports/nfl/nba-nfl-christmas-packers-bears-knicks-spurs-guide-results-rcna616170"
+    },
+    {
+     "title": "There’s good news tonight: Amazon delivery driver hides Christmas gift",
+     "summary": "In a now viral video, a delivery driver in Massachusetts made sure one girl’s Christmas wish came true. NBC News’ Steve Patterson reports.",
+     "pubDate": "2026-12-25T00:10:40.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/there-s-good-news-tonight-amazon-delivery-driver-hides-christmas-gift-275872837965"
     }
    ]
   },
@@ -376,6 +376,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
+     "summary": "Emma Heming Willis is calling for a national dementia registry modeled on those for other diseases, saying her husband Bruce Willis’ battle with frontotemporal dementia (FTD) has underscored the need for a federal resource.",
+     "pubDate": "2026-12-25T02:00:00.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365"
+    },
     {
      "title": "‘Tripledemic’ fears with Flu, COVID, RSV cases",
      "summary": "With flu cases far outpacing where they were this time last year, NBC News’ Emilie Ikeda reports on the concerns over three viruses spreading widely all at the same time.",
@@ -405,12 +411,6 @@
      "summary": "Do weighted vests really work? Here's why trainers swear by working out with ones from Omorpho, TRX, Go Ruck and more.",
      "pubDate": "2025-04-28T15:43:36.000Z",
      "link": "https://www.nbcnews.com/select/shopping/best-weighted-vests-rcna203108"
-    },
-    {
-     "title": "Experts are begging you to stop lifting weights in running sneakers — try these options instead",
-     "summary": "Don’t wear your running sneakers to lift weights. Experts share why training shoes are best for strength training, HIIT and more, plus shop tester-approved options.",
-     "pubDate": "2026-12-24T18:22:40.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/best-training-shoes-rcna616299"
     }
    ]
   }
@@ -435,10 +435,10 @@
    ],
    "items": [
     {
-     "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+     "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T23:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0VESFF0QlNpN3JRUHoyaTQyMHY0R3lkRTAxamo5NUJLVzMxSkJOYmpDTDdtR0hQdFpXN0RHMnNfbzRMUVJTSUZuRnBSQkxrbDk0VFJqQVBJek41cmxOQTdaYVZCUkp6bVFRRDNiOXA1RjVjcXVYbjNQYThkZlJsajU4OTdycXZtaDNZYWVRSk1mNnZieEdSdnVTbDE4NVZ3Rnc?oc=5"
+     "pubDate": "2026-12-25T01:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3JfUXI2Xy0zakg4a3JoVnpPczVWaFg4S3R0OWliYW5EYjZFOXFTaWVQWmlpTzlHekdiMUVTeXRGLVFTblZfOWQxMnhDWFlVeEhaaXJCb05WanBCdzlEei1Kajh5a1lGeGhyMk82MDQ0VGc2SnMxV3laMm5paF93RTVpTWZzVkM1T3NxanQxYVFGUENrMHBXWUhlNA?oc=5"
     },
     {
      "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
@@ -447,28 +447,28 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUk4UThjYzl4Vl9nREVyTjBXa2I2cUVvejJkLXFKTzF3enpFeG1OejhxbzJtWHVMeTVzWlpYNEY2UmFOOEFIMU1lc3Z0bVh2WnRjbnFaempVWU1aNmJ5dXB1VUFtRlJKZ2syeVNua2Y2QzAxbU1vMGNXdFYxdnR0TWlCc0xwVW4wVldjNnVSUnVuZWZ6VHpHeGc4NDRPdw?oc=5"
     },
     {
+     "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-24T23:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0VESFF0QlNpN3JRUHoyaTQyMHY0R3lkRTAxamo5NUJLVzMxSkJOYmpDTDdtR0hQdFpXN0RHMnNfbzRMUVJTSUZuRnBSQkxrbDk0VFJqQVBJek41cmxOQTdaYVZCUkp6bVFRRDNiOXA1RjVjcXVYbjNQYThkZlJsajU4OTdycXZtaDNZYWVRSk1mNnZieEdSdnVTbDE4NVZ3Rnc?oc=5"
+    },
+    {
+     "title": "BREAKING: New York Knicks All-Star Karl-Anthony Towns has...",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-24T23:49:16.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01eW90NUxYM0NLMjhmQ0FIb09VLUd0VG52WW5kaXNfZ1ExZ3ZDWU54YVNSX1NDYlRJVVZET2xqMTM4bWVfckEzaGJLa0hYckdXRFVBTWN2aGZkQXFVbXhSMmZPMlJhekw4c3FaN1dB?oc=5"
+    },
+    {
      "title": "Jake Paul suffers second straight KO loss on vicious one-punch finish by Doumbe",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-24T23:03:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0xock9URzIzQl9XVmJVVC01VG5pY0h2UWU0ZmctaHg0NXMzcWMxai1faHpHRjlETkJRMTRBa1FIR3dDYWN4eFE3LW05dG5odTdwMHBtTEI1VHEzdHdtRE1ZYVY5U0poZG9PWE1kY1NwY3BlSjdvamg4dmc2YTdBVFZnVF9FM3RnaWs0cUhJeEpReVg4LXFiaGw4TXB3OUsxNXlaYnNB?oc=5"
     },
     {
-     "title": "TCU hires New Mexico defensive coordinator Spence Nowinsky",
+     "title": "Lions' Amon-Ra St. Brown hopes to play through broken rib against Giants",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T20:48:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckpSX2RCMXJ0LWlER2hyRTE5anFCZEJlNDNseTdvcVlOTEh5VC0zZ1F1OHVIZVV1eXV3S0x1NmpHdUQ2bXBOMS1wWkE0Z3dFVmNGLTI5UzZRaEwwMFl1WVFrU1N1NGFsckpPMThSMHF2d09qMDVrenZQZEJUVnN3VjNYYVhPQW82S3RqNjI1cllGbmJ1WHREY3N1blBzZmVJVldFOXlSV0oyMUpFR1dlMGFWd2JLNzg?oc=5"
-    },
-    {
-     "title": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T20:43:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcTl2X2ZwNEg1SEpvZ05EU2NObHp1LVpqZmtROV9ZbmNabmFlTUhuaHF3djMyN3pKeE9qdkNybzJNS2JyT3RCcmxLMzlIU3RJblliUnJmc3l5SWhQdVk5MFZhNzdhY3JYd3p3a2w2OVFRUzBaam5uc1J1SFplVTZXa2gycktJWFVOalhka1V4dGFCeE9QYURINW9UNA?oc=5"
-    },
-    {
-     "title": "Tulsa's Brent Moss released after ICE detention for overstaying visa",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-24T20:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSng5V0g4WFV1WjVyNUh1TktQSi1oZDdDQWJvZEQyUWQwc0VNYjFvV1cxM1ZhYjJDb3piZXVkVC1wWGIxRi1MNHpfLUY1OTV4aU51cENPTks1NUpiWXFZWkUzZGxJZzBPVmo5VGU5eEw1c3pwRVl0ZE5va25jMmprUmFpMnV2TlRzQWNmUXdvNm1BRWJBX0czSUkwTXVYcHhGWHVtR2NqOUJ5WnRtU29Qd3p3?oc=5"
+     "pubDate": "2026-12-24T22:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTQ2ckEtR0tWQUZXYVdhUWFhOTE2R2Q4WGZOZGlZTlViUGtkX0cxV3MxQjZ4ekhKUVM3TFF4dkNlSjZMSDEtOHkzalZ2R0cxUjVsZVk1UnNwbFZnc3hCTkNINUhYWUxEcDJ4Y2xQb05lRnhfS1RiOFEza0RIaXd1R2RQWW9JbldQY3dycWNzQkdUQWFEVTB6VGZfTm5PN2hk?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Tank Dell is inactive on Thursday night",
-     "summary": "The Texans will be missing wide receiver Tank Dell on Thursday night.",
-     "pubDate": "2026-12-24T23:55:25.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tank-dell-is-inactive-on-thursday-night"
+     "title": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system",
+     "summary": "The fact that Cowboys owner and G.M.",
+     "pubDate": "2026-12-25T04:38:01.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system"
     },
     {
-     "title": "Mike Evans, Deebo Samuel remain out of 49ers practice",
-     "summary": "The two wideouts could miss Sunday's game against the Chiefs.",
-     "pubDate": "2026-12-24T23:50:20.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-remain-out-of-49ers-practice"
+     "title": "Thursday Night Football: Texans score late to beat Eagles 17-13",
+     "summary": "C.J. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left.",
+     "pubDate": "2026-12-25T04:34:35.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-score-late-to-beat-eagles-17-13"
     },
     {
-     "title": "Bears S Dillon Thieneman clears concussion protocol, set to play Friday",
-     "summary": "The Bears updated their injury report for Friday's game against the Packers on Thursday evening.",
-     "pubDate": "2026-12-24T23:35:47.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-s-dillon-thieneman-clears-concussion-protocol-set-to-play-friday"
+     "title": "Mike McDaniel will participate in Netflix's Christmas Day broadcast",
+     "summary": "Former Dolphins head coach and Chargers offensive coordinator Mike McDaniel doesn't currently have a job with an NFL team.",
+     "pubDate": "2026-12-25T03:32:07.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mcdaniel-will-participate-in-netflixs-christmas-day-broadcast"
     },
     {
-     "title": "Chiefs C Creed Humphrey remains out of practice",
-     "summary": "The Chiefs' injury report remained unchanged Thursday.",
-     "pubDate": "2026-12-24T22:33:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-remains-out-of-practice"
+     "title": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
+     "summary": "The University of New Mexico beat Liberty 34-20 in the Frisco Bowl on Wednesday night.",
+     "pubDate": "2026-12-25T03:18:33.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/university-of-new-mexico-finds-cowboys-game-plan-before-bowl-game-at-the-ford-center"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Tank Dell is inactive on Thursday night",
-     "summary": "The Texans will be missing wide receiver Tank Dell on Thursday night.",
-     "pubDate": "2026-12-24T23:55:25.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tank-dell-is-inactive-on-thursday-night"
+     "title": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system",
+     "summary": "The fact that Cowboys owner and G.M.",
+     "pubDate": "2026-12-25T04:38:01.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system"
     },
     {
-     "title": "Mike Evans, Deebo Samuel remain out of 49ers practice",
-     "summary": "The two wideouts could miss Sunday's game against the Chiefs.",
-     "pubDate": "2026-12-24T23:50:20.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-remain-out-of-49ers-practice"
+     "title": "Thursday Night Football: Texans score late to beat Eagles 17-13",
+     "summary": "C.J. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left.",
+     "pubDate": "2026-12-25T04:34:35.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-score-late-to-beat-eagles-17-13"
     },
     {
-     "title": "Bears S Dillon Thieneman clears concussion protocol, set to play Friday",
-     "summary": "The Bears updated their injury report for Friday's game against the Packers on Thursday evening.",
-     "pubDate": "2026-12-24T23:35:47.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-s-dillon-thieneman-clears-concussion-protocol-set-to-play-friday"
+     "title": "Mike McDaniel will participate in Netflix's Christmas Day broadcast",
+     "summary": "Former Dolphins head coach and Chargers offensive coordinator Mike McDaniel doesn't currently have a job with an NFL team.",
+     "pubDate": "2026-12-25T03:32:07.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mcdaniel-will-participate-in-netflixs-christmas-day-broadcast"
     },
     {
-     "title": "Chiefs C Creed Humphrey remains out of practice",
-     "summary": "The Chiefs' injury report remained unchanged Thursday.",
-     "pubDate": "2026-12-24T22:33:45.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-remains-out-of-practice"
+     "title": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
+     "summary": "The University of New Mexico beat Liberty 34-20 in the Frisco Bowl on Wednesday night.",
+     "pubDate": "2026-12-25T03:18:33.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/university-of-new-mexico-finds-cowboys-game-plan-before-bowl-game-at-the-ford-center"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
+     "title": "Bears Week 16 injury report vs. Packers: Colston Loveland is back for Christmas Day tilt, but is Coby Bryant playing?",
+     "summary": "The eight-game winning streak is over, and that means the Chicago Bears have to get back to the serious business of winning if they are going to take the ultra-competitive NFC North division this season. The Buffalo Bills took down the Bears in Week 15, and all the good feelings the team had developed don’t matter any longer. Prior to the loss to […] The post Bears Week 16 injury report vs. Packe…",
+     "pubDate": "2026-12-25T08:21:54.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/bears-week-16-injury-report-082154474.html"
+    },
+    {
      "title": "How Todd Monken is excited to see Shedeur Sanders play Sunday in what he hopes will be the start of ‘a long journey together’",
      "summary": "Browns coach Todd Monken expressed confidence in Shedeur Sanders ahead of Sunday's game against Baltimore, calling it the start of a long journey together.",
-     "pubDate": "2026-12-25T01:40:57.000Z",
+     "pubDate": "2026-12-25T08:20:40.000Z",
      "link": "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html"
     },
     {
-     "title": "Full practice for Parker Washington Thursday",
-     "summary": "Jacksonville Jaguars WR Parker Washington fully practices Thursday",
-     "pubDate": "2026-12-25T01:36:53.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/full-practice-parker-washington-thursday-013653711.html"
+     "title": "Friday’s Everton News: Boxing Day team news, Suarez bid rejected",
+     "summary": "Recapping all the Everton news from yesterday",
+     "pubDate": "2026-12-25T08:19:34.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/friday-everton-news-boxing-day-081934148.html"
     },
     {
-     "title": "DeMar DeRozan, Nuggets expected to part ways after NBA vet ditches team",
-     "summary": "DeMar DeRozan may have played his last game with Denver. The NBA veteran did not travel with the Nuggets for their Christmas matchup vs. the Warriors.",
-     "pubDate": "2026-12-25T01:35:07.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/demar-derozan-nuggets-expected-part-013507133.html"
+     "title": "'I had to put treatment on hold': How Ishan Kishan battled back spasm to power India to victory",
+     "summary": "Ishan Kishan was named Player of the Match for his effort. He did not take the field during Sri Lanka's chase, with Prabhsimran Singh taking over the wicketkeeping duties. Kishan said he was feeling better after receiving treatment for his back following the match.",
+     "pubDate": "2026-12-25T08:17:00.000Z",
+     "link": "https://sports.yahoo.com/cricket/articles/had-put-treatment-hold-ishan-081700191.html"
     },
     {
-     "title": "Eagles vs. Texans, Christmas Eve, live updates: Birds booed as Houston takes early lead",
-     "summary": "Nick Sirianni and the Philadelphia Eagles are set to face the Houston Texans on Christmas Eve at Lincoln Financial Field. Follow along for updates.",
-     "pubDate": "2026-12-25T01:34:57.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/philadelphia-eagles-vs-houston-texans-001206580.html"
+     "title": "Harvey Elliott set to terminate nightmare Valencia loan as Liverpool midfielder faces uncertain future under Andoni Iraola",
+     "summary": "Harvey Elliott is reportedly ready to bring a premature end to his season-long loan at Valencia as he looks to reignite a career that has stalled in Spain. The 23-year-old midfielder has found opportunities hard to come by at the Mestalla, failing to break into the starting XI for a single league fixture so far this term.",
+     "pubDate": "2026-12-25T08:16:44.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/harvey-elliott-set-terminate-nightmare-081644482.html"
     },
     {
-     "title": "Limited practice for Bhayshul Tuten Thursday",
-     "summary": "Jacksonville Jaguars RB Bhayshul Tuten limited at Thursday's practice",
-     "pubDate": "2026-12-25T01:32:29.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/limited-practice-bhayshul-tuten-thursday-013229534.html"
-    },
-    {
-     "title": "Men's college basketball: WVU Tech drops game at Marshall",
-     "summary": "HUNTINGTON — Marshall handled business with a complete team victory over WVU Tech Wednesday evening, winning 105-60. The Herd never trailed in its final game before taking some time off for the holiday break. A 15-0 Herd run midway through the first half turned a six-point lead into a comfortable 21-point advantage for Coach Corny Jackson’s side. Marshall shot 53 percent for the game with six ...",
-     "pubDate": "2026-12-25T01:32:00.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/mens-college-basketball-wvu-tech-013200738.html"
+     "title": "Draper will not make injury comeback in Australia",
+     "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
+     "pubDate": "2026-12-25T08:15:59.000Z",
+     "link": "https://sports.yahoo.com/tennis/articles/draper-wont-injury-comeback-australia-184112367.html"
     }
    ]
   }
