@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:03:36.284Z",
+ "generatedAt": "2026-12-26T01:08:39.673Z",
  "feeds": [
   {
    "source": "ABC",
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Hundreds of flights cancelled as storm batters the East Coast",
-     "summary": "A powerful storm system brought heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
-     "pubDate": "2026-12-25T19:11:47.000Z",
-     "link": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+     "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+     "summary": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
+     "pubDate": "2026-12-25T21:23:10.000Z",
+     "link": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
     },
     {
      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
@@ -66,10 +66,22 @@
    ],
    "items": [
     {
-     "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-     "summary": "Holiday travelers in the central and eastern U.S. are bracing for a stormy Christmas Eve",
-     "pubDate": "2026-12-24T10:10:20.000Z",
-     "link": "https://abcnews.com/US/wireStory/christmas-eve-travelers-expect-heavy-rain-snow-eastern-139162547"
+     "title": "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
+     "summary": "A top FIFA executive’s wife who works for Visa Inc. has sued the Marriott hotel chain, saying it refused to return $100,000 in family heirlooms after claiming they were lost during renovations",
+     "pubDate": "2026-12-25T21:27:38.000Z",
+     "link": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
+    },
+    {
+     "title": "Trump says he likes John McEntee but questions his position on Iran",
+     "summary": "President Donald Trump says he likes potential GOP 2028 hopeful John McEntee but strongly disagrees with his former aide on Iran policy",
+     "pubDate": "2026-12-25T09:08:58.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-likes-john-mcentee-questions-potential-2028-gop-139176964"
+    },
+    {
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "summary": "President Donald Trump is questioning whether Russian sabotage was behind deadly blasts at an explosives plant in Serbia",
+     "pubDate": "2026-12-25T08:36:56.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-questions-suspected-russian-sabotage-serbia-blasts-139176773"
     },
     {
      "title": "Police officer shot responding to an emergency at a home in Davidson, North Carolina",
@@ -78,28 +90,16 @@
      "link": "https://abcnews.com/US/wireStory/police-officer-shot-responding-emergency-home-davidson-north-139173380"
     },
     {
-     "title": "New York Liberty general manager arrested on charge of taking Amazon driver's phone",
-     "summary": "Police say New York Liberty General Manager Jonathan Kolb has been arrested on charges that he snatched an Amazon driver’s phone after an argument over the delivery worker blocking his driveway in Brooklyn",
-     "pubDate": "2026-12-24T02:50:13.000Z",
-     "link": "https://abcnews.com/US/wireStory/new-york-liberty-general-manager-arrested-charge-taking-139157915"
-    },
-    {
      "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
      "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing",
      "pubDate": "2026-12-24T20:41:05.000Z",
      "link": "https://abcnews.com/US/wireStory/judge-rules-man-arrested-ice-seattle-tacoma-airport-139173139"
     },
     {
-     "title": "Amish bishop charged with pressuring woman to drop protective order",
-     "summary": "An Amish woman in Indiana has obtained a court order of protection against her husband after fleeing from him",
-     "pubDate": "2026-12-24T14:34:27.000Z",
-     "link": "https://abcnews.com/US/wireStory/amish-bishop-charged-pressuring-woman-drop-protective-order-139164140"
-    },
-    {
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "summary": "President Donald Trump is questioning whether Russian sabotage was behind deadly blasts at an explosives plant in Serbia",
-     "pubDate": "2026-12-25T08:36:56.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-questions-suspected-russian-sabotage-serbia-blasts-139176773"
+     "title": "Death toll from suicide bombing at funeral in northwestern Pakistan rises to 27, official says",
+     "summary": "Death toll from suicide bombing at funeral in northwestern Pakistan rises to 27, official says",
+     "pubDate": "2026-12-24T11:36:49.000Z",
+     "link": "https://abcnews.com/US/wireStory/death-toll-suicide-bombing-funeral-northwestern-pakistan-rises-139164049"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
+     "title": "Blockbusters help Hollywood to best box office year since 2019",
+     "summary": "Hollywood is enjoying a great Christmas. Since last weekend, two blockbuster films, \"Avengers: Doomsday\" and \"Dune: Part Three,\" have brought in an astounding $600 million. Carter Evans reports on the box office rebound.",
+     "pubDate": "2026-12-26T00:58:55.000Z",
+     "link": "https://www.cbsnews.com/video/blockbusters-help-hollywood-to-best-box-office-year-since-2019/"
+    },
+    {
+     "title": "\"60 Minutes\" reports on the human towers of Catalonia, Spain",
+     "summary": "This Sunday, \"60 Minutes\" reports on the soaring human towers of Catalonia, Spain, and the breakneck competition to create them.",
+     "pubDate": "2026-12-26T00:53:55.000Z",
+     "link": "https://www.cbsnews.com/video/60-minutes-reports-on-the-human-towers-of-catalonia-spain/"
+    },
+    {
+     "title": "Stolen semi-truck sends nearly two-dozen police vehicles on chase across Tennessee",
+     "summary": "A stolen big rig raced across multiple counties in Tennessee on Christmas Eve with nearly two dozen police vehicles in pursuit. Matt Gutman reports.",
+     "pubDate": "2026-12-26T00:51:06.000Z",
+     "link": "https://www.cbsnews.com/video/stolen-semi-truck-sends-nearly-two-dozen-police-vehicles-on-chase-across-tennessee/"
+    },
+    {
+     "title": "Holiday spending puts focus on all-time high U.S. credit card balances",
+     "summary": "Holiday shoppers spent at least 5% more this year over last year, according to Visa and Mastercard. That's with U.S. credit card balances already at an all-time high of nearly $1.3 trillion. Mark Strassmann reports.",
+     "pubDate": "2026-12-26T00:46:14.000Z",
+     "link": "https://www.cbsnews.com/video/holiday-spending-puts-focus-on-all-time-high-us-credit-card-balances/"
+    },
+    {
      "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
      "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-     "pubDate": "2026-12-25T20:43:16.000Z",
+     "pubDate": "2026-12-26T00:43:51.000Z",
      "link": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
     },
     {
-     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
-     "summary": "Another 12 people were injured at the event organized by a senator at the City Boy Movement secretariat in Calabar, Nigeria.",
-     "pubDate": "2026-12-25T19:51:08.000Z",
-     "link": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/"
-    },
-    {
-     "title": "King Charles says tech must not eclipse humanity, compassion",
-     "summary": "It was King Charles' fifth holiday address since ascending to the throne after his mother, Queen Elizabeth II, died in September 2022.",
-     "pubDate": "2026-12-25T16:40:49.000Z",
-     "link": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/"
-    },
-    {
-     "title": "Chevy Chase recovering from \"a small heart issue,\" wife says",
-     "summary": "Actor and comedian Chevy Chase is \"on the mend\" after \"a small heart issue,\" his wife said in a health update posted on his Instagram account.",
-     "pubDate": "2026-12-25T15:43:00.000Z",
-     "link": "https://www.cbsnews.com/news/chevy-chase-recovering-heart-health/"
-    },
-    {
-     "title": "Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore",
-     "summary": "An anonymous wealthy businessman took on the role of Secret Santa, bringing about $10,000 to give out in Baltimore. Steve Hartman goes on the road for this story.",
-     "pubDate": "2026-12-25T14:42:22.000Z",
-     "link": "https://www.cbsnews.com/video/secret-santa-delivers-nearly-10000-in-cash-to-strangers-in-baltimore/"
-    },
-    {
-     "title": "Giving bikes to kids in need",
-     "summary": "Texan John Carona recently set a new Guinness World Record, giving 1,000 bicycles away in an hour to children in need.",
-     "pubDate": "2026-12-25T14:26:29.000Z",
-     "link": "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/"
+     "title": "Trump marks Christmas with holiday greetings and political grievances",
+     "summary": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
+     "pubDate": "2026-12-26T00:40:51.000Z",
+     "link": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+     "title": "Luka Claus returns as Doncic surprises Lakers' arena staff with Christmas gift",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T17:05:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEVVaWgtcmd1SlpIRThGV1A3cHZFTEFCOVJoRXdYRl9PQU1Db0FfODduVElqc3NvdzBtbHhRRXc5N292QVFDd29fV2tVT1JOT2RsZGVVd1haMmFNeDJDNUxaRGJKNFZfTnVmR2JXOEVnS0tjQzhpTFpLc1RMc0tqcldnYkE5WEdjLWxLYTdQQzNJb1o1MFprZlZjeXBrOHNU?oc=5"
+     "pubDate": "2026-12-25T22:19:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORk1QVjd0dUFFeHVfM1Y1WTl4MUMwb3M3dWkzdlU2RWFNaTV1Q1ZWaGJnSHVhUHdOSmVSRG54Z2cwV2ZvUTRja1Y5TmVyOTNTZnBmQThRdUlyRTJRenVMb3dldjJkLUVRX0MtTVdHWDdJekdVcHNtYzEwMi1JN0trY1k3QktnVVVwSk1uTw?oc=5"
     },
     {
-     "title": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+     "title": "Sources: Trent to sign with Blazers after release from Bucks",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T19:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelhhdzhWSEM4Z1ZNSERWU3N3WU1ZZHFKeW0wUUZDMU50QzYzVV9lLXdLSl9veVpOT0pIX3V0UTloQS1zZzNkWDd2ajZrWjhDT2RaOWdWY1htWXhsaWQ2SHZkN1h3REFiWTlQMEZmT3l0dTlpV1BHYkhNd2RkenY1X3BpT0xLVEY4aE96dA?oc=5"
+     "pubDate": "2026-12-25T21:34:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWVgyUkVQWURiTWJFU3dWYVRpb2gtS2llT01jbTdLYWhuSFBURXRNNGRQMnFfU1hJVlhHY2tHVGRlYkFQbk1CbnZwdDdrMmlsbXdobUF5bTNTaWRWOG9zZy1UOHVzQ1Jncm00c1ZKZkVJQTR2Q3kyZmtZUm1RS1g0Q2x3VlQtbC1faUpNREZn?oc=5"
     },
     {
-     "title": "'Back to the drawing board': Jake Paul vows to return after Cedric Doumbé loss",
+     "title": "Bears 21-19 Packers (Dec 25, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T15:49:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGNfSHQ4c3VDbUNmcnJEb1dWUFpvSWJxX3lfd0JBcGtyWnpHTWMwU0N1RVpMVmVfb3J1RU1pNVJaSUhBSVFjUGZhQUJtcmVmcWhSV3o4bXpMTVVSc1Zua2FRZHlpYmlyb0tPSWJMTktsTHhlWndteDJQZXNuVFZnM3RxaTdaNTQ?oc=5"
+     "pubDate": "2026-12-25T21:45:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WZDVyWUJ0MlJTUVlYWDVLbktDZGhlTXNMT1Z4MlYtWGFiNmxiVGU4b0hJWVR5cXZHTWNJazI5WnNfRXpvc3k1Qm51dlNlUE53Q2xVVDY4QXdKN1U?oc=5"
     },
     {
-     "title": "Cardinals RB Jeremiyah Love to play, will be on play count vs. Saints",
+     "title": "Celtics 131-85 Heat (Dec 25, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T19:42:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRHlqbTFDX0FGQ1M0YnhkTlk1UkpWY0p0ZEtLU2RWYnRKR1c2VzdqaGxjMmNiampJdE81REozQUk1cTF3SEtWR3JqV1ZLdnpJcGw3RWpYWmFwQU9QZUNUOE5WS1J1X3NvUjMzdWZxM3VDZy1kSGxNTDlqY3RFU01JYWxDenk3dEl5S1lfbWpCYnUyZw?oc=5"
+     "pubDate": "2026-12-25T22:32:03.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvVENSeUJON29FZ3pkZEIzVlJXZjQ5U1dNQ3VpeVdkV3lWNWszTkZzdUxNS1g4TzZXc0pDcmVPQXIwSkJtUFFTVklZQVdIY0d0SjFkVGtSeDVuX2c?oc=5"
     },
     {
-     "title": "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
+     "title": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T12:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWV9ZRUdKVkV4VXF1WTZvT3pMYmx0QmRUUTVYUFRHNmF0aGNLc0dMOTEzZDgwMENKRDNGSlBSLXVreDRtX0QtRWlpSkg0Q3NVZUd2WEtiOXR3Z1hMSEhkazVZUXB4Q3VZLWwxSno3M2lHd2ZqVkZOSmZfZU5zUHlURTdNMDZJd0JySEhNWUhTVmxOS1FNQ2tPZkZxUlloZw?oc=5"
+     "pubDate": "2026-12-25T23:37:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWVFeGFCMTNFcUtuc2k5RGxKY1pmaGtIb3JjMi11aGxSRHMwbDRxa2VnWFktRlF3bDRJR25NRXNOWXBYQnBTellkME12UGZZc01FSzdRdWVGWDFNT3FINXMxb1RBUGx2M2tqT2sxU0tXeTEwM3AtRnZndkdOV0RZblpSamtiQlcyRG05REZHMUtQUF9iZlVSNjFsYnpnQQ?oc=5"
     },
     {
-     "title": "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
+     "title": "Spurs 93-91 Knicks (Dec 25, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T19:46:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXFjMzlhSFZtTF9TYkVPM3ljS1FEbEVtakZ5NDl3V1hoNmNxRFFfS3FiZHVlSlhUcjd6Z0M0eWFyYkI4TWpMcUhTSXFrSWp3bVpubUFhczRBNVpCemQxVUJDbFlmQmRzWDhzSms0RS1WT09LZlZYYlM3Ykx6am5wMXpiSHpNUW1pRTc5dDhnRHdGY3hVQ1JPM2plcUY1VlU?oc=5"
+     "pubDate": "2026-12-25T20:18:21.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNVk9YbnpuOW1LcVBETzJOLWRrcFJGUFdNVWFwSXBxc2oyM1Nielc1WG9SYzZoVEFLT1gwaGJYa3dqMUZXS1FtSGhkTVIwV3pGZXU5RGZ1YnNzTTg?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
-     "summary": "King Charles III urged forgiveness in his Christmas message as Prince Harry and Meghan Markle spent the holiday in California, apart from the royals.",
-     "pubDate": "2026-12-25T20:11:33.000Z",
-     "link": "https://www.foxnews.com/entertainment/king-charles-iii-urges-forgiveness-christmas-speech-divided-royal-family-spends-holidays"
+     "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
+     "summary": "Darian Ozan faces a murder charge after a woman was fatally shot on Christmas morning on Grand Parkway East, the Montgomery County Sheriff's Office says.",
+     "pubDate": "2026-12-26T00:37:26.000Z",
+     "link": "https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning"
     },
     {
-     "title": "BetMGM Christmas Day Odds Flash: Get the Best Odds All Day on NFL and NBA + $1500 Bonus With Code FOXNEWS",
-     "summary": "BetMGM's Christmas Day odds for every NFL and NBA game, plus First Bet Cover up to $1,500 with bonus code FOXNEWS.",
-     "pubDate": "2026-12-25T19:47:38.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/betmgm-christmas-day-odds-flash-get-best-odds-all-day-nfl-nba-1500-bonus-code-foxnews"
+     "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+     "summary": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays.",
+     "pubDate": "2026-12-25T23:22:46.000Z",
+     "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
     },
     {
-     "title": "Betr Promo Code FOXNEWS Rewards New Users With a 50% Deposit Match up to $100 + a Mystery Free Entry",
-     "summary": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for Seahawks vs Rams on Christmas night.",
-     "pubDate": "2026-12-25T19:44:08.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-rewards-new-users-50-deposit-match-up-100-mystery-free-entry"
+     "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+     "summary": "The Caribbean nation is withdrawing its diplomats from Havana and downgrading more than 50 years of ties with Cuba amid mounting U.S. military tensions.",
+     "pubDate": "2026-12-25T23:15:50.000Z",
+     "link": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount"
     },
     {
-     "title": "BetMGM Bonus Code FOXNEWS Covers Your Seahawks vs Rams Bet up to $1500 to Celebrate Christmas Day",
-     "summary": "BetMGM bonus code FOXNEWS covers new users' first Seahawks vs Rams bet up to $1,500 on Christmas night at Lumen Field on FOX.",
-     "pubDate": "2026-12-25T19:36:35.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-seahawks-vs-rams-bet-up-1500-celebrate-christmas-day"
+     "title": "Bears star gets carted off after Packers defender pulls leg late, social media erupts: 'Some dirty s—'",
+     "summary": "Kyle Monangai's knee injury after a late hit from Green Bay Packers linebacker Zaire Franklin was called dirty by Chicago Bears players and fans alike.",
+     "pubDate": "2026-12-25T23:00:21.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/bears-star-carted-off-packers-defender-pulls-leg-late-social-media-erupts-dirty"
     },
     {
-     "title": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash Available for New Users Betting on Bills-Broncos on C",
-     "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for Bills vs Broncos on Christmas Day.",
-     "pubDate": "2026-12-25T19:30:07.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-available-new-users-betting-bills-broncos-c"
+     "title": "Boston Celtics dominate Miami Heat in Christmas Day showdown between Eastern Conference's two best teams",
+     "summary": "The Boston Celtics drained 21 threes to tie a Christmas Day record, with Jayson Tatum scoring 30 points as Miami Heat fell 131-85 in the East showdown.",
+     "pubDate": "2026-12-25T22:41:58.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/boston-celtics-dominate-miami-heat-christmas-day-showdown-eastern-conference-two-best-teams"
     },
     {
-     "title": "BetMGM Bonus Code FOXNEWS: Claim $1500 in First Bet Cover for the Bills-Broncos Christmas Day Game",
-     "summary": "BetMGM bonus code FOXNEWS unlocks First Bet Cover up to $1,500 for Bills vs Broncos on Christmas Day at Empower Field at Mile High on Netflix.",
-     "pubDate": "2026-12-25T19:20:45.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-bills-broncos-christmas-day-game"
+     "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
+     "summary": "A disputed roughing the punter call and fumble ruling fueled the Chicago Bears' Christmas Day win, and Green Bay Packers coach Matt LaFleur had questions.",
+     "pubDate": "2026-12-25T22:21:14.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome"
     }
    ]
   },
@@ -275,14 +275,26 @@
    ],
    "items": [
     {
+     "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
+     "summary": "Darian Ozan faces a murder charge after a woman was fatally shot on Christmas morning on Grand Parkway East, the Montgomery County Sheriff's Office says.",
+     "pubDate": "2026-12-26T00:37:26.000Z",
+     "link": "https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning"
+    },
+    {
+     "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
+     "summary": "Judge Tiffany M. Cartwright ruled ICE violated Ricardo Larrondo Mendoza's rights after his viral Seattle airport arrest, citing his pending asylum claim.",
+     "pubDate": "2026-12-25T21:33:25.000Z",
+     "link": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest"
+    },
+    {
      "title": "Storms force hundreds of US flight cancellations, nearly 1,900 delays on Christmas Day",
-     "summary": "More than 360 flights across the United States were canceled on Christmas morning, per FlightAware, as storms brought snow, winds and power outages.",
+     "summary": "More than 360 flights across the United States were canceled on Christmas morning, according to FlightAware, as storms brought snow, winds and power outages.",
      "pubDate": "2026-12-25T18:59:08.000Z",
      "link": "https://www.foxnews.com/us/storms-force-hundreds-us-flight-cancellations-nearly-1900-delays-christmas-day"
     },
     {
-     "title": "West Virginia man arrested after stealing semi-truck in Tennessee and overturning pickup, police say",
-     "summary": "Shannon Cline, 33, of West Virginia, allegedly led the Tennessee Highway Patrol on a 90 mph semi-truck chase across four counties before his arrest.",
+     "title": "West Virginia man arrested after stealing semitruck in Tennessee and flipping pickup, police say",
+     "summary": "Shannon Cline, 33, of West Virginia, allegedly led the Tennessee Highway Patrol on a 90 mph semitruck chase across four counties before his arrest.",
      "pubDate": "2026-12-25T18:01:42.000Z",
      "link": "https://www.foxnews.com/us/west-virginia-man-arrested-stealing-semi-truck-tennessee-overturning-pickup-police-say"
     },
@@ -297,18 +309,6 @@
      "summary": "The Pentagon's 2026 UAP files show FBI agents tracking a silent black triangle and orange orbs near a sensitive U.S. security site, yet mysteries remain.",
      "pubDate": "2026-12-25T12:00:18.000Z",
      "link": "https://www.foxnews.com/us/pentagons-biggest-2026-ufo-file-releases-silent-black-triangles-glowing-orbs"
-    },
-    {
-     "title": "MICHAEL RUIZ: JonBenét Ramsey’s ‘Santa Bill’ was an ‘interesting suspect,’ investigator says",
-     "summary": "Alex Baber says Bill McReynolds, the Ramseys' \"Santa Claus,\" initially intrigued him as a suspect in JonBenét Ramsey's murder, but DNA ruled him out.",
-     "pubDate": "2026-12-25T11:00:15.000Z",
-     "link": "https://www.foxnews.com/us/michael-ruiz-jonbenet-ramsey-santa-bill-interesting-suspect-investigator-says"
-    },
-    {
-     "title": "Savannah Guthrie marks Christmas with 'Bring her home' plea as Nancy Guthrie remains missing",
-     "summary": "Savannah Guthrie shared a Christmas Eve tribute to missing mother Nancy Guthrie, writing \"Bring her home,\" as the Arizona abduction case nears 11 months.",
-     "pubDate": "2026-12-25T00:48:18.000Z",
-     "link": "https://www.foxnews.com/us/savannah-guthrie-marks-christmas-bring-her-home-plea-nancy-guthrie-remains-missing"
     }
    ]
   },
@@ -332,34 +332,34 @@
      "link": "https://www.today.com/video/airlines-play-catch-up-after-christmas-eve-flight-chaos-275885637708"
     },
     {
+     "title": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
+     "summary": "After a 48 hour respite from the war, Russia took just moments to launch a new assault on Kyiv. NBC News’ Raf Sanchez reports.",
+     "pubDate": "2026-12-25T23:50:18.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692"
+    },
+    {
+     "title": "New law on Epstein files sparks fight between Democrats and DOJ",
+     "summary": "Rep. Robert Garcia accused the Trump administration of a “cover-up” after the Justice Department failed to provide requested documents on Jeffrey Epstein.",
+     "pubDate": "2026-12-25T19:59:01.000Z",
+     "link": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414"
+    },
+    {
      "title": "Trump posts Christmas message focused on crime, immigration and midterm elections",
      "summary": "In a lengthy post pinned atop his Truth Social account, Trump maintained Republicans would not have suffered such heavy midterm losses if he had been on the ballot.",
      "pubDate": "2026-12-25T18:31:56.000Z",
      "link": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410"
     },
     {
-     "title": "Get a Close-Up Look at Royal Christmas Traditions",
-     "summary": "The royal family is celebrating Christmas with time-honored traditions that are now being embraced by William and Kate’s children. NBC’s Daniele Hamamdjian reports for TODAY on the long-standing customs that have been passed down through generations.",
-     "pubDate": "2026-12-25T12:46:25.000Z",
-     "link": "https://www.today.com/video/how-the-royal-family-marks-christmas-with-cherished-traditions-275885637560"
+     "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
+     "summary": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
+     "pubDate": "2026-12-25T20:06:18.000Z",
+     "link": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999"
     },
     {
      "title": "There’s good news tonight: Amazon delivery driver hides Christmas gift",
      "summary": "In a now viral video, a delivery driver in Massachusetts made sure one girl’s Christmas wish came true. NBC News’ Steve Patterson reports.",
      "pubDate": "2026-12-25T00:10:40.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/there-s-good-news-tonight-amazon-delivery-driver-hides-christmas-gift-275872837965"
-    },
-    {
-     "title": "Great Americans: A conversation with iconic singer Darlene Love",
-     "summary": "NBC News’ Tom Llamas sits down with singer Darlene Love to talk about her journey in music, and the iconic Christmas song that’s come to define her career.",
-     "pubDate": "2026-12-19T00:07:05.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/great-americans-a-conversation-with-iconic-singer-darlene-love-275556933731"
-    },
-    {
-     "title": "Jolly and jacked: The protein-maxxing craze comes for holiday treats",
-     "summary": "Even Santa might be counting his macros this year.",
-     "pubDate": "2026-12-23T11:00:00.000Z",
-     "link": "https://www.nbcnews.com/pop-culture/lifestyle/protein-maxxing-craze-holiday-treats-rcna615261"
     }
    ]
   },
@@ -377,10 +377,16 @@
    ],
    "items": [
     {
-     "title": "340 flights canceled and thousands without power as storms stretch into Christmas Day",
-     "summary": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas morning, dumping heavy snow in western New York and leaving thousands of people without power.",
+     "title": "More than 400 flights canceled and thousands without power as storms stretch into Christmas Day",
+     "summary": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas Day, dumping heavy snow in western New York and leaving thousands of people without power.",
      "pubDate": "2026-12-25T16:06:25.000Z",
      "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400"
+    },
+    {
+     "title": "New York family killed in car crash while driving wrongly accused son home from jail",
+     "summary": "A Brooklyn man cleared of rape charges was killed in a car crash along with his parents and one of his brothers Wednesday night as they headed home from the jail where he had been held, according to authorities.",
+     "pubDate": "2026-12-25T21:47:18.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413"
     },
     {
      "title": "‘Tripledemic’ fears with Flu, COVID, RSV cases",
@@ -405,12 +411,6 @@
      "summary": "Prosecutors say there was no evidence of alcohol, drugs or illegal fireworks after a birthday party for eighth graders spilled into the street. A judge agreed to dismiss the charges. NBC News legal affairs reporter Gary Grumbach reports.",
      "pubDate": "2026-12-24T01:50:44.000Z",
      "link": "https://www.nbcnews.com/video/virginia-prosecutors-drop-charges-against-parents-after-teen-birthday-chaos-275821125879"
-    },
-    {
-     "title": "Fitness trainers swear by weighted vests — here are the best ones",
-     "summary": "Do weighted vests really work? Here's why trainers swear by working out with ones from Omorpho, TRX, Go Ruck and more.",
-     "pubDate": "2025-04-28T15:43:36.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/best-weighted-vests-rcna203108"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+     "title": "Luka Claus returns as Doncic surprises Lakers' arena staff with Christmas gift",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T17:05:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEVVaWgtcmd1SlpIRThGV1A3cHZFTEFCOVJoRXdYRl9PQU1Db0FfODduVElqc3NvdzBtbHhRRXc5N292QVFDd29fV2tVT1JOT2RsZGVVd1haMmFNeDJDNUxaRGJKNFZfTnVmR2JXOEVnS0tjQzhpTFpLc1RMc0tqcldnYkE5WEdjLWxLYTdQQzNJb1o1MFprZlZjeXBrOHNU?oc=5"
+     "pubDate": "2026-12-25T22:19:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORk1QVjd0dUFFeHVfM1Y1WTl4MUMwb3M3dWkzdlU2RWFNaTV1Q1ZWaGJnSHVhUHdOSmVSRG54Z2cwV2ZvUTRja1Y5TmVyOTNTZnBmQThRdUlyRTJRenVMb3dldjJkLUVRX0MtTVdHWDdJekdVcHNtYzEwMi1JN0trY1k3QktnVVVwSk1uTw?oc=5"
     },
     {
-     "title": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+     "title": "Sources: Trent to sign with Blazers after release from Bucks",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T19:03:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelhhdzhWSEM4Z1ZNSERWU3N3WU1ZZHFKeW0wUUZDMU50QzYzVV9lLXdLSl9veVpOT0pIX3V0UTloQS1zZzNkWDd2ajZrWjhDT2RaOWdWY1htWXhsaWQ2SHZkN1h3REFiWTlQMEZmT3l0dTlpV1BHYkhNd2RkenY1X3BpT0xLVEY4aE96dA?oc=5"
+     "pubDate": "2026-12-25T21:34:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWVgyUkVQWURiTWJFU3dWYVRpb2gtS2llT01jbTdLYWhuSFBURXRNNGRQMnFfU1hJVlhHY2tHVGRlYkFQbk1CbnZwdDdrMmlsbXdobUF5bTNTaWRWOG9zZy1UOHVzQ1Jncm00c1ZKZkVJQTR2Q3kyZmtZUm1RS1g0Q2x3VlQtbC1faUpNREZn?oc=5"
     },
     {
-     "title": "'Back to the drawing board': Jake Paul vows to return after Cedric Doumbé loss",
+     "title": "Bears 21-19 Packers (Dec 25, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T15:49:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGNfSHQ4c3VDbUNmcnJEb1dWUFpvSWJxX3lfd0JBcGtyWnpHTWMwU0N1RVpMVmVfb3J1RU1pNVJaSUhBSVFjUGZhQUJtcmVmcWhSV3o4bXpMTVVSc1Zua2FRZHlpYmlyb0tPSWJMTktsTHhlWndteDJQZXNuVFZnM3RxaTdaNTQ?oc=5"
+     "pubDate": "2026-12-25T21:45:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WZDVyWUJ0MlJTUVlYWDVLbktDZGhlTXNMT1Z4MlYtWGFiNmxiVGU4b0hJWVR5cXZHTWNJazI5WnNfRXpvc3k1Qm51dlNlUE53Q2xVVDY4QXdKN1U?oc=5"
     },
     {
-     "title": "Cardinals RB Jeremiyah Love to play, will be on play count vs. Saints",
+     "title": "Celtics 131-85 Heat (Dec 25, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T19:42:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRHlqbTFDX0FGQ1M0YnhkTlk1UkpWY0p0ZEtLU2RWYnRKR1c2VzdqaGxjMmNiampJdE81REozQUk1cTF3SEtWR3JqV1ZLdnpJcGw3RWpYWmFwQU9QZUNUOE5WS1J1X3NvUjMzdWZxM3VDZy1kSGxNTDlqY3RFU01JYWxDenk3dEl5S1lfbWpCYnUyZw?oc=5"
+     "pubDate": "2026-12-25T22:32:03.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvVENSeUJON29FZ3pkZEIzVlJXZjQ5U1dNQ3VpeVdkV3lWNWszTkZzdUxNS1g4TzZXc0pDcmVPQXIwSkJtUFFTVklZQVdIY0d0SjFkVGtSeDVuX2c?oc=5"
     },
     {
-     "title": "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
+     "title": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T12:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWV9ZRUdKVkV4VXF1WTZvT3pMYmx0QmRUUTVYUFRHNmF0aGNLc0dMOTEzZDgwMENKRDNGSlBSLXVreDRtX0QtRWlpSkg0Q3NVZUd2WEtiOXR3Z1hMSEhkazVZUXB4Q3VZLWwxSno3M2lHd2ZqVkZOSmZfZU5zUHlURTdNMDZJd0JySEhNWUhTVmxOS1FNQ2tPZkZxUlloZw?oc=5"
+     "pubDate": "2026-12-25T23:37:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWVFeGFCMTNFcUtuc2k5RGxKY1pmaGtIb3JjMi11aGxSRHMwbDRxa2VnWFktRlF3bDRJR25NRXNOWXBYQnBTellkME12UGZZc01FSzdRdWVGWDFNT3FINXMxb1RBUGx2M2tqT2sxU0tXeTEwM3AtRnZndkdOV0RZblpSamtiQlcyRG05REZHMUtQUF9iZlVSNjFsYnpnQQ?oc=5"
     },
     {
-     "title": "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
+     "title": "Spurs 93-91 Knicks (Dec 25, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-25T19:46:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXFjMzlhSFZtTF9TYkVPM3ljS1FEbEVtakZ5NDl3V1hoNmNxRFFfS3FiZHVlSlhUcjd6Z0M0eWFyYkI4TWpMcUhTSXFrSWp3bVpubUFhczRBNVpCemQxVUJDbFlmQmRzWDhzSms0RS1WT09LZlZYYlM3Ykx6am5wMXpiSHpNUW1pRTc5dDhnRHdGY3hVQ1JPM2plcUY1VlU?oc=5"
+     "pubDate": "2026-12-25T20:18:21.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNVk9YbnpuOW1LcVBETzJOLWRrcFJGUFdNVWFwSXBxc2oyM1Nielc1WG9SYzZoVEFLT1gwaGJYa3dqMUZXS1FtSGhkTVIwV3pGZXU5RGZ1YnNzTTg?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Kyle Monangai injured when Zaire Franklin twists his leg after the play was over",
-     "summary": "The Bears were furious at the Packers' linebacker after the play.",
-     "pubDate": "2026-12-25T21:00:40.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-monangai-injured-when-zaire-franklin-twists-his-leg-after-the-play-was-over"
+     "title": "Bills come through late, beat Broncos 24-20",
+     "summary": "The Broncos' run of success in one-score games came to an end on Christmas.",
+     "pubDate": "2026-12-26T00:54:36.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20"
     },
     {
-     "title": "Bears convert two more fourth downs, score another touchdown to lead 21-10",
-     "summary": "The Bears are now 4-for-4 on fourth downs today against the Packers.",
-     "pubDate": "2026-12-25T20:32:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-convert-two-more-fourth-downs-score-another-touchdown-to-lead-21-10"
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+     "summary": "The Bills' last-minute win over the Broncos put Buffalo in a commanding position to earn the No. 1 seed in the AFC.",
+     "pubDate": "2026-12-26T00:51:41.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
     },
     {
-     "title": "Jeremiyah Love will play for the Cardinals on Sunday",
-     "summary": "When the Cardinals activated running back Jeremiyah Love from injured reserve on Thursday, they did not commit to playing him in Sunday's game against the Saints.",
-     "pubDate": "2026-12-25T20:31:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-will-play-for-the-cardinals-on-sunday"
+     "title": "Broncos take 17-10 lead on Pat Bryant touchdown catch",
+     "summary": "A questionable pass interference call set up the first Denver TD of the day.",
+     "pubDate": "2026-12-26T00:07:41.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-take-17-10-lead-on-pat-bryant-touchdown-catch"
     },
     {
-     "title": "Mike Green ruled out, Kyle Hamilton listed as questionable for Ravens",
-     "summary": "The Ravens are banged up on defense heading into Sunday's game against the Browns.",
-     "pubDate": "2026-12-25T20:23:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-green-ruled-out-kyle-hamilton-listed-as-questionable-for-ravens"
+     "title": "Myles Garrett is active for Rams-Seahawks on Christmas",
+     "summary": "Rams edge rusher Myles Garrett is officially active for the final Christmas Day matchup between Los Angeles and Seattle.",
+     "pubDate": "2026-12-26T00:05:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Kyle Monangai injured when Zaire Franklin twists his leg after the play was over",
-     "summary": "The Bears were furious at the Packers' linebacker after the play.",
-     "pubDate": "2026-12-25T21:00:40.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-monangai-injured-when-zaire-franklin-twists-his-leg-after-the-play-was-over"
+     "title": "Bills come through late, beat Broncos 24-20",
+     "summary": "The Broncos' run of success in one-score games came to an end on Christmas.",
+     "pubDate": "2026-12-26T00:54:36.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20"
     },
     {
-     "title": "Bears convert two more fourth downs, score another touchdown to lead 21-10",
-     "summary": "The Bears are now 4-for-4 on fourth downs today against the Packers.",
-     "pubDate": "2026-12-25T20:32:59.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-convert-two-more-fourth-downs-score-another-touchdown-to-lead-21-10"
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+     "summary": "The Bills' last-minute win over the Broncos put Buffalo in a commanding position to earn the No. 1 seed in the AFC.",
+     "pubDate": "2026-12-26T00:51:41.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
     },
     {
-     "title": "Jeremiyah Love will play for the Cardinals on Sunday",
-     "summary": "When the Cardinals activated running back Jeremiyah Love from injured reserve on Thursday, they did not commit to playing him in Sunday's game against the Saints.",
-     "pubDate": "2026-12-25T20:31:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-will-play-for-the-cardinals-on-sunday"
+     "title": "Broncos take 17-10 lead on Pat Bryant touchdown catch",
+     "summary": "A questionable pass interference call set up the first Denver TD of the day.",
+     "pubDate": "2026-12-26T00:07:41.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-take-17-10-lead-on-pat-bryant-touchdown-catch"
     },
     {
-     "title": "Mike Green ruled out, Kyle Hamilton listed as questionable for Ravens",
-     "summary": "The Ravens are banged up on defense heading into Sunday's game against the Browns.",
-     "pubDate": "2026-12-25T20:23:39.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-green-ruled-out-kyle-hamilton-listed-as-questionable-for-ravens"
+     "title": "Myles Garrett is active for Rams-Seahawks on Christmas",
+     "summary": "Rams edge rusher Myles Garrett is officially active for the final Christmas Day matchup between Los Angeles and Seattle.",
+     "pubDate": "2026-12-26T00:05:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Fanatics Sportsbook Promo Code YAHOO26: Start With Bills at Broncos to Get Up To $1,000 In Bonuses",
-     "summary": "Use the Fanatics Sportsbook promo code YAHOO26 to earn up to $1,000 in FanCash over 10 days, with a Broncos bet as one qualifying wager.",
-     "pubDate": "2026-12-25T21:00:00.000Z",
-     "link": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-start-with-bills-at-broncos-to-get-up-to-1000-in-bonuses-210000900.html"
+     "title": "Everything you need to know ahead of the 2027 World Junior Championship",
+     "summary": "International hockey is back. Here’s what you need to know.",
+     "pubDate": "2026-12-26T00:59:56.000Z",
+     "link": "https://sports.yahoo.com/olympics/articles/everything-know-ahead-2027-world-005956665.html"
     },
     {
-     "title": "Sixers vs. Lakers live updates, injury news, where to watch: LeBron James heads back to L.A., Luka Dončić to miss Christmas showdown",
-     "summary": "LeBron James is headed back to LA for a Christmas Day showdown with his former team.",
-     "pubDate": "2026-12-25T21:00:00.000Z",
-     "link": "https://sports.yahoo.com/nba/live/sixers-vs-lakers-live-updates-injury-news-highlights-christmas-210000663.html"
+     "title": "Sophie Cunningham has a fair question about the WNBA commissioner search",
+     "summary": "Sophie Cunningham asked why every name on a reported list of WNBA commissioner candidates belonged to a woman. “You’re telling me there’s not one man who has the credentials and can relate to players?” she asked on No Hesitation. Cunningham welcomed the opportunity for the women under consideration and pointed to the male coaches who had earned […] The post Sophie Cunningham has a fair question a…",
+     "pubDate": "2026-12-26T00:57:28.000Z",
+     "link": "https://sports.yahoo.com/wnba/articles/sophie-cunningham-fair-wnba-commissioner-005728108.html"
     },
     {
-     "title": "Kyle Monangai injury update: Latest on Bears RB after dirty Christmas tackle",
-     "summary": "Chicago Bears running back Kyle Monangai suffered a leg injury after a dirty tackle against the Green Bay Packers.",
-     "pubDate": "2026-12-25T20:55:54.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/kyle-monangai-injury-latest-bears-205554587.html"
+     "title": "Sherdog’s 2026 Upset of the Year",
+     "summary": "Just when you think you have the sport figured out, an upset forces you to reconsider everything.",
+     "pubDate": "2026-12-26T00:57:12.000Z",
+     "link": "https://sports.yahoo.com/mma/articles/sherdog-2026-upset-005712751.html"
     },
     {
-     "title": "Ravens rule out sack leader Mike Green, list Nate Wiggins as doubtful",
-     "summary": "The Ravens ruled out sack leader Mike Green, listed Nate Wiggins as doubtful and designated Kyle Hamilton as questionable against Cleveland",
-     "pubDate": "2026-12-25T20:55:19.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/ravens-rule-sack-leader-mike-205519663.html"
+     "title": "Lakers Star Luka Dončić Surprises 1,700 Arena Employees with $100 Christmas Bonuses",
+     "summary": "“I know being here today means time away from your family, and I want you to know how much I appreciate it,” Dončić told staff members",
+     "pubDate": "2026-12-26T00:56:21.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/lakers-star-luka-don-surprises-005621062.html"
     },
     {
-     "title": "Malik Willis Injury Revelation Shifts Dolphins Offseason Debate",
-     "summary": "A new revelation about Malik Willis' core injury changes how fans view his 2026 season, even if the team still needs a new quarterback.",
-     "pubDate": "2026-12-25T20:55:00.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/malik-willis-injury-revelation-shifts-205500237.html"
+     "title": "7-foot-6 Tacko Fall hilariously overtowers Kevin Hart in viral 76ers-Lakers photo",
+     "summary": "7-foot-6 Tacko Fall linked up with 5-foot-5 Kevin Hart in a hilarious photo at the 76ers' NBA Christmas game.",
+     "pubDate": "2026-12-26T00:56:07.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/7-foot-6-tacko-fall-005607651.html"
     },
     {
-     "title": "Cardinals reveal Jeremiyah Love update, offer troubling news on Reiman",
-     "summary": "The Arizona Cardinals activated Jeremiyah Love off injured reserve on Dec. 24. Here is his status for Week 16.",
-     "pubDate": "2026-12-25T20:54:36.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/cardinals-reveal-jeremiyah-love-offer-205436297.html"
+     "title": "LeBron James gets revenge as Sixers beat Lakers on Christmas",
+     "summary": "Dave McMenamin: The Luka-less Lakers lose on Christmas Day in LeBron James' return, with Philadelphia taking the 126-104 win. LeBron James 24 pts, 12",
+     "pubDate": "2026-12-26T00:55:30.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/lebron-james-gets-revenge-sixers-005530916.html"
     }
    ]
   }
