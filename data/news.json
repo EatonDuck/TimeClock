@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T07:14:58.837Z",
+ "generatedAt": "2026-12-26T14:14:39.315Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "US warship spotted headed for Cuba",
-     "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-     "pubDate": "2026-12-26T04:23:55.000Z",
-     "link": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+     "title": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
+     "summary": "Russia launched ballistic missiles and 73 drones at Ukraine overnight, killing at least two people and injuring 20 others, Ukrainian authorities said.",
+     "pubDate": "2026-12-26T13:47:41.000Z",
+     "link": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,28 +27,28 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
-     "summary": "Nobody has ever done family time on Christmas quite like LeBron and Bronny James did",
-     "pubDate": "2026-12-26T03:15:31.000Z",
-     "link": "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173"
+     "title": "US warship spotted headed for Cuba",
+     "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+     "pubDate": "2026-12-26T04:23:55.000Z",
+     "link": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
     },
     {
-     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "summary": "A stampede in southern Nigeria has killed at least 19 people",
-     "pubDate": "2026-12-25T16:11:06.000Z",
-     "link": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452"
+     "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+     "summary": "Congo's Ebola outbreak has claimed over 7,000 lives",
+     "pubDate": "2026-12-26T12:10:38.000Z",
+     "link": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347"
+    },
+    {
+     "title": "WATCH: \"Frozen\" sculptures come to life in ice",
+     "summary": "Inside China's Harbin Ice and Snow World.",
+     "pubDate": "2026-12-25T17:32:09.000Z",
+     "link": "https://abcnews.com/video/139180814/"
     },
     {
      "title": "WATCH: Deck the screens: What to watch this Christmas weekend",
      "summary": "Chris Connelly provides recommendations for the best movies to get cozy with your loved ones this Christmas weekend.",
      "pubDate": "2026-12-25T16:02:59.000Z",
      "link": "https://abcnews.com/video/139178858/"
-    },
-    {
-     "title": "WATCH: The stories that made us smile this holiday season",
-     "summary": "ABC News' Danny New looks back at some of his favorite holiday stories from this season.",
-     "pubDate": "2026-12-25T16:03:14.000Z",
-     "link": "https://abcnews.com/video/139178671/"
     }
    ]
   },
@@ -66,16 +66,22 @@
    ],
    "items": [
     {
+     "title": "In the cold dark after Christmas, runners will honor 38 Dakota men executed in 1862",
+     "summary": "Dozens of runners are honoring the 38 Dakota men hanged in Mankato, Minnesota, in the largest single-day mass execution in U.S. history",
+     "pubDate": "2026-12-26T12:21:50.000Z",
+     "link": "https://abcnews.com/US/wireStory/cold-dark-after-christmas-runners-honor-38-dakota-139184649"
+    },
+    {
+     "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
+     "summary": "South Korean President Lee Jae Myung said Saturday the country has begun preparations to build its first nuclear-powered submarine, but acknowledged that the key issue of securing nuclear fuel from the United States remains unresolved",
+     "pubDate": "2026-12-26T12:21:53.000Z",
+     "link": "https://abcnews.com/US/wireStory/south-korean-president-nuclear-submarine-plan-advancing-us-139184446"
+    },
+    {
      "title": "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
      "summary": "A top FIFA executive’s wife who works for Visa Inc. has sued the Marriott hotel chain, saying it refused to return $100,000 in family heirlooms after claiming they were lost during renovations",
      "pubDate": "2026-12-25T21:27:38.000Z",
      "link": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
-    },
-    {
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "summary": "President Donald Trump is questioning whether Russian sabotage was behind deadly blasts at an explosives plant in Serbia",
-     "pubDate": "2026-12-25T08:36:56.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-questions-suspected-russian-sabotage-serbia-blasts-139176773"
     },
     {
      "title": "Trump says he likes John McEntee but questions his position on Iran",
@@ -84,22 +90,16 @@
      "link": "https://abcnews.com/US/wireStory/trump-likes-john-mcentee-questions-potential-2028-gop-139176964"
     },
     {
-     "title": "Arizona to host a rapid-response sterile fly facility for fight flesh-eating screwworm",
-     "summary": "Arizona will be home to the nation's second facility for dispersing sterile flies to combat the New World screwworm outbreak",
-     "pubDate": "2026-12-23T21:03:31.000Z",
-     "link": "https://abcnews.com/US/wireStory/arizona-host-rapid-response-sterile-fly-facility-fight-139154039"
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "summary": "President Donald Trump is questioning whether Russian sabotage was behind deadly blasts at an explosives plant in Serbia",
+     "pubDate": "2026-12-25T08:36:56.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-questions-suspected-russian-sabotage-serbia-blasts-139176773"
     },
     {
-     "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-     "summary": "Holiday travelers in the central and eastern U.S. are bracing for a stormy Christmas Eve",
-     "pubDate": "2026-12-24T10:10:20.000Z",
-     "link": "https://abcnews.com/US/wireStory/christmas-eve-travelers-expect-heavy-rain-snow-eastern-139162547"
-    },
-    {
-     "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
-     "summary": "Authorities say a warehouse under construction in Texas has collapsed, killing three people and injuring three others",
-     "pubDate": "2026-12-24T06:58:14.000Z",
-     "link": "https://abcnews.com/US/wireStory/3-killed-3-injured-texas-after-warehouse-construction-139156888"
+     "title": "Police officer shot responding to an emergency at a home in Davidson, North Carolina",
+     "summary": "Authorities say a police officer responding to a report of shots fired at a home in Davidson, North Carolina, was shot but is doing well after being taken to a hospital",
+     "pubDate": "2026-12-24T21:01:11.000Z",
+     "link": "https://abcnews.com/US/wireStory/police-officer-shot-responding-emergency-home-davidson-north-139173380"
     }
    ]
   },
@@ -117,6 +117,24 @@
    ],
    "items": [
     {
+     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+     "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+     "pubDate": "2026-12-26T13:24:09.000Z",
+     "link": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+    },
+    {
+     "title": "Dad's holiday season disrupted after \"relatively uncommon\" diagnosis",
+     "summary": "Tyler Beck thought his physical was routine. Then his doctor said he had signs of multiple myeloma and needed more tests.",
+     "pubDate": "2026-12-26T13:00:17.000Z",
+     "link": "https://www.cbsnews.com/news/texas-multiple-myeloma-cancer-diagnosis-treatment/"
+    },
+    {
+     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+     "summary": "The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol.",
+     "pubDate": "2026-12-26T10:49:23.000Z",
+     "link": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
+    },
+    {
      "title": "Ukrainian mother determined to keep holiday spirit despite war",
      "summary": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.",
      "pubDate": "2026-12-26T05:15:20.000Z",
@@ -129,37 +147,19 @@
      "link": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
     },
     {
-     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-     "pubDate": "2026-12-26T01:29:00.000Z",
-     "link": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
-    },
-    {
      "title": "Neighborhood brought together by child's wave celebrates Christmas",
      "summary": "Last summer, Steve Hartman told the story of a North Carolina boy who brought his community together by waving and saying hi. This week, they celebrated Christmas. Hartman goes \"On the Road\" for an update.",
      "pubDate": "2026-12-26T01:04:46.000Z",
      "link": "https://www.cbsnews.com/video/neighborhood-brought-together-by-childs-wave-celebrates-christmas/"
-    },
-    {
-     "title": "Blockbusters help Hollywood to best box office year since 2019",
-     "summary": "Hollywood is enjoying a great Christmas. Since last weekend, two blockbuster films, \"Avengers: Doomsday\" and \"Dune: Part Three,\" have brought in an astounding $600 million. Carter Evans reports on the box office rebound.",
-     "pubDate": "2026-12-26T00:58:55.000Z",
-     "link": "https://www.cbsnews.com/video/blockbusters-help-hollywood-to-best-box-office-year-since-2019/"
-    },
-    {
-     "title": "\"60 Minutes\" reports on the human towers of Catalonia, Spain",
-     "summary": "This Sunday, \"60 Minutes\" reports on the soaring human towers of Catalonia, Spain, and the breakneck competition to create them.",
-     "pubDate": "2026-12-26T00:53:55.000Z",
-     "link": "https://www.cbsnews.com/video/60-minutes-reports-on-the-human-towers-of-catalonia-spain/"
     }
    ]
   },
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": false,
-   "via": "failed",
-   "count": 0,
+   "ok": true,
+   "via": "google-news",
+   "count": 6,
    "tried": [
     {
      "url": "https://www.espn.com/espn/rss/news",
@@ -168,11 +168,47 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": false,
-     "error": "HTTP 503"
+     "ok": true
     }
    ],
-   "items": []
+   "items": [
+    {
+     "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T11:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeEFyWEpaQ2tBX2J4elB3Rm5OMzdaVkFKS050WXpUemlmOEUwSW1qSDNFc2FBd1NxdGpFeHZkbWlHZTB3YWlDbkpwWkZYU2pWUVJ0WllzMFE4cVFkUlV4dVlwX2tyQ1NRdEhvQ2FiQmNoOTViMXBad0gxSjRWalJPMTdZeVJhZWN6NmhJcTNDdXVPbnpQcENyMUZSVEpVOWRrXzhvXw?oc=5"
+    },
+    {
+     "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T06:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnhTN1ZQUWdTSHVXWmNobWlwbld1bmNsV0N2YXl1MnA4S3dYNnp5bFZFVGFfcERDRi1ZQlBfUTJrTFhDZDdfRm9VTm9IdWRSb25FaWhRcnlqVE5mYTJsYThvOFBtZVEteGpHSHo3NHFGZlpWUUM1VUVkbEJYdDZOT2ZIU1hwcUM4SjJkdmpIOHM4YjgyWVJjb1BxZWM?oc=5"
+    },
+    {
+     "title": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzVCMk91WUFsRXVZR0RJdmZQYTBGcm1lTGNCUXZGaDY3R2lhb0E0cVZtcHE0UDB3T2hvdWhJVjhTbUlRWWc0cHAzNXN1aEhmUDNmVFZnM0ZyRmpQQnJMMDh6TjNHZkttakJNUTdOOE1sY0xOc3k4QWl1NlltWU50Q0JEZk9tUXRvMTd4UF9tWUhOVzg0cGxnRW1JcnpYa1FhOWI3Tk9IS3lEb0ZvTjNQZDJB?oc=5"
+    },
+    {
+     "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T11:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd2xZbG01R1VMYWVjMnU0Z2Y4WDExdzhURWJOakV5MlVmY29VMHpTYUlUaEtYUGpjVVBabGtlR3FfRWQtMzJYQ2UwV3QyN054YTE4QXpSTTZqaS1ZT21iYzFsU242aHlBTEJXTk1HdVE0X3pXNTVrSlI1cFkzSmNqNXVOMkxFX2xISWxlel9BYV9tUEZkaEZVM081U19XckcxS0dubXhDaw?oc=5"
+    },
+    {
+     "title": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T05:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYmdSNjBOa1FBTjRIc2g1UGcwdG0tMUNWZGlEVUh6ZloxWVBxZzVTSXVLb2ZoS0hWaGhwZndpdVkwdU5MTVpDRmN2Ui1zUG5yaFU3OHJleUdHdjRlR2xXRVVER29kYTZENVcxdXdCbUx4VnVZbDNFMzdlOHhMMFhsV1kzOVBOOU9KSEhMeHdEaWgwNEVtZnB4TXdsT1VPSUU?oc=5"
+    },
+    {
+     "title": "Nakobe Dean on the state of the Raiders' defense, his health in 2026",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb0owZW9UTHR3WWV2MldqcDVlS01RelU1SzZwVXVZNkhhTDBLZ1FsZDRJaGNteUtEcDFnNjlIYUZjMmdZZkZxcDFDM0xwV1RyQmFFaDQ4SUg5Qmw5OG1YdWROUlpaNF93U3pCdlpCZmxuem1iUllyVlp4M0VDcXRGMGFkVnQyTVFXRDNQNTRTNE1OT0k?oc=5"
+    }
+   ]
   },
   {
    "source": "FOX",
@@ -188,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Seahawks put themselves on verge of playoff spot by beating division rival Rams",
-     "summary": "Sam Darnold hit Jaxon Smith-Njigba for a fourth-quarter Seattle Seahawks touchdown after a gutsy Rams 4th-and-1 gamble by Matt Stafford backfired.",
-     "pubDate": "2026-12-26T04:39:19.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/seahawks-verge-playoff-spot-beating-division-rival-rams"
+     "title": "Pamela Smart’s lawyer says one choice left her in prison for life – while teens are all free in murder case",
+     "summary": "Pamela Smart's lawyer Mark Sisti says she's serving life without parole for the 1990 murder of Gregory Smart simply because she refused a plea deal.",
+     "pubDate": "2026-12-26T14:00:23.000Z",
+     "link": "https://www.foxnews.com/us/pamela-smart-lawyer-says-one-choice-left-her-prison-life-while-teens-all-free-murder-case"
     },
     {
-     "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
-     "summary": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter Kim Ju Ae, as state media touted a \"level of civilized life.\"",
-     "pubDate": "2026-12-26T04:11:58.000Z",
-     "link": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border"
+     "title": "Why America needs the Sentinel ICBM to counter China's nuclear buildup",
+     "summary": "The Air Force's Sentinel ICBM just cleared a major hurdle. As China races toward 1,500 nuclear warheads, America can't afford to let Democrats in Congress slow it down.",
+     "pubDate": "2026-12-26T14:00:20.000Z",
+     "link": "https://www.foxnews.com/opinion/sentinel-icbm-green-light-china-races-expand-nuclear-arsenal"
     },
     {
-     "title": "Bills quarterback Josh Allen does something out of character and reveals his NFL coach of the year endorsement",
-     "summary": "Josh Allen says Joe Brady needs to be in the coach of the year conversation after the Bills' 24-20 comeback win over the Broncos in Denver on Friday.",
-     "pubDate": "2026-12-26T03:10:07.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/bills-quarterback-josh-allen-reveals-nfl-coach-year-endorsement"
+     "title": "Timberwolves' Jaden McDaniels shocks arena with his choices in 'This or That' Christmas movie game",
+     "summary": "Jaden McDaniels stunned the Minnesota Timberwolves crowd with his Christmas movie picks, as \"Elf\" fell to \"The Polar Express\" in a shocking upset.",
+     "pubDate": "2026-12-26T13:39:44.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/timberwolves-jaden-mcdaniels-shocks-arena-choices-this-or-that-christmas-movie-game"
     },
     {
-     "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
-     "summary": "Police say a Virginia doctor was shot and beaten with a small sledgehammer outside Reston Hospital before fighting back and tackling his alleged attacker.",
-     "pubDate": "2026-12-26T02:59:16.000Z",
-     "link": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police"
+     "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+     "summary": "The USS Hershel \"Woody\" Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears.",
+     "pubDate": "2026-12-26T13:32:25.000Z",
+     "link": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
     },
     {
-     "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
-     "summary": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push \"performative political theatre.\"",
-     "pubDate": "2026-12-26T02:42:18.000Z",
-     "link": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
+     "title": "Packers' Zaire Franklin says he and his family received threats after leg twist injury of Bears' Kyle Monangai",
+     "summary": "Zaire Franklin says his family received threats after the Green Bay Packers linebacker's tackle left Chicago Bears running back Kyle Monangai injured.",
+     "pubDate": "2026-12-26T13:25:15.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/zaire-franklin-family-received-threats-kyle-monangai-leg-twist-injury"
     },
     {
-     "title": "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
-     "summary": "John Rocker and Jose Canseco traded barbs on X Christmas Day, and the AI bot Grok didn't hesitate to pick a winner in their cage fight question.",
-     "pubDate": "2026-12-26T02:07:32.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/social-media-celebrates-christmas-watching-ex-big-leaguers-jose-canseco-john-rocker-beefing-x"
+     "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+     "summary": "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.",
+     "pubDate": "2026-12-26T13:06:43.000Z",
+     "link": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
     }
    ]
   },
@@ -239,40 +275,40 @@
    ],
    "items": [
     {
-     "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
-     "summary": "Police say a Virginia doctor was shot and beaten with a small sledgehammer outside Reston Hospital before fighting back and tackling his alleged attacker.",
-     "pubDate": "2026-12-26T02:59:16.000Z",
-     "link": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police"
+     "title": "Pamela Smart’s lawyer says one choice left her in prison for life – while teens are all free in murder case",
+     "summary": "Pamela Smart's lawyer Mark Sisti says she's serving life without parole for the 1990 murder of Gregory Smart simply because she refused a plea deal.",
+     "pubDate": "2026-12-26T14:00:23.000Z",
+     "link": "https://www.foxnews.com/us/pamela-smart-lawyer-says-one-choice-left-her-prison-life-while-teens-all-free-murder-case"
     },
     {
-     "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
-     "summary": "Darian Ozan faces a murder charge after a woman was fatally shot on Christmas morning on Grand Parkway East, the Montgomery County Sheriff's Office says.",
-     "pubDate": "2026-12-26T00:37:26.000Z",
-     "link": "https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning"
+     "title": "Armed squatter removal pro fights charges after alleged home raid with swords, guns and battering ram",
+     "summary": "ASAP Squatter Removal founder James Jacobs faces felony burglary, assault and false imprisonment charges after his crew allegedly raided a San Bruno home.",
+     "pubDate": "2026-12-26T13:00:31.000Z",
+     "link": "https://www.foxnews.com/us/armed-squatter-removal-pro-fights-charges-alleged-home-raid-swords-guns-battering-ram"
     },
     {
-     "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
-     "summary": "Judge Tiffany M. Cartwright ruled ICE violated Ricardo Larrondo Mendoza's rights after his viral Seattle airport arrest, citing his pending asylum claim.",
-     "pubDate": "2026-12-25T21:33:25.000Z",
-     "link": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest"
+     "title": "Bigfoot researchers split over federal files that leave trail of questions in hunt for answers",
+     "summary": "Matt Moneymaker says the U.S. Forest Service's three Bigfoot files reveal how little the government has documented, from Oregon tracks to Montana reports.",
+     "pubDate": "2026-12-26T12:00:31.000Z",
+     "link": "https://www.foxnews.com/us/bigfoot-researchers-split-federal-files-leave-trail-questions-hunt-answers"
     },
     {
-     "title": "Storms force hundreds of US flight cancellations, nearly 1,900 delays on Christmas Day",
-     "summary": "More than 360 flights across the United States were canceled on Christmas morning, according to FlightAware, as storms brought snow, winds and power outages.",
-     "pubDate": "2026-12-25T18:59:08.000Z",
-     "link": "https://www.foxnews.com/us/storms-force-hundreds-us-flight-cancellations-nearly-1900-delays-christmas-day"
+     "title": "MICHAEL RUIZ: Inside the seven hours that turned JonBenet Ramsey's disappearance into a mystery",
+     "summary": "John Ramsey found JonBenet Ramsey in the basement more than seven hours after Patsy Ramsey's 911 call reporting a kidnapping at their Boulder home.",
+     "pubDate": "2026-12-26T11:00:32.000Z",
+     "link": "https://www.foxnews.com/us/michael-ruiz-inside-seven-hours-turned-jonbenet-ramsey-disappearance-mystery"
     },
     {
-     "title": "West Virginia man arrested after stealing semitruck in Tennessee and flipping pickup, police say",
-     "summary": "Shannon Cline, 33, of West Virginia, allegedly led the Tennessee Highway Patrol on a 90 mph semitruck chase across four counties before his arrest.",
-     "pubDate": "2026-12-25T18:01:42.000Z",
-     "link": "https://www.foxnews.com/us/west-virginia-man-arrested-stealing-semi-truck-tennessee-overturning-pickup-police-say"
+     "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
+     "summary": "Shawnelliott Caldwell, 5, was found dead in the water off Navy Pier Court hours after vanishing from his Staten Island home on Christmas Day, police said.",
+     "pubDate": "2026-12-26T09:09:54.000Z",
+     "link": "https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say"
     },
     {
-     "title": "Christmas porch pirate suspect arrested; Florida police recover more than 70 packages in time for holiday",
-     "summary": "St. Cloud, Florida police tracked Andy Joseph Ponce by drone in a porch piracy case involving around 70 packages, and the chief says the \"real Grinch\" got caught.",
-     "pubDate": "2026-12-25T13:07:55.000Z",
-     "link": "https://www.foxnews.com/us/christmas-porch-pirate-suspect-arrested-florida-police-recover-70-packages-holiday"
+     "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+     "summary": "A deported migrant faces a warrant in the fatal Spring, Texas hit-and-run that killed a father of four, and his wife and daughter face charges.",
+     "pubDate": "2026-12-26T07:30:24.000Z",
+     "link": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
     }
    ]
   },
@@ -342,7 +378,7 @@
    "items": [
     {
      "title": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
-     "summary": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas Day, dumping heavy snow in western New York and leaving thousands of people without power.",
+     "summary": "A strengthening coastal storm is set to bring “a myriad of hazards” to the Mid-Atlantic and Northeast later in the weekend and into next week, the National Weather Service warned Saturday.",
      "pubDate": "2026-12-25T16:06:25.000Z",
      "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400"
     },
@@ -383,9 +419,9 @@
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": false,
-   "via": "failed",
-   "count": 0,
+   "ok": true,
+   "via": "google-news",
+   "count": 6,
    "tried": [
     {
      "url": "https://www.espn.com/espn/rss/news",
@@ -394,11 +430,47 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": false,
-     "error": "HTTP 503"
+     "ok": true
     }
    ],
-   "items": []
+   "items": [
+    {
+     "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T11:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeEFyWEpaQ2tBX2J4elB3Rm5OMzdaVkFKS050WXpUemlmOEUwSW1qSDNFc2FBd1NxdGpFeHZkbWlHZTB3YWlDbkpwWkZYU2pWUVJ0WllzMFE4cVFkUlV4dVlwX2tyQ1NRdEhvQ2FiQmNoOTViMXBad0gxSjRWalJPMTdZeVJhZWN6NmhJcTNDdXVPbnpQcENyMUZSVEpVOWRrXzhvXw?oc=5"
+    },
+    {
+     "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T06:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnhTN1ZQUWdTSHVXWmNobWlwbld1bmNsV0N2YXl1MnA4S3dYNnp5bFZFVGFfcERDRi1ZQlBfUTJrTFhDZDdfRm9VTm9IdWRSb25FaWhRcnlqVE5mYTJsYThvOFBtZVEteGpHSHo3NHFGZlpWUUM1VUVkbEJYdDZOT2ZIU1hwcUM4SjJkdmpIOHM4YjgyWVJjb1BxZWM?oc=5"
+    },
+    {
+     "title": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzVCMk91WUFsRXVZR0RJdmZQYTBGcm1lTGNCUXZGaDY3R2lhb0E0cVZtcHE0UDB3T2hvdWhJVjhTbUlRWWc0cHAzNXN1aEhmUDNmVFZnM0ZyRmpQQnJMMDh6TjNHZkttakJNUTdOOE1sY0xOc3k4QWl1NlltWU50Q0JEZk9tUXRvMTd4UF9tWUhOVzg0cGxnRW1JcnpYa1FhOWI3Tk9IS3lEb0ZvTjNQZDJB?oc=5"
+    },
+    {
+     "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T11:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd2xZbG01R1VMYWVjMnU0Z2Y4WDExdzhURWJOakV5MlVmY29VMHpTYUlUaEtYUGpjVVBabGtlR3FfRWQtMzJYQ2UwV3QyN054YTE4QXpSTTZqaS1ZT21iYzFsU242aHlBTEJXTk1HdVE0X3pXNTVrSlI1cFkzSmNqNXVOMkxFX2xISWxlel9BYV9tUEZkaEZVM081U19XckcxS0dubXhDaw?oc=5"
+    },
+    {
+     "title": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T05:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYmdSNjBOa1FBTjRIc2g1UGcwdG0tMUNWZGlEVUh6ZloxWVBxZzVTSXVLb2ZoS0hWaGhwZndpdVkwdU5MTVpDRmN2Ui1zUG5yaFU3OHJleUdHdjRlR2xXRVVER29kYTZENVcxdXdCbUx4VnVZbDNFMzdlOHhMMFhsV1kzOVBOOU9KSEhMeHdEaWgwNEVtZnB4TXdsT1VPSUU?oc=5"
+    },
+    {
+     "title": "Nakobe Dean on the state of the Raiders' defense, his health in 2026",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T11:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb0owZW9UTHR3WWV2MldqcDVlS01RelU1SzZwVXVZNkhhTDBLZ1FsZDRJaGNteUtEcDFnNjlIYUZjMmdZZkZxcDFDM0xwV1RyQmFFaDQ4SUg5Qmw5OG1YdWROUlpaNF93U3pCdlpCZmxuem1iUllyVlp4M0VDcXRGMGFkVnQyTVFXRDNQNTRTNE1OT0k?oc=5"
+    }
+   ]
   },
   {
    "source": "NBC SPORTS",
@@ -414,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Jaxon Smith-Njigba on huge Seattle Seahawks win over the Los Angeles Rams",
-     "summary": "Jaxon Smith-Njigba speaks to the press after another stellar performance, racking up 121 yards and a touchdown against the Los Angeles Rams.",
-     "pubDate": "2026-12-26T05:15:03.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/jaxon-smith-njigba-on-huge-seattle-seahawks-win-over-the-los-angeles-rams"
+     "title": "Caleb Williams breaks Aaron Rodgers' record for lowest interception percentage",
+     "summary": "There's a new all-time NFL record holder for the lowest interception percentage in league history: Bears quarterback Caleb Williams.",
+     "pubDate": "2026-12-26T13:49:47.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-breaks-aaron-rodgers-record-for-lowest-interception-percentage"
     },
     {
-     "title": "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night",
-     "summary": "Seattle all but extinguished Los Angeles' postseason hopes with a big victory on Friday. Smith-Njigba finished with 121 yards and a touchdown.",
-     "pubDate": "2026-12-26T04:27:27.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-goes-off-again-seahawks-beat-rams-20-13-on-christmas-night"
+     "title": "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards",
+     "summary": "Seahawks receiver Jaxon Smith-Njigba continues to have a great season.",
+     "pubDate": "2026-12-26T12:37:18.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-on-pace-for-a-record-1-965-receiving-yards"
     },
     {
-     "title": "Pat Bryant II on game-ending fumble: \"I can't let it haunt me\"",
-     "summary": "Broncos receiver Pat Bryant II had a strong performance on Friday, catching 10 passes for 131 yards and a touchdown.",
-     "pubDate": "2026-12-26T04:05:42.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-bryant-ii-on-game-ending-fumble-i-cant-let-it-haunt-me"
+     "title": "Photo shows Pat Bryant down by contact before getting back up and fumbling",
+     "summary": "The TV replays didn't show it, but a still photograph published after the game shows that Bryant's key fumble should not have counted.",
+     "pubDate": "2026-12-26T10:11:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/photo-shows-pat-bryant-down-by-contact-before-getting-back-up-and-fumbling"
     },
     {
-     "title": "Packers clinch last place in NFC North for the first time since 2005",
-     "summary": "The Packers could still finish the 2026 season with a playoff berth.",
-     "pubDate": "2026-12-26T03:43:50.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-clinch-last-place-in-nfc-north-for-the-first-time-since-2005"
+     "title": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
+     "summary": "McVay said the players were good enough to win on Christmas night, but he wasn't.",
+     "pubDate": "2026-12-26T09:17:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-rams-loss-is-on-me-no-excuse-for-the-fourth-down-quarterback-sneak-i-called"
     }
    ]
   },
@@ -453,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night",
-     "summary": "Seattle all but extinguished Los Angeles' postseason hopes with a big victory on Friday. Smith-Njigba finished with 121 yards and a touchdown.",
-     "pubDate": "2026-12-26T04:27:27.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-goes-off-again-seahawks-beat-rams-20-13-on-christmas-night"
+     "title": "Caleb Williams breaks Aaron Rodgers' record for lowest interception percentage",
+     "summary": "There's a new all-time NFL record holder for the lowest interception percentage in league history: Bears quarterback Caleb Williams.",
+     "pubDate": "2026-12-26T13:49:47.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-breaks-aaron-rodgers-record-for-lowest-interception-percentage"
     },
     {
-     "title": "Pat Bryant II on game-ending fumble: \"I can't let it haunt me\"",
-     "summary": "Broncos receiver Pat Bryant II had a strong performance on Friday, catching 10 passes for 131 yards and a touchdown.",
-     "pubDate": "2026-12-26T04:05:42.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-bryant-ii-on-game-ending-fumble-i-cant-let-it-haunt-me"
+     "title": "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards",
+     "summary": "Seahawks receiver Jaxon Smith-Njigba continues to have a great season.",
+     "pubDate": "2026-12-26T12:37:18.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-on-pace-for-a-record-1-965-receiving-yards"
     },
     {
-     "title": "Packers clinch last place in NFC North for the first time since 2005",
-     "summary": "The Packers could still finish the 2026 season with a playoff berth.",
-     "pubDate": "2026-12-26T03:43:50.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-clinch-last-place-in-nfc-north-for-the-first-time-since-2005"
+     "title": "Photo shows Pat Bryant down by contact before getting back up and fumbling",
+     "summary": "The TV replays didn't show it, but a still photograph published after the game shows that Bryant's key fumble should not have counted.",
+     "pubDate": "2026-12-26T10:11:03.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/photo-shows-pat-bryant-down-by-contact-before-getting-back-up-and-fumbling"
     },
     {
-     "title": "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead",
-     "summary": "Rams HC Sean McVay made a poor decision to sneak it with Matthew stafford deep in Rams territory and Los Angeles paid the price.",
-     "pubDate": "2026-12-26T03:40:31.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-rams-failed-qb-sneak-jaxon-smith-njigba-scores-to-give-seahawks-17-10-lead"
+     "title": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
+     "summary": "McVay said the players were good enough to win on Christmas night, but he wasn't.",
+     "pubDate": "2026-12-26T09:17:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-rams-loss-is-on-me-no-excuse-for-the-fourth-down-quarterback-sneak-i-called"
     }
    ]
   },
@@ -492,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "8 wickets! Maharashtra's Shraddha Pokharkar scripts cricket history with record-breaking spell",
-     "summary": "Former RCB pacer Shraddha Pokharkar made history by taking eight wickets for just nine runs in seven overs for Maharashtra against Odisha in the Senior Women's One-Day Trophy. Odisha were bowled out for 39. Meanwhile, RCB all-rounder Shreyanka Patil smashed 31 runs in one over, setting a new women's List A cricket record.",
-     "pubDate": "2026-12-26T07:08:00.000Z",
-     "link": "https://sports.yahoo.com/general/articles/8-wickets-maharashtras-shraddha-pokharkar-070800638.html"
+     "title": "Do Rams’players know their season is about over?",
+     "summary": "Rams have two games left, and some other NFL news",
+     "pubDate": "2026-12-26T14:06:54.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/rams-players-know-season-over-140654342.html"
     },
     {
-     "title": "🗞️ Front pages: Vinicius on alert, Diomande-Mou pact and ambitious Barça",
-     "summary": "The Christmas break has not slowed business behind the scenes. This Saturday, December 26, the papers hit the newsstands with Vinicius’ future up in the air, the inside story of Yan Diomande’s mov...",
-     "pubDate": "2026-12-26T07:08:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/front-pages-vinicius-alert-diomande-070800841.html"
+     "title": "'We made it clear' - Inter president Giuseppe Marotta reveals why Lautaro Martinez rejected 'respectful' Barcelona transfer approach",
+     "summary": "Inter president Giuseppe Marotta has opened up on the summer transfer saga that saw Barcelona aggressively pursue Lautaro Martinez. The Nerazzurri chief confirmed that while the Catalan giants were incredibly professional in their conduct, the Argentine forward had no intention of abandoning his post as club captain.",
+     "pubDate": "2026-12-26T14:06:44.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/made-clear-inter-president-giuseppe-140644832.html"
     },
     {
-     "title": "AJ Barner scores another rushing touchdown in Week 16",
-     "summary": "AJ Barner continued to convert in short-yardage on Christmas night, plowing into the end zone for a fifth time in 2026 in a Week 16 win over the Rams.",
-     "pubDate": "2026-12-26T07:06:45.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/aj-barner-scores-another-rushing-070645270.html"
+     "title": "11 stats from Bills' remarkable Christmas win: Denver streak snapped, Joe Brady on a heater",
+     "summary": "The Bills snapped Denver's NFL-record streak, matched the franchise wins mark and put Joe Brady in rare company with a Christmas Day thriller.",
+     "pubDate": "2026-12-26T14:05:48.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/11-stats-bills-remarkable-christmas-140548049.html"
     },
     {
-     "title": "Texas high schools are getting new sports arenas inside their classrooms",
-     "summary": "Students in one Texas district will soon have a convincing excuse for spending more time playing video games.",
-     "pubDate": "2026-12-26T07:06:00.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/texas-high-schools-getting-sports-070600998.html"
+     "title": "Report – Inter & Napoli Go Head-to-Head for Rising Serie A Star",
+     "summary": "Inter and Napoli are set to fight for Monza striker Gustavo Varela, who could leave the Brianteo in January. According to Gazzetta dello Sport, both clubs are keen to sign one of the most prolific Ser...",
+     "pubDate": "2026-12-26T14:05:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/report-inter-napoli-head-head-140500297.html"
     },
     {
-     "title": "Oklahoma City takes road win streak into matchup with Houston",
-     "summary": "Oklahoma City Thunder (17-14, ninth in the Western Conference) vs. Houston Rockets (22-8, third in the Western Conference)Houston; Sunday, 3:30 p.",
-     "pubDate": "2026-12-26T07:02:45.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/oklahoma-city-takes-road-win-070245668.html"
+     "title": "The Daily Mania: Saturday",
+     "summary": "Your daily source for off topic chatter with the MMA Mania faithful.",
+     "pubDate": "2026-12-26T14:05:00.000Z",
+     "link": "https://sports.yahoo.com/general/articles/daily-mania-saturday-140500338.html"
     },
     {
-     "title": "Jaxon Smith-Njigba continues NFL record push with 121 yards in Week 16",
-     "summary": "Jaxon Smith-Njigba continued his quest to break Calvin Johnson's single-season receiving mark in Week 16, posting 121 yards and a score.",
-     "pubDate": "2026-12-26T07:01:39.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-continues-nfl-070139561.html"
+     "title": "Post-Snap Reads: Seahawks, 12s shackle the Rams in last home game of 2026",
+     "summary": "The formula from here on out is simple: win.",
+     "pubDate": "2026-12-26T14:04:05.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/post-snap-reads-seahawks-12s-140405317.html"
     }
    ]
   }
