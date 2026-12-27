@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:55:20.470Z",
+ "generatedAt": "2026-12-27T23:26:36.643Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t controlled",
      "summary": "Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of \"This Week,\" AI: The Promise & the Peril.",
-     "pubDate": "2026-12-27T10:15:12.000Z",
+     "pubDate": "2026-12-27T21:38:36.000Z",
      "link": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111"
     },
     {
@@ -29,7 +29,7 @@
     {
      "title": "US Navy warship spotted near Cuba",
      "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-     "pubDate": "2026-12-27T17:02:31.000Z",
+     "pubDate": "2026-12-27T20:33:41.000Z",
      "link": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
     },
     {
@@ -117,6 +117,30 @@
    ],
    "items": [
     {
+     "title": "Spacewalkers free jammed coolant line, proceed with pump swap out",
+     "summary": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
+     "pubDate": "2026-12-27T23:25:25.000Z",
+     "link": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
+    },
+    {
+     "title": "Potential nor'easter could cause another holiday travel headache",
+     "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+     "pubDate": "2026-12-27T22:59:34.000Z",
+     "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+    },
+    {
+     "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
+     "summary": "The bill, known as the Export Controls Modernization Act, aims to stem the flow of advanced chips to China and other countries, while improving oversight of the chips.",
+     "pubDate": "2026-12-27T22:43:01.000Z",
+     "link": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+    },
+    {
+     "title": "At least 21 dead in stampede ahead of French rapper's concert",
+     "summary": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
+     "pubDate": "2026-12-27T20:43:18.000Z",
+     "link": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
+    },
+    {
      "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
      "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, CBS News political correspondents join Margaret Brennan.",
      "pubDate": "2026-12-27T19:46:44.000Z",
@@ -127,30 +151,6 @@
      "summary": "Nancy Cordes, Weijia Jiang, Caitlin Huey-Burns, Nikole Killion and Jan Crawford join \"Face the Nation with Margaret Brennan\" to discuss the biggest stories of 2026 and what's ahead in 2027. Editor's note: This segment was filmed on Dec. 17, 2026.",
      "pubDate": "2026-12-27T18:24:01.000Z",
      "link": "https://www.cbsnews.com/video/cbs-news-correspondents-share-the-biggest-stories-of-2026-and-whats-ahead-for-2027/"
-    },
-    {
-     "title": "CBS News national security experts on the current state of the AI threat",
-     "summary": "CBS News national security contributors Chris Krebs and Samantha Vinograd join our top national security correspondents, Nicole Sganga and Olivia Gazis, to discuss tech and AI as we look ahead to 2027. Editor's note: This segment was filmed on Dec. 17, 2026.",
-     "pubDate": "2026-12-27T18:23:11.000Z",
-     "link": "https://www.cbsnews.com/video/cbs-news-national-security-experts-on-the-current-state-of-the-ai-threat/"
-    },
-    {
-     "title": "U.S. lawmakers warn Trump against military action in Cuba",
-     "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
-     "pubDate": "2026-12-27T17:52:46.000Z",
-     "link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
-    },
-    {
-     "title": "Spacewalkers free jammed coolant line, proceed with pump swap out",
-     "summary": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
-     "pubDate": "2026-12-27T16:41:50.000Z",
-     "link": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
-    },
-    {
-     "title": "This week on \"Sunday Morning\" (Dec. 27)",
-     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "pubDate": "2026-12-27T16:31:22.000Z",
-     "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Pirates ace Paul Skenes, Livvy Dunne announce engagement with joint Instagram post",
+     "title": "Patriots' Williams defends rep after hit on Smith: 'I don't play this game dirty'",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T18:51:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHg1SlV3azZ0TGRvc3R1N2xGQi15eGlsc1FhTFpYOER4ZlZyM2kxQXFBSmNsUHpuQmZDMDhZc051YnZUUHhGaEFPbVJ0akxDNk9xMzZONU9iTHNpbmx5dE5YLTV0dDd1LWVYSWxPRlF3alhGOFl0cE9jNV9ZeUFZU0tKSXNQUQ?oc=5"
+     "pubDate": "2026-12-27T22:53:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOERyY0x2aWgtTzVLQUlqYXBWWjZUdlBEZjRFRHRCLUdDQ0Z1SU5wRk9SclNXc01fRnVUeG15cTFzZWtTczRSM0VkYnZOVkxETWpyckZBWWhqX0k0dFNSYkwzalg2UWVFaklqaHQxT1c2d2hoZWc4eTBCeW5veC02cVlvWE4tUkRLWHJnOG0xeWNJbTl6aFJtdFEtQ3p2dw?oc=5"
     },
     {
-     "title": "Marcus Rashford scores for Man United for the first time in more than 2 years",
+     "title": "Jets 34-0 Patriots (Dec 27, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T17:56:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaVNpQVBWa3MxRWlBTzI3cVE1c0Fjd0FvakJpTTFUMmpHSjUxZTBITDBKMnFHTlBOejFBcFlxbFdIQmg5XzREbHQ0RDBmNFJRaExkd3FmMWVEalkwZUplZEtET1RvYXpSSTZRYWMzd3BjRnBsUVJVVFk0YS02RWtWM21RWmNDdEJRX1RrMHZ0YnpteXl0MTU4YjR0VEJxdw?oc=5"
+     "pubDate": "2026-12-27T21:30:31.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdGlLLUtHSjVJQ0tLY0IwdU1wd2hReWZuSGZTR2doT3NSTFNrMUxzR0dtYmt2YlVrNU5KOFd1SDJmRm1oWVRFU2FvaUZuVnpfYUU0TkJ3SHhKQm8?oc=5"
     },
     {
-     "title": "Source: Bengals DE Shemar Stewart week-to-week with knee injury",
+     "title": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T18:43:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0o5TW9DUzJ1UmtVd09kUnlTRk5QNnlCQXBTQ3hWOW4xUHBTOVY4Q2tMMXRHaG5jUVczQmhfN1Z5VnNKOFc3QkhWeENhcl9NYnJvTndGc3FTdWgySWQ3cG9QQThkRGoyYklFX043RXBMcTJjekhoclpvVl9lbDlJQlZtcmowdmc3azc2UUlHd3ZJVWV1Tlhr?oc=5"
+     "pubDate": "2026-12-27T19:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1lmMTQ4RlJRWW9FS0RGOHFieWJ5RTBwaVh0MmhVQ1lNRnViMDkwdmxIeEVqZndqeTdPYTh1VWF4cHB4ZEFQeXJ6MmV1N3dMYWR6SkpnOE92OWIwRmtJV3ZnME9UV3FoYXhXWU5Dbm8tT0NTdHdyN084amM2bUNPUnBlbzF4ak5tdVB4WExyZ0puSk5icXNRbg?oc=5"
+    },
+    {
+     "title": "'Not on the table' for Rashford to leave amid Bayern links",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-27T20:31:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGFrWjVmNGYzZno0YzVyRUJGRm42RzFWNGh5Zm1mTW9oQm5oUEFQcUtaeGlWMnN5UXQ5UjJsWFFHSEFzU2NyMkQ0d0laTjZDaFl0eHprMWtwcUluUS1aUm1lY0VjTEZZZjYyVzlPS1A5Q2U3Rk9vLW4xYWozVHQ5dkl4QkVTYnZWNkVZeWs5MTRrY1F6eEdF?oc=5"
+    },
+    {
+     "title": "Canadiens' Dylan Larkin, Juraj Slafkovsky out indefinitely",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-27T19:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1FUZ0FUUFlxa2wwczNCZlBtY2tpR1FSamozYkNrb3VUcW53dzByMU9odkNzU1EyUjY3VDVZbWEtcmpWbEZYZWdwU05DZXFKRElaVHBkWkFGbmg5eUpCeUhvbnYxV3J5N3JvWlJkSHlKYzJFODExTjA5M2Yya0VLNXFLU1NsVWhTWkJTdmFrNTBhX2JNRmVkajE1NA?oc=5"
     },
     {
      "title": "Superdome crew repaints hashmarks before Saints' game after alignment error",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-27T18:11:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVHdjSHJfSmhCMHlEbVZ0RXh1dmdVQ191QUJ6ejBPZHZlY0d5Q1hRV3RyZi0taEJCRTExbUdLeTRSa3Z5YnJNVndHRDZuQXY4RFI0S3Uwd0VyZmlWeXMxeENyS1Q4eW9CcDlZcVZEdm1jVFNmbUdlMWNZMzliRmgwSFdyUWcxUVdnenBIM1RvRzI0XzhRakprbC1B?oc=5"
-    },
-    {
-     "title": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T18:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVlhcXdBTEJPYS1zbmpKMzNKSGRrTUlORklGR1lvRUlvbWhHN1FnLUhQNFRISjk2LUxKSWhHZWoyV1lIRGZZY0c1V1lIajl6ekgwQ0RHc1oxYTJHMUVMekhySlRhWS10cjg2Y2RWUXVrajM5OXh6dVV0TjI2ZmdSTTh4TTNsenJYVWs2Sk91M3loc1NBN2xOdzYyRQ?oc=5"
-    },
-    {
-     "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' for Coventry error",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T17:35:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa09QNzJoN1RsZEU1UW9uZUZnVHVwOWFadmxKMXpUQkRtamJ2NVVGb0kzemxvMlpmbHZya1gydkFSRnZmNDd0VWdlVU1GUDFvXzg2VXZxcndKRDB4SXJiY2djN1VnMmN2RW56OTAtYTZiQzJzTkRPRm9zanhzU3M2bTlmUm1qTGpRd093QWV3QTFLb3M?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "49ers vs Chiefs and Titans vs Raiders picks: The market changed the call on Kansas City",
-     "summary": "Sunday afternoon NFL picks: why we flipped to the Chiefs +2.5 against the 49ers, plus Titans-Raiders over, Titans +3 and a George Kittle TD.",
-     "pubDate": "2026-12-27T19:47:06.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/49ers-vs-chiefs-titans-vs-raiders-picks-market-changed-call-kansas-city"
+     "title": "Steelers, Patriots hold on to AFC wild-card spots despite putrid offensive performances in Week 16",
+     "summary": "The Steelers threw as many interceptions as the Patriots picked up first downs Sunday, and somehow neither team dropped a spot in the AFC playoff standings.",
+     "pubDate": "2026-12-27T23:17:52.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/steelers-patriots-hold-afc-wild-card-spots-despite-putrid-offensive-performances-week-16"
     },
     {
-     "title": "Best Sportsbook Promo Codes for NFL Week 16: $2000+ Available for Blockbuster Games Like Chiefs vs 49ers",
-     "summary": "The best sportsbook promo codes for NFL Week 16, with more than $2,000 in bonuses from BetMGM, Fanatics, FanDuel, bet365 and Betr for games like 49ers vs Chiefs.",
-     "pubDate": "2026-12-27T19:26:51.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/best-sportsbook-promo-codes-nfl-week-16-2000-available-blockbuster-games-like-chiefs-vs-49ers"
+     "title": "Florida teen accused of deadly Christmas attack on family after parents try to take away cellphone: report",
+     "summary": "Sienna Osorio allegedly stabbed her father to death and wounded her mother and 12-year-old sister after a Christmas Day fight over a cellphone in Florida.",
+     "pubDate": "2026-12-27T23:10:57.000Z",
+     "link": "https://www.foxnews.com/us/florida-teen-accused-deadly-christmas-attack-family-parents-try-take-away-cellphone-report"
     },
     {
-     "title": "Geno Smith leaves Jets game with left knee injury but not before he delivers choice words to Patriots linemen",
-     "summary": "Geno Smith's knee injury against the Patriots threatens a season with 19 touchdowns, 4 interceptions and a looming free agency for the Jets.",
-     "pubDate": "2026-12-27T19:22:32.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/geno-smith-leaves-jets-game-left-knee-injury-delivers-choice-words-patriots-linemen"
+     "title": "Lauren Boebert trades Congress for Cameo, reveals surprising passion she hopes to pursue for life",
+     "summary": "Lauren Boebert says she wants to volunteer as a doula for the rest of her life after resigning from Congress, though she is not yet certified for the role.",
+     "pubDate": "2026-12-27T22:45:02.000Z",
+     "link": "https://www.foxnews.com/media/lauren-boebert-trades-congress-cameo-reveals-surprising-passion-pursue-life"
     },
     {
-     "title": "Lone incoming GOP rep from Maine backs deporting Biden-era migrants — but draws line on legal workers",
-     "summary": "Maine Republican Congressman-elect Paul LePage says the state's tourism industry relies on seasonal foreign workers, urging permit holders be spared deportation.",
-     "pubDate": "2026-12-27T19:22:23.000Z",
-     "link": "https://www.foxnews.com/media/lone-incoming-gop-rep-maine-backs-deporting-biden-era-migrants-draws-line-legal-workers"
+     "title": "'Making the Band' star dead at 50",
+     "summary": "Denosh Bennett's husband, Greg Sieradzan, says the \"Making the Band\" star died peacefully at 50 after a six-year battle with cancer.",
+     "pubDate": "2026-12-27T22:41:22.000Z",
+     "link": "https://www.foxnews.com/entertainment/making-band-star-dead-50"
     },
     {
-     "title": "BetMGM Bonus Code FOXNEWS: Cover Your Chiefs vs 49ers Bet up to $1500",
-     "summary": "BetMGM bonus code FOXNEWS covers new users' first Chiefs vs 49ers bet up to $1,500 in Week 16 at Arrowhead Stadium on CBS.",
-     "pubDate": "2026-12-27T19:14:52.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-chiefs-vs-49ers-bet-up-1500"
+     "title": "Mike McCarthy, with 'Fire Mike' chants echoing at home, should ask Aaron Rodgers back to save Steelers season",
+     "summary": "Mike McCarthy benched Will Howard after four interceptions and Steelers failed to win for the third straight game amid \"Fire Mike\" chants at home.",
+     "pubDate": "2026-12-27T22:39:17.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/mike-mccarthy-fire-mike-chants-aaron-rodgers-save-steelers-season"
     },
     {
-     "title": "Ravens' Jacoby Brissett, Derrick Henry get shoelaces tangled together on handoff for rare teammate tackle",
-     "summary": "Jacoby Brissett and Derrick Henry got tangled up in a Baltimore Ravens moment vs Cleveland Browns as Henry's shoelace wrapped around Brissett's shoe.",
-     "pubDate": "2026-12-27T19:11:05.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/ravens-jacoby-brissett-derrick-henry-shoelaces-tangled-handoff-rare-teammate-tackle"
+     "title": "Battle of superyachts is turning luxury island into spectacle of excess",
+     "summary": "A record 226 superyachts converged on the French Caribbean island of St. Barts for New Year's Eve, per YachtBuyer, with Dragonfly docked in St. Thomas.",
+     "pubDate": "2026-12-27T22:26:42.000Z",
+     "link": "https://www.foxnews.com/travel/battle-superyachts-turning-luxury-island-spectacle-excess"
     }
    ]
   },
@@ -274,6 +274,12 @@
     }
    ],
    "items": [
+    {
+     "title": "Florida teen accused of deadly Christmas attack on family after parents try to take away cellphone: report",
+     "summary": "Sienna Osorio allegedly stabbed her father to death and wounded her mother and 12-year-old sister after a Christmas Day fight over a cellphone in Florida.",
+     "pubDate": "2026-12-27T23:10:57.000Z",
+     "link": "https://www.foxnews.com/us/florida-teen-accused-deadly-christmas-attack-family-parents-try-take-away-cellphone-report"
+    },
     {
      "title": "ASRA NOMANI: Wife of Islamic scholar says he 'tried to murder me' in chilling court docs",
      "summary": "Islamic scholar Javad Tauseef Hashmi was arrested for attempted murder after his wife alleged he forced pills down her throat, Fox News Digital reports.",
@@ -303,12 +309,6 @@
      "summary": "Darleen Allen, 86, faces a murder charge after DNA identified her husband Clyde A. Coppage's headless, handless body found on a New York road in 1970.",
      "pubDate": "2026-12-27T13:00:22.000Z",
      "link": "https://www.foxnews.com/us/florida-woman-arrested-56-years-after-husband-headless-body-found-rural-new-york-roadside"
-    },
-    {
-     "title": "WATCH: Smash-and-grabs caught on video show thieves' boldest store break-ins of 2026",
-     "summary": "Masked thieves stole $330,000 in designer handbags from a Tampa boutique, per the Hillsborough County Sheriff's Office, in a wild 2026 smash-and-grab.",
-     "pubDate": "2026-12-27T12:00:57.000Z",
-     "link": "https://www.foxnews.com/us/watch-smash-and-grabs-caught-video-show-thieves-boldest-store-break-ins-2026"
     }
    ]
   },
@@ -326,13 +326,25 @@
    ],
    "items": [
     {
+     "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+     "summary": "President Donald Trump said Sunday that he would not sign a set of new sweeping chip export control measures in a rapid about-face, after having said that he planned to do so.",
+     "pubDate": "2026-12-27T22:03:34.000Z",
+     "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
      "title": "U.S. warship spotted near Cuba as Trump weighs military action",
      "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area. Video showing the USS Hershel “Woody” Williams was captured on Thursday and uploaded to social media Friday by a passenger on a nearby cruise ship. NBC News’ Julie Tsirkin reports.",
      "pubDate": "2026-12-26T23:41:02.000Z",
      "link": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607"
     },
     {
-     "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow",
+     "title": "Here’s the biggest news you missed this weekend",
+     "summary": "Video of a U.S. warship off the coast of Cuba emerged online as the military conducted a series of maritime and amphibious drills in the area.",
+     "pubDate": "2026-12-27T23:00:00.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-27-rcna616374"
+    },
+    {
+     "title": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds Monday",
      "summary": "A powerful nor’easter is expected to rapidly intensify off the East Coast on Sunday night and bring heavy rain, strong winds, coastal flooding and significant snowfall to parts of the mid-Atlantic and Northeast through Tuesday.",
      "pubDate": "2026-12-27T18:02:50.000Z",
      "link": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595"
@@ -344,22 +356,10 @@
      "link": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570"
     },
     {
-     "title": "Nobel Peace laureate Maria Ressa calls Mark Zuckerberg a ‘dictator’",
-     "summary": "Nobel Peace Prize laureate and author of “The Fight Back” Maria Ressa sits down with Kristen Welker for a Meet the Moment conversation about her work standing up to former Philippine President Rodrigo Duterte and her perspective on tactics employed by major technology companies.",
-     "pubDate": "2026-12-27T14:00:09.000Z",
-     "link": "https://www.nbcnews.com/meet-the-press/video/nobel-peace-laureate-maria-ressa-calls-mark-zuckerberg-a-dictator-275922501551"
-    },
-    {
      "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
      "summary": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
      "pubDate": "2026-12-26T01:09:23.000Z",
      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626"
-    },
-    {
-     "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
-     "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get you fined. NBC’s Ryan Chandler reports for TODAY.",
-     "pubDate": "2026-12-16T12:55:35.000Z",
-     "link": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991"
     }
    ]
   },
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Pirates ace Paul Skenes, Livvy Dunne announce engagement with joint Instagram post",
+     "title": "Patriots' Williams defends rep after hit on Smith: 'I don't play this game dirty'",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T18:51:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHg1SlV3azZ0TGRvc3R1N2xGQi15eGlsc1FhTFpYOER4ZlZyM2kxQXFBSmNsUHpuQmZDMDhZc051YnZUUHhGaEFPbVJ0akxDNk9xMzZONU9iTHNpbmx5dE5YLTV0dDd1LWVYSWxPRlF3alhGOFl0cE9jNV9ZeUFZU0tKSXNQUQ?oc=5"
+     "pubDate": "2026-12-27T22:53:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOERyY0x2aWgtTzVLQUlqYXBWWjZUdlBEZjRFRHRCLUdDQ0Z1SU5wRk9SclNXc01fRnVUeG15cTFzZWtTczRSM0VkYnZOVkxETWpyckZBWWhqX0k0dFNSYkwzalg2UWVFaklqaHQxT1c2d2hoZWc4eTBCeW5veC02cVlvWE4tUkRLWHJnOG0xeWNJbTl6aFJtdFEtQ3p2dw?oc=5"
     },
     {
-     "title": "Marcus Rashford scores for Man United for the first time in more than 2 years",
+     "title": "Jets 34-0 Patriots (Dec 27, 2026) Game Recap",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T17:56:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaVNpQVBWa3MxRWlBTzI3cVE1c0Fjd0FvakJpTTFUMmpHSjUxZTBITDBKMnFHTlBOejFBcFlxbFdIQmg5XzREbHQ0RDBmNFJRaExkd3FmMWVEalkwZUplZEtET1RvYXpSSTZRYWMzd3BjRnBsUVJVVFk0YS02RWtWM21RWmNDdEJRX1RrMHZ0YnpteXl0MTU4YjR0VEJxdw?oc=5"
+     "pubDate": "2026-12-27T21:30:31.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdGlLLUtHSjVJQ0tLY0IwdU1wd2hReWZuSGZTR2doT3NSTFNrMUxzR0dtYmt2YlVrNU5KOFd1SDJmRm1oWVRFU2FvaUZuVnpfYUU0TkJ3SHhKQm8?oc=5"
     },
     {
-     "title": "Source: Bengals DE Shemar Stewart week-to-week with knee injury",
+     "title": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T18:43:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0o5TW9DUzJ1UmtVd09kUnlTRk5QNnlCQXBTQ3hWOW4xUHBTOVY4Q2tMMXRHaG5jUVczQmhfN1Z5VnNKOFc3QkhWeENhcl9NYnJvTndGc3FTdWgySWQ3cG9QQThkRGoyYklFX043RXBMcTJjekhoclpvVl9lbDlJQlZtcmowdmc3azc2UUlHd3ZJVWV1Tlhr?oc=5"
+     "pubDate": "2026-12-27T19:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1lmMTQ4RlJRWW9FS0RGOHFieWJ5RTBwaVh0MmhVQ1lNRnViMDkwdmxIeEVqZndqeTdPYTh1VWF4cHB4ZEFQeXJ6MmV1N3dMYWR6SkpnOE92OWIwRmtJV3ZnME9UV3FoYXhXWU5Dbm8tT0NTdHdyN084amM2bUNPUnBlbzF4ak5tdVB4WExyZ0puSk5icXNRbg?oc=5"
+    },
+    {
+     "title": "'Not on the table' for Rashford to leave amid Bayern links",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-27T20:31:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGFrWjVmNGYzZno0YzVyRUJGRm42RzFWNGh5Zm1mTW9oQm5oUEFQcUtaeGlWMnN5UXQ5UjJsWFFHSEFzU2NyMkQ0d0laTjZDaFl0eHprMWtwcUluUS1aUm1lY0VjTEZZZjYyVzlPS1A5Q2U3Rk9vLW4xYWozVHQ5dkl4QkVTYnZWNkVZeWs5MTRrY1F6eEdF?oc=5"
+    },
+    {
+     "title": "Canadiens' Dylan Larkin, Juraj Slafkovsky out indefinitely",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-27T19:57:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1FUZ0FUUFlxa2wwczNCZlBtY2tpR1FSamozYkNrb3VUcW53dzByMU9odkNzU1EyUjY3VDVZbWEtcmpWbEZYZWdwU05DZXFKRElaVHBkWkFGbmg5eUpCeUhvbnYxV3J5N3JvWlJkSHlKYzJFODExTjA5M2Yya0VLNXFLU1NsVWhTWkJTdmFrNTBhX2JNRmVkajE1NA?oc=5"
     },
     {
      "title": "Superdome crew repaints hashmarks before Saints' game after alignment error",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-27T18:11:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVHdjSHJfSmhCMHlEbVZ0RXh1dmdVQ191QUJ6ejBPZHZlY0d5Q1hRV3RyZi0taEJCRTExbUdLeTRSa3Z5YnJNVndHRDZuQXY4RFI0S3Uwd0VyZmlWeXMxeENyS1Q4eW9CcDlZcVZEdm1jVFNmbUdlMWNZMzliRmgwSFdyUWcxUVdnenBIM1RvRzI0XzhRakprbC1B?oc=5"
-    },
-    {
-     "title": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T18:44:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVlhcXdBTEJPYS1zbmpKMzNKSGRrTUlORklGR1lvRUlvbWhHN1FnLUhQNFRISjk2LUxKSWhHZWoyV1lIRGZZY0c1V1lIajl6ekgwQ0RHc1oxYTJHMUVMekhySlRhWS10cjg2Y2RWUXVrajM5OXh6dVV0TjI2ZmdSTTh4TTNsenJYVWs2Sk91M3loc1NBN2xOdzYyRQ?oc=5"
-    },
-    {
-     "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' for Coventry error",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T17:35:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa09QNzJoN1RsZEU1UW9uZUZnVHVwOWFadmxKMXpUQkRtamJ2NVVGb0kzemxvMlpmbHZya1gydkFSRnZmNDd0VWdlVU1GUDFvXzg2VXZxcndKRDB4SXJiY2djN1VnMmN2RW56OTAtYTZiQzJzTkRPRm9zanhzU3M2bTlmUm1qTGpRd093QWV3QTFLb3M?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Geno Smith ruled out with knee injury",
-     "summary": "The Jets lead the Patriots 24-0 despite losing their starting quarterback.",
-     "pubDate": "2026-12-27T19:51:37.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-ruled-out-with-knee-injury"
+     "title": "Patrick Mahomes, Rashee Rice put Chiefs up 13-6",
+     "summary": "There's finally been a touchdown in Kansas City.",
+     "pubDate": "2026-12-27T23:05:22.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-rashee-rice-put-chiefs-up-13-6"
     },
     {
-     "title": "Maxx Crosby is inactive for Raiders-Titans in Week 16",
-     "summary": "The Raiders will not have their star defensive player for Sunday's game against the Titans.",
-     "pubDate": "2026-12-27T19:46:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-is-inactive-for-raiders-titans-in-week-16"
+     "title": "Austin Thomas backs out of UNC job, stays at Ole Miss",
+     "summary": "North Carolina's search for a G.M. to work with coach Bill Belichick (if he stays) will be resuming.",
+     "pubDate": "2026-12-27T22:59:32.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/austin-thomas-backs-out-of-unc-job-stays-at-ole-miss"
     },
     {
-     "title": "Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart",
-     "summary": "There were as many field goals longer than 60 yards in a 10-minute stretch as there were in the entire NFL in the entire 20th Century.",
-     "pubDate": "2026-12-27T19:44:06.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jake-moody-makes-64-yard-field-goal-chad-ryland-makes-62-yard-field-goal-minutes-apart"
+     "title": "Spencer Rattler and Saints splatter Cardinals in Week 16",
+     "summary": "Mike Florio discusses the Saints' win over the Cardinals, breaking down the future in New Orleans and Arizona's poor form in 2026.",
+     "pubDate": "2026-12-27T23:25:04.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/pft-pm/spencer-rattler-and-saints-splatter-cardinals-in-week-16"
     },
     {
-     "title": "Chargers lead Dolphins 12-7 at halftime",
-     "summary": "The Chargers and Dolphins are playing for draft seeding.",
-     "pubDate": "2026-12-27T19:38:55.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-lead-dolphins-12-7-at-halftime"
+     "title": "Dolphins 'found a way to hand it to the Chargers'",
+     "summary": "Mike Florio reacts to a triumphant loss for the Miami Dolphins, who all but secured the number one pick in the 2027 NFL draft by getting defeated by the Los Angeles Chargers.",
+     "pubDate": "2026-12-27T23:25:06.000Z",
+     "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/pft-pm/dolphins-found-a-way-to-hand-it-to-the-chargers"
     }
    ]
   },
@@ -516,7 +516,7 @@
    "label": "NBC Sports NFL",
    "ok": true,
    "via": "direct",
-   "count": 4,
+   "count": 2,
    "tried": [
     {
      "url": "https://www.nbcsports.com/nfl.atom",
@@ -525,28 +525,16 @@
    ],
    "items": [
     {
-     "title": "Geno Smith ruled out with knee injury",
-     "summary": "The Jets lead the Patriots 24-0 despite losing their starting quarterback.",
-     "pubDate": "2026-12-27T19:51:37.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-ruled-out-with-knee-injury"
+     "title": "Patrick Mahomes, Rashee Rice put Chiefs up 13-6",
+     "summary": "There's finally been a touchdown in Kansas City.",
+     "pubDate": "2026-12-27T23:05:22.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-rashee-rice-put-chiefs-up-13-6"
     },
     {
-     "title": "Maxx Crosby is inactive for Raiders-Titans in Week 16",
-     "summary": "The Raiders will not have their star defensive player for Sunday's game against the Titans.",
-     "pubDate": "2026-12-27T19:46:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-is-inactive-for-raiders-titans-in-week-16"
-    },
-    {
-     "title": "Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart",
-     "summary": "There were as many field goals longer than 60 yards in a 10-minute stretch as there were in the entire NFL in the entire 20th Century.",
-     "pubDate": "2026-12-27T19:44:06.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jake-moody-makes-64-yard-field-goal-chad-ryland-makes-62-yard-field-goal-minutes-apart"
-    },
-    {
-     "title": "Chargers lead Dolphins 12-7 at halftime",
-     "summary": "The Chargers and Dolphins are playing for draft seeding.",
-     "pubDate": "2026-12-27T19:38:55.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-lead-dolphins-12-7-at-halftime"
+     "title": "Austin Thomas backs out of UNC job, stays at Ole Miss",
+     "summary": "North Carolina's search for a G.M. to work with coach Bill Belichick (if he stays) will be resuming.",
+     "pubDate": "2026-12-27T22:59:32.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/austin-thomas-backs-out-of-unc-job-stays-at-ole-miss"
     }
    ]
   },
@@ -564,40 +552,40 @@
    ],
    "items": [
     {
-     "title": "Raiders Week 16 inactives",
-     "summary": "Raiders announce seven inactives for Week 16",
-     "pubDate": "2026-12-27T19:49:03.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/raiders-week-16-inactives-194903297.html"
+     "title": "Chiefs vs. 49ers: Patrick Mahomes, Rashee Rice connect for touchdown",
+     "summary": "Take a look at this video of Chiefs WR Rashee Rice scoring his first TD during Kansas City's Week 16 showdown with the 49ers.",
+     "pubDate": "2026-12-27T23:19:40.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/chiefs-vs-49ers-patrick-mahomes-231940000.html"
     },
     {
-     "title": "Missouri hires former SEC head coach as Tigers' new defensive coordinator",
-     "summary": "Former Kentucky coach Mark Stoops, the winningest coach in Wildcats football history, has been hired at Missouri as the Tigers' defensive coordinator.",
-     "pubDate": "2026-12-27T19:48:59.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/missouri-hires-former-sec-head-194859552.html"
+     "title": "Greaves makes history with win to reach last 16",
+     "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+     "pubDate": "2026-12-27T23:18:28.000Z",
+     "link": "https://sports.yahoo.com/general/articles/dekker-stuns-doets-set-potential-164953857.html"
     },
     {
-     "title": "Alvin Kamara scores 24-yard touchdown for Saints versus Cardinals",
-     "summary": "Watch New Orleans running back Alvin Kamara score on a 24-yard touchdown pass from Spencer Rattler against Arizona.",
-     "pubDate": "2026-12-27T19:48:35.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/alvin-kamara-scores-24-yard-194835077.html"
+     "title": "Jeremiyah Love surpasses 100 total yards in return",
+     "summary": "Cardinals RB Jeremiyah Love was ble to finish with 108 total yards in his return to the lineup on 16 touches",
+     "pubDate": "2026-12-27T23:16:38.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/jeremiyah-love-surpasses-100-total-231638500.html"
     },
     {
-     "title": "Titans Week 16 inactives",
-     "summary": "Titans announce seven inactives ahead of Week 16",
-     "pubDate": "2026-12-27T19:48:21.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/titans-week-16-inactives-194821895.html"
+     "title": "Tyler Herro returns to starting lineup for Bucks against the Magic in Orlando",
+     "summary": "(AP) — Tyler Herro is back in the starting line for the Milwaukee Bucks against the Magic in Orlando on Sunday after missing four games due to a back injury. Bucks coach Taylor Jenkins proclaimed his leading scorer good to go.",
+     "pubDate": "2026-12-27T23:16:13.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/tyler-herro-returns-starting-lineup-231613453.html"
     },
     {
-     "title": "Sri Lanka's 'aggressive' batter names MS Dhoni as his role model, backs attacking game",
-     "summary": "The young batter also spoke about his approach to batting, describing himself as an aggressive player who prefers to attack whenever he gets a delivery in his hitting zone.",
-     "pubDate": "2026-12-27T19:47:00.000Z",
-     "link": "https://sports.yahoo.com/general/articles/sri-lankas-aggressive-batter-names-194700487.html"
+     "title": "Jared McCain scores 29 as the injury-depleted Thunder beat the Rockets 119-102",
+     "summary": "HOUSTON (AP) — Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.McCain shot 10 of 16, knocked down five 3-pointers, and scored 21 points in the second half.",
+     "pubDate": "2026-12-27T23:15:47.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/jared-mccain-scores-29-injury-231547498.html"
     },
     {
-     "title": "Marcus Rashford revival as Manchester United beat Nottingham Forest to escape relegation zone",
-     "summary": "Manchester United moved out of the Premier League relegation zone with a win over Nottingham Forest, as Marcus Rashford scored his first Red Devils goal since December 2024",
-     "pubDate": "2026-12-27T19:46:39.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/marcus-rashford-revival-manchester-united-194639179.html"
+     "title": "Chuba Hubbard makes Panthers history against the Steelers",
+     "summary": "Hubbard had a massive game against Pittsburgh on Sunday, and etched his name in the record books in the process.",
+     "pubDate": "2026-12-27T23:15:08.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/chuba-hubbard-makes-panthers-history-231508286.html"
     }
    ]
   }
