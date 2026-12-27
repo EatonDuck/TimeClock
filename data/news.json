@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T22:36:27.160Z",
+ "generatedAt": "2026-12-27T01:55:15.449Z",
  "feeds": [
   {
    "source": "ABC",
@@ -17,7 +17,7 @@
     {
      "title": "US Navy warship spotted near Cuba",
      "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-     "pubDate": "2026-12-26T19:27:14.000Z",
+     "pubDate": "2026-12-26T23:01:29.000Z",
      "link": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
     },
     {
@@ -27,10 +27,10 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Powerful storm heads towards the Northeast this weekend",
-     "summary": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.",
-     "pubDate": "2026-12-26T22:02:34.000Z",
-     "link": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676"
+     "title": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
+     "summary": "Katherine \"Katie\" Timmerman was killed Dec. 15 in Burns, Oregon.",
+     "pubDate": "2026-12-27T01:27:18.000Z",
+     "link": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720"
     },
     {
      "title": "Four killed, including three children, in stabbing in Florida apartment",
@@ -45,10 +45,10 @@
      "link": "https://abcnews.com/video/139184760/"
     },
     {
-     "title": "WATCH: Looking back at the big pop culture moments of 2026",
-     "summary": "ABC News' Will Ganss takes us back through the pop culture stories that had everyone buzzing in 2026.",
-     "pubDate": "2026-12-26T17:20:03.000Z",
-     "link": "https://abcnews.com/video/139184757/"
+     "title": "WATCH: Countdown to 2027 begins in earnest",
+     "summary": "ABC News' Danny New provides updates on New Year's celebrations and a preview of “Dick Clark's New Year's Rockin' Eve.”",
+     "pubDate": "2026-12-26T21:24:59.000Z",
+     "link": "https://abcnews.com/video/139184752/"
     }
    ]
   },
@@ -66,22 +66,10 @@
    ],
    "items": [
     {
-     "title": "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
-     "summary": "A top FIFA executive’s wife who works for Visa Inc. has sued the Marriott hotel chain, saying it refused to return $100,000 in family heirlooms after claiming they were lost during renovations",
-     "pubDate": "2026-12-25T21:27:38.000Z",
-     "link": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
-    },
-    {
-     "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
-     "summary": "South Korean President Lee Jae Myung said Saturday the country has begun preparations to build its first nuclear-powered submarine, but acknowledged that the key issue of securing nuclear fuel from the United States remains unresolved",
-     "pubDate": "2026-12-26T12:21:53.000Z",
-     "link": "https://abcnews.com/US/wireStory/south-korean-president-nuclear-submarine-plan-advancing-us-139184446"
-    },
-    {
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "summary": "President Donald Trump is questioning whether Russian sabotage was behind deadly blasts at an explosives plant in Serbia",
-     "pubDate": "2026-12-25T08:36:56.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-questions-suspected-russian-sabotage-serbia-blasts-139176773"
+     "title": "Four killed, including three children, in stabbing in Florida apartment",
+     "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
+     "pubDate": "2026-12-26T22:10:19.000Z",
+     "link": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590"
     },
     {
      "title": "Weekend pause in severe weather as new storms approach",
@@ -90,16 +78,28 @@
      "link": "https://abcnews.com/US/wireStory/weekend-pause-violent-storms-skies-reload-early-week-139186554"
     },
     {
+     "title": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862",
+     "summary": "Dozens of runners are honoring the 38 Dakota men hanged in Mankato, Minnesota, in the largest single-day mass execution in U.S. history",
+     "pubDate": "2026-12-26T22:10:14.000Z",
+     "link": "https://abcnews.com/US/wireStory/cold-dark-after-christmas-runners-honor-38-dakota-139184649"
+    },
+    {
+     "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
+     "summary": "South Korean President Lee Jae Myung said Saturday the country has begun preparations to build its first nuclear-powered submarine, but acknowledged that the key issue of securing nuclear fuel from the United States remains unresolved",
+     "pubDate": "2026-12-26T12:21:53.000Z",
+     "link": "https://abcnews.com/US/wireStory/south-korean-president-nuclear-submarine-plan-advancing-us-139184446"
+    },
+    {
+     "title": "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
+     "summary": "A top FIFA executive’s wife who works for Visa Inc. has sued the Marriott hotel chain, saying it refused to return $100,000 in family heirlooms after claiming they were lost during renovations",
+     "pubDate": "2026-12-25T21:27:38.000Z",
+     "link": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
+    },
+    {
      "title": "Trump says he likes John McEntee but questions his position on Iran",
      "summary": "President Donald Trump says he likes potential GOP 2028 hopeful John McEntee but strongly disagrees with his former aide on Iran policy",
      "pubDate": "2026-12-25T09:08:58.000Z",
      "link": "https://abcnews.com/US/wireStory/trump-likes-john-mcentee-questions-potential-2028-gop-139176964"
-    },
-    {
-     "title": "Four killed, including three children, in stabbing in Florida apartment",
-     "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
-     "pubDate": "2026-12-26T22:10:19.000Z",
-     "link": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590"
     }
    ]
   },
@@ -116,6 +116,12 @@
     }
    ],
    "items": [
+    {
+     "title": "U.S. lawmakers warn Trump against military action in Cuba",
+     "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+     "pubDate": "2026-12-27T01:31:00.000Z",
+     "link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+    },
     {
      "title": "Israel says it targeted Hezbollah's chief of staff in strike",
      "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
@@ -145,12 +151,6 @@
      "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
      "pubDate": "2026-12-26T19:32:34.000Z",
      "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
-    },
-    {
-     "title": "Saturday Sessions: Brandi Carlile plays \"You Without Me\"",
-     "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's Brandi Carlile performing \"You Without Me.\"",
-     "pubDate": "2026-12-26T18:59:18.000Z",
-     "link": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-you-without-me/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+     "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T21:11:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcC1JZHFDZkgxTnowRXllQlhLeWhDblNJdXRPOXRmM1FGaWJlc01WQnh1bmpGSVpjVlQ1dWlsZmUzTUVoelFUaVBxTFZtM3laaUxTZnN3LUxRbjlUdjctRk9iS01aVUhGaWNfUFVjYTJPMlkwYjFHaXMzeHVWaWlWNWd1aTZjR2l5?oc=5"
+     "pubDate": "2026-12-26T23:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJlZEw0bmFsRmpFOG4xN21HWjhnaVMwcUtCVzlZUjhwVTNVWEc0bWprR1ZqWFVTR2lJd3I2ZmxpejhRdUJSWEFoQTEwRlB4N08wbWdiMzdZeWlUNmhrUmxuei15Wm1hUzFEZXY5SWpIa2hPc1JNWF81anpGVTVSdjFfT1FjbjdRYzhLejhBUk9tQQ?oc=5"
     },
     {
-     "title": "Panthers activate veteran lineman Ickey Ekwonu from PUP list",
+     "title": "Newcastle 1-2 Man City (Dec 26, 2026) Game Analysis",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T19:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1M4Y3FiMlZIclBzTFhzbzZfUV9lamFHMm1nVFdwUU9iMlFIY3dKb2UwT1ZYY181V2lVVzhKTXZsUFF0eGh0ZGhtSUtWOXJlbmdwY19YdUkybkw3YzBXTjZHeVFXOEdKNEZCTnV4SURQMlBWdHEzSzVIcURiU0JxeHpwWUw3eXEyUTdYakI1dVZwTHVhUHdDZUFKdTEzUmNKdVE?oc=5"
+     "pubDate": "2026-12-26T22:59:54.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05amZPeHRYMGtCOXAzcVd2WjUxUWM1RHJSazM3LUIzRERtYzV5WnJROW9iajFGQ1BRRFJWVEJsUE1LRnp6UTdMVDF1MzV0elh6T1VNbHlRVjM2VnJsTHBid3FLWQ?oc=5"
+    },
+    {
+     "title": "Pistons' Cunningham (knee) to miss at least two more weeks",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T22:37:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXFQT3VtYWR4VnlKY0QwbTdRSElOeEt3NDgzcjdodVFyZmNOX3FDa1d4TWMxUDVZb2FiM0RCRmc5M21DeDlrdXlYR1VFcGlCTmsxSk84akVjcElSZW12YXpOSUdJSzV0SW13dTNQZXkyd19OcG9LenhTdzdVX3NwWVJrT1AwZTdXZWpkY19NR1FNcFBEekdnWmlvZS1lVTJr?oc=5"
+    },
+    {
+     "title": "Illinois tops UNC in Duke's Bowl as Bielema, family get mayo bath",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-27T00:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajhwdzVUYVJOZGNKRUZUaEh1N1BvUlRCSFBLZFFXQmIxT3JnT1Y0T2ZIckFrRWM3Mks3aUxjOFZvMi03MmFnNmVBaXp4blAwSkQxVGdpU1R2ZkdMQlFQcGkyY2E2RlFjNGVMYzZPUHRSc1RfZHE1R1Rudzh6RWNucHZzWEFDSWZ1QUF5THU2Um9OM0xfYU11NkRfTHF6dXNidi1tbFBfYjdoRW5WX3ZhVVBSUlE?oc=5"
+    },
+    {
+     "title": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T23:53:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaDlBVGVkTjJwbC1TVmJrQmxaS3JfdnZ3ZjZWQlpMbEdWUmltRnQ1MTNiVnFiMU9TWEFacVdSOE5RVURaU0VBdlk4NGNkZmprUXZicXFFX2dMVEdlUjhoTENNOF9lZkJwR1JCVWQ5NXpZUWM5dFRZa0FQVXY5RUV2SGw1MDE4UXdJTXBMYU5oc21idFhhN3Q4VW9rVVc?oc=5"
     },
     {
      "title": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-26T20:46:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVFjLTdvOS1nSVowOEMxWmtQZEo5aTI0RklCOVFvdEg4dzZYaGxRMzJabTZzS0ZVS2pBbjVhTUVmUnVPSm9VUXRTWU9OZGNyNVdBQzNMX3hxYkJDSS1mMHhjdGljaWRLc1ZtUzB4OTh3UzNBN19LNHRlakFnOENMQWpsVGNtcHU5dU9IemJwNnRNVVhjTVE?oc=5"
-    },
-    {
-     "title": "Northwestern's defense stops Virginia in Pinstripe Bowl win",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T21:01:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDczVW5KYVBJXzFlRkpnRUFVbGdDMG1Rdm1ycklxOUJ2Qk5hOXJyVjE1M1V1UGxkd2k5Zll3SElDeDZoWGxjOHpPTzlTV0pzb3ItazR6Q1lOYy14SEZJOUt1a3Q1cFN3ODFiUGRSUzV0WTJudWI3dGtfMXhtMTREemo3aU9ieE0zMS1vQWV2cHVtNEM0eGo1dlRnWnczTmppR0VaTFB5VU9sMTJCOVNoSzRrVQ?oc=5"
-    },
-    {
-     "title": "Trent makes Blazers debut after being released by Bucks",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T19:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkdQUXVoeHlkYUt3cm1KV3JJTHZNb3FGdXpXNEZ0a1FYa1lEZW9PV2ZMNWFITHBKVml0U3VYU0xGUkFJbmNBVlRFaTBWV2Y5ZUhuaXN0TXZuLXlWZVNvakRZeGEtd2pWX1BldHg3SGsybk1mOHJMNkxvSVZKRFA1SXl5WFRmTS1yN0NtOXZDVlFBR1BOQVE?oc=5"
-    },
-    {
-     "title": "Sources: Fresno State to promote Nick Benedetto to head coach",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T18:07:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY0w2OGJPOE9mdVBKRzc1TDBnTDRCR3J2aUxieUY4VFBCeFVVaXpKVExoX0ZjTUYtMUlPRElINTBHanF0cExZMFJCZHhaemg3NWU1d29LM2ZBWXQxamJPaE9Kdnlzb05BWHpfUkhieUxHbEhBWk9TNEtWMl9LcFFPekpUVndCakFsOFdmQUg2NXY5NTVlR2R3NFdtUGZBZElmTXl2czEtNG9pZlhZWGVUN0FYSQ?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Sean McVay takes full blame for Rams' loss to Seahawks that put playoff hopes in jeopardy",
-     "summary": "Sean McVay took full blame for a fourth-and-1 quarterback sneak that Matthew Stafford was stuffed on, one play before Sam Darnold's game-winning TD.",
-     "pubDate": "2026-12-26T22:30:25.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/sean-mcvay-takes-full-blame-rams-loss-seahawks-playoff-hopes-jeopardy"
+     "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
+     "summary": "Joe Burrow threw four touchdowns, his 14th such career game, as the Cincinnati Bengals beat the Indianapolis Colts 41-23 to seize control of the AFC North.",
+     "pubDate": "2026-12-27T01:25:10.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns"
     },
     {
-     "title": "How the death of bowl season stole another holiday tradition from college football fans",
-     "summary": "Merry Christmas leftovers and Twilight Week bowl games go hand in hand, from the Pop-Tarts Bowl toaster ritual to mayo dumped on a winning coach's head.",
-     "pubDate": "2026-12-26T22:10:10.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/death-bowl-season-stole-another-holiday-tradition-college-football-fans"
+     "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
+     "summary": "Hindi Omar Mohamed, subpoenaed in the Ilhan Omar immigration probe, sought to withdraw from grand jury testimony, citing a brain aneurysm, her lawyer says.",
+     "pubDate": "2026-12-27T01:04:09.000Z",
+     "link": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena"
     },
     {
-     "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
-     "summary": "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people as oxygen cylinders for oxygen therapy fueled the spread.",
-     "pubDate": "2026-12-26T21:17:32.000Z",
-     "link": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day"
+     "title": "Anthony Richardson's bid to revive his Colts career crashes with a 2026 NFL single-game high in turnovers",
+     "summary": "Anthony Richardson threw four interceptions and lost a fumble against the Cincinnati Bengals, then hurt his left elbow as the Colts fell behind by 18.",
+     "pubDate": "2026-12-27T00:52:22.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/anthony-richardson-bid-revive-colts-career-crashes-2026-nfl-single-game-high-turnovers"
     },
     {
-     "title": "Couples warned against 5 sneaky relationship habits that erode trust and intimacy",
-     "summary": "As Americans set New Year's resolutions, therapist Robin Hamilton shares five relationship habits to drop, from keeping score to fighting to win.",
-     "pubDate": "2026-12-26T21:03:47.000Z",
-     "link": "https://www.foxnews.com/lifestyle/couples-warned-against-5-sneaky-relationship-habits-erode-trust-intimacy"
+     "title": "Illinois defeats UNC in Duke's Mayo Bowl, robbing nation of seeing Bill Belichick take a mayo bath",
+     "summary": "Bret Bielema and the Illinois Illini earned the Duke's Mayo Bowl mayo bath after beating Bill Belichick's Tar Heels 35-14 Saturday in Charlotte.",
+     "pubDate": "2026-12-27T00:37:25.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/illinois-defeats-unc-dukes-mayo-bowl-robbing-nation-seeing-bill-belichick-take-mayo-bath"
     },
     {
-     "title": "JK Rowling gushes over HBO's 'Harry Potter' reboot, shuts down casting backlash in Christmas X spree",
-     "summary": "Author J.K. Rowling gave the new HBO \"Harry Potter\" series a Christmas Day family verdict, calling Dominic McLaughlin and Arabella Stanton outstanding.",
-     "pubDate": "2026-12-26T20:56:01.000Z",
-     "link": "https://www.foxnews.com/media/jk-rowling-gushes-hbo-harry-potter-reboot-shuts-down-casting-backlash-christmas-x-spree"
+     "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+     "summary": "New York State Sen. Cordell Cleare faces a Manhattan Supreme Court suit alleging $56,500 in back rent and denied access to her rent-stabilized apartment.",
+     "pubDate": "2026-12-27T00:30:55.000Z",
+     "link": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report"
     },
     {
-     "title": "Amid backlash, agent of Packers' Zaire Franklin releases statement saying injury to Bears star not intentional",
-     "summary": "Zaire Franklin's agent Drew Rosenhaus said the Green Bay Packers linebacker didn't intend to injure Kyle Monangai, calling Franklin a a high character player.",
-     "pubDate": "2026-12-26T20:54:58.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/amid-backlash-agent-packers-zaire-franklin-releases-statement-saying-injury-bears-star-not-intentional"
+     "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+     "summary": "Rep. Robert Garcia, D-Calif., claims Cuba \"poses no immediate threat\" to the United States after a U.S. Navy warship was spotted off the coast of Cuba Christmas Eve.",
+     "pubDate": "2026-12-26T23:27:44.000Z",
+     "link": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
     }
    ]
   },
@@ -275,14 +275,20 @@
    ],
    "items": [
     {
+     "title": "Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'",
+     "summary": "Three children and a woman were found dead in their St. Petersburg apartment after a 911 caller said he killed his family, police said.",
+     "pubDate": "2026-12-26T22:36:45.000Z",
+     "link": "https://www.foxnews.com/us/police-find-3-children-woman-stabbed-death-florida-apartment-complex-911-call-horrific"
+    },
+    {
      "title": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts",
-     "summary": "Radomir Saičić, the front-runner in Serbia's presidential election, warns against rushing to blame Russia for the Barič factory blasts that killed 20.",
+     "summary": "Radomir Saičić, the frontrunner in Serbia's presidential election, warns against rushing to blame Russia for the Barič factory blasts that killed 20.",
      "pubDate": "2026-12-26T19:28:24.000Z",
      "link": "https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts"
     },
     {
      "title": "Christmas Day shooting at Mississippi Waffle House leaves one dead, another injured",
-     "summary": "One man was killed and another hurt in a Christmas Day shooting at a Waffle House in Olive Branch, Mississippi, that police say began as an argument.",
+     "summary": "One man was killed and another was hurt in a Christmas Day shooting at a Waffle House in Olive Branch, Mississippi, that police say began as an argument.",
      "pubDate": "2026-12-26T17:56:56.000Z",
      "link": "https://www.foxnews.com/us/christmas-day-shooting-mississippi-waffle-house-leaves-one-dead-another-injured"
     },
@@ -303,12 +309,6 @@
      "summary": "ASAP Squatter Removal founder James Jacobs faces felony burglary, assault and false imprisonment charges after his crew allegedly raided a San Bruno home.",
      "pubDate": "2026-12-26T13:00:31.000Z",
      "link": "https://www.foxnews.com/us/armed-squatter-removal-pro-fights-charges-alleged-home-raid-swords-guns-battering-ram"
-    },
-    {
-     "title": "Bigfoot researchers split over federal files that leave trail of questions in hunt for answers",
-     "summary": "Matt Moneymaker says the U.S. Forest Service's three Bigfoot files reveal how little the government has documented, from Oregon tracks to Montana reports.",
-     "pubDate": "2026-12-26T12:00:31.000Z",
-     "link": "https://www.foxnews.com/us/bigfoot-researchers-split-federal-files-leave-trail-questions-hunt-answers"
     }
    ]
   },
@@ -327,15 +327,21 @@
    "items": [
     {
      "title": "U.S. warship spotted near Cuba as Trump weighs military action",
-     "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-     "pubDate": "2026-12-26T16:37:42.000Z",
-     "link": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+     "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area. Video showing the USS Hershel “Woody” Williams was captured on Thursday and uploaded to social media Friday by a passenger on a nearby cruise ship. NBC News’ Julie Tsirkin reports.",
+     "pubDate": "2026-12-26T23:41:02.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607"
     },
     {
-     "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-     "summary": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
-     "pubDate": "2026-12-26T16:53:08.000Z",
-     "link": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
+     "title": "Storms threaten post-holiday rush home",
+     "summary": "Dangerous weather conditions were threatening the post-Christmas rush home on Saturday with two storm systems, including a nor’easter, putting both coasts on alert. NBC News’ Jesse Kirsch reports.",
+     "pubDate": "2026-12-27T00:07:14.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636"
+    },
+    {
+     "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+     "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a majority in Congress.",
+     "pubDate": "2026-12-26T23:35:44.000Z",
+     "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530"
     },
     {
      "title": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
@@ -344,22 +350,16 @@
      "link": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692"
     },
     {
-     "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-     "summary": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
-     "pubDate": "2026-12-26T01:09:23.000Z",
-     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626"
-    },
-    {
      "title": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
      "summary": "Watch live as Santa Claus treks around the globe with Rudolph and crew, courtesy of the North American Aerospace Defense Command (NORAD).",
      "pubDate": "2026-12-24T16:30:46.000Z",
      "link": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932"
     },
     {
-     "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-     "summary": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
-     "pubDate": "2026-12-26T16:53:08.000Z",
-     "link": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
+     "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+     "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a majority in Congress.",
+     "pubDate": "2026-12-26T23:35:44.000Z",
+     "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530"
     }
    ]
   },
@@ -377,10 +377,22 @@
    ],
    "items": [
     {
-     "title": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
-     "summary": "A strengthening coastal storm is set to bring “a myriad of hazards” to the Mid-Atlantic and Northeast later in the weekend and into next week, the National Weather Service warned Saturday.",
-     "pubDate": "2026-12-25T16:06:25.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400"
+     "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+     "summary": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
+     "pubDate": "2026-12-26T16:53:08.000Z",
+     "link": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
+    },
+    {
+     "title": "Millions set to shop in post-holiday surge",
+     "summary": "While the Christmas holiday may be over, many people are still shopping and hoping to score some big deals in the days between Christmas and New Year’s. NBC News’ Steve Patterson reports.",
+     "pubDate": "2026-12-27T00:45:52.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/millions-set-to-shop-in-post-holiday-surge-275915333815"
+    },
+    {
+     "title": "Good News Year-Ender: The moments of kindness and connection that inspired us in 2026",
+     "summary": "From unforgettable reunions to extraordinary acts of kindness, NBC Nightly News looks back at the moments that brought us together, lifted our spirits and reminded us of the good in one another in 2026. NBC News’ José Díaz-Balart and Hallie Jackson have our year in review with our 2026 Good News Year-Ender.",
+     "pubDate": "2026-12-27T00:00:37.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/good-news-year-ender-the-moments-of-kindness-and-connection-that-inspired-us-in-2026-275915845626"
     },
     {
      "title": "Florida police: 'One of the most horrific incidents we've had to deal with'",
@@ -395,22 +407,10 @@
      "link": "https://www.nbcnews.com/nightly-news/video/-tripledemic-fears-with-flu-covid-rsv-cases-275872325653"
     },
     {
-     "title": "Powerful storm brings severe flooding on Christmas Eve",
-     "summary": "Millions from the Jersey Shore to the Deep South are under flood and wind alerts as heavy rain inundates neighborhoods and washes out roads, while snow is expected to pile up across parts of the Great Lakes. NBC News’ Sam Brock reports.",
-     "pubDate": "2026-12-25T00:03:41.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-severe-flooding-on-christmas-eve-275872837905"
-    },
-    {
-     "title": "Winter storm delays thousands of flights on Christmas Eve",
-     "summary": "With a winter storm packing snow and ice, a Delta plane slid off the taxiway at Minneapolis-Saint Paul International Airport, delaying flights for hours. Adding to the misery, thousands of flights were delayed and hundreds cancelled nationwide, according to FlightAware. NBC News’ Jesse Kirsch reports.",
-     "pubDate": "2026-12-24T23:37:14.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/winter-storm-delays-thousands-of-flights-on-christmas-eve-275872837560"
-    },
-    {
-     "title": "Fitness trainers swear by weighted vests — here are the best ones",
-     "summary": "Do weighted vests really work? Here's why trainers swear by working out with ones from Omorpho, TRX, Go Ruck and more.",
-     "pubDate": "2025-04-28T15:43:36.000Z",
-     "link": "https://www.nbcnews.com/select/shopping/best-weighted-vests-rcna203108"
+     "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
+     "summary": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
+     "pubDate": "2026-12-26T01:09:23.000Z",
+     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+     "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T21:11:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcC1JZHFDZkgxTnowRXllQlhLeWhDblNJdXRPOXRmM1FGaWJlc01WQnh1bmpGSVpjVlQ1dWlsZmUzTUVoelFUaVBxTFZtM3laaUxTZnN3LUxRbjlUdjctRk9iS01aVUhGaWNfUFVjYTJPMlkwYjFHaXMzeHVWaWlWNWd1aTZjR2l5?oc=5"
+     "pubDate": "2026-12-26T23:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJlZEw0bmFsRmpFOG4xN21HWjhnaVMwcUtCVzlZUjhwVTNVWEc0bWprR1ZqWFVTR2lJd3I2ZmxpejhRdUJSWEFoQTEwRlB4N08wbWdiMzdZeWlUNmhrUmxuei15Wm1hUzFEZXY5SWpIa2hPc1JNWF81anpGVTVSdjFfT1FjbjdRYzhLejhBUk9tQQ?oc=5"
     },
     {
-     "title": "Panthers activate veteran lineman Ickey Ekwonu from PUP list",
+     "title": "Newcastle 1-2 Man City (Dec 26, 2026) Game Analysis",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T19:41:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1M4Y3FiMlZIclBzTFhzbzZfUV9lamFHMm1nVFdwUU9iMlFIY3dKb2UwT1ZYY181V2lVVzhKTXZsUFF0eGh0ZGhtSUtWOXJlbmdwY19YdUkybkw3YzBXTjZHeVFXOEdKNEZCTnV4SURQMlBWdHEzSzVIcURiU0JxeHpwWUw3eXEyUTdYakI1dVZwTHVhUHdDZUFKdTEzUmNKdVE?oc=5"
+     "pubDate": "2026-12-26T22:59:54.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05amZPeHRYMGtCOXAzcVd2WjUxUWM1RHJSazM3LUIzRERtYzV5WnJROW9iajFGQ1BRRFJWVEJsUE1LRnp6UTdMVDF1MzV0elh6T1VNbHlRVjM2VnJsTHBid3FLWQ?oc=5"
+    },
+    {
+     "title": "Pistons' Cunningham (knee) to miss at least two more weeks",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T22:37:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXFQT3VtYWR4VnlKY0QwbTdRSElOeEt3NDgzcjdodVFyZmNOX3FDa1d4TWMxUDVZb2FiM0RCRmc5M21DeDlrdXlYR1VFcGlCTmsxSk84akVjcElSZW12YXpOSUdJSzV0SW13dTNQZXkyd19OcG9LenhTdzdVX3NwWVJrT1AwZTdXZWpkY19NR1FNcFBEekdnWmlvZS1lVTJr?oc=5"
+    },
+    {
+     "title": "Illinois tops UNC in Duke's Bowl as Bielema, family get mayo bath",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-27T00:09:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajhwdzVUYVJOZGNKRUZUaEh1N1BvUlRCSFBLZFFXQmIxT3JnT1Y0T2ZIckFrRWM3Mks3aUxjOFZvMi03MmFnNmVBaXp4blAwSkQxVGdpU1R2ZkdMQlFQcGkyY2E2RlFjNGVMYzZPUHRSc1RfZHE1R1Rudzh6RWNucHZzWEFDSWZ1QUF5THU2Um9OM0xfYU11NkRfTHF6dXNidi1tbFBfYjdoRW5WX3ZhVVBSUlE?oc=5"
+    },
+    {
+     "title": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-26T23:53:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaDlBVGVkTjJwbC1TVmJrQmxaS3JfdnZ3ZjZWQlpMbEdWUmltRnQ1MTNiVnFiMU9TWEFacVdSOE5RVURaU0VBdlk4NGNkZmprUXZicXFFX2dMVEdlUjhoTENNOF9lZkJwR1JCVWQ5NXpZUWM5dFRZa0FQVXY5RUV2SGw1MDE4UXdJTXBMYU5oc21idFhhN3Q4VW9rVVc?oc=5"
     },
     {
      "title": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-26T20:46:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVFjLTdvOS1nSVowOEMxWmtQZEo5aTI0RklCOVFvdEg4dzZYaGxRMzJabTZzS0ZVS2pBbjVhTUVmUnVPSm9VUXRTWU9OZGNyNVdBQzNMX3hxYkJDSS1mMHhjdGljaWRLc1ZtUzB4OTh3UzNBN19LNHRlakFnOENMQWpsVGNtcHU5dU9IemJwNnRNVVhjTVE?oc=5"
-    },
-    {
-     "title": "Northwestern's defense stops Virginia in Pinstripe Bowl win",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T21:01:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDczVW5KYVBJXzFlRkpnRUFVbGdDMG1Rdm1ycklxOUJ2Qk5hOXJyVjE1M1V1UGxkd2k5Zll3SElDeDZoWGxjOHpPTzlTV0pzb3ItazR6Q1lOYy14SEZJOUt1a3Q1cFN3ODFiUGRSUzV0WTJudWI3dGtfMXhtMTREemo3aU9ieE0zMS1vQWV2cHVtNEM0eGo1dlRnWnczTmppR0VaTFB5VU9sMTJCOVNoSzRrVQ?oc=5"
-    },
-    {
-     "title": "Trent makes Blazers debut after being released by Bucks",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T19:24:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkdQUXVoeHlkYUt3cm1KV3JJTHZNb3FGdXpXNEZ0a1FYa1lEZW9PV2ZMNWFITHBKVml0U3VYU0xGUkFJbmNBVlRFaTBWV2Y5ZUhuaXN0TXZuLXlWZVNvakRZeGEtd2pWX1BldHg3SGsybk1mOHJMNkxvSVZKRFA1SXl5WFRmTS1yN0NtOXZDVlFBR1BOQVE?oc=5"
-    },
-    {
-     "title": "Sources: Fresno State to promote Nick Benedetto to head coach",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-26T18:07:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY0w2OGJPOE9mdVBKRzc1TDBnTDRCR3J2aUxieUY4VFBCeFVVaXpKVExoX0ZjTUYtMUlPRElINTBHanF0cExZMFJCZHhaemg3NWU1d29LM2ZBWXQxamJPaE9Kdnlzb05BWHpfUkhieUxHbEhBWk9TNEtWMl9LcFFPekpUVndCakFsOFdmQUg2NXY5NTVlR2R3NFdtUGZBZElmTXl2czEtNG9pZlhZWGVUN0FYSQ?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Falcons elevate Daniel Jones from the practice squad, and he will start Sunday",
-     "summary": "The Falcons elevated quarterback Daniel Jones and wide receiver Antwane Wells Jr. for Sunday's game against the Buccaneers.",
-     "pubDate": "2026-12-26T22:30:48.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-elevate-daniel-jones-from-the-practice-squad-and-he-will-start-sunday"
+     "title": "Kirk Cousins puts in QB sneak for 1-yard touchdown, Vikings up 7-0",
+     "summary": "The Vikings can clinch a playoff berth with a victory over the Commanders.",
+     "pubDate": "2026-12-27T01:24:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-puts-in-qb-sneak-for-1-yard-touchdown-vikings-up-7-0"
     },
     {
-     "title": "Colts answer Bengals with a TD of their own, but trail 7-6",
-     "summary": "There could be a shootout brewing in Indianapolis.",
-     "pubDate": "2026-12-26T21:56:48.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-answer-bengals-with-a-td-of-their-own-but-trail-7-6"
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+     "summary": "The Bengals remained in first place in the AFC North with their win over the Colts on Saturday..",
+     "pubDate": "2026-12-27T01:01:55.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
     },
     {
-     "title": "Giants rule out CBs Deonte Banks, Paulson Adebo",
-     "summary": "The Giants are going to be very thin at cornerback against the Lions on Monday night.",
-     "pubDate": "2026-12-26T21:44:01.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-rule-out-cbs-deonte-banks-paulson-adebo"
+     "title": "Bengals rout Colts 41-23, take another step toward AFC North title",
+     "summary": "Joe Burrow threw four touchdowns while Anthony Richardson had five turnovers.",
+     "pubDate": "2026-12-27T00:36:26.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title"
     },
     {
-     "title": "Bengals strike quickly, lead Colts 7-0",
-     "summary": "The Bengals don't have running back Chase Brown in the lineup in Indianapolis on Saturday afternoon, but they didn't miss him on their first offensive possession.",
-     "pubDate": "2026-12-26T21:42:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-strike-quickly-lead-colts-7-0"
+     "title": "Anthony Richardson returns, but Colts still trail 34-16",
+     "summary": "It looked like Colts quarterback Anthony Richardson was done for the day when he went to the locker room with an apparent left elbow injury late in the third quarter, but he has returned to Saturday's game against the Colts.",
+     "pubDate": "2026-12-27T00:09:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-returns-but-colts-still-trail-34-16"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Falcons elevate Daniel Jones from the practice squad, and he will start Sunday",
-     "summary": "The Falcons elevated quarterback Daniel Jones and wide receiver Antwane Wells Jr. for Sunday's game against the Buccaneers.",
-     "pubDate": "2026-12-26T22:30:48.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-elevate-daniel-jones-from-the-practice-squad-and-he-will-start-sunday"
+     "title": "Kirk Cousins puts in QB sneak for 1-yard touchdown, Vikings up 7-0",
+     "summary": "The Vikings can clinch a playoff berth with a victory over the Commanders.",
+     "pubDate": "2026-12-27T01:24:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-puts-in-qb-sneak-for-1-yard-touchdown-vikings-up-7-0"
     },
     {
-     "title": "Colts answer Bengals with a TD of their own, but trail 7-6",
-     "summary": "There could be a shootout brewing in Indianapolis.",
-     "pubDate": "2026-12-26T21:56:48.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-answer-bengals-with-a-td-of-their-own-but-trail-7-6"
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+     "summary": "The Bengals remained in first place in the AFC North with their win over the Colts on Saturday..",
+     "pubDate": "2026-12-27T01:01:55.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
     },
     {
-     "title": "Giants rule out CBs Deonte Banks, Paulson Adebo",
-     "summary": "The Giants are going to be very thin at cornerback against the Lions on Monday night.",
-     "pubDate": "2026-12-26T21:44:01.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-rule-out-cbs-deonte-banks-paulson-adebo"
+     "title": "Bengals rout Colts 41-23, take another step toward AFC North title",
+     "summary": "Joe Burrow threw four touchdowns while Anthony Richardson had five turnovers.",
+     "pubDate": "2026-12-27T00:36:26.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title"
     },
     {
-     "title": "Bengals strike quickly, lead Colts 7-0",
-     "summary": "The Bengals don't have running back Chase Brown in the lineup in Indianapolis on Saturday afternoon, but they didn't miss him on their first offensive possession.",
-     "pubDate": "2026-12-26T21:42:13.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-strike-quickly-lead-colts-7-0"
+     "title": "Anthony Richardson returns, but Colts still trail 34-16",
+     "summary": "It looked like Colts quarterback Anthony Richardson was done for the day when he went to the locker room with an apparent left elbow injury late in the third quarter, but he has returned to Saturday's game against the Colts.",
+     "pubDate": "2026-12-27T00:09:39.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-returns-but-colts-still-trail-34-16"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Arteta urges Arsenal to keep spending ambition alive despite title race lead",
-     "summary": "Mikel Arteta insists Arsenal must not allow their commanding position at the top of the Premier League to dampen their ambition in the January transfer market, believing the club should always be look...",
-     "pubDate": "2026-12-26T22:30:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/arteta-urges-arsenal-keep-spending-223000560.html"
+     "title": "Instant analysis of Colts 41-23 loss to Bengals",
+     "summary": "Here is the instant analysis of the Indianapolis Colts' Week 16 loss to the Bengals.",
+     "pubDate": "2026-12-27T01:47:13.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/instant-analysis-colts-41-23-014713894.html"
     },
     {
-     "title": "PROFILE | Kévin Danois’ role at Auxerre uncertain amid transfer interest",
-     "summary": "Whilst 2025 turned out to be the year when Kévin Danois made his breakthrough, 2026 will be remembered as the one in which he cemented his reputation. A key figure in AJ Auxerre’s survival in the t...",
-     "pubDate": "2026-12-26T22:30:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/profile-k-vin-danois-role-223000300.html"
+     "title": "Georgia safety Rasean Dinkins arrested on speeding charges ahead of Peach Bowl",
+     "summary": "Records show that Dinkins, a Warner Robbins, Ga., native, was released on a $1,400 bond. Online records list his first name as “Resean.”",
+     "pubDate": "2026-12-27T01:43:09.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/georgia-safety-rasean-dinkins-arrested-014309964.html"
     },
     {
-     "title": "Watch as Kaká hilariously attempts to teach BTS some soccer basics",
-     "summary": "Brazilian soccer icon Kaká was a guest on BTS' \"Run BTS\" variety show and shared some laughs with the Korean group as they played soccer bowling.",
-     "pubDate": "2026-12-26T22:28:11.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/watch-kak-hilariously-attempts-teach-222811656.html"
+     "title": "Pat McAfee drops 6-word truth bomb on Colts’ brutal game vs. Bengals",
+     "summary": "Coach Shane Steichen’s Indianapolis Colts took on Joe Burrow’s Cincinnati Bengals in Week 16 action as QB Anthony Richardson suffered an injury scare that gave Riley Leonard a brief chance to show what he can do. Jonathan Taylor, Richardson and the Colts had flashes of brilliance in the opening half , but ran into a buzzsaw in the second half as […] The post Pat McAfee drops 6-word truth bomb on…",
+     "pubDate": "2026-12-27T01:42:34.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/pat-mcafee-drops-6-word-014234929.html"
     },
     {
-     "title": "Rams’ failed QB sneak changed everything vs. Seahawks",
-     "summary": "The Rams’ failed sneak against the Seahawks exposed their ongoing issues in short-yardage situations.",
-     "pubDate": "2026-12-26T22:27:31.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/rams-failed-qb-sneak-changed-222731953.html"
+     "title": "Writer reveals ‘automatic play’ that could prove to be crucial for Texas vs. Wake Forest",
+     "summary": "Texas has high hopes of winning and advancing in the College Football Playoff. The will play Wake Forest in the Rose Bowl on New Year’s Day. The Longhorns have been rated as 3-point favorites in the game. The fifth-seeded Longhorns hope to get the best of the fourth-seeded Demon Deacons. Texas (11-3) is coming off a fairly convincing 44-18 triumph […] The post Writer reveals ‘automatic play’ that…",
+     "pubDate": "2026-12-27T01:41:59.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/writer-reveals-automatic-play-could-014159675.html"
     },
     {
-     "title": "Jonathan Taylor scores Indianapolis Colts’ first TD vs Bengals",
-     "summary": "The Indianapolis Colts got their first touchdown of the game against the Cincinnati Bengals from Jonathan Taylor, they but missed the extra point.",
-     "pubDate": "2026-12-26T22:26:52.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/jonathan-taylor-scores-indianapolis-colts-222652107.html"
+     "title": "Joe Burrow's health among concerns for Cincinnati Bengals | Williams",
+     "summary": "Williams: The Bengals are fortunate they played a bad team. Otherwise, major concerns remain, including Joe Burrow's health, after win over the Colts.",
+     "pubDate": "2026-12-27T01:40:42.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/joe-burrows-health-among-concerns-014042745.html"
     },
     {
-     "title": "Steelers add QB insurance ahead of Will Howard’s first career start",
-     "summary": "The Pittsburgh Steelers have added veteran reinforcements at quarterback ahead of Will Howard's first NFL start.",
-     "pubDate": "2026-12-26T22:25:31.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/steelers-add-qb-insurance-ahead-222531317.html"
+     "title": "Bruins vs. Islanders Score, Live Updates, Highlights From NHL Game",
+     "summary": "NESN will provide live coverage of Saturday night's game between the Bruins and Islanders.",
+     "pubDate": "2026-12-27T01:40:00.000Z",
+     "link": "https://sports.yahoo.com/nhl/articles/bruins-vs-islanders-score-live-230001711.html"
     }
    ]
   }
