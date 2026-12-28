@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T11:21:02.512Z",
+ "generatedAt": "2026-12-28T21:37:55.400Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,40 +15,40 @@
    ],
    "items": [
     {
-     "title": "LIVE: US launches military strike on Cuba, Trump says",
+     "title": "Cuba live updates: Trump says danger to homeland was not 'remote or theoretical'",
+     "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"",
+     "pubDate": "2026-12-28T20:33:39.000Z",
+     "link": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    },
+    {
+     "title": "LIVE: ABC News Live",
      "summary": "24/7 coverage of breaking news and live events",
-     "pubDate": "2026-12-28T07:45:48.000Z",
+     "pubDate": "2026-12-28T20:49:25.000Z",
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "US launches 'precision strike against Cuba,' Trump says",
-     "summary": "President Donald Trump said in a post to social media early on Monday morning that the U.S. launched \"a precision strike against Cuba.\"",
-     "pubDate": "2026-12-28T11:00:42.000Z",
-     "link": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+     "title": "More than half a million people lose power as powerful storms slam East Coast",
+     "summary": "A strong nor'easter on the East Coast and an atmospheric river on the West Coast are creating a soggy final week of 2026 for much of the nation.",
+     "pubDate": "2026-12-28T19:27:51.000Z",
+     "link": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676"
     },
     {
-     "title": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
-     "summary": "The San Joaquin County Sheriff's Office said one suspect was arrested.",
-     "pubDate": "2026-12-28T09:18:30.000Z",
-     "link": "https://abcnews.com/US/6-hospitalized-after-shooting-sikh-temple-california-sheriff/story?id=139203332"
-    },
-    {
-     "title": "World shares are mixed and US futures slip after US launches strikes on Cuba",
-     "summary": "U.S. futures have slipped and oil prices are higher after the United States announced it launched strikes on Cuba's drone and missile program",
-     "pubDate": "2026-12-28T09:06:18.000Z",
+     "title": "US stocks fall following US strikes on Cuba, pullback in big tech stocks",
+     "summary": "Stocks are down in afternoon trading on Wall Street after the U.S. announced strikes on Cuba’s drone and missile program",
+     "pubDate": "2026-12-28T18:26:16.000Z",
      "link": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
     },
     {
-     "title": "WATCH: Arizona community lights up the holidays for 11-year-old cancer patient",
-     "summary": "\"Arches for Ava\" is a tunnel of Christmas-light arches along the sidewalk in front of Ava's house.",
-     "pubDate": "2026-12-28T01:18:37.000Z",
-     "link": "https://abcnews.com/video/139200454/"
+     "title": "WATCH: The US and Cuba's complex history",
+     "summary": "Since the 1950's the relationship between Cuba and the U.S. has been fraught by political tension, economic sanctions and waves of migration. ABC News' Reena Roy has more.",
+     "pubDate": "2026-12-28T18:46:21.000Z",
+     "link": "https://abcnews.com/video/139217350/"
     },
     {
-     "title": "WATCH: Christmas rescue on an icy lake",
-     "summary": "A Minnesota couple taking the backroads in a snowstorm spotted two people stranded on the roof of a sinking car.",
-     "pubDate": "2026-12-28T01:18:21.000Z",
-     "link": "https://abcnews.com/video/139200533/"
+     "title": "WATCH: On the ground in Little Havana",
+     "summary": "Omar Villafranca is in Miami’s Little Havana, home to many Cuban exiles in the U.S., with reaction on the streets to the U.S. strike on Cuba.",
+     "pubDate": "2026-12-28T14:39:21.000Z",
+     "link": "https://abcnews.com/video/139207465/"
     }
    ]
   },
@@ -66,21 +66,33 @@
    ],
    "items": [
     {
-     "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-     "summary": "President Donald Trump says the U.S. launched airstrikes on Cuba",
-     "pubDate": "2026-12-28T11:06:18.000Z",
+     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+     "summary": "Democrats are pushing back on President Donald Trump's overnight strikes on Cuba just days before they take control of the House and Senate",
+     "pubDate": "2026-12-28T20:34:50.000Z",
+     "link": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879"
+    },
+    {
+     "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
+     "summary": "President Donald Trump has signed a law boosting compensation for about 58,000 veterans medically retired due to combat-related injuries",
+     "pubDate": "2026-12-28T17:30:18.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-signs-law-upping-compensation-medically-retired-veterans-139215462"
+    },
+    {
+     "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+     "summary": "The U.S. attacked a Cuban naval shipyard in a dramatic escalation by President Donald Trump",
+     "pubDate": "2026-12-28T14:50:22.000Z",
      "link": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916"
     },
     {
-     "title": "World shares are mixed and US futures slip after US launches strikes on Cuba",
-     "summary": "U.S. futures have slipped and oil prices are higher after the United States announced it launched strikes on Cuba's drone and missile program",
-     "pubDate": "2026-12-28T09:06:17.000Z",
+     "title": "US stocks fall following US strikes on Cuba, pullback in big tech stocks",
+     "summary": "Stocks are down in afternoon trading on Wall Street after the U.S. announced strikes on Cuba’s drone and missile program",
+     "pubDate": "2026-12-28T18:26:15.000Z",
      "link": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
     },
     {
      "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
      "summary": "Police say a shooting at a Sikh temple in northern California has left six people hospitalized",
-     "pubDate": "2026-12-28T11:06:14.000Z",
+     "pubDate": "2026-12-28T13:06:16.000Z",
      "link": "https://abcnews.com/US/wireStory/shooting-northern-california-sikh-temple-leaves-6-hospitalized-139203780"
     },
     {
@@ -88,18 +100,6 @@
      "summary": "Authorities have made an arrest in a 56-year-old cold case",
      "pubDate": "2026-12-28T09:07:10.000Z",
      "link": "https://abcnews.com/US/wireStory/man-arrested-1970-killing-teen-colorado-139199411"
-    },
-    {
-     "title": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover",
-     "summary": "Visitors to one of the nation’s largest malls got a scare when the sound of gunfire over the weekend prompted a massive police response",
-     "pubDate": "2026-12-27T16:02:29.000Z",
-     "link": "https://abcnews.com/US/wireStory/nations-largest-malls-gets-scare-gunfire-sends-visitors-139195317"
-    },
-    {
-     "title": "Four killed, including three children, in stabbing in Florida apartment",
-     "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
-     "pubDate": "2026-12-28T00:10:13.000Z",
-     "link": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "J.D. Vance sent Iran fresh talks proposal, reports say",
-     "summary": "The Vice President and Treasury Secretary wrote a letter to Iran proposing talks \"to avoid escalation\" in early December, but have not heard back.",
-     "pubDate": "2026-12-28T11:15:17.000Z",
-     "link": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/"
+     "title": "South Florida reactions to U.S. military strike in Cuba",
+     "summary": "The U.S. military carried out airstrikes against Cuba starting at 2 a.m. on Monday, Dec. 28, 2026, following weeks of anticipated action by the Trump administration.",
+     "pubDate": "2026-12-28T21:30:21.000Z",
+     "link": "https://www.cbsnews.com/live-updates/cuba-military-strike-updates-south-florida-reactions/"
     },
     {
-     "title": "Hospitals race to reach patients who could lose Medicaid coverage",
-     "summary": "As more patients are unable to pay their medical bills, hospitals are absorbing the costs. They're worried it'll get a lot worse when Medicaid work requirements start in more states next year. Now they're scrambling to reach the patients at highest risk.",
-     "pubDate": "2026-12-28T10:00:01.000Z",
-     "link": "https://www.cbsnews.com/news/medicaid-work-requirements-hospitals-health-coverage/"
+     "title": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+     "summary": "Amijail Sanchez Gonzalez and five other men have been detained in Cuban custody since February. Cuban authorities have accused them of conducting \"an infiltration for terrorist purposes.\"",
+     "pubDate": "2026-12-28T21:27:42.000Z",
+     "link": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/"
     },
     {
-     "title": "Nor'easter could cause another holiday travel headache",
-     "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
-     "pubDate": "2026-12-28T09:38:59.000Z",
-     "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+     "summary": "The FAA banned U.S. airlines from Cuban airspace until Monday afternoon due to risks posed by the military operation.",
+     "pubDate": "2026-12-28T21:20:35.000Z",
+     "link": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
     },
     {
-     "title": "U.S. launches strikes against Cuba, Trump announces",
-     "summary": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
-     "pubDate": "2026-12-28T07:17:00.000Z",
-     "link": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     "title": "Stock market sinks after U.S. airstrikes against Cuba",
+     "summary": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
+     "pubDate": "2026-12-28T21:17:38.000Z",
+     "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
     },
     {
-     "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
-     "summary": "Singapore has become the first country to charge Megaspeed, the company at the center of a U.S. investigation into the alleged transfer of AI chips.",
-     "pubDate": "2026-12-28T06:47:46.000Z",
-     "link": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/"
+     "title": "Congress looking for answers after U.S. strikes against Cuba",
+     "summary": "Lawmakers on both sides of the aisle are seeking further information after President Trump launched U.S. airstrikes against Cuba early Monday morning. CBS News' Taurean Small has more.",
+     "pubDate": "2026-12-28T20:37:41.000Z",
+     "link": "https://www.cbsnews.com/video/congress-looking-for-answers-after-us-strikes-against-cuba/"
     },
     {
-     "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say",
-     "summary": "Six people were hospitalized Sunday after a shooting at Gurdwara Sri Guru Hargobind Sahib ji, a Sikh temple on Manthey Road, according to the San Joaquin County Sheriff's Office.",
-     "pubDate": "2026-12-28T06:36:34.000Z",
-     "link": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/"
+     "title": "Wall Street reacts to U.S. airstrikes on Cuba",
+     "summary": "CBS News business contributor Javier David discusses how Monday morning's U.S. strikes against Cuba are impacting the stock market.",
+     "pubDate": "2026-12-28T19:51:53.000Z",
+     "link": "https://www.cbsnews.com/video/wall-street-reacts-to-us-airstrikes-on-cuba/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Schefter: This could be a 'potentially historic quarterback offseason'",
+     "title": "Sources -- Nuggets granting veteran DeMar DeRozan his release",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-27T16:41:30.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54ZlJUMVFRSl9Ib0M5dHVUR3ltSDVzZ3IzRXUySmhRcEx1MVh5aWRMRGc3U0JFUHRlWGdaZEtrZ0t0QUxvalFVNE9uUzUtenlveFFxa2Uxbk96UQ?oc=5"
+     "pubDate": "2026-12-28T19:42:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc0dCYl83ckxiMHE1RlZLQ3VoMzB0SEJ4Z3p5bXNWdTJ2LXN3cVdHYTcweGtPQzJkWkdoRjVLQWZwNFV2NFJFdURVQjlmRGY1UTdfQjB1N3JsaWxHYVZmbkF6WUR3Z1hna1V0OVVyeThENHRpWmc4WExHNG5sWVdvdmNBYlBpVHo5cXRrclZuUmVsZXJVWGkxTVlMUTh1cGZv?oc=5"
     },
     {
-     "title": "Warriors' Stephen Curry to have MRI on hyperextended knee",
+     "title": "Week 17 odds for every game: Bears early favorites over Lions",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-28T05:11:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeFVkV204cV9MS2JBa3loOGpFdzBIOU5OTm55d3NPVGhuWTlIdDVGZmVwQUpya0dBbGd5c3dTajRkQWJyb0VjNWJqaE1Uei1Ec1ZDazBCRjRlUmlJVXhBbU16T2tmM29ZaC1vbzBhSmRWSEh0cm9VZ3dUb1k0QzN2bUw5ZjBGeW56ZVpsSFZJWU1uN040?oc=5"
+     "pubDate": "2026-12-28T18:50:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOckgzcVlld3l6cE5XcktWTlIxckZmVDBlOXBBTFJ3ZjA5QU9XenNGVkJLb2tiMzFnQ2tkWG02QjlwRlU3bUpwLWFBVXByQVhHcjlrYklFU2JSUnlTN2xvV0FkR0RZNWtzN1I0anlacERxRmYwTTFrX003YW5wQlYxbEx3VlpOWVV4UzgwdndpRlFqcXJ0c00yYU4zdDQyQ1p4UVF1RVpVMXI?oc=5"
     },
     {
-     "title": "Jaguars 30-24 Cowboys (Dec 27, 2026) Game Recap",
+     "title": "NCAA football transfer window extended through Feb. 8",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-28T07:01:35.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xcExHdDl6akY1OWhBekhlR2h4MlU1RUpCNnh1dkYyMXVTNHEtUkhpOHJ1dGpXdnZxaDVKQTZLVTlfSXBHdC1MeUx0UFhnNXRRWkVvNjd3cUZnWTA?oc=5"
+     "pubDate": "2026-12-28T18:11:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZnZBRnFHb3o0bk9WVUVMMEpMT29jYnd1b2JEYmo3V3E4aVdURXNJWWRfUlJweHd4dXNaVmxiRjgtRi0wSldvWVJVcVpDZWpWUlJpUzBaRldNRzhodWM4cE5CMmZYX2tYZXcycTlIT3hWdkduQ3pBVWhMdE5zalJqY3VvTU93UDM1c2NhVVJsQmZxTDUtU2VmcUNtSVBrYTBoT2Fwc1pWNA?oc=5"
     },
     {
-     "title": "76ers 119-117 Clippers (Dec 27, 2026) Game Recap",
+     "title": "Villanova's Royal suspended indefinitely after car chase, arrest",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-28T04:40:32.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5acEljT0tYODVrVG9tb2FWVkVRc3djbFFwYXVGbmhOR1NnWVZhbWhPS0JMQXJXWm5rQ3ZQMUkwRm1La3JwSkg5R3RQUXhNQmdSd3ZERWFrZXpJUjQ?oc=5"
+     "pubDate": "2026-12-28T17:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRDJzYWVodVc0U1h2ZTdvNWY1dTctLUVHYUh3Nk13ZXM0ZDdvck9wcTlVeTNOTmViMi1rS3RXMHFtRWV6VUI4ZHBGTmU3bFFXd2RHTnF4a0xSOTRWY0xwWmFfVnFIc09INC03XzJHMkh5RlJRZ1dNOWVaM2JMSlRueGxqVHRGaF9YT2YwYUVONUFpRXdIcExUU1JDSlFRMVdRbUZLYk0wb2VTVVhLUXh5R1ZLR2thaWMwc1dmRw?oc=5"
     },
     {
-     "title": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
+     "title": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-28T09:29:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWczVFpmTVNya05aQ1Nhb1BaeHRwT2x3R1dFbjJnSGFLa09pMXJUUGZXeUlRd1k4cFE1NjFOLXgwVUw0MS1ZS3R4NWtFLWcycWN1MHF4Q3dld2ExcV82bUd2N3dWVzVCV0pMc2NDY0FiblR1ck5RY21lWTRDcFpiX041Wk1oRURYend1aWQ4X1JTdC1fbC1NMlNOMXNQOEpzeHRiV0dMX2c?oc=5"
+     "pubDate": "2026-12-28T17:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN0k1eTFpaDJncXpFM2pRM0pPSUczQ09yYUhhVFB1ejBCM3h2VFlGcERWdGNMLXg3ZzRUdkN3QmI3WTIycHNERC1lSkVlV2N3UGdGV2hTTm55c001YVRqWlU3bzlmdkZCckxlanR1bkd3N181TzNNVmU0NTR6bkF4a0pfNEEzS3NCZi15S3dsUFVKWERkTFJSLXdUVEh3RTE1QXc?oc=5"
     },
     {
-     "title": "Nuggets 125-102 Pacers (Dec 27, 2026) Game Recap",
+     "title": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-28T03:45:44.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iMllUYkFrTlE5Mks4c2ExMU1JeklJNEFjYXRTY3JpODdNZ1pxeXdpMFpKWlY2M1poR3NSMHV2cnpWbmlBUG1NZ2E3V3d4bklpSHhiMW9zSXhDeXc?oc=5"
+     "pubDate": "2026-12-28T17:32:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXFlOC1yeVBsclVZbnh1S1AxRTg4bkU3N3l1NFU5RnZLRElKZWR5UGhuRVVJOTJ2TU5aOE90S2IzeGhGTzV6VnpNVWI0QVZNVWtraHpwQks5WW1lWVZpOVhqVnRVZUV1X1FuQ0Fhc1FabTBxYVZQbEl4OUZjTk42c0p6SmNUMUg2OE1IcDJtWmM2UEpDOHlMMktpdFRSdEE?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Florida repeat offender spared prison time before allegedly murdering mother, 10-year-old son",
-     "summary": "Antwan Edwards, with 12 prior felonies, avoided a three-year prison minimum in a Florida plea deal, then was accused of murder while on probation.",
-     "pubDate": "2026-12-28T11:00:29.000Z",
-     "link": "https://www.foxnews.com/us/florida-repeat-offender-spared-prison-time-before-allegedly-murdering-mother-10-year-old-son"
+     "title": "Kyle Shanahan apparently learned nothing from losing a Super Bowl to the Kansas City Chiefs",
+     "summary": "J.J. Watt said the 49ers can't win a Super Bowl playing the way they did against the Chiefs, and Kyle Shanahan has already put that theory to the test.",
+     "pubDate": "2026-12-28T21:32:41.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/kyle-shanahan-apparently-learned-nothing-losing-super-bowl-kansas-city-chiefs"
     },
     {
-     "title": "Wigs and dresses, 'phantom' day cares and bogus placental bandages: 2026's wildest fraud schemes",
-     "summary": "The White House Task Force to Eliminate Fraud exposed 2026's biggest schemes, from a $730M healthcare fraud to a $906M wound-care billing case.",
-     "pubDate": "2026-12-28T11:00:26.000Z",
-     "link": "https://www.foxnews.com/politics/wigs-dresses-phantom-day-cares-bogus-placental-bandages-2026s-wildest-fraud-schemes"
+     "title": "REBECCA GRANT: F-35 stealth strike stops Cuba's drone threat 90 miles from US",
+     "summary": "President Donald J. Trump hailed the \"motherlode\" after U.S. Air Force F-35A stealth fighters struck Havana warehouses packed with attack drones.",
+     "pubDate": "2026-12-28T21:28:22.000Z",
+     "link": "https://www.foxnews.com/opinion/rebecca-grant-f-35-stealth-strike-stops-cuba-drone-threat-90-miles-us"
     },
     {
-     "title": "Trump’s Cuba strike draws battle lines between anti-regime lawmakers and growing number of Democrats",
-     "summary": "President Donald Trump ordered a strike on Cuba's Havana drone program as Rep. Gimenez cheered it and Sen. Ruben Gallego fumed over a \"stupid war.\"",
-     "pubDate": "2026-12-28T11:00:12.000Z",
-     "link": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats"
+     "title": "Tennessee Titans linebacker stood in Raiders quarterback's spot in scary scene during Week 16 game",
+     "summary": "Anthony Hill Jr bizarrely lined up behind Fernando Mendoza at the goal line, and his head coach said it was a deliberate offsides ploy – not a head injury.",
+     "pubDate": "2026-12-28T21:07:57.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/tennessee-titans-linebacker-stood-raiders-quarterback-spot-scary-scene-week-16-game"
     },
     {
-     "title": "Is whiskey healthy? Beverage expert weighs in on zero-sugar spirit's risks and antioxidants",
-     "summary": "Whiskey's ellagic acid from oak aging is touted for antioxidant benefits, but an expert says there's no compelling evidence it offers meaningful health perks.",
-     "pubDate": "2026-12-28T11:00:05.000Z",
-     "link": "https://www.foxnews.com/food-drink/whiskey-healthy-beverage-expert-weighs-zero-sugar-spirits-risks-antioxidants"
+     "title": "USC's Las Vegas Bowl hopes against Ole Miss in serious jeopardy as Luke Wafle reportedly considering transfer",
+     "summary": "USC Trojans star freshman Luke Wafle did not travel to the Las Vegas Bowl against Ole Miss amid reports he is considering a transfer despite his contract.",
+     "pubDate": "2026-12-28T21:06:20.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/uscs-las-vegas-bowl-hopes-ole-miss-serious-jeopardy-luke-wafle-reportedly-considering-transfer"
     },
     {
-     "title": "Americans make tons of time for Harry Potter. But what about the Bible?",
-     "summary": "Only 17% of Americans surveyed have read the entire Bible, the American Bible Society found, even though Harry Potter fans finish more books and several movies.",
-     "pubDate": "2026-12-28T10:00:37.000Z",
-     "link": "https://www.foxnews.com/opinion/americans-make-tons-time-harry-potter-bible"
+     "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+     "summary": "President Donald Trump's Cuba strikes target Russian and Chinese intelligence footholds, but experts say Moscow and Beijing may stop at protests.",
+     "pubDate": "2026-12-28T20:52:52.000Z",
+     "link": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine"
     },
     {
-     "title": "The five most important words in American politics in 2026 will lead us into 2027",
-     "summary": "A Fox News poll found just 11% of voters felt they were getting ahead financially, as words like \"rigged\" and \"enough\" redefined American politics at 250.",
-     "pubDate": "2026-12-28T10:00:19.000Z",
-     "link": "https://www.foxnews.com/opinion/five-most-important-words-american-politics-2026-lead-us-2027"
+     "title": "Taco Bell fans divided as chain adds 3 value menu items under $3, drops 3 staples",
+     "summary": "Beginning Jan. 7, Taco Bell's Luxe Value Menu adds the Crispy Chicken Rollup, Chicken Crunchadilla and Crunchwrap Dipper, each priced at $3 or less.",
+     "pubDate": "2026-12-28T20:45:23.000Z",
+     "link": "https://www.foxnews.com/food-drink/taco-bell-fans-divided-chain-adds-3-value-menu-items-under-3-drops-3-staples"
     }
    ]
   },
@@ -275,40 +275,40 @@
    ],
    "items": [
     {
+     "title": "MICHAEL RUIZ: Lindsay Clancy wants cameras at her retrial — and prosecutors don't",
+     "summary": "Kevin Reddington says prosecutors offered no evidence cameras hurt Lindsay Clancy's first trial, calling real video the answer to false clips.",
+     "pubDate": "2026-12-28T20:06:20.000Z",
+     "link": "https://www.foxnews.com/us/michael-ruiz-lindsay-clancy-wants-cameras-retrial-prosecutors-dont"
+    },
+    {
+     "title": "MICHAEL RUIZ: Idaho victims' friend offers explanation for roommate's delayed 911 call in police video",
+     "summary": "New police interviews in the University of Idaho murders reveal why Dylan Mortensen waited nearly 12 hours to call 911 after seeing an intruder.",
+     "pubDate": "2026-12-28T18:24:19.000Z",
+     "link": "https://www.foxnews.com/us/michael-ruiz-idaho-victims-friend-offers-explanation-roommate-delayed-911-call-police-video"
+    },
+    {
+     "title": "Woman traveling home for Christmas killed by police officer in mysterious encounter as family left outraged",
+     "summary": "Katherine \"Katie\" Timmerman was fatally shot by a Burns police officer now on administrative leave, as her family says they've been kept in the dark.",
+     "pubDate": "2026-12-28T17:43:23.000Z",
+     "link": "https://www.foxnews.com/us/woman-traveling-home-christmas-killed-police-officer-mysterious-encounter-family-outraged"
+    },
+    {
+     "title": "Police officers killed in line of duty in 2026 hailed as heroes who saved lives",
+     "summary": "Over 90 law enforcement officers died in the line of duty in 2026, the Officer Down Memorial Page reports, from shootings, crashes and medical emergencies.",
+     "pubDate": "2026-12-28T12:00:42.000Z",
+     "link": "https://www.foxnews.com/us/police-officers-killed-line-duty-2026-hailed-heroes-saved-lives"
+    },
+    {
+     "title": "Trump launches ‘precision strike’ in Cuba and more top headlines",
+     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+     "pubDate": "2026-12-28T12:00:34.000Z",
+     "link": "https://www.foxnews.com/us/trump-launches-precision-strike-cuba-more-top-headlines"
+    },
+    {
      "title": "Florida repeat offender spared prison time before allegedly murdering mother, 10-year-old son",
      "summary": "Antwan Edwards, with 12 prior felonies, avoided a three-year prison minimum in a Florida plea deal, then was accused of murder while on probation.",
      "pubDate": "2026-12-28T11:00:29.000Z",
      "link": "https://www.foxnews.com/us/florida-repeat-offender-spared-prison-time-before-allegedly-murdering-mother-10-year-old-son"
-    },
-    {
-     "title": "Woman killed, 3 teens shot after argument on Baltimore basketball court",
-     "summary": "A 41-year-old woman was killed and three teens, ages 14, 15 and 18, were shot after an argument on a Baltimore basketball court, police said.",
-     "pubDate": "2026-12-28T05:57:53.000Z",
-     "link": "https://www.foxnews.com/us/woman-killed-3-teens-shot-after-argument-baltimore-basketball-court"
-    },
-    {
-     "title": "Six injured in shooting at California Sikh temple, suspect arrested",
-     "summary": "Six people were injured Sunday in a shooting at a Sikh temple in California and one suspect has been arrested, authorities said.",
-     "pubDate": "2026-12-28T03:23:28.000Z",
-     "link": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple"
-    },
-    {
-     "title": "Florida woman accused of killing 3-month-old found in toilet in alleged act of ‘spite’",
-     "summary": "A 3-month-old baby died after being found in a toilet at a Fort Pierce, Florida, home. Police arrested Janayizha Jones and Anteeshia Almore.",
-     "pubDate": "2026-12-28T03:21:08.000Z",
-     "link": "https://www.foxnews.com/us/florida-woman-accused-killing-3-month-old-found-toilet-alleged-act-spite"
-    },
-    {
-     "title": "Male suspect, 75, charged in 1970 killing of teen cheerleader found near creek canyon",
-     "summary": "Colorado authorities say an arrest has been made in the decades-old killing of a 15-year-old cheerleader who disappeared after a basketball game.",
-     "pubDate": "2026-12-28T00:02:25.000Z",
-     "link": "https://www.foxnews.com/us/male-suspect-75-charged-1970-killing-teen-cheerleader-found-near-creek-canyon"
-    },
-    {
-     "title": "Charter bus packed with passengers flips off icy California road and down embankment",
-     "summary": "One person was hospitalized after a charter bus slid off an icy road in San Diego County's Palomar Mountain State Park. No other vehicles were involved.",
-     "pubDate": "2026-12-27T23:31:48.000Z",
-     "link": "https://www.foxnews.com/us/charter-bus-packed-passengers-flips-off-icy-california-road-down-embankment"
     }
    ]
   },
@@ -326,40 +326,40 @@
    ],
    "items": [
     {
-     "title": "U.S. launches military strike on Cuba",
-     "summary": "The United States has launched military strikes against Cuba, President Donald Trump announced early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the island’s communist leadership.",
-     "pubDate": "2026-12-28T07:24:25.000Z",
-     "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+     "title": "Trump defends Cuba strike, says weapons program was 'direct threat to our homeland'",
+     "summary": "During a press conference, President Trump said the U.S. struck a \"weapons program\" in Cuba that was developing drones and missiles. The president criticized Cuba's \"corrupt\" government and said the program was a \"direct threat to our homeland.\"",
+     "pubDate": "2026-12-28T15:05:30.000Z",
+     "link": "https://www.nbcnews.com/video/trump-defends-cuba-strike-saying-weapons-program-was-direct-threat-to-our-homeland-275953221841"
     },
     {
-     "title": "Cuban Americans in Miami's Little Havana react to U.S. ‘precision’ strike on Cuba",
-     "summary": "Cuban Americans in Miami's Little Havana gathered following the United States’ “precision military strike \" against Cuba. NBC News’ Jesse Kirsch speaks with Cuban Americans about their reactions to the news and what it means for them.",
-     "pubDate": "2026-12-28T09:37:26.000Z",
-     "link": "https://www.nbcnews.com/video/cuban-americans-in-miami-s-little-havana-react-to-u-s-precision-strike-on-cuba-275942981506"
+     "title": "Trump met with pushback after calling Taiwan part of China",
+     "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
+     "pubDate": "2026-12-28T12:36:22.000Z",
+     "link": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
     },
     {
-     "title": "NBC News’ Tom Llamas sheds light on Cuban strife pre-U.S. strike",
-     "summary": "Amid a U.S. military strike against Cuba's military capabilities, NBC News anchor Tom Llamas provides context on the struggles of the Cuban people in recent years.",
-     "pubDate": "2026-12-28T09:18:41.000Z",
-     "link": "https://www.nbcnews.com/video/nbc-news-tom-llamas-sheds-light-on-cuban-strife-pre-u-s-strike-275942469534"
+     "title": "Travel Delays Pile Up as Storms Impact Flights Nationwide",
+     "summary": "Millions along the East Coast are getting pummeled by a powerful Nor’easter, throwing a wrench into the start of a busy holiday week as Americans return home. NBC’s Maggie Vespa reports and TODAY’s Dylan Dreyer tracks the forecast.",
+     "pubDate": "2026-12-28T12:30:53.000Z",
+     "link": "https://www.today.com/video/travel-delays-pile-up-during-post-christmas-crush-275947589532"
     },
     {
-     "title": "NBC News’ José Díaz-Balart examines past U.S.-Cuba military tensions",
-     "summary": "NBC News’ José Díaz-Balart reports on the tense history between the U.S. and Cuba, including their most direct military confrontation nearly 65 years ago.",
-     "pubDate": "2026-12-28T10:17:27.000Z",
-     "link": "https://www.nbcnews.com/video/nbc-news-jose-diaz-balart-examines-past-u-s-cuba-military-tensions-275943493706"
+     "title": "The race for the AFC’s final playoff spots just got messy",
+     "summary": "The race for the final NFL playoff spots often comes down to which teams are playing the best in the season’s final weeks.",
+     "pubDate": "2026-12-28T14:00:41.000Z",
+     "link": "https://www.nbcnews.com/sports/nfl/race-afcs-final-playoff-spots-just-got-messy-rcna616690"
     },
     {
-     "title": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
-     "summary": "President Donald Trump said Sunday that he would not sign a set of new sweeping chip export control measures in a rapid about-face, after having said that he planned to do so.",
-     "pubDate": "2026-12-27T22:03:34.000Z",
-     "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+     "title": "What did everyone buy in 2026? These 20 products topped our list",
+     "summary": "From teeth whitening strips to everyday sneakers and cleaners, these are the products NBC Selected readers clicked on and bought most in 2026.",
+     "pubDate": "2026-12-22T18:15:41.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/bestselling-products-2026-rcna615979"
     },
     {
-     "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
-     "summary": "Prosecutors in Singapore brought criminal charges Monday against Megaspeed International, accusing it of conspiring with another company to illegally transfer chips made by American tech giant Nvidia.",
-     "pubDate": "2026-12-28T04:26:21.000Z",
-     "link": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+     "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
+     "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get you fined. NBC’s Ryan Chandler reports for TODAY.",
+     "pubDate": "2026-12-16T12:55:35.000Z",
+     "link": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991"
     }
    ]
   },
@@ -377,34 +377,34 @@
    ],
    "items": [
     {
-     "title": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds Monday",
-     "summary": "A powerful nor’easter is expected to rapidly intensify off the East Coast on Sunday night and bring heavy rain, strong winds, coastal flooding and significant snowfall to parts of the mid-Atlantic and Northeast through Tuesday.",
-     "pubDate": "2026-12-27T18:02:50.000Z",
-     "link": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595"
+     "title": "Powerful nor’easter threatens 60 million with floods and high winds on East Coast",
+     "summary": "A powerful nor’easter moving up the coast will put 60 million people from North Carolina to Maine under flood watches.",
+     "pubDate": "2026-12-28T15:11:21.000Z",
+     "link": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737"
     },
     {
-     "title": "Cuban Americans describe hope: ‘I feel very emotional thinking about my family’",
-     "summary": "Following President Trump’s announcement that the U.S. military conducted strikes against Cuba, NBC News’ Jesse Kirsch spoke with Cuban Americans in Miami’s Little Havana about what they are feeling and how this impacts their hope for the island nation’s future.",
-     "pubDate": "2026-12-28T11:07:04.000Z",
-     "link": "https://www.nbcnews.com/video/cuban-americans-feeling-very-emotional-thinking-of-generations-who-hoped-for-a-free-cuba-275944517563"
+     "title": "6 people shot in targeted attack at Sikh temple in California’s San Joaquin Valley",
+     "summary": "The six wounded in the attack in the unincorporated community of French Camp were hospitalized, San Joaquin County Sheriff’s Office said, but the extent of their injuries, as well as their conditions, were unavailable. A suspect was in custody, and investigators were working to determine if any other suspects were involved in the violence.",
+     "pubDate": "2026-12-28T18:45:17.000Z",
+     "link": "https://www.nbcnews.com/now/video/6-people-shot-in-targeted-attack-at-sikh-temple-in-california-s-san-joaquin-valley-275969093853"
     },
     {
-     "title": "Cuban Americans in Miami's Little Havana react to U.S. ‘precision’ strike on Cuba",
-     "summary": "Cuban Americans in Miami's Little Havana gathered following the United States’ “precision military strike \" against Cuba. NBC News’ Jesse Kirsch speaks with Cuban Americans about their reactions to the news and what it means for them.",
-     "pubDate": "2026-12-28T09:37:26.000Z",
-     "link": "https://www.nbcnews.com/video/cuban-americans-in-miami-s-little-havana-react-to-u-s-precision-strike-on-cuba-275942981506"
+     "title": "Crowds in Little Havana shout for 'end of Castro' after U.S. strike in Cuba",
+     "summary": "NBC News' George Solis reports from Miami's Little Havana as crowds gather to celebrate the U.S. strike in Cuba and shout out for the \"end of Castro.\"",
+     "pubDate": "2026-12-28T18:08:21.000Z",
+     "link": "https://www.nbcnews.com/video/crowds-in-little-havana-shout-for-end-of-castro-after-u-s-strike-in-cuba-275967045703"
     },
     {
-     "title": "Wishes for 2027 written on New Year’s confetti will rain down on Times Square",
-     "summary": "As Times Square prepares to ring in the New Year for 2027, the flurry of confetti will carry messages of hope for the year ahead. All month long, people have visited New York City’s “Wishing Wall” to write down their dreams. NBC News’ Hallie Jackson has more on the wishes for a brighter future as we prepare to ring in 2027.",
-     "pubDate": "2026-12-28T00:20:37.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/wishes-for-2027-written-on-new-year-s-confetti-will-rain-down-on-times-square-275929669545"
+     "title": "Crowds gather in Little Havana to celebrate U.S. strike on Cuba",
+     "summary": "Aerial video shows hundreds gathering in Miami's Little Havana after the U.S. launched a \"precision strike\" on Cuba.",
+     "pubDate": "2026-12-28T17:12:48.000Z",
+     "link": "https://www.nbcnews.com/video/crowds-gather-in-little-havana-to-celebrate-u-s-strike-on-cuba-275961413988"
     },
     {
-     "title": "Inside the hidden cost of holiday returns",
-     "summary": "With nearly one in five holiday sales expected to be returned this year, NBC News went inside a returns facility to see where a bunch of unwanted items actually go. Shoppers could also face new hurdles returning their stuff this year, because some retailers are shortening return windows, charging for return shipping, or deducting restocking fees from refunds. NBC News’ Allie Canal reports.",
-     "pubDate": "2026-12-28T00:01:45.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/inside-the-hidden-cost-of-holiday-returns-275928133863"
+     "title": "Rubio: ‘There is an opportunity for a better future for Cuba’",
+     "summary": "Secretary of State Marco Rubio discussed the U.S. strikes on Cuba during a press conference, stating that Cuba and its people now have an opportunity for a better future after more than 60 years of Communist rule.",
+     "pubDate": "2026-12-28T15:22:29.000Z",
+     "link": "https://www.nbcnews.com/video/rubio-says-after-u-s-strikes-cuban-people-have-a-chance-at-a-better-future-275954245545"
     },
     {
      "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
@@ -419,9 +419,9 @@
   {
    "source": "ESPN",
    "label": "ESPN Top Headlines",
-   "ok": false,
-   "via": "failed",
-   "count": 0,
+   "ok": true,
+   "via": "google-news",
+   "count": 6,
    "tried": [
     {
      "url": "https://www.espn.com/espn/rss/news",
@@ -430,11 +430,47 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
-     "ok": false,
-     "error": "HTTP 429"
+     "ok": true
     }
    ],
-   "items": []
+   "items": [
+    {
+     "title": "Sources -- Nuggets granting veteran DeMar DeRozan his release",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-28T19:42:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc0dCYl83ckxiMHE1RlZLQ3VoMzB0SEJ4Z3p5bXNWdTJ2LXN3cVdHYTcweGtPQzJkWkdoRjVLQWZwNFV2NFJFdURVQjlmRGY1UTdfQjB1N3JsaWxHYVZmbkF6WUR3Z1hna1V0OVVyeThENHRpWmc4WExHNG5sWVdvdmNBYlBpVHo5cXRrclZuUmVsZXJVWGkxTVlMUTh1cGZv?oc=5"
+    },
+    {
+     "title": "Week 17 odds for every game: Bears early favorites over Lions",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-28T18:50:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOckgzcVlld3l6cE5XcktWTlIxckZmVDBlOXBBTFJ3ZjA5QU9XenNGVkJLb2tiMzFnQ2tkWG02QjlwRlU3bUpwLWFBVXByQVhHcjlrYklFU2JSUnlTN2xvV0FkR0RZNWtzN1I0anlacERxRmYwTTFrX003YW5wQlYxbEx3VlpOWVV4UzgwdndpRlFqcXJ0c00yYU4zdDQyQ1p4UVF1RVpVMXI?oc=5"
+    },
+    {
+     "title": "NCAA football transfer window extended through Feb. 8",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-28T18:11:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZnZBRnFHb3o0bk9WVUVMMEpMT29jYnd1b2JEYmo3V3E4aVdURXNJWWRfUlJweHd4dXNaVmxiRjgtRi0wSldvWVJVcVpDZWpWUlJpUzBaRldNRzhodWM4cE5CMmZYX2tYZXcycTlIT3hWdkduQ3pBVWhMdE5zalJqY3VvTU93UDM1c2NhVVJsQmZxTDUtU2VmcUNtSVBrYTBoT2Fwc1pWNA?oc=5"
+    },
+    {
+     "title": "Villanova's Royal suspended indefinitely after car chase, arrest",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-28T17:58:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRDJzYWVodVc0U1h2ZTdvNWY1dTctLUVHYUh3Nk13ZXM0ZDdvck9wcTlVeTNOTmViMi1rS3RXMHFtRWV6VUI4ZHBGTmU3bFFXd2RHTnF4a0xSOTRWY0xwWmFfVnFIc09INC03XzJHMkh5RlJRZ1dNOWVaM2JMSlRueGxqVHRGaF9YT2YwYUVONUFpRXdIcExUU1JDSlFRMVdRbUZLYk0wb2VTVVhLUXh5R1ZLR2thaWMwc1dmRw?oc=5"
+    },
+    {
+     "title": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-28T17:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN0k1eTFpaDJncXpFM2pRM0pPSUczQ09yYUhhVFB1ejBCM3h2VFlGcERWdGNMLXg3ZzRUdkN3QmI3WTIycHNERC1lSkVlV2N3UGdGV2hTTm55c001YVRqWlU3bzlmdkZCckxlanR1bkd3N181TzNNVmU0NTR6bkF4a0pfNEEzS3NCZi15S3dsUFVKWERkTFJSLXdUVEh3RTE1QXc?oc=5"
+    },
+    {
+     "title": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-28T17:32:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXFlOC1yeVBsclVZbnh1S1AxRTg4bkU3N3l1NFU5RnZLRElKZWR5UGhuRVVJOTJ2TU5aOE90S2IzeGhGTzV6VnpNVWI0QVZNVWtraHpwQks5WW1lWVZpOVhqVnRVZUV1X1FuQ0Fhc1FabTBxYVZQbEl4OUZjTk42c0p6SmNUMUg2OE1IcDJtWmM2UEpDOHlMMktpdFRSdEE?oc=5"
+    }
+   ]
   },
   {
    "source": "NBC SPORTS",
@@ -450,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Jerry Jones: Fans who think I should get a big-name coach might have a great idea",
-     "summary": "Jones didn't dismiss the possibility that he should go after a big-time head coach, the way he did when he hired Bill Parcells.",
-     "pubDate": "2026-12-28T10:01:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-fans-who-think-i-should-get-a-big-name-coach-might-have-a-great-idea"
+     "title": "Mike McCarthy says it's in the Steelers' best interest for him to continue to call plays",
+     "summary": "The Steelers' head coach is under fire for the team's pathetic offensive performance since cutting Aaron Rodgers.",
+     "pubDate": "2026-12-28T21:29:05.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-says-its-in-the-steelers-best-interest-for-him-to-continue-to-call-plays"
     },
     {
-     "title": "Brian Schottenheimer says CeeDee Lamb has a concussion, Jerry Jones says he's \"fine\"",
-     "summary": "Lamb went down hard trying to catch a pass in the end zone late in Sunday night's loss.",
-     "pubDate": "2026-12-28T09:09:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-says-ceedee-lamb-has-a-concussion-jerry-jones-says-hes-fine"
+     "title": "Jets put OL Jordan Meredith on injured reserve",
+     "summary": "The Jets will not have offensive lineman Jordan Meredith available for the final two games of their season.",
+     "pubDate": "2026-12-28T21:23:40.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-put-ol-jordan-meredith-on-injured-reserve"
     },
     {
-     "title": "Best of Mike Tomlin and Football Night in America from Week 16",
-     "summary": "Watch the best moments from Mike Tomlin and the Football Night in America crew from Week 16 of the 2026 NFL season.",
-     "pubDate": "2026-12-28T06:55:03.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/snf/best-of-mike-tomlin-and-football-night-in-america-from-week-16"
+     "title": "Lions elevate two wideouts with Amon-Ra St. Brown questionable for Monday night's game",
+     "summary": "The Lions have added some depth at wide receiver with Amon-Ra St.",
+     "pubDate": "2026-12-28T21:16:26.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-elevate-two-wideouts-with-amon-ra-st-brown-questionable-for-monday-nights-game"
     },
     {
-     "title": "Trevor Lawrence looks for more consistency from offense",
-     "summary": "Jaguars quarterback Trevor Lawrence missed last week's game against the Texans with a concussion.",
-     "pubDate": "2026-12-28T05:57:02.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-looks-for-more-consistency-from-offense"
+     "title": "Todd Monken not considering QB switch to \"spark\" Browns offense",
+     "summary": "The Browns are still in the hunt for an AFC wild card spot with two weeks left in the season.",
+     "pubDate": "2026-12-28T21:10:57.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-not-considering-qb-switch-to-spark-browns-offense"
     }
    ]
   },
@@ -489,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Jerry Jones: Fans who think I should get a big-name coach might have a great idea",
-     "summary": "Jones didn't dismiss the possibility that he should go after a big-time head coach, the way he did when he hired Bill Parcells.",
-     "pubDate": "2026-12-28T10:01:54.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-fans-who-think-i-should-get-a-big-name-coach-might-have-a-great-idea"
+     "title": "Mike McCarthy says it's in the Steelers' best interest for him to continue to call plays",
+     "summary": "The Steelers' head coach is under fire for the team's pathetic offensive performance since cutting Aaron Rodgers.",
+     "pubDate": "2026-12-28T21:29:05.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-says-its-in-the-steelers-best-interest-for-him-to-continue-to-call-plays"
     },
     {
-     "title": "Brian Schottenheimer says CeeDee Lamb has a concussion, Jerry Jones says he's \"fine\"",
-     "summary": "Lamb went down hard trying to catch a pass in the end zone late in Sunday night's loss.",
-     "pubDate": "2026-12-28T09:09:46.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-says-ceedee-lamb-has-a-concussion-jerry-jones-says-hes-fine"
+     "title": "Jets put OL Jordan Meredith on injured reserve",
+     "summary": "The Jets will not have offensive lineman Jordan Meredith available for the final two games of their season.",
+     "pubDate": "2026-12-28T21:23:40.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-put-ol-jordan-meredith-on-injured-reserve"
     },
     {
-     "title": "Trevor Lawrence looks for more consistency from offense",
-     "summary": "Jaguars quarterback Trevor Lawrence missed last week's game against the Texans with a concussion.",
-     "pubDate": "2026-12-28T05:57:02.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-looks-for-more-consistency-from-offense"
+     "title": "Lions elevate two wideouts with Amon-Ra St. Brown questionable for Monday night's game",
+     "summary": "The Lions have added some depth at wide receiver with Amon-Ra St.",
+     "pubDate": "2026-12-28T21:16:26.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-elevate-two-wideouts-with-amon-ra-st-brown-questionable-for-monday-nights-game"
     },
     {
-     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-     "summary": "The Jaguars beat the Cowboys on Sunday night, meaning Jacksonville still has an outside shot at the No. 1 seed in the AFC.",
-     "pubDate": "2026-12-28T08:43:50.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
+     "title": "Todd Monken not considering QB switch to \"spark\" Browns offense",
+     "summary": "The Browns are still in the hunt for an AFC wild card spot with two weeks left in the season.",
+     "pubDate": "2026-12-28T21:10:57.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-not-considering-qb-switch-to-spark-browns-offense"
     }
    ]
   },
@@ -528,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "“How Could I Be Upset?” – $182M Dodgers Star Opens Up About Losing Tarik Skubal to Mets In Record Free Agency Move",
-     "summary": "The Los Angeles Dodgers were among the interested parties bidding for Tarik Skubal during the offseason after the southpaw spent the second half of the 2026 season in LA. However, the two-time Cy Young winner ultimately signed with the New York Mets on a record nine-year, $450 million contract.",
-     "pubDate": "2026-12-28T11:12:49.000Z",
-     "link": "https://sports.yahoo.com/mlb/articles/could-upset-182m-dodgers-star-111249642.html"
+     "title": "Sean McVay gives injury updates on Myles Garrett, Colby Parkinson and others",
+     "summary": "Myles Garrett had \"a little bit of swelling in his knee\" after Friday's game and Colby Parkinson has a hip injury.",
+     "pubDate": "2026-12-28T21:31:01.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/sean-mcvay-gives-injury-updates-213101306.html"
     },
     {
-     "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-     "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
-     "pubDate": "2026-12-28T11:11:43.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/sublime-ridiculous-z-scottish-football-104848611.html"
+     "title": "Ellis Robinson IV, Rahtrel Perry named Walter Camp's Connecticut Players of the Year in college football",
+     "summary": "The award is presented to the top college football players who are residents and/or played scholastically in Connecticut.",
+     "pubDate": "2026-12-28T21:30:10.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/ellis-robinson-iv-rahtrel-perry-213010935.html"
     },
     {
-     "title": "Former Portadown player Ferris dies aged 25",
-     "summary": "Former Portadown and Ballyclare Comrades player Callum Ferris dies at the age of 25.",
-     "pubDate": "2026-12-28T11:11:43.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/former-portadown-player-ferris-dies-111143344.html"
+     "title": "SBN Reacts: Which Player Do You Want Mizzou to Retain the Most?",
+     "summary": "SB Nation Reacts, a survey of fans across the NFL. Throughout the year we ask questions of the most plugged-in Missouri fans and fans across the country. Transfer portal season is about to get underway in the sport of College Football, and it’s expected to be wild. As per usual, there will be plenty of […]",
+     "pubDate": "2026-12-28T21:30:00.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/sbn-reacts-player-want-mizzou-213000270.html"
     },
     {
-     "title": "'It is a surprise' - Arteta on lack of clean sheets",
-     "summary": "[Getty Images] Arsenal manager Mikel Arteta has been able to call on William Saliba again in recent weeks after the defender recovered from the back injury he picked up at the World Cup. But even having one of the best centre-backs in the world available again has been unable to stem the flow of goals conceded.",
-     "pubDate": "2026-12-28T11:09:28.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/surprise-arteta-lack-clean-sheets-110928544.html"
+     "title": "Detroit Lions at Chicago Bears NFL Week 17 tickets are expensive, and rightfully so",
+     "summary": "The Bears host the Lions in a biggest game of the season with NFC North title implications on the line and tickets are rightfully expensive.",
+     "pubDate": "2026-12-28T21:29:34.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/detroit-lions-chicago-bears-nfl-212934934.html"
     },
     {
-     "title": "'Of course we can beat Arsenal' – Defiant Alvaro Arbeloa backs Fulham to shock Premier League leaders despite humiliating 4-0 Brighton thrashing",
-     "summary": "Under-fire Fulham boss Alvaro Arbeloa insists his side can shock Premier League leaders Arsenal at Craven Cottage, despite enduring a humiliating 4-0 Boxing Day thrashing by Brighton. With fans chanting for his sacking amid a nine-game winless run, the defiant Spaniard is backing his squad to rediscover their best form.",
-     "pubDate": "2026-12-28T11:08:32.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/course-beat-arsenal-defiant-alvaro-110832416.html"
+     "title": "Latest Saints’ Tyler Shough update means Spencer Rattler will start Falcons game",
+     "summary": "Just days ago, head coach Kellen Moore praised Spencer Rattler for igniting New Orleans’ 41-16 blowout win over the Arizona Cardinals in Week 16, while making clear that Tyler Shough remains the preferred starter once medically cleared. After Sunday’s victory, Moore said he was proud of how Rattler stepped in and played well, but firmly rejected […] The post Latest Saints’ Tyler Shough update mea…",
+     "pubDate": "2026-12-28T21:29:08.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/latest-saints-tyler-shough-means-212908659.html"
     },
     {
-     "title": "Best women's sports moments of 2026: Olympic gold, historic firsts",
-     "summary": "The year 2026 was filled with unforgettable moments and feats that will live on in women's sports history. USA TODAY Sports compiled a list of the top 12.",
-     "pubDate": "2026-12-28T11:08:18.000Z",
-     "link": "https://sports.yahoo.com/olympics/articles/best-womens-sports-moments-2026-110818162.html"
+     "title": "Following 38-point game, Nuggets' Jamal Murray faces existential question from reporter about body and soul",
+     "summary": "The reporter's identity has not been revealed, but he gave the Nuggets' star guard something deep to think about.",
+     "pubDate": "2026-12-28T21:29:07.000Z",
+     "link": "https://sports.yahoo.com/nba/article/following-38-point-game-nuggets-jamal-murray-faces-existential-question-from-reporter-about-body-and-soul-212907158.html"
     }
    ]
   }
