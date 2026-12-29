@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:14:53.546Z",
+ "generatedAt": "2026-12-29T20:00:35.983Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "Cuba strike live updates: UN Security Council expected to hold meeting Tuesday",
-     "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"",
-     "pubDate": "2026-12-29T11:02:32.000Z",
-     "link": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+     "title": "How Cuban Americans are reacting to US military strike on Cuba",
+     "summary": "Cuban Americans are speaking out following a U.S. military strike on Cuba early Monday.",
+     "pubDate": "2026-12-29T19:45:31.000Z",
+     "link": "https://abcnews.com/GMA/News/cuban-americans-speak-us-military-strike-cuba/story?id=139234639"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,28 +27,28 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Hawaiian brush fire spreads to 140 acres, prompting evacuation orders",
-     "summary": "The blaze was burning on the western side of Hawaii's Big Island.",
-     "pubDate": "2026-12-29T10:49:41.000Z",
-     "link": "https://abcnews.com/US/hawaiian-brush-fire-spreads-140-acres-prompting-evacuation/story?id=139229435"
+     "title": "Wyoming deploys National Guard after wave of AI-aided cyberattacks",
+     "summary": "Hackers aided by artificial intelligence tools conducted a series of cyberattacks this month on Wyoming's government websites.",
+     "pubDate": "2026-12-29T19:43:38.000Z",
+     "link": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884"
     },
     {
-     "title": "Plane crashes in Nigeria, killing 4",
-     "summary": "A plane crash in southeastern Nigeria has killed four people and injured one",
-     "pubDate": "2026-12-29T11:38:12.000Z",
-     "link": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146"
+     "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+     "summary": "The chief executives of the leading artificial intelligence companies will testify before a Democratic-led congressional panel in February",
+     "pubDate": "2026-12-29T19:22:33.000Z",
+     "link": "https://abcnews.com/Technology/wireStory/leaders-top-ai-companies-set-testify-congress-february-139240533"
     },
     {
-     "title": "WATCH: How people are saying 'good riddance' to 2026",
-     "summary": "Days before New Year's Eve, crowds gathered in Times Square to write down their bad memories and make room for better luck in 2027.",
-     "pubDate": "2026-12-29T11:46:59.000Z",
-     "link": "https://abcnews.com/video/139230466/"
+     "title": "WATCH: Baby Fever: Animal Edition",
+     "summary": "Move over, celebrities! There's a new crew stealing the spotlight, and they're covered in fur, fluff and a little bit of blubber.",
+     "pubDate": "2026-12-29T18:19:26.000Z",
+     "link": "https://abcnews.com/video/139241143/"
     },
     {
-     "title": "WATCH: A look back at the stories that mattered in 2026",
-     "summary": "A look back at the defining stories of 2026, from major events at home and abroad to the decisions and turning points that affected Americans' lives.",
-     "pubDate": "2026-12-28T23:38:48.000Z",
-     "link": "https://abcnews.com/video/139218300/"
+     "title": "WATCH: 'The Year' celebrates the heroes of 2026",
+     "summary": "\"GMA\" co-anchor Robin Roberts previews the annual primetime special, highlighting extraordinary acts of courage that captured the nation's attention.",
+     "pubDate": "2026-12-29T16:51:01.000Z",
+     "link": "https://abcnews.com/video/139232873/"
     }
    ]
   },
@@ -66,9 +66,15 @@
    ],
    "items": [
     {
-     "title": "World shares advance despite losses in US technology stocks after strikes on Cuba",
-     "summary": "World shares are mostly higher, despite tech-led losses on Wall Street following U.S. strikes on Cuba’s drone and missile program",
-     "pubDate": "2026-12-29T11:38:19.000Z",
+     "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+     "summary": "A series of monster storms is forecast to bring several days of soaking rains and extraordinary amounts of snow to California",
+     "pubDate": "2026-12-29T19:24:28.000Z",
+     "link": "https://abcnews.com/US/wireStory/monster-storms-aim-california-huge-amounts-rain-snow-139239918"
+    },
+    {
+     "title": "Futures point lower in holiday-shortened week, with travel and tech sector leading the way down",
+     "summary": "The final, holiday-shortened week of trading in 2026 is off to a slow start, with all major indexes pointing lower for a second day amid geopolitical uncertainty",
+     "pubDate": "2026-12-29T13:38:14.000Z",
      "link": "https://abcnews.com/US/wireStory/world-shares-advance-despite-losses-us-technology-stocks-139227786"
     },
     {
@@ -94,12 +100,6 @@
      "summary": "Democrats are pushing back on President Donald Trump's overnight strikes on Cuba just days before they take control of the House and Senate",
      "pubDate": "2026-12-29T07:38:18.000Z",
      "link": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879"
-    },
-    {
-     "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
-     "summary": "President Donald Trump has signed a law boosting compensation for about 58,000 veterans who are medically retired due to combat-related injuries",
-     "pubDate": "2026-12-29T00:10:24.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-signs-law-upping-compensation-medically-retired-veterans-139215462"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "UN Security Council to hold meeting today after Cuba strikes",
-     "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
-     "pubDate": "2026-12-29T12:10:48.000Z",
-     "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+     "title": "Ambassador Mike Waltz doubles down on Trump's decision to strike Cuba",
+     "summary": "U.S. Ambassador to the U.N. Mike Waltz defended President Trump's attack on Cuba as he addressed a United Nations Security Council meeting. CBS News' Aaron MacLean has more.",
+     "pubDate": "2026-12-29T19:53:56.000Z",
+     "link": "https://www.cbsnews.com/video/un-ambassador-mike-waltz-doubles-down-on-trumps-decision-to-strike-cuba/"
     },
     {
-     "title": "\"48 Hours\" show schedule",
-     "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-     "pubDate": "2026-12-29T12:05:04.000Z",
-     "link": "https://www.cbsnews.com/48-hours/episode-schedule/"
+     "title": "U.N. chief, U.S. allies condemn Trump strikes at emergency meeting",
+     "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+     "pubDate": "2026-12-29T19:50:24.000Z",
+     "link": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
     },
     {
-     "title": "Sneak peek: The Mailbox Murder",
-     "summary": "ALL NEW: A schoolteacher is gunned down at her mailbox. Police suspect her ex, but struggle to prove it. \"48 Hours\" correspondent Anne-Marie Green reports Saturday, Jan. 2 at 10/9c on CBS and streaming on P+.",
-     "pubDate": "2026-12-29T12:00:00.000Z",
-     "link": "https://www.cbsnews.com/video/sneak-peek-the-mailbox-murder/"
+     "title": "Inside a new defense startup as U.S. engages in its own arms race",
+     "summary": "At Mach Industries, employees are working nights and weekends to develop weapons that could fundamentally change how the U.S. wages war.",
+     "pubDate": "2026-12-29T19:41:23.000Z",
+     "link": "https://www.cbsnews.com/news/new-defense-startup-us-weapons-stockpile-questions/"
     },
     {
-     "title": "New details emerge after woman killed by Oregon police officer",
-     "summary": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
-     "pubDate": "2026-12-29T11:54:18.000Z",
-     "link": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/"
+     "title": "How high could the Federal Reserve push interest rates in 2027?",
+     "summary": "Some economists question whether higher interest rates can actually tame inflation, while others warn of harm to the job market.",
+     "pubDate": "2026-12-29T19:29:14.000Z",
+     "link": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/"
     },
     {
-     "title": "British couple jailed in Iran plead for release in letter",
-     "summary": "Lindsay and Craig Foreman, who have been in jail in Iran for two years, have urged for help in being released from the notorious Evin prison.",
-     "pubDate": "2026-12-29T11:34:32.000Z",
-     "link": "https://www.cbsnews.com/news/iran-british-couple-jailed-plead-release-craig-lindsay-foreman/"
+     "title": "World leaders denounce U.S. strikes on Cuba, lawmakers from both parties demand answers",
+     "summary": "World leaders and members of Congress are sharing their thoughts on President Trump's decision to launch airstrikes against Cuba. CBS News' Taurean Small has more.",
+     "pubDate": "2026-12-29T19:22:03.000Z",
+     "link": "https://www.cbsnews.com/video/world-leaders-denounce-us-strikes-on-cuba-lawmakers-from-both-parties-demand-answers/"
     },
     {
-     "title": "Maps show where nor'easter could cause holiday travel headache",
-     "summary": "At least three people have been killed by downed trees in the mid-Atlantic and Northeast.",
-     "pubDate": "2026-12-29T10:43:42.000Z",
-     "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     "title": "Astronauts conduct third spacewalk to fix space station pump",
+     "summary": "Spacewalkers connect ammonia lines to replacement pump, restoring a needed space station cooling system to normal operation.",
+     "pubDate": "2026-12-29T19:11:57.000Z",
+     "link": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
+     "title": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T11:25:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW5fQmdRYmdDRTBpRWVuY2JuNDZKWE82VEtNSmExOUVOcTZUTnk5U093RjNHYmFGc0dEUVFjY2dydTBmTkMxb0lfaVh2MlhJTElGaGZzRmhfTERxZkpWb2MwWEUtQjFoSmdseDVMdVVVdzFWSjBObXhFMURyTVFHeEs5MVZyZ0lNMkEyMXNOSEI4c2JV?oc=5"
+     "pubDate": "2026-12-29T18:34:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQi1uYUJhOUZ6cW5RMUF2QjFaWXpJd1NRaEh6QTlMdVpORGlVZ0RJZnBpdTQyVE1YS0I4OFNHUnpqOHhKMlBvWDJlNzl1ZmlUcjB0c1d6V0NJOVkxNjRSNEZBa3kyMEdPNlNKVU9NaERoRk4tUWJGWUphX2puUG5OZ2lmelR6WVlmUlNmbVVkbjlObTBRS3U4YmFfY3IxdFk?oc=5"
     },
     {
-     "title": "Lions 17-10 Giants (Dec 28, 2026) Game Recap",
+     "title": "BLOCKBUSTER: The Washington Wizards are trading 10-time NBA...",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T07:59:55.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFYkFQZFNtRWFWekhCay1tWnZEb05kY25GSmdhRXNkNTVCR2VZVi1VRXdWbE1kd1J2Q2lNa0g4UzVVSlgxeVlzbjhtcWpZQ0h6dUdBdm85Wk82X2s?oc=5"
+     "pubDate": "2026-12-29T18:27:54.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96cGZiNi15aUtLNm14UnJvSHhTeXQySjBlcWJibmhBendscEZMbUVuT1N6X2ZGaXNzQlJXVGFKRUlMdFdpTFNid1hiWVJSeXNqaTY5Ynd5ZWM3bkloc3VEa1BaNjFxQlFQMGNzVUtR?oc=5"
     },
     {
-     "title": "Lions hold off Giants as defense fuels fourth straight win",
+     "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T04:35:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenJKUWhpR1ptR0dVTjlqdEhfNDBHZ083UGVveFRDSUs2RU16aGNmQWFiR1dJdTBoSnV3ZUVfbmgzVTVJT3IxY2dVS2dtYnl0Q3k1YURydk9vUzNraUtfS1h5Wjk2OWRSMDFSXzNtMUFlYURMdW1QNmFQamdJZk44QW83aTNMaTQ4dHo1d0thQ0ZuZmlyUnc?oc=5"
+     "pubDate": "2026-12-29T17:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTJzck00Rk9TZFFFanJHUnpzQ1BtX0VJbmo0S0ZmT1VRZW9EN0Q5Ulo3Z3RzbUx2MXJLa1RzSjV3cDVSdWlCbUQxV3I5eFcwYjBWR2NZeTFDM2M3aVR1N2xRZFJ5LVplNDJQT1hHT2NMekxpcnJlQmhnVGV3QnExYlFGYUtpLUFHUHFpRFROamdGUUxU?oc=5"
     },
     {
-     "title": "Julián Quiñones' wife Ana Gabriela Esparza Flores dies, tributes pour in",
+     "title": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T10:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2tCVHMzZWZwbGhTUTdjZ1Jqb19tNDlIUmpXZDFWX2JaYjZtNC1BXzZ1aVRGZDFYMjk2UjNra3daTnpqREs2YmNiY2lLc3V4aUYtZ1lDN1ozSk91bThCamRWWW13TTBUcmVzMmdRVmQ1X2Y0Tl9HbGJ2YUQ4VjhQQjhpSmNuTkdK?oc=5"
+     "pubDate": "2026-12-29T18:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdExyV09fQkZuZmZQRUJxckpsdWJaQjZ1U1JoalpHSzB0UTJsbUlCVHJqMkFvWm00S3ZCQjAtTnNMc3Roc0VBcmRFTXpQTTFHWGppQnZTbE1rbTJnQ0ZKOThKOFlhYWpoMU5ldklKa1ZNRmlMMkxJTnJpLXVaZWsxZjZBMktMUWNFeTJscGZrbzl5TnZmVm01VUdCWEtmZw?oc=5"
     },
     {
-     "title": "Suns 110-107 Warriors (Dec 28, 2026) Game Recap",
+     "title": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T05:03:45.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5waVZGbWNpOGptNGZPek9IbFZfMHBESWxzUVNpdnBrdmc5MUotRnJncG9RRU5haDNuTkFvWC0tcTFBaWRKTkdZYU9oa1BQVVh4YUpMUk12RmpTdUE?oc=5"
+     "pubDate": "2026-12-29T18:28:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkU0YXlaRFlkNEF4V2RSRFpUNkZVdllPYmpMZHZybGNOUFdXenlzd2JyWTQwR1N2Q2JseF9pU1h3dTNFTE5kUmlaM2FGRjlhcllFdHhuTXd5dkhtQWhXVlpIVUxRejM3QzBVVUxGN0F0MmRHMUhkVGd1WWhMV3VUR0tqM1pzTF9WQ2Rkd080VWhtc2xiNnc?oc=5"
     },
     {
-     "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+     "title": "Blazers' Damian Lillard to return after missing time due to blood clot concern",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T09:32:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFN5dkQ4Wm94aUN2YnZBZkFVekFvMVc2TzZSSkk4RzdVbHJkU1ZZbUxKbXZHVkt2MVlkVjJwaDd0bnNvbFFSaHNEVThBMUhGYkN0cTNjMkN6LVJQeTFQS1JTYzBadHRzODFVLVU3VWNEcVRMbE1IbFNOTW9TNVFaOVE2WlpRQWZ6bUxFQ2ZPWEJiTVN3UnFUZXJCZzQ3T2tPM3Vn?oc=5"
+     "pubDate": "2026-12-29T18:03:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTnpfcHJZdExVd1NUNnUtUU13Yk9RZWs4NHlsNEQtT3FfUy1FMGg5Qkx0czBWbzFPU21vNGNFNldPeUVocndKdHVnQ2hPZG5hanYwN2Z1OVcwLVZUOFp2N0tZQ0hjeHdJXzBocUZnVVF3b2lEOENnV3ZGdmZiYTRvdlJkRk1YUlJnVVJXWTVxYnNjNm9yRjV1WTJWVjF1LWk4?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Secret of an effective workout has nothing to do with sweat, says gym CEO",
-     "summary": "Crunch Fitness CEO Chequan Lewis says group classes and \"mind and body\" fitness are booming as gym-goers chase wellness, longevity and recovery over sweat.",
-     "pubDate": "2026-12-29T12:00:45.000Z",
-     "link": "https://www.foxnews.com/health/secret-effective-workout-nothing-do-sweat-says-gym-ceo"
+     "title": "Betr promo code FOXNEWS: Get a 50% deposit match up to $100 + a Mystery Free Entry ahead of Mavericks-Heat",
+     "summary": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for Mavericks vs Heat and Lakers vs Rockets on Tuesday.",
+     "pubDate": "2026-12-29T19:55:48.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-get-50-deposit-match-up-100-mystery-free-entry-ahead-mavericks-heat"
     },
     {
-     "title": "Lindsay Clancy's holdout juror and Karmelo Anthony's track meet killing drove the biggest trials of 2026",
-     "summary": "A jury convicted Duane \"Keffe D\" Davis of Tupac Shakur's 1996 Las Vegas drive-by killing, as Lindsay Clancy and Karmelo Anthony's cases gripped courts.",
-     "pubDate": "2026-12-29T12:00:04.000Z",
-     "link": "https://www.foxnews.com/us/lindsay-clancy-holdout-juror-karmelo-anthony-track-meet-killing-drove-biggest-trials-2026"
+     "title": "Shame-O-Meter: Rating Pop-Tarts Bowl foods on how much shame you'd feel after eating them",
+     "summary": "The Pop-Tarts Bowl menu at Camping World Stadium includes deep-fried s'mores, bread pudding and a chicken bowl, each rated on a 1-10 Shame-O-Meter.",
+     "pubDate": "2026-12-29T19:55:09.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/shame-o-meter-rating-pop-tarts-bowl-foods-shame-youd-feel-eating-them"
     },
     {
-     "title": "Dolphins got answers on Malik Willis; Nick Sirianni talks to upset player; plus pulling O'Connell guru card",
-     "summary": "Malik Willis will have surgery on a core muscle injury, which raises durability questions for the Miami Dolphins who must find their QB of the future.",
-     "pubDate": "2026-12-29T11:58:26.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/dolphins-got-answers-malik-willis-nick-sirianni-talks-upset-player-pulling-oconnell-guru-card"
+     "title": "Asked about Caitlin Clark's impact on the WNBA, Cathy Engelbert brings up Angel Reese, racism and homophobia",
+     "summary": "Ask A'ja Wilson how she gets along with Caitlin Clark and she'll tell you about the WNBA's boom, but ask Cathy Engelbert about the boom and she'll tell you about Angel Reese.",
+     "pubDate": "2026-12-29T19:54:02.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/caitlin-clark-impact-wnba-cathy-engelbert-angel-reese-racism-homophobia"
     },
     {
-     "title": "Inside the financial empire behind Cuba’s communist regime",
-     "summary": "Experts say President Donald Trump's sanctions and lost Venezuelan oil are pushing GAESA, the Cuban military's financial empire, toward bankruptcy.",
-     "pubDate": "2026-12-29T11:54:34.000Z",
-     "link": "https://www.foxnews.com/world/inside-financial-empire-behind-cubas-communist-regime"
+     "title": "BetMGM bonus code FOXNEWS covers your first Mavericks vs Heat bet up to $1500",
+     "summary": "BetMGM bonus code FOXNEWS covers new users' first Mavericks vs Heat bet up to $1,500 on Tuesday at American Airlines Center on NBC.",
+     "pubDate": "2026-12-29T19:39:47.000Z",
+     "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-mavericks-vs-heat-bet-up-1500"
     },
     {
-     "title": "No tip for a cone: Woman rejects $2 checkout prompt at ice cream shop, gets 'scowl'",
-     "summary": "Sydney Littlefield asked for an empty cone at an ice cream shop, declined the tip screen on her $2 order and got a scowl, leading her to recap the encounter in a viral video.",
-     "pubDate": "2026-12-29T11:00:33.000Z",
-     "link": "https://www.foxnews.com/food-drink/no-tip-cone-woman-rejects-2-checkout-prompt-ice-cream-shop-gets-scowl"
+     "title": "Arizona Cardinals fire general manager Monti Ossenfort because the NFL is a meritocracy and winning matters",
+     "summary": "Arizona Cardinals owner Michael Bidwill fired GM Monti Ossenfort after a 19-47 record in nearly four seasons, saying the team fell short of expectations.",
+     "pubDate": "2026-12-29T19:35:48.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/arizona-cardinals-fire-general-manager-monti-ossenfort-nfl-meritocracy-winning-matters"
     },
     {
-     "title": "Florida HOA dispute ends in holiday homecoming for lawyer jailed 9 months over secret identities",
-     "summary": "Florida attorney Bruce Burtoff was freed before Christmas after nine months jailed for alleged contempt of court, but his $500 daily fine now tops $150,000.",
-     "pubDate": "2026-12-29T11:00:00.000Z",
-     "link": "https://www.foxnews.com/us/florida-hoa-dispute-ends-holiday-homecoming-lawyer-jailed-9-months-secret-identities"
+     "title": "‘The View’ welcomes 98 liberals but just five conservatives to talk politics in midterm year: study",
+     "summary": "The Media Research Center says ABC's \"The View\" hosted 98 liberal guests vs five conservatives in the 2026 midterm year, drawing criticism from MRC President David Bozell.",
+     "pubDate": "2026-12-29T19:21:10.000Z",
+     "link": "https://www.foxnews.com/media/the-view-welcomes-98-liberals-just-five-conservatives-talk-politics-midterm-year-study"
     }
    ]
   },
@@ -275,40 +275,40 @@
    ],
    "items": [
     {
+     "title": "Venezuelan illegal immigrant who entered US via Biden program accused of raping autistic Uber passenger",
+     "summary": "Immigration and Customs Enforcement lodged a detainer for Uber driver Yohalbert Palacios Jimenez, accused of raping an autistic Nashville woman.",
+     "pubDate": "2026-12-29T19:09:53.000Z",
+     "link": "https://www.foxnews.com/us/venezuelan-illegal-immigrant-entered-us-biden-program-accused-raping-autistic-uber-passenger"
+    },
+    {
+     "title": "MICHAEL RUIZ: Lead detective finally describes Bryan Kohberger’s motive",
+     "summary": "Idaho State Police Lt. Darren Gilbertson reveals Bryan Kohberger's motive in the University of Idaho murders in the new \"One Night in Idaho\" docuseries.",
+     "pubDate": "2026-12-29T17:02:20.000Z",
+     "link": "https://www.foxnews.com/us/michael-ruiz-lead-detective-describes-bryan-kohberger-motive"
+    },
+    {
+     "title": "University of Michigan clinician killed in apparently random shooting while visiting family for Christmas",
+     "summary": "Kristin Carnahan, a University of Michigan clinician, was allegedly shot and killed by Curtis Lee Spivey in Georgia, with prosecutors calling it random.",
+     "pubDate": "2026-12-29T16:34:28.000Z",
+     "link": "https://www.foxnews.com/us/university-michigan-clinician-killed-apparently-random-shooting-visiting-family-christmas"
+    },
+    {
+     "title": "Mother in coma after boyfriend doused her in kerosene, set her on fire on Christmas: police",
+     "summary": "Abigail \"Abby\" Fosdick, a Eureka, California mother of two, is in a medically induced coma after police say her boyfriend set her on fire on Christmas day.",
+     "pubDate": "2026-12-29T16:13:31.000Z",
+     "link": "https://www.foxnews.com/us/mother-coma-boyfriend-doused-kerosene-set-fire-christmas-police"
+    },
+    {
+     "title": "Before-and-after images show scale of US bombing raid on naval shipyard in Cuba and more top headlines",
+     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+     "pubDate": "2026-12-29T12:44:17.000Z",
+     "link": "https://www.foxnews.com/us/before-and-after-images-show-scale-us-bombing-raid-naval-shipyard-cuba-more-top-headlines"
+    },
+    {
      "title": "Lindsay Clancy's holdout juror and Karmelo Anthony's track meet killing drove the biggest trials of 2026",
      "summary": "A jury convicted Duane \"Keffe D\" Davis of Tupac Shakur's 1996 Las Vegas drive-by killing, as Lindsay Clancy and Karmelo Anthony's cases gripped courts.",
      "pubDate": "2026-12-29T12:00:04.000Z",
      "link": "https://www.foxnews.com/us/lindsay-clancy-holdout-juror-karmelo-anthony-track-meet-killing-drove-biggest-trials-2026"
-    },
-    {
-     "title": "Florida HOA dispute ends in holiday homecoming for lawyer jailed 9 months over secret identities",
-     "summary": "Florida attorney Bruce Burtoff was freed before Christmas after nine months jailed for alleged contempt of court, but his $500 daily fine now tops $150,000.",
-     "pubDate": "2026-12-29T11:00:00.000Z",
-     "link": "https://www.foxnews.com/us/florida-hoa-dispute-ends-holiday-homecoming-lawyer-jailed-9-months-secret-identities"
-    },
-    {
-     "title": "Satellite imagery reveals damage from US airstrikes on Cuban military targets in Havana",
-     "summary": "Newly released satellite images reveal the damage after U.S. F-35 jets dropped 32 precision-guided bombs on Cuban military targets in the Port of Havana.",
-     "pubDate": "2026-12-29T09:03:17.000Z",
-     "link": "https://www.foxnews.com/us/satellite-imagery-reveals-damage-us-airstrikes-cuban-military-targets-havana"
-    },
-    {
-     "title": "Illegal immigrant accused of Texas murder had lengthy criminal history and deportation order, DHS says",
-     "summary": "DHS tells FOX News Maynor Neptaly Betancourth-Bonilla from Honduras faces a murder charge in Richardson, Texas, after a prior manslaughter case.",
-     "pubDate": "2026-12-29T03:58:57.000Z",
-     "link": "https://www.foxnews.com/us/illegal-immigrant-accused-texas-murder-lengthy-criminal-history-deportation-order-dhs"
-    },
-    {
-     "title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
-     "summary": "A New York City traffic agent accused of rape was detained by immigration officials on Christmas Eve, according to the Department of Homeland Security.",
-     "pubDate": "2026-12-29T02:14:47.000Z",
-     "link": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest"
-    },
-    {
-     "title": "Potential threat involving Air France flight at Miami airport prompts security sweep, ground stop lifted",
-     "summary": "Miami-Dade sheriff’s deputies responded to a potential threat Monday involving an Air France flight arriving at Miami International Airport.",
-     "pubDate": "2026-12-28T23:47:47.000Z",
-     "link": "https://www.foxnews.com/us/potential-threat-involving-air-france-flight-miami-airport-prompts-security-sweep-ground-stop-lifted"
     }
    ]
   },
@@ -326,34 +326,34 @@
    ],
    "items": [
     {
-     "title": "Reaction pours in after U.S. launches 'precision strike' on Cuba",
-     "summary": "President Trump explained his reasoning for launching an attack on a military facility in a Havana port from his Mar-A-Lago resort in Florida. He warned Cuba that if the country retaliates, it will face an “overwhelming attack.” Many in the Cuban American community in Miami celebrated the Trump administration’s move, but leading Democrats are condemning the military action. NBC News’ Tom Llamas r…",
-     "pubDate": "2026-12-29T00:34:10.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/reaction-pours-in-after-u-s-launches-precision-strike-on-cuba-275994181838"
+     "title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
+     "summary": "Presidential hopefuls usually focus on domestic issues like the cost of living, crime or healthcare.",
+     "pubDate": "2026-12-29T17:26:06.000Z",
+     "link": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906"
     },
     {
-     "title": "In Miami, joy over Trump’s Cuba strikes mixed with fear of the unknown",
-     "summary": "MIAMI — Cuban exiles and their sons, daughters and grandchildren filled the streets of Little Havana before sunrise Monday, celebrating what they hope will be the dawn of a new era in their ancestral homeland.",
-     "pubDate": "2026-12-28T21:04:25.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/miami-cuba-exiles-castro-trump-airstrike-whats-next-rcna616783"
+     "title": "Leaders of major AI companies to testify before Congress",
+     "summary": "Leaders from some of the top AI companies in the U.S. are set to testify before Congress amid concerns over AI safety. Elon Musk of SpaceX, Dario Amodei of Anthropic, Sundar Pichai of Google parent company Alphabet, Sam Altman of OpenAI and Mark Zuckerberg of Meta will appear before the House Energy and Commerce Committee on Feb. 9.",
+     "pubDate": "2026-12-29T18:51:26.000Z",
+     "link": "https://www.nbcnews.com/now/video/leaders-of-major-ai-companies-to-testify-before-congress-276043845624"
     },
     {
-     "title": "U.S. launches military strike on Cuba",
-     "summary": "The United States launched military strikes against Cuba early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the island’s communist leadership.",
-     "pubDate": "2026-12-28T07:24:25.000Z",
-     "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+     "title": "A year of extreme heat and storms draws to a close, with more El Niño-fueled extremes ahead",
+     "summary": "A powerful combination of climate change and El Niño has made 2026 yet another year of extremes, with record-breaking high temperatures and potent storms.",
+     "pubDate": "2026-12-29T11:03:00.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/weather-year-in-review-el-nino-2026-rcna612926"
     },
     {
-     "title": "Millions face flood alerts from Virginia to Maine",
-     "summary": "A powerful Nor’easter slammed the Northeast wreaking havoc on holiday travel. In Virginia, snow and ice caused dangerous road conditions as emergency crews in Massachusetts raced to rescue a stranded driver. NBC News’ Steve Patterson reports from the storm zone.",
-     "pubDate": "2026-12-29T00:03:48.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/millions-face-flood-alerts-from-virginia-to-maine-275993157572"
+     "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+     "summary": "BEIJING — China’s top diplomat on Tuesday hailed a “historic and landmark year” in U.S.-China relations, as President Donald Trump’s comments on Taiwan signal a possible shift in longtime U.S. policy on the Beijing-claimed island.",
+     "pubDate": "2026-12-29T12:43:36.000Z",
+     "link": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
     },
     {
-     "title": "Trump met with pushback after calling Taiwan part of China",
-     "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
-     "pubDate": "2026-12-28T12:36:22.000Z",
-     "link": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+     "title": "Papal Pup! Pope Leo Welcomes a Chow Chow Named Max",
+     "summary": "Pope Leo XIV has a fluffy new addition to his household: a 6-month old Chow Chow named Max, gifted anonymously to the pontiff.",
+     "pubDate": "2026-12-29T14:15:58.000Z",
+     "link": "https://www.today.com/video/holy-chow-pope-leo-welcomes-new-puppy-named-max-276027461782"
     },
     {
      "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
@@ -377,16 +377,22 @@
    ],
    "items": [
     {
+     "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+     "summary": "A 75-year-old man has been charged with murder and kidnapping in the 1970 killing of Colorado high school cheerleader Marilee Burt, prosecutors announced Monday.",
+     "pubDate": "2026-12-29T04:19:23.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851"
+    },
+    {
      "title": "At least 3 dead as powerful nor’easter brings floods, high winds to the East Coast",
      "summary": "At least three people were killed in crashes as a powerful nor’easter moved up the coast Monday, triggering flood alerts for an estimated 60 million from North Carolina to Maine.",
      "pubDate": "2026-12-28T15:11:21.000Z",
      "link": "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737"
     },
     {
-     "title": "1 killed, 5 others injured in targeted attack at California Sikh temple, authorities say",
-     "summary": "At least one person was killed Sunday after someone opened fire in what authorities described as an “isolated incident” at a Sikh temple in California’s San Joaquin Valley, authorities said.",
-     "pubDate": "2026-12-28T04:16:35.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700"
+     "title": "Leaders of major AI companies to testify before Congress",
+     "summary": "Leaders from some of the top AI companies in the U.S. are set to testify before Congress amid concerns over AI safety. Elon Musk of SpaceX, Dario Amodei of Anthropic, Sundar Pichai of Google parent company Alphabet, Sam Altman of OpenAI and Mark Zuckerberg of Meta will appear before the House Energy and Commerce Committee on Feb. 9.",
+     "pubDate": "2026-12-29T18:51:26.000Z",
+     "link": "https://www.nbcnews.com/now/video/leaders-of-major-ai-companies-to-testify-before-congress-276043845624"
     },
     {
      "title": "75-year-old man charged in 1970 cold case killing of Colorado teenager",
@@ -405,12 +411,6 @@
      "summary": "An NBC News investigation has found that lawmakers can't or won't put forth legislation to curb prop bets because sports gambling is funding crucial government services. NBC News' Jon Schuppe reports.",
      "pubDate": "2026-12-28T23:26:44.000Z",
      "link": "https://www.nbcnews.com/video/investigation-finds-lawmakers-unwilling-to-curb-rapid-sports-betting-due-to-millions-in-tax-revenue-275991621561"
-    },
-    {
-     "title": "Suspicious bets from 61 Polymarket accounts were placed right before the Cuba strikes",
-     "summary": "A new report has flagged 61 accounts that made bets on Polymarket with timing that could suggest insider knowledge of the U.S. strikes on Cuba. NBC News' Allie Canal discusses the report from BETINT, an intelligence firm analyzing prediction markets.",
-     "pubDate": "2026-12-28T23:19:47.000Z",
-     "link": "https://www.nbcnews.com/video/suspicious-bets-from-61-polymarket-accounts-were-placed-right-before-the-cuba-strikes-275991109646"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
+     "title": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T11:25:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONW5fQmdRYmdDRTBpRWVuY2JuNDZKWE82VEtNSmExOUVOcTZUTnk5U093RjNHYmFGc0dEUVFjY2dydTBmTkMxb0lfaVh2MlhJTElGaGZzRmhfTERxZkpWb2MwWEUtQjFoSmdseDVMdVVVdzFWSjBObXhFMURyTVFHeEs5MVZyZ0lNMkEyMXNOSEI4c2JV?oc=5"
+     "pubDate": "2026-12-29T18:34:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQi1uYUJhOUZ6cW5RMUF2QjFaWXpJd1NRaEh6QTlMdVpORGlVZ0RJZnBpdTQyVE1YS0I4OFNHUnpqOHhKMlBvWDJlNzl1ZmlUcjB0c1d6V0NJOVkxNjRSNEZBa3kyMEdPNlNKVU9NaERoRk4tUWJGWUphX2puUG5OZ2lmelR6WVlmUlNmbVVkbjlObTBRS3U4YmFfY3IxdFk?oc=5"
     },
     {
-     "title": "Lions 17-10 Giants (Dec 28, 2026) Game Recap",
+     "title": "BLOCKBUSTER: The Washington Wizards are trading 10-time NBA...",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T07:59:55.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFYkFQZFNtRWFWekhCay1tWnZEb05kY25GSmdhRXNkNTVCR2VZVi1VRXdWbE1kd1J2Q2lNa0g4UzVVSlgxeVlzbjhtcWpZQ0h6dUdBdm85Wk82X2s?oc=5"
+     "pubDate": "2026-12-29T18:27:54.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96cGZiNi15aUtLNm14UnJvSHhTeXQySjBlcWJibmhBendscEZMbUVuT1N6X2ZGaXNzQlJXVGFKRUlMdFdpTFNid1hiWVJSeXNqaTY5Ynd5ZWM3bkloc3VEa1BaNjFxQlFQMGNzVUtR?oc=5"
     },
     {
-     "title": "Lions hold off Giants as defense fuels fourth straight win",
+     "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T04:35:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenJKUWhpR1ptR0dVTjlqdEhfNDBHZ083UGVveFRDSUs2RU16aGNmQWFiR1dJdTBoSnV3ZUVfbmgzVTVJT3IxY2dVS2dtYnl0Q3k1YURydk9vUzNraUtfS1h5Wjk2OWRSMDFSXzNtMUFlYURMdW1QNmFQamdJZk44QW83aTNMaTQ4dHo1d0thQ0ZuZmlyUnc?oc=5"
+     "pubDate": "2026-12-29T17:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTJzck00Rk9TZFFFanJHUnpzQ1BtX0VJbmo0S0ZmT1VRZW9EN0Q5Ulo3Z3RzbUx2MXJLa1RzSjV3cDVSdWlCbUQxV3I5eFcwYjBWR2NZeTFDM2M3aVR1N2xRZFJ5LVplNDJQT1hHT2NMekxpcnJlQmhnVGV3QnExYlFGYUtpLUFHUHFpRFROamdGUUxU?oc=5"
     },
     {
-     "title": "Julián Quiñones' wife Ana Gabriela Esparza Flores dies, tributes pour in",
+     "title": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T10:20:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2tCVHMzZWZwbGhTUTdjZ1Jqb19tNDlIUmpXZDFWX2JaYjZtNC1BXzZ1aVRGZDFYMjk2UjNra3daTnpqREs2YmNiY2lLc3V4aUYtZ1lDN1ozSk91bThCamRWWW13TTBUcmVzMmdRVmQ1X2Y0Tl9HbGJ2YUQ4VjhQQjhpSmNuTkdK?oc=5"
+     "pubDate": "2026-12-29T18:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdExyV09fQkZuZmZQRUJxckpsdWJaQjZ1U1JoalpHSzB0UTJsbUlCVHJqMkFvWm00S3ZCQjAtTnNMc3Roc0VBcmRFTXpQTTFHWGppQnZTbE1rbTJnQ0ZKOThKOFlhYWpoMU5ldklKa1ZNRmlMMkxJTnJpLXVaZWsxZjZBMktMUWNFeTJscGZrbzl5TnZmVm01VUdCWEtmZw?oc=5"
     },
     {
-     "title": "Suns 110-107 Warriors (Dec 28, 2026) Game Recap",
+     "title": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T05:03:45.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5waVZGbWNpOGptNGZPek9IbFZfMHBESWxzUVNpdnBrdmc5MUotRnJncG9RRU5haDNuTkFvWC0tcTFBaWRKTkdZYU9oa1BQVVh4YUpMUk12RmpTdUE?oc=5"
+     "pubDate": "2026-12-29T18:28:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkU0YXlaRFlkNEF4V2RSRFpUNkZVdllPYmpMZHZybGNOUFdXenlzd2JyWTQwR1N2Q2JseF9pU1h3dTNFTE5kUmlaM2FGRjlhcllFdHhuTXd5dkhtQWhXVlpIVUxRejM3QzBVVUxGN0F0MmRHMUhkVGd1WWhMV3VUR0tqM1pzTF9WQ2Rkd080VWhtc2xiNnc?oc=5"
     },
     {
-     "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+     "title": "Blazers' Damian Lillard to return after missing time due to blood clot concern",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-29T09:32:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFN5dkQ4Wm94aUN2YnZBZkFVekFvMVc2TzZSSkk4RzdVbHJkU1ZZbUxKbXZHVkt2MVlkVjJwaDd0bnNvbFFSaHNEVThBMUhGYkN0cTNjMkN6LVJQeTFQS1JTYzBadHRzODFVLVU3VWNEcVRMbE1IbFNOTW9TNVFaOVE2WlpRQWZ6bUxFQ2ZPWEJiTVN3UnFUZXJCZzQ3T2tPM3Vn?oc=5"
+     "pubDate": "2026-12-29T18:03:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTnpfcHJZdExVd1NUNnUtUU13Yk9RZWs4NHlsNEQtT3FfUy1FMGg5Qkx0czBWbzFPU21vNGNFNldPeUVocndKdHVnQ2hPZG5hanYwN2Z1OVcwLVZUOFp2N0tZQ0hjeHdJXzBocUZnVVF3b2lEOENnV3ZGdmZiYTRvdlJkRk1YUlJnVVJXWTVxYnNjNm9yRjV1WTJWVjF1LWk4?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "J.J. McCarthy says he doesn't know yet how serious his hand injury is",
-     "summary": "The Giants' starting quarterback said after losing to the Lions that he'll have more testing on Tuesday.",
-     "pubDate": "2026-12-29T11:33:33.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-says-he-doesnt-know-yet-how-serious-his-hand-injury-is"
+     "title": "Browns place DT Maliek Collins on injured reserve",
+     "summary": "The Browns have made a few roster moves on Tuesday.",
+     "pubDate": "2026-12-29T19:51:01.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-place-dt-maliek-collins-on-injured-reserve"
     },
     {
-     "title": "49ers can't clinch the No. 1 seed this week unless Lions and Bears tie",
-     "summary": "The 49ers won't be able to rest their starters in Week 18 unless something highly unlikely happens: A Lions-Bears tie.",
-     "pubDate": "2026-12-29T10:34:49.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cant-clinch-the-no-1-seed-this-week-unless-lions-and-bears-tie"
+     "title": "Trevor Lawrence: Hip's a little sore, expect to be better next couple days",
+     "summary": "Jaguars quarterback Trevor Lawrence never left last Sunday night's win over the Cowboys, but he did get some treatment on his hip during the game.",
+     "pubDate": "2026-12-29T19:10:41.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-hips-a-little-sore-expect-to-be-better-next-couple-days"
     },
     {
-     "title": "Jahmyr Gibbs says he has \"a little bone bruise\" on his hip, will play Sunday vs. Bears",
-     "summary": "The Lions' star running back will be good to go this week after getting banged up on Monday night.",
-     "pubDate": "2026-12-29T08:41:02.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-says-he-has-a-little-bone-bruise-on-his-hip-will-play-sunday-vs-bears"
+     "title": "Jerry Jones once again downplays the value of hiring a proven NFL coach",
+     "summary": "In many respects, Cowboys owner and G.M.",
+     "pubDate": "2026-12-29T19:11:15.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-once-again-downplays-the-value-of-hiring-a-proven-nfl-coach"
     },
     {
-     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-     "summary": "The Lions beat the Giants on Monday night, setting up a Lions-Bears NFC North championship game next week, and leaving the Giants only a game ahead in the NFC East.",
-     "pubDate": "2026-12-29T10:17:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
+     "title": "Jayden Daniels: Tough not controlling our fate, but just have to handle our business",
+     "summary": "The Commanders remain alive in the race for the NFC East title heading into the final two weeks of the regular season, but winning out won't be enough for them to advance to the postseason.",
+     "pubDate": "2026-12-29T18:51:48.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-tough-not-controlling-our-fate-but-just-have-to-handle-our-business"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "J.J. McCarthy says he doesn't know yet how serious his hand injury is",
-     "summary": "The Giants' starting quarterback said after losing to the Lions that he'll have more testing on Tuesday.",
-     "pubDate": "2026-12-29T11:33:33.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-says-he-doesnt-know-yet-how-serious-his-hand-injury-is"
+     "title": "Browns place DT Maliek Collins on injured reserve",
+     "summary": "The Browns have made a few roster moves on Tuesday.",
+     "pubDate": "2026-12-29T19:51:01.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-place-dt-maliek-collins-on-injured-reserve"
     },
     {
-     "title": "49ers can't clinch the No. 1 seed this week unless Lions and Bears tie",
-     "summary": "The 49ers won't be able to rest their starters in Week 18 unless something highly unlikely happens: A Lions-Bears tie.",
-     "pubDate": "2026-12-29T10:34:49.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cant-clinch-the-no-1-seed-this-week-unless-lions-and-bears-tie"
+     "title": "Trevor Lawrence: Hip's a little sore, expect to be better next couple days",
+     "summary": "Jaguars quarterback Trevor Lawrence never left last Sunday night's win over the Cowboys, but he did get some treatment on his hip during the game.",
+     "pubDate": "2026-12-29T19:10:41.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-hips-a-little-sore-expect-to-be-better-next-couple-days"
     },
     {
-     "title": "Jahmyr Gibbs says he has \"a little bone bruise\" on his hip, will play Sunday vs. Bears",
-     "summary": "The Lions' star running back will be good to go this week after getting banged up on Monday night.",
-     "pubDate": "2026-12-29T08:41:02.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-says-he-has-a-little-bone-bruise-on-his-hip-will-play-sunday-vs-bears"
+     "title": "Jerry Jones once again downplays the value of hiring a proven NFL coach",
+     "summary": "In many respects, Cowboys owner and G.M.",
+     "pubDate": "2026-12-29T19:11:15.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-once-again-downplays-the-value-of-hiring-a-proven-nfl-coach"
     },
     {
-     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-     "summary": "The Lions beat the Giants on Monday night, setting up a Lions-Bears NFC North championship game next week, and leaving the Giants only a game ahead in the NFC East.",
-     "pubDate": "2026-12-29T10:17:30.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
+     "title": "Jayden Daniels: Tough not controlling our fate, but just have to handle our business",
+     "summary": "The Commanders remain alive in the race for the NFC East title heading into the final two weeks of the regular season, but winning out won't be enough for them to advance to the postseason.",
+     "pubDate": "2026-12-29T18:51:48.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-tough-not-controlling-our-fate-but-just-have-to-handle-our-business"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Browns let another winnable game slip away in OT loss: Real-time reaction — Ashley Bastock",
-     "summary": "Despite a remarkable comeback, Cleveland squandered a golden opportunity, continuing a season-long trend of missed wins. Here was some real-time reaction as it all unfolded.",
-     "pubDate": "2026-12-29T12:10:49.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/browns-let-another-winnable-game-220717623.html"
+     "title": "Health Could Decide Bears-Lions NFC North Showdown",
+     "summary": "The Bears and Lions face off in a winner-take-all NFC North clash. Injuries to stars like Gibbs, St. Brown, and Monangai could decide the title.",
+     "pubDate": "2026-12-29T19:51:27.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/health-could-decide-bears-lions-195127579.html"
     },
     {
-     "title": "How Jared Verse, Denzel Ward, and the rest of the Browns defense graded vs. the Ravens",
-     "summary": "How the Browns defense graded according to Pro Football Focus.",
-     "pubDate": "2026-12-29T12:10:47.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/jared-verse-denzel-ward-rest-185551452.html"
+     "title": "Browns place DT Maliek Collins on injured reserve",
+     "summary": "The Browns have made a few roster moves on Tuesday.",
+     "pubDate": "2026-12-29T19:51:01.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/browns-place-dt-maliek-collins-195101042.html"
     },
     {
      "title": "How Shedeur Sanders, Denzel Boston, and the rest of the Browns offense graded vs. the Ravens",
      "summary": "How the Browns offense graded according to Pro Football Focus.",
-     "pubDate": "2026-12-29T12:10:46.000Z",
+     "pubDate": "2026-12-29T19:50:44.000Z",
      "link": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-denzel-boston-rest-174521058.html"
     },
     {
-     "title": "“I’m Sad Tarik Skubal is Following Incentives That Should Not Exist” – Dr. Abdul El-Sayed Weighs in on Tigers Losing Their Two-Time Cy Young Winner",
-     "summary": "Dr. Abdul El-Sayed, a U. S. senator-elect from Michigan, recently shared his opinion on the Detroit Tigers losing Tarik Skubal in free agency to the New York Mets.",
-     "pubDate": "2026-12-29T12:05:39.000Z",
-     "link": "https://sports.yahoo.com/mlb/articles/m-sad-tarik-skubal-following-120539145.html"
+     "title": "How Jared Verse, Denzel Ward, and the rest of the Browns defense graded vs. the Ravens",
+     "summary": "How the Browns defense graded according to Pro Football Focus.",
+     "pubDate": "2026-12-29T19:50:43.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/jared-verse-denzel-ward-rest-185551452.html"
     },
     {
-     "title": "Where LSU basketball ranks in latest USA TODAY Coaches Poll ahead of SEC play",
-     "summary": "LSU basketball remains unbeaten under Will Wade. Here's where the Tigers rank in the latest USA TODAY Coaches Poll ahead of SEC play.",
-     "pubDate": "2026-12-29T12:05:16.000Z",
-     "link": "https://sports.yahoo.com/mens-college-basketball/articles/where-lsu-basketball-ranks-latest-120516233.html"
+     "title": "Jesse Minter reveals what surprised him during first season with Ravens",
+     "summary": "Jesse Minter reflects on his first season as Ravens head coach and the lessons learned from the challenging role.",
+     "pubDate": "2026-12-29T19:50:23.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/jesse-minter-reveals-surprised-him-195023699.html"
     },
     {
-     "title": "Steelers fans may get upset after controversial Mike McCarthy update",
-     "summary": "Pittsburgh Steelers fans received some bad news following Mike McCarthy's update on play-calling ahead of the Week 17 game against the Titans.",
-     "pubDate": "2026-12-29T12:05:04.000Z",
-     "link": "https://sports.yahoo.com/nfl/articles/steelers-fans-may-upset-controversial-120504704.html"
+     "title": "Naz Reid’s Return Gives Hornets Edge Against Injured Magic",
+     "summary": "Naz Reid is probable for Tuesday's game against Orlando, while the Magic face a massive injury list. Charlotte looks to capitalize on this matchup.",
+     "pubDate": "2026-12-29T19:49:48.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/naz-reid-return-gives-hornets-194948878.html"
     }
    ]
   }
