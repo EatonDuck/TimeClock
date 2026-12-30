@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T08:12:54.026Z",
+ "generatedAt": "2026-12-30T16:07:16.874Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,9 +15,9 @@
    ],
    "items": [
     {
-     "title": "Yosemite to close as storm expected to drench California",
-     "summary": "The national park said it would close Wednesday morning and reopen on Friday.",
-     "pubDate": "2026-12-30T07:36:16.000Z",
+     "title": "Storm expected to drench California; Yosemite to temporarily close",
+     "summary": "Yosemite park said it would close Wednesday morning and reopen on Friday.",
+     "pubDate": "2026-12-30T12:20:46.000Z",
      "link": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
     },
     {
@@ -33,22 +33,22 @@
      "link": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
     },
     {
-     "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
-     "summary": "A massive winter storm is expected to bring several days of soaking rains and extraordinary amounts of snow to California",
-     "pubDate": "2026-12-30T06:58:37.000Z",
-     "link": "https://abcnews.com/US/wireStory/massive-storm-moves-california-blizzard-conditions-heavy-rain-139253500"
+     "title": "Gucci faces backlash after execs say customers were 'ripped off,' milked 'like cows'",
+     "summary": "Gucci and its parent company Kering are facing backlash after leaked videos showed executives making contentious remarks about luxury customers",
+     "pubDate": "2026-12-30T15:05:50.000Z",
+     "link": "https://abcnews.com/Business/wireStory/gucci-faces-backlash-after-executives-customers-ripped-off-139256697"
+    },
+    {
+     "title": "WATCH: Study documents all the bugs living in our homes",
+     "summary": "A recent study has identified more than 2,000 uninvited species living indoors in the U.S. and Canada.",
+     "pubDate": "2026-12-30T14:43:35.000Z",
+     "link": "https://abcnews.com/video/139256779/"
     },
     {
      "title": "WATCH: Baby's hippo's debut at Virginia zoo draws big crowds",
      "summary": "A rare, endangered baby Pygmy hippopotamus made his debut at the Metro Richmond Zoo. Born just before Christmas, the zoo is now calling on the public to help name him.",
      "pubDate": "2026-12-30T06:20:26.000Z",
      "link": "https://abcnews.com/video/139246683/"
-    },
-    {
-     "title": "WATCH: Baby Fever: Animal Edition",
-     "summary": "Move over, celebrities! There's a new crew stealing the spotlight, and they're covered in fur, fluff and a little bit of blubber.",
-     "pubDate": "2026-12-29T21:07:43.000Z",
-     "link": "https://abcnews.com/video/139241143/"
     }
    ]
   },
@@ -74,13 +74,19 @@
     {
      "title": "Evacuation orders lifted for brush fire on Hawaii's Big Island",
      "summary": "A brush fire that grew to about 1,200 acres on Hawaii’s Big Island has threatened dozens of homes",
-     "pubDate": "2026-12-30T06:52:04.000Z",
+     "pubDate": "2026-12-30T06:58:29.000Z",
      "link": "https://abcnews.com/US/wireStory/evacuation-orders-lifted-brush-fire-hawaiis-big-island-139234726"
     },
     {
+     "title": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no",
+     "summary": "An underwater AI data center proposal in Maine could yield the first such facility of its kind in the country",
+     "pubDate": "2026-12-30T14:53:17.000Z",
+     "link": "https://abcnews.com/US/wireStory/proposal-undersea-data-center-tiny-maine-city-residents-139260084"
+    },
+    {
      "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
-     "summary": "A massive winter storm is expected to bring several days of soaking rains and extraordinary amounts of snow to California",
-     "pubDate": "2026-12-30T06:58:37.000Z",
+     "summary": "A massive winter storm has started moving through California and is expected to bring several days of soaking rains and extraordinary amounts of snow",
+     "pubDate": "2026-12-30T13:30:19.000Z",
      "link": "https://abcnews.com/US/wireStory/massive-storm-moves-california-blizzard-conditions-heavy-rain-139253500"
     },
     {
@@ -94,12 +100,6 @@
      "summary": "Researchers have documented another jaguar roaming into southern Arizona from Mexico",
      "pubDate": "2026-12-30T01:09:28.000Z",
      "link": "https://abcnews.com/US/wireStory/jaguar-spotted-arizona-raising-hope-species-us-139247988"
-    },
-    {
-     "title": "Trump will sign the college sports bill into law at the White House on Monday",
-     "summary": "The White House says President Donald Trump will sign a bill overhauling the governance of college athletics into law after the new year",
-     "pubDate": "2026-12-29T20:42:58.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-sign-college-sports-bill-law-white-house-139243838"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Officials say storm could force decision on whether to postpone Rose Parade",
-     "summary": "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
-     "pubDate": "2026-12-30T05:24:00.000Z",
-     "link": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/"
+     "title": "Trump defends strikes on Cuba, says U.S. is \"having good talks\" with government",
+     "summary": "President Trump said Secretary of State Marco Rubio was having \"extremely good talks\" with Cuba more than 36 hours after the U.S. conducted strikes on the island. CBS News' Ed O'Keefe, Cristian Benavides and Sam Vinograd have the latest.",
+     "pubDate": "2026-12-30T15:50:05.000Z",
+     "link": "https://www.cbsnews.com/video/trump-defends-strikes-on-cuba-says-u-s-is-having-good-talks-with-government/"
+    },
+    {
+     "title": "\"You milk them like cows,\" Gucci parent CEO says of big spenders",
+     "summary": "Shares of luxury-brand company Kering fell after a leaked video showed CEO Luca de Meo disparaging Gucci's top customers.",
+     "pubDate": "2026-12-30T15:21:18.000Z",
+     "link": "https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/"
+    },
+    {
+     "title": "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
+     "summary": "Ukraine and Russia swap hundreds more prisoners ahead of a holiday truce after airstrikes knock out power and water supplies in Kyiv.",
+     "pubDate": "2026-12-30T15:12:46.000Z",
+     "link": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "title": "Exclusive discounts from CBS Mornings Deals",
+     "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
+     "pubDate": "2026-12-30T14:53:07.000Z",
+     "link": "https://www.cbsnews.com/video/cbs-mornings-deals-123026/"
     },
     {
      "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
      "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-     "pubDate": "2026-12-30T02:58:00.000Z",
+     "pubDate": "2026-12-30T14:43:00.000Z",
      "link": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
     },
     {
-     "title": "Paid early access to Trump posts likely unconstitutional, judge says",
-     "summary": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
-     "pubDate": "2026-12-30T01:01:42.000Z",
-     "link": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
-    },
-    {
-     "title": "New details emerge after woman killed by Oregon police officer",
-     "summary": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
-     "pubDate": "2026-12-30T00:46:20.000Z",
-     "link": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/"
-    },
-    {
-     "title": "It's the Golden Age of streaming for animal lovers",
-     "summary": "On Zoo Atlanta's Panda Cam, new arrivals Ping Ping and Fu Shuang are a must-see stream for panda-holics. Mark Strassmann has the story.",
-     "pubDate": "2026-12-30T00:41:33.000Z",
-     "link": "https://www.cbsnews.com/video/its-golden-age-of-streaming-animal-lovers/"
-    },
-    {
-     "title": "Mounting questions over fatal police shooting of unarmed woman in Oregon",
-     "summary": "Bystander video appears to show the moments following the fatal police shooting of 26-year-old Katherine Timmerman in Eastern Oregon. Tom Hanson reports.",
-     "pubDate": "2026-12-30T00:36:00.000Z",
-     "link": "https://www.cbsnews.com/video/mounting-questions-over-fatal-police-shooting-unarmed-woman-oregon/"
+     "title": "How to save on home renovations",
+     "summary": "Home improvement projects can be difficult and expensive before tacking on the cost of materials. Kelly O'Grady takes a look at how homeowners can employ creative solutions and get the best bang for their buck.",
+     "pubDate": "2026-12-30T14:36:25.000Z",
+     "link": "https://www.cbsnews.com/video/how-to-save-on-home-renovations/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Cooper Flagg hurts arm, then caps 39-point triple-double in Mavs' win over Heat",
+     "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T04:33:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzlwaG43WFk4ZHk4VG5yWGRhMUVwQjRGYmp4REdkVzIzZEFlRHlHOEViRElKXzdZQnpDZXN6eUg4U3pGZDFjd3BjT3ZEWHZDRlZkZkprbW5MeVFTS0lPQTctTFFDYmlOdlNFSXBSZEFYeWxPTk9WTzVTaEc3b2JTN09XaElWQnZSY1JYS2xXbDBTOFQwaFBhcVNReERQYW5uenIxZFloOA?oc=5"
+     "pubDate": "2026-12-30T12:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVdDVWZjclI5V0hQaTJsS0hQLV9IOE9oSjY0RGthTGJsX3hMNGFvaTdSUXpFdGlJOFhyRDRWQi13R0dGeTh6QmpFMnpWa0VCY1lkRnFaZEtma1RhYjBTY0FrSmRKNzZnZnVjTG5mWkFhWVB6b2gtcGVHb29TRWVTRjh5RmlFUFpxcUl5aVUxYVhIMWFaYmdlQ0hEWWtnaU0zWWlN?oc=5"
     },
     {
-     "title": "Santos goalkeeper Diógenes missing after boat accident near Rio de Janeiro",
+     "title": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T03:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONXR6bWc2WlpyaVJWSGxEVW5URWVTR29XLU9nU3B1Ujl2UXFXek1KRWpudGtrTElwcmV2TVJHUXpZc0puUkNCWWRKVEttdExkdVRsc1VMUFNVVE1CVGtXbjJla3lEeGctbnVaUmU3eTh2SHBsXzM4em5lTzhYVFlNa0o4ZTg2eGlJWEUzNFY3X19PcXlXTjJkdWxuTUQ?oc=5"
+     "pubDate": "2026-12-30T13:56:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdy1Wa2MyS1FwbEV4bzJPbkNNZ1otai1sWEpLZTJVQUhOUmVpY0czR2xQNXZqRmk0ZWx2UDQyYUkzNXFsQzFDVkJ1MzkzSXlJRHN3eEpXdnlWMUZtdnlPY0hWbWo5SDBucW9qNTNSbDBNdDAwb3FVOE16N0Iya3JmalJ6QzF6SFhYa1YwbTdrM2o?oc=5"
     },
     {
-     "title": "76ers 128-85 Kings (Dec 29, 2026) Game Recap",
+     "title": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T05:39:58.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QRjRiOGllMjV1c1d1SF9ZazdzYURqcUZhTzBCTmpSTVFXQzVSUVp4cnJfNUxkRWZGUDVaS0VjcGxnZjBLLTdjYlpaSUxGVmF6US1TaGdqZWhaWDA?oc=5"
+     "pubDate": "2026-12-30T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1M2eDVxQnIxVHhveHF0V2JGSGlRaGNIV3dWUWdPX2FiUUk1Z1l2a19SZm9CMkI1WWM5RVAtRndoN043U2NRTThjTXBteUFCQmlrLS1aamg1TEdIOUJnejQ2QVBaMTdyTVlBczlORktQOTVjamtpSWZ5ZDJfNlh4LXlyNWNtOHVTVFhObGdsRXFhRmZMNGFSbFdyRHNuVEp2TUtnTQ?oc=5"
     },
     {
-     "title": "Pacers 120-118 Clippers (Dec 29, 2026) Game Recap",
+     "title": "Fantasy football matchup ranks: Burrow, Douglas in good spots; what about Hubbard?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T03:06:41.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5STC10bVduMEtwamMyd01rY0dmTUxSVDNkTmxrUVBGSGxVRmtTQUNSZ2UwMGJEVnVScWlzZkdTMzkzWnZKYjNVUkRkQnNwZFhYYTk1eTZxNmRPNG8?oc=5"
+     "pubDate": "2026-12-30T13:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0lWMUJzWGgxdk5mcEQwUzN5U0VFQ3ZVbkdGWDBBbHUydGJBNmIwMzY1N1VWS0Nfb0lJWl92VlNzdU13RDlmb19kVW1yOXlMUGtRa3NMd2p3RW43RVJUUmNWejFpZks0SFVEX3lpd2VnQXhUODdUQm53TVd6eEprUEdURnU1ck5jakJJV3N2SGlobGZGNGhQWndXcnJfRkNsOEUxNGtYVFZBSjBISWhXeFVvcw?oc=5"
     },
     {
-     "title": "DE Luke Wafle, days after announcing transfer plans, will return to USC",
+     "title": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T05:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZXVLMFNUd2ZsUDdwTDI3WEd5RXJCRHk2bm5JYnFNbzJpaG4wZDdoNHV1R3dCTklIWklhc3VmaWRaUVNQaWp5RlNKZGxHcFRHRkNXbU9sNnJyNmNCTlU2djFyZlFkSWw4N080cDY1OUt2eWFBanJ5QXY2MzMzRDJqd2hJWlhfWFVXNktDWHRxMnNKcVNoZGNFRHljS0VZVHdDcXJYOA?oc=5"
+     "pubDate": "2026-12-30T11:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHVkaHJMUzBNTVdLTWUzRFVacVRYZmh4ZkJicVlmTGVDeGZCcXNxYjBpTGxmQW9sdWRYZTl0aWhVTGx4OWk3ZXRSY3pXcmppZFMtSmw1NDRKUXlaR0h2VHVNSjFYNUg1VmNMVEdZQXl1S21XbFlKMnVnODEzZms2V3luNlVDY3lxRjlCeV9EcUZpTDF3ODVocE9WNHI0Y2xq?oc=5"
     },
     {
-     "title": "Damian Lillard scores 24 after missing time due to calf, blood clot concern",
+     "title": "Which Big 12 teams could make the NCAA tournament?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T06:05:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSmNwVld3M2I1Yk9XNmZMUzlZY25FVVNfVk5PQVVFTk5yS2pJNGg3WUpsWjQtdkZwRmZ4dHdWWWNBRzlfdDFuTGl3dmtya253b3pCejlXZVFaMHJqSTI3YkIwNkxkdW1SY1NtRUY4bVVBQjhMNTlmUWItdC1id25MckNJcy1qM1RvaERXTGVsaWYxcXE3aUNOMFFHc29EUFRsWkotd0NMWkc3WnNSeGU4cjliSkpDbHJlbmRIeQ?oc=5"
+     "pubDate": "2026-12-30T12:45:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanNvV0RiMkJMVmp5MGx0TmtTSkx0akxPd1ZZVDByVnd6azN1aFVWLUJUSG50ZkI2c2ZicG1RTW1aeHBuNlc0N0MxaWRzSHpZekNDMk52NVZWZlRNVlZzYWxBa2JWVE9rRmZ6TlRvd0NoX3ZOMm5yMFJrbk81cVN2NHZ3TTFYNlhDTk5IQ2ozNTh4d1l3SjRmZF83c3hzcGtYOGEzZnFfaFY1R21XaDlR?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
-     "summary": "Judge J. Paul Oetken ruled Truth API's paid early access to Donald Trump's Truth Social posts likely violates First Amendment rights of two press groups.",
-     "pubDate": "2026-12-30T05:42:09.000Z",
-     "link": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional"
+     "title": "Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties",
+     "summary": "James Uthmeier says a Florida murder warrant against Raul Castro blocks any presidential pardon as Trump's Cuba strikes hit missile sites near Key West.",
+     "pubDate": "2026-12-30T15:56:51.000Z",
+     "link": "https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties"
     },
     {
-     "title": "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants",
-     "summary": "Dan Campbell says Isaac TeSlaa broke team rules as the Detroit Lions beat the New York Giants, but he will return for an NFC North clash with Chicago.",
-     "pubDate": "2026-12-30T04:40:04.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/lions-coach-dan-campbell-reveals-isaac-teslaa-benched-team-rules-violation-ahead-win-giants"
+     "title": "‘Game of Thrones’ star defends joining Harry Potter, calls for ‘nuance’ in Rowling trans debate",
+     "summary": "Kit Harington, cast as Gilderoy Lockhart in HBO's \"Harry Potter\" series, calls for compassion and nuance over J.K. Rowling's views on transgender issues.",
+     "pubDate": "2026-12-30T15:54:05.000Z",
+     "link": "https://www.foxnews.com/media/game-of-thrones-star-defends-joining-harry-potter-calls-nuance-rowling-trans-debate"
     },
     {
-     "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
-     "summary": "Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet.",
-     "pubDate": "2026-12-30T04:26:43.000Z",
-     "link": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max"
+     "title": "Guilty pleas pile up across MLB and NBA as FBI gambling investigations reach sentencing phase",
+     "summary": "From Emmanuel Clase's conviction to Malik Beasley's guilty plea and a CBA fixing scheme, 2025's sports betting scandals ended with jail time looming.",
+     "pubDate": "2026-12-30T15:53:06.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/guilty-pleas-pile-up-across-mlb-nba-fbi-gambling-investigations-reach-sentencing-phase"
     },
     {
-     "title": "Kentucky's Me'Arah O'Neal, daughter of Shaquille O'Neal, drops career-high with Hall of Fame father courtside",
-     "summary": "Me'Arah O'Neal dropped a career-high 27 points as Shaquille O'Neal watched courtside, powering the Kentucky Wildcats to an 81-42 rout of Kent State.",
-     "pubDate": "2026-12-30T04:00:47.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/kentucky-mearah-oneal-daughter-shaquille-oneal-drops-career-high-hall-fame-father-courtside"
+     "title": "Fans were breaking out pitchforks and torches after ESPN cut away from Pop-Tarts Bowl's 'Snackrifice'",
+     "summary": "Oklahoma State Cowboys routed the Clemson Tigers 44-21 in the Pop-Tarts Bowl, but ESPN skipped the mascot-eating ceremony, sending fans to ESPN+.",
+     "pubDate": "2026-12-30T15:44:55.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/fans-breaking-pitchforks-torches-espn-cut-pop-tarts-bowl-snackrifice"
     },
     {
-     "title": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
-     "summary": "Cuba is declared the \"capital of twenty-first century communism\" in a State Department report warning the island is a global hub for foreign influence and propaganda.",
-     "pubDate": "2026-12-30T03:07:41.000Z",
-     "link": "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us"
+     "title": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
+     "summary": "Chuck Schumer passed over Abdul El-Sayed for the Senate Foreign Relations Committee, giving John Fetterman the coveted seat amid a deepening rift.",
+     "pubDate": "2026-12-30T15:42:08.000Z",
+     "link": "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted"
     },
     {
-     "title": "Chevy Chase apologizes for missing 'National Lampoon Live' show: 'On the mend still'",
-     "summary": "Chevy Chase says he's on the mend after a heart issue caused weight loss, as wife Jayni Chase revealed he's enjoying a new medical marijuana prescription.",
-     "pubDate": "2026-12-30T03:02:20.000Z",
-     "link": "https://www.foxnews.com/entertainment/chevy-chase-apologizes-missing-national-lampoon-live-show-mend-still"
+     "title": "You're doing holiday appetizers and cocktails all wrong, experts say",
+     "summary": "Holiday party experts share hosting tips, from batch cocktails like the freezer door martini to passed appetizers that keep hosts out of the kitchen.",
+     "pubDate": "2026-12-30T15:41:08.000Z",
+     "link": "https://www.foxnews.com/food-drink/youre-doing-holiday-appetizers-cocktails-all-wrong-experts-say"
     }
    ]
   },
@@ -275,6 +275,24 @@
    ],
    "items": [
     {
+     "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and more top headlines",
+     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+     "pubDate": "2026-12-30T12:24:39.000Z",
+     "link": "https://www.foxnews.com/us/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-more-top-headlines"
+    },
+    {
+     "title": "Young woman vanished, then her home was torched – 12 years later an arrest reignites family’s hope for justice",
+     "summary": "Kevin Crozier was arraigned in Worcester Superior Court on a murder charge in the disappearance of Sabrina Hatheway, last seen in Massachusetts in 2014.",
+     "pubDate": "2026-12-30T12:00:05.000Z",
+     "link": "https://www.foxnews.com/us/young-woman-vanished-then-her-home-was-torched-12-years-later-arrest-reignites-familys-hope-justice"
+    },
+    {
+     "title": "Viral street takeovers terrorized Americans in 2026 – chief sees success with green light to crush deadly mobs",
+     "summary": "Florida Highway Patrol Chief Ellery Collado says street takeovers are dangerous, organized events, and his zero-tolerance policy made them decline.",
+     "pubDate": "2026-12-30T11:00:09.000Z",
+     "link": "https://www.foxnews.com/us/viral-street-takeovers-terrorized-americans-2026-chief-sees-success-green-light-crush-deadly-mobs"
+    },
+    {
      "title": "Boater’s body found in pond on wealthy resort island after Christmas search: report",
      "summary": "David Merry, 76, of West Tisbury was found dead in Sepiessa Pond on Martha's Vineyard on Christmas Day after being reported missing Christmas Eve.",
      "pubDate": "2026-12-29T21:55:01.000Z",
@@ -291,24 +309,6 @@
      "summary": "Immigration and Customs Enforcement lodged a detainer for Uber driver Yohalbert Palacios Jimenez, accused of raping an autistic Nashville woman.",
      "pubDate": "2026-12-29T19:09:53.000Z",
      "link": "https://www.foxnews.com/us/venezuelan-illegal-immigrant-entered-us-biden-program-accused-raping-autistic-uber-passenger"
-    },
-    {
-     "title": "MICHAEL RUIZ: Lead detective finally describes Bryan Kohberger’s motive",
-     "summary": "Idaho State Police Lt. Darren Gilbertson reveals Bryan Kohberger's motive in the University of Idaho murders in the new \"One Night in Idaho\" docuseries.",
-     "pubDate": "2026-12-29T17:02:20.000Z",
-     "link": "https://www.foxnews.com/us/michael-ruiz-lead-detective-describes-bryan-kohberger-motive"
-    },
-    {
-     "title": "University of Michigan clinician killed in apparently random shooting while visiting family for Christmas",
-     "summary": "Kristin Carnahan, a University of Michigan clinician, was allegedly shot and killed by Curtis Lee Spivey in Georgia, with prosecutors calling it random.",
-     "pubDate": "2026-12-29T16:34:28.000Z",
-     "link": "https://www.foxnews.com/us/university-michigan-clinician-killed-apparently-random-shooting-visiting-family-christmas"
-    },
-    {
-     "title": "Mother in coma after boyfriend doused her in kerosene, set her on fire on Christmas: police",
-     "summary": "Abigail \"Abby\" Fosdick, a Eureka, California mother of two, is in a medically induced coma after police say her boyfriend set her on fire on Christmas day.",
-     "pubDate": "2026-12-29T16:13:31.000Z",
-     "link": "https://www.foxnews.com/us/mother-coma-boyfriend-doused-kerosene-set-fire-christmas-police"
     }
    ]
   },
@@ -326,40 +326,40 @@
    ],
    "items": [
     {
-     "title": "Trump says weapons in Cuba could have come from Iran",
-     "summary": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other nations.",
-     "pubDate": "2026-12-30T02:11:45.000Z",
-     "link": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671"
+     "title": "Millions Across US Brace for Historic Winter Storms",
+     "summary": "Severe weather is impacting millions across the country with the West Coast bracing for a major washout as punishing rain, heavy snow and dangerous flooding threaten communities. While areas in the East Coast are facing a winter storm of their own. NBC’s Steve Patterson reports and TODAY’s Dylan Dreyer tracks the latest forecast.",
+     "pubDate": "2026-12-30T12:12:08.000Z",
+     "link": "https://www.today.com/video/millions-across-us-brace-for-historic-winter-storms-276077637918"
     },
     {
-     "title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
-     "summary": "Presidential hopefuls usually focus on domestic issues like the cost of living, crime or healthcare.",
-     "pubDate": "2026-12-29T17:26:06.000Z",
-     "link": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906"
+     "title": "Trump Remains Defiant as Key Allies Condemn US Strike on Cuba",
+     "summary": "President Donald Trump is standing by the strikes on Cuba even as the attack draws fiery criticism from key allies. Meanwhile, Democrats are promising to vote on a new war powers resolution when they take control of Congress. NBC’s Monica Alba reports for TODAY.",
+     "pubDate": "2026-12-30T12:28:14.000Z",
+     "link": "https://www.today.com/video/democrats-vow-to-vote-on-new-war-powers-resolution-next-week-276079685558"
     },
     {
-     "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
-     "summary": "Elon Musk, Dario Amodei of Anthropic, Sundar Pichai of Alphabet, Sam Altman of OpenAI and Mark Zuckerberg of Meta will appear before House lawmakers Feb. 9.",
-     "pubDate": "2026-12-29T16:50:33.000Z",
-     "link": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+     "title": "Lindsay Clancy pretrial status conference",
+     "summary": "Watch live coverage as Lindsay Clancy and her attorneys attend a status conference ahead of her retrial. Clancy was charged with three counts of first-degree murder in the deaths of her three young children, but her first case ended in a mistrial.",
+     "pubDate": "2026-12-30T14:20:40.000Z",
+     "link": "https://www.nbcnews.com/video/watch-live-lindsay-clancy-pretrial-status-conference-276082245872"
     },
     {
-     "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
-     "summary": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
-     "pubDate": "2026-12-30T04:58:03.000Z",
-     "link": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992"
+     "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+     "summary": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
+     "pubDate": "2026-12-30T10:19:31.000Z",
+     "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
     },
     {
-     "title": "Elizabeth Holmes gets chance to overturn conviction",
-     "summary": "Holmes’ new legal team alleges prosecutors withheld critical Theranos data that could have helped her defense, as longtime partner Billy Evans speaks out. NBC News’ Morgan Chesky reports.",
-     "pubDate": "2026-12-29T23:48:49.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/elizabeth-holmes-gets-chance-to-overturn-conviction-276060741655"
+     "title": "Air Force veteran wages new battle for healthcare coverage",
+     "summary": "NBC News’ Erin McLaughlin reports for the series “The Cost of Denial” on the Pentagon’s healthcare program for military service members, veterans, and their families, Tricare. John Milan of Louisiana served for more than two decades but then found himself stuck with tens of thousands of dollars of bills with little explanation why.",
+     "pubDate": "2026-12-23T00:36:29.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/air-force-veteran-wages-new-battle-for-healthcare-coverage-275756613661"
     },
     {
-     "title": "Meet Max, the Vatican’s new papal puppy",
-     "summary": "The Vatican is welcoming a new four-legged member of the papal household: Max, a 6-month-old Chow Chow officials say was gifted to Pope Leo XIV by an anonymous donor. The puppy is already capturing hearts online. NBC News’ Hallie Jackson reports.",
-     "pubDate": "2026-12-30T00:03:37.000Z",
-     "link": "https://www.nbcnews.com/nightly-news/video/meet-max-the-vatican-s-new-papal-puppy-276060741687"
+     "title": "‘Dune: Part Three’ set to hit Chinese theaters despite backlash over Dalai Lama comment",
+     "summary": "The release of “Dune: Part Three” appears to be going ahead in China after preview screenings were canceled following comments by the film’s costume designer about the Dalai Lama.",
+     "pubDate": "2026-12-30T10:28:41.000Z",
+     "link": "https://www.nbcnews.com/world/asia/dune-part-three-set-release-china-previews-canceled-dalai-lama-rcna617008"
     }
    ]
   },
@@ -377,10 +377,10 @@
    ],
    "items": [
     {
-     "title": "Emilie Kiser says she was ‘blinded by rage’ at husband after 3-year-old son drowned",
-     "summary": "Social media influencer Emilie Kiser said she was “blinded by rage” at her husband after their 3-year-old son Trigg drowned in their backyard pool last year.",
-     "pubDate": "2026-12-29T19:22:51.000Z",
-     "link": "https://www.nbcnews.com/news/us-news/emilie-kiser-says-was-blinded-rage-husband-3-year-old-son-drowned-rcna616935"
+     "title": "Atmospheric river storm threatens California with heavy rain and snow before New Year’s Day",
+     "summary": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
+     "pubDate": "2026-12-30T04:58:03.000Z",
+     "link": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992"
     },
     {
      "title": "Trump says administration wants a ‘free Cuba’",
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Cooper Flagg hurts arm, then caps 39-point triple-double in Mavs' win over Heat",
+     "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T04:33:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzlwaG43WFk4ZHk4VG5yWGRhMUVwQjRGYmp4REdkVzIzZEFlRHlHOEViRElKXzdZQnpDZXN6eUg4U3pGZDFjd3BjT3ZEWHZDRlZkZkprbW5MeVFTS0lPQTctTFFDYmlOdlNFSXBSZEFYeWxPTk9WTzVTaEc3b2JTN09XaElWQnZSY1JYS2xXbDBTOFQwaFBhcVNReERQYW5uenIxZFloOA?oc=5"
+     "pubDate": "2026-12-30T12:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVdDVWZjclI5V0hQaTJsS0hQLV9IOE9oSjY0RGthTGJsX3hMNGFvaTdSUXpFdGlJOFhyRDRWQi13R0dGeTh6QmpFMnpWa0VCY1lkRnFaZEtma1RhYjBTY0FrSmRKNzZnZnVjTG5mWkFhWVB6b2gtcGVHb29TRWVTRjh5RmlFUFpxcUl5aVUxYVhIMWFaYmdlQ0hEWWtnaU0zWWlN?oc=5"
     },
     {
-     "title": "Santos goalkeeper Diógenes missing after boat accident near Rio de Janeiro",
+     "title": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T03:23:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONXR6bWc2WlpyaVJWSGxEVW5URWVTR29XLU9nU3B1Ujl2UXFXek1KRWpudGtrTElwcmV2TVJHUXpZc0puUkNCWWRKVEttdExkdVRsc1VMUFNVVE1CVGtXbjJla3lEeGctbnVaUmU3eTh2SHBsXzM4em5lTzhYVFlNa0o4ZTg2eGlJWEUzNFY3X19PcXlXTjJkdWxuTUQ?oc=5"
+     "pubDate": "2026-12-30T13:56:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdy1Wa2MyS1FwbEV4bzJPbkNNZ1otai1sWEpLZTJVQUhOUmVpY0czR2xQNXZqRmk0ZWx2UDQyYUkzNXFsQzFDVkJ1MzkzSXlJRHN3eEpXdnlWMUZtdnlPY0hWbWo5SDBucW9qNTNSbDBNdDAwb3FVOE16N0Iya3JmalJ6QzF6SFhYa1YwbTdrM2o?oc=5"
     },
     {
-     "title": "76ers 128-85 Kings (Dec 29, 2026) Game Recap",
+     "title": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T05:39:58.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QRjRiOGllMjV1c1d1SF9ZazdzYURqcUZhTzBCTmpSTVFXQzVSUVp4cnJfNUxkRWZGUDVaS0VjcGxnZjBLLTdjYlpaSUxGVmF6US1TaGdqZWhaWDA?oc=5"
+     "pubDate": "2026-12-30T12:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT1M2eDVxQnIxVHhveHF0V2JGSGlRaGNIV3dWUWdPX2FiUUk1Z1l2a19SZm9CMkI1WWM5RVAtRndoN043U2NRTThjTXBteUFCQmlrLS1aamg1TEdIOUJnejQ2QVBaMTdyTVlBczlORktQOTVjamtpSWZ5ZDJfNlh4LXlyNWNtOHVTVFhObGdsRXFhRmZMNGFSbFdyRHNuVEp2TUtnTQ?oc=5"
     },
     {
-     "title": "Pacers 120-118 Clippers (Dec 29, 2026) Game Recap",
+     "title": "Fantasy football matchup ranks: Burrow, Douglas in good spots; what about Hubbard?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T03:06:41.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5STC10bVduMEtwamMyd01rY0dmTUxSVDNkTmxrUVBGSGxVRmtTQUNSZ2UwMGJEVnVScWlzZkdTMzkzWnZKYjNVUkRkQnNwZFhYYTk1eTZxNmRPNG8?oc=5"
+     "pubDate": "2026-12-30T13:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0lWMUJzWGgxdk5mcEQwUzN5U0VFQ3ZVbkdGWDBBbHUydGJBNmIwMzY1N1VWS0Nfb0lJWl92VlNzdU13RDlmb19kVW1yOXlMUGtRa3NMd2p3RW43RVJUUmNWejFpZks0SFVEX3lpd2VnQXhUODdUQm53TVd6eEprUEdURnU1ck5jakJJV3N2SGlobGZGNGhQWndXcnJfRkNsOEUxNGtYVFZBSjBISWhXeFVvcw?oc=5"
     },
     {
-     "title": "DE Luke Wafle, days after announcing transfer plans, will return to USC",
+     "title": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T05:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZXVLMFNUd2ZsUDdwTDI3WEd5RXJCRHk2bm5JYnFNbzJpaG4wZDdoNHV1R3dCTklIWklhc3VmaWRaUVNQaWp5RlNKZGxHcFRHRkNXbU9sNnJyNmNCTlU2djFyZlFkSWw4N080cDY1OUt2eWFBanJ5QXY2MzMzRDJqd2hJWlhfWFVXNktDWHRxMnNKcVNoZGNFRHljS0VZVHdDcXJYOA?oc=5"
+     "pubDate": "2026-12-30T11:40:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHVkaHJMUzBNTVdLTWUzRFVacVRYZmh4ZkJicVlmTGVDeGZCcXNxYjBpTGxmQW9sdWRYZTl0aWhVTGx4OWk3ZXRSY3pXcmppZFMtSmw1NDRKUXlaR0h2VHVNSjFYNUg1VmNMVEdZQXl1S21XbFlKMnVnODEzZms2V3luNlVDY3lxRjlCeV9EcUZpTDF3ODVocE9WNHI0Y2xq?oc=5"
     },
     {
-     "title": "Damian Lillard scores 24 after missing time due to calf, blood clot concern",
+     "title": "Which Big 12 teams could make the NCAA tournament?",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T06:05:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSmNwVld3M2I1Yk9XNmZMUzlZY25FVVNfVk5PQVVFTk5yS2pJNGg3WUpsWjQtdkZwRmZ4dHdWWWNBRzlfdDFuTGl3dmtya253b3pCejlXZVFaMHJqSTI3YkIwNkxkdW1SY1NtRUY4bVVBQjhMNTlmUWItdC1id25MckNJcy1qM1RvaERXTGVsaWYxcXE3aUNOMFFHc29EUFRsWkotd0NMWkc3WnNSeGU4cjliSkpDbHJlbmRIeQ?oc=5"
+     "pubDate": "2026-12-30T12:45:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanNvV0RiMkJMVmp5MGx0TmtTSkx0akxPd1ZZVDByVnd6azN1aFVWLUJUSG50ZkI2c2ZicG1RTW1aeHBuNlc0N0MxaWRzSHpZekNDMk52NVZWZlRNVlZzYWxBa2JWVE9rRmZ6TlRvd0NoX3ZOMm5yMFJrbk81cVN2NHZ3TTFYNlhDTk5IQ2ozNTh4d1l3SjRmZF83c3hzcGtYOGEzZnFfaFY1R21XaDlR?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "NFL Network reporter retracts portion of George Pickens report",
-     "summary": "The reasons for the first-drive benching of Cowboys receiver George Pickens in the Week 15 loss to the Rams became an unexpected topic of discussion, and controversy, on Tuesday.",
-     "pubDate": "2026-12-30T03:24:02.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-network-reporter-retracts-portion-of-george-pickens-report"
+     "title": "Micah Parsons explains his decision to not speak to reporters after loss to Bears",
+     "summary": "After each of Green Bay's last two losses (to the Bills and the Bears), linebacker Micah Parsons chose not to speak to reporters.",
+     "pubDate": "2026-12-30T16:03:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-explains-his-decision-to-not-speak-to-reporters-after-loss-to-bears"
     },
     {
-     "title": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
-     "summary": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
-     "pubDate": "2026-12-30T02:31:07.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-treylon-burks-listed-as-non-participants-tuesday"
+     "title": "DK Metcalf, Patrick Mahomes highlight Week 17's Regression Files leading into fantasy championships",
+     "summary": "Analysis of which players are due for positive or negative regression going into fantasy championship week.",
+     "pubDate": "2026-12-30T15:36:27.000Z",
+     "link": "https://www.nbcsports.com/fantasy/football/news/dk-metcalf-patrick-mahomes-highlight-week-17s-regression-files-leading-into-fantasy-championships"
     },
     {
-     "title": "Trevor Lawrence is not on the Jaguars' injury report",
-     "summary": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
-     "pubDate": "2026-12-30T02:07:43.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-is-not-on-the-jaguars-injury-report"
+     "title": "10 Fantasy Football Takeaways from Week 16: Jameis Winston is back, Drew Allar takes over",
+     "summary": "The NFL's never-ending quarterback carousel has given us at least two new starters for Week 17. Jameis Winston is reprising his role as the starter, boosting the fantasy outlook of all Giants, while Drew Allar is a gamble on the unknown.",
+     "pubDate": "2026-12-30T15:23:28.000Z",
+     "link": "https://www.nbcsports.com/fantasy/football/news/10-fantasy-football-takeaways-from-week-16-jameis-winston-is-back-drew-allar-takes-over"
     },
     {
-     "title": "Chargers assistant Dylan Roney to join Brian Kelly's staff at Western Michigan",
-     "summary": "Chargers outside linebackers coach Dylan Roney is joining Brian Kelly at Western Michigan.",
-     "pubDate": "2026-12-30T01:40:40.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-assistant-dylan-roney-to-join-brian-kellys-staff-at-western-michigan"
+     "title": "Dolphins sign Tyrique Stevenson to 53-man roster",
+     "summary": "Tyrique Stevenson appears to be heading toward making his Dolphins debut.",
+     "pubDate": "2026-12-30T15:18:40.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-tyrique-stevenson-to-53-man-roster"
     }
    ]
   },
@@ -516,7 +516,7 @@
    "label": "NBC Sports NFL",
    "ok": true,
    "via": "direct",
-   "count": 4,
+   "count": 3,
    "tried": [
     {
      "url": "https://www.nbcsports.com/nfl.atom",
@@ -525,28 +525,22 @@
    ],
    "items": [
     {
-     "title": "NFL Network reporter retracts portion of George Pickens report",
-     "summary": "The reasons for the first-drive benching of Cowboys receiver George Pickens in the Week 15 loss to the Rams became an unexpected topic of discussion, and controversy, on Tuesday.",
-     "pubDate": "2026-12-30T03:24:02.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-network-reporter-retracts-portion-of-george-pickens-report"
+     "title": "Micah Parsons explains his decision to not speak to reporters after loss to Bears",
+     "summary": "After each of Green Bay's last two losses (to the Bills and the Bears), linebacker Micah Parsons chose not to speak to reporters.",
+     "pubDate": "2026-12-30T16:03:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-explains-his-decision-to-not-speak-to-reporters-after-loss-to-bears"
     },
     {
-     "title": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
-     "summary": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
-     "pubDate": "2026-12-30T02:31:07.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-treylon-burks-listed-as-non-participants-tuesday"
+     "title": "Dolphins sign Tyrique Stevenson to 53-man roster",
+     "summary": "Tyrique Stevenson appears to be heading toward making his Dolphins debut.",
+     "pubDate": "2026-12-30T15:18:40.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-tyrique-stevenson-to-53-man-roster"
     },
     {
-     "title": "Trevor Lawrence is not on the Jaguars' injury report",
-     "summary": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
-     "pubDate": "2026-12-30T02:07:43.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-is-not-on-the-jaguars-injury-report"
-    },
-    {
-     "title": "Chargers assistant Dylan Roney to join Brian Kelly's staff at Western Michigan",
-     "summary": "Chargers outside linebackers coach Dylan Roney is joining Brian Kelly at Western Michigan.",
-     "pubDate": "2026-12-30T01:40:40.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-assistant-dylan-roney-to-join-brian-kellys-staff-at-western-michigan"
+     "title": "USPTO \"final refusal\" blocks Caleb Williams from \"Iceman\" trademark",
+     "summary": "The Iceman continues to be frozen out by the feds.",
+     "pubDate": "2026-12-30T14:45:31.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/uspto-final-refusal-blocks-caleb-williams-from-iceman-trademark"
     }
    ]
   },
@@ -564,40 +558,40 @@
    ],
    "items": [
     {
-     "title": "Zeigler renews with Caron Hocevar, Spire Motorsports for 2027",
-     "summary": "Zeigler has renewed with Caron Hocevar and Spire Motorsports for the 2027 NASCAR season.",
-     "pubDate": "2026-12-30T08:06:16.000Z",
-     "link": "https://sports.yahoo.com/nascar/articles/zeigler-renews-caron-hocevar-spire-080616171.html"
+     "title": "Oregon QB Dylan Raiola plans to enter transfer portal after one season with Ducks",
+     "summary": "Oregon quarterback Dylan Raiola appears to be headed elsewhere in 2027 with Dante Moore returning to the Ducks.",
+     "pubDate": "2026-12-30T16:01:43.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/oregon-qb-dylan-raiola-plans-160143433.html"
     },
     {
-     "title": "2 immediate changes Braves must make once MLB lockout ends",
-     "summary": "The Atlanta Braves face two pitching decisions that could shape their defense of the National League East title. Moving Didier Fuentes into the starting rotation would fill one opening while taking a valuable reliever away from a bullpen that could also lose its closer. Atlanta finished 94-68 in 2026 and eliminated the Philadelphia Phillies in […] The post 2 immediate changes Braves must make onc…",
-     "pubDate": "2026-12-30T08:05:57.000Z",
-     "link": "https://sports.yahoo.com/mlb/articles/2-immediate-changes-braves-must-080557202.html"
+     "title": "Tiger Woods turns 51: Ranking all 15 of his major championship victories, from worst to best",
+     "summary": "Tiger Woods has won 15 major championships, second to only Jack Nicklaus all-time. But which wins are the best of his career?",
+     "pubDate": "2026-12-30T16:01:01.000Z",
+     "link": "https://sports.yahoo.com/golf/articles/tiger-woods-turns-51-ranking-160101522.html"
     },
     {
-     "title": "Even Dabo Swinney was embarrassed by Clemson’s Pop-Tart Bowl loss to Oklahoma State",
-     "summary": "Clemson football was the biggest impediment to Alabama’s quest for total domination during the height of the Nick Saban era, and Dabo Swinney was arguably the only active head coach who could be uttered in the same sentence as the greatest of all-time. The sport has changed in many ways since then, but if one wanted to highlight the biggest […] The post Even Dabo Swinney was embarrassed by Clemso…",
-     "pubDate": "2026-12-30T08:04:49.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/even-dabo-swinney-embarrassed-clemson-080449787.html"
+     "title": "Luka Doncic lauds Lakers ‘physical’ effort in blowout win vs. Rockets",
+     "summary": "LOS ANGELES – For the second night in row, the Los Angeles Lakers were awaiting game time to find out if one of their stars would be playing or not. Sunday it was Austin Reaves battling illness before being deemed available after pregame warmups to lead the way against the Memphis Grizzlies. Tuesday, it was Luka Doncic who was cleared to play after […] The post Luka Doncic lauds Lakers ‘physical’…",
+     "pubDate": "2026-12-30T16:00:05.000Z",
+     "link": "https://sports.yahoo.com/nba/articles/luka-doncic-lauds-lakers-physical-160005359.html"
     },
     {
-     "title": "“He gives everything” – Alonso forced to defend £100m man after fan criticism",
-     "summary": "Xabi Alonso has defended Morgan Rogers after the attacker got some criticism from fans for his recent performances.If you enjoy Talk Chelsea coverage and want to see more of it, add us as a preferred ...",
-     "pubDate": "2026-12-30T08:04:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/gives-everything-alonso-forced-defend-080400458.html"
+     "title": "Sir Jackie Stewart opens the doors to his remarkable private F1 collection",
+     "summary": "Sir Jackie Stewart opens his private F1 collection with grandson Lucas, showcasing title cars, trophies, and stories",
+     "pubDate": "2026-12-30T16:00:02.000Z",
+     "link": "https://sports.yahoo.com/f1/articles/sir-jackie-stewart-opens-doors-160002573.html"
     },
     {
-     "title": "Cole Custer's new NASCAR crew chief for 2027 season revealed",
-     "summary": "Cole Custer's new NASCAR crew chief for the 2027 Cup Series season has been revealed.",
-     "pubDate": "2026-12-30T08:03:22.000Z",
-     "link": "https://sports.yahoo.com/nascar/articles/cole-custers-nascar-crew-chief-080322555.html"
+     "title": "Ferrari Academy bids farewell to two graduates: their next steps in F1",
+     "summary": "Two drivers have left the Ferrari Driver Academy after the 2026 season, and both have already secured their futures in Formula 1. Following the conclusion of the 2026 season, two young drivers will no longer be part of the Ferrari Driver Academy.",
+     "pubDate": "2026-12-30T16:00:00.000Z",
+     "link": "https://sports.yahoo.com/f1/articles/ferrari-academy-bids-farewell-two-160000542.html"
     },
     {
-     "title": "Rich Paul Reveals Draymond Green’s True Thoughts About Warriors Trading Him For Anthony Davis",
-     "summary": "The Golden State Warriors ended their 15-year partnership with Draymond Green on Tuesday, trading him for Anthony Davis. The Warriors weren’t always keen on trading Green and wanted to do it only if the right scenario came up, according to a November report by The Athletic’s Sam Amick.",
-     "pubDate": "2026-12-30T08:02:49.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/rich-paul-reveals-draymond-green-080249493.html"
+     "title": "Arsenal one of the clubs circling terrific Aston Villa new signing",
+     "summary": "Johan Manzambi has proven to be an excellent signing for Aston Villa since joining from Freiburg in the summer, and the attacker is now attracting interest from Arsenal.The 21-year-old impressed in th...",
+     "pubDate": "2026-12-30T16:00:00.000Z",
+     "link": "https://sports.yahoo.com/soccer/articles/arsenal-one-clubs-circling-terrific-160000280.html"
     }
    ]
   }
