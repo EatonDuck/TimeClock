@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-29T20:00:31.188Z",
+ "generatedAt": "2026-12-30T01:19:40.071Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Lady Rebels Host UC Davis In Mountain West Opener Wednesday",
+   "slug": "womens-basketball-lady-rebels-host-uc-davis-in-mountain-west-opener-wednesday",
+   "url": "https://unlvrebels.com/news/2026/12/29/womens-basketball-lady-rebels-host-uc-davis-in-mountain-west-opener-wednesday",
+   "publishedAt": "2026-12-29T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Runnin' Rebels Look To Remain Unbeaten At Home Tuesday Against Westminster",
    "slug": "mens-basketball-runnin-rebels-look-to-remain-unbeaten-at-home-tuesday-against-westminster",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Vazquez Named Raising Cane's Outstanding Rebel Of The Week",
+   "title": "Vazquez Named Raising Cane's Outstanding Rebel Of The Week, published December 24, 2026",
    "slug": "general-vazquez-named-raising-canes-outstanding-rebel-of-the-week",
    "url": "https://unlvrebels.com/news/2026/12/24/general-vazquez-named-raising-canes-outstanding-rebel-of-the-week",
    "publishedAt": "2026-12-24T20:00:00.000Z",
