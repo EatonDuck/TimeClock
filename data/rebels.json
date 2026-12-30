@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-30T01:19:40.071Z",
+ "generatedAt": "2026-12-30T08:12:50.076Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Runnin' Rebels Remain Unbeaten At Home With 88-62 Victory Over Westminster",
+   "slug": "mens-basketball-runnin-rebels-remain-unbeaten-at-home-with-88-62-victory-over-westminster",
+   "url": "https://unlvrebels.com/news/2026/12/29/mens-basketball-runnin-rebels-remain-unbeaten-at-home-with-88-62-victory-over-westminster",
+   "publishedAt": "2026-12-29T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Lady Rebels Host UC Davis In Mountain West Opener Wednesday",
    "slug": "womens-basketball-lady-rebels-host-uc-davis-in-mountain-west-opener-wednesday",
@@ -23,20 +30,6 @@
    "slug": "football-island-eruption-rebels-set-16-tie-six-records-in-sheraton-hawai-i-bowl",
    "url": "https://unlvrebels.com/news/2026/12/27/football-island-eruption-rebels-set-16-tie-six-records-in-sheraton-hawai-i-bowl",
    "publishedAt": "2026-12-27T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "Rebels Say Aloha To Big Bowl Win Over Aztecs",
-   "slug": "football-rebels-say-aloha-to-big-bowl-win-over-aztecs",
-   "url": "https://unlvrebels.com/news/2026/12/24/football-rebels-say-aloha-to-big-bowl-win-over-aztecs",
-   "publishedAt": "2026-12-24T20:00:00.000Z",
-   "precise": false
-  },
-  {
-   "title": "Vazquez Named Raising Cane's Outstanding Rebel Of The Week, published December 24, 2026",
-   "slug": "general-vazquez-named-raising-canes-outstanding-rebel-of-the-week",
-   "url": "https://unlvrebels.com/news/2026/12/24/general-vazquez-named-raising-canes-outstanding-rebel-of-the-week",
-   "publishedAt": "2026-12-24T20:00:00.000Z",
    "precise": false
   }
  ]
