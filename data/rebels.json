@@ -1,9 +1,16 @@
 {
- "generatedAt": "2026-12-31T02:38:27.356Z",
+ "generatedAt": "2026-12-31T09:51:37.504Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Lady Rebels Defeat UC Davis, 87-64, In Mountain West Opener",
+   "slug": "womens-basketball-lady-rebels-defeat-uc-davis-87-64-in-mountain-west-opener",
+   "url": "https://unlvrebels.com/news/2026/12/30/womens-basketball-lady-rebels-defeat-uc-davis-87-64-in-mountain-west-opener",
+   "publishedAt": "2026-12-30T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Runnin' Rebels Remain Unbeaten At Home With 88-62 Victory Over Westminster",
    "slug": "mens-basketball-runnin-rebels-remain-unbeaten-at-home-with-88-62-victory-over-westminster",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "ISLAND ERUPTION: Rebels Set 16, Tie Six Records In Sheraton Hawai'i Bowl",
+   "title": "ISLAND ERUPTION: Rebels Set 16, Tie Six Records In Sheraton Hawai'i Bowl, published December 27, 2026",
    "slug": "football-island-eruption-rebels-set-16-tie-six-records-in-sheraton-hawai-i-bowl",
    "url": "https://unlvrebels.com/news/2026/12/27/football-island-eruption-rebels-set-16-tie-six-records-in-sheraton-hawai-i-bowl",
    "publishedAt": "2026-12-27T20:00:00.000Z",
