@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:03:37.476Z",
+ "generatedAt": "2026-12-31T02:38:32.673Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "White House sends war powers notification on Cuba to Congress",
-     "summary": "The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.",
-     "pubDate": "2026-12-30T19:18:28.000Z",
-     "link": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+     "title": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
+     "summary": "Yosemite park said it would close Wednesday morning and reopen on Friday.",
+     "pubDate": "2026-12-31T00:22:00.000Z",
+     "link": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,28 +27,28 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "Storm expected to drench California; Yosemite to temporarily close",
-     "summary": "Yosemite park said it would close Wednesday morning and reopen on Friday.",
-     "pubDate": "2026-12-30T18:24:41.000Z",
-     "link": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+     "title": "White House sends war powers notification on Cuba to Congress",
+     "summary": "The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.",
+     "pubDate": "2026-12-31T01:18:20.000Z",
+     "link": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
     },
     {
-     "title": "Family reunites with heroes who pulled them from rubble of Brooklyn building collapse",
-     "summary": "First responders reunited with a Brooklyn family they rescued from the rubble of a deadly building collapse in November that killed eight people.",
-     "pubDate": "2026-12-30T20:46:13.000Z",
-     "link": "https://abcnews.com/US/brooklyn-building-collapse-alvarez-family-including-children-reunite/story?id=139260082"
+     "title": "Russia launches 'massive' attack on Ukraine ahead of New Year ceasefire",
+     "summary": "Kyiv was among the targets of what Ukrainian President Volodymyr Zelenskyy called a \"massive\" overnight Russian combined missile and drone attack.",
+     "pubDate": "2026-12-30T18:50:13.000Z",
+     "link": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932"
+    },
+    {
+     "title": "WATCH: Jump start your 2027 fitness goals with this Pilates routine",
+     "summary": "Celebrity Pilates Instructor, Raven Ross, has tips on maintaining your fitness goals for the new year.",
+     "pubDate": "2026-12-30T20:47:10.000Z",
+     "link": "https://abcnews.com/video/139268164/"
     },
     {
      "title": "WATCH: Boy reunites with firefighters who saved him from Brooklyn building collapse",
      "summary": "Pablo Alvarez, 9, reunited with FDNY firefighters who rescued him and his family from a Brooklyn building collapse on Nov. 11. Alvarez said he dreams of becoming a firefighter.",
      "pubDate": "2026-12-30T21:23:18.000Z",
      "link": "https://abcnews.com/video/139267646/"
-    },
-    {
-     "title": "WATCH: Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview",
-     "summary": "The former NFL star, known as \"Gronk,\" is co-hosting the New Year's show with dancer and singer Julianne Hough from Las Vegas.",
-     "pubDate": "2026-12-30T19:11:03.000Z",
-     "link": "https://abcnews.com/video/139258309/"
     }
    ]
   },
@@ -66,22 +66,16 @@
    ],
    "items": [
     {
-     "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-     "summary": "Massachusetts lawmakers have advanced legislation to scale back voter-approved government transparency reforms",
-     "pubDate": "2026-12-30T19:47:55.000Z",
-     "link": "https://abcnews.com/US/wireStory/massachusetts-voters-government-transparency-lawmakers-139267270"
+     "title": "Trump signs bill designating 1921 Tulsa Race Massacre site as a national monument",
+     "summary": "President Donald Trump has designated the site of the 1921 Tulsa Race Massacre in Oklahoma as a national monument",
+     "pubDate": "2026-12-30T17:54:27.000Z",
+     "link": "https://abcnews.com/US/wireStory/trump-signs-bill-designating-1921-tulsa-race-massacre-139262956"
     },
     {
-     "title": "Cuba seeks to intimidate dissenters in wake of US strike, fueling fear of a wider crackdown",
-     "summary": "In the aftermath of the U.S. strike against Havana, rights groups say the Cuban government has sought to intimidate activists, journalists and other dissenting voices, including detaining and surveilling them and encircling their homes",
-     "pubDate": "2026-12-30T19:47:56.000Z",
-     "link": "https://abcnews.com/US/wireStory/cuba-seeks-intimidate-dissenters-wake-us-strike-fueling-139266929"
-    },
-    {
-     "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-     "summary": "Texas, the U.S.' hottest data center market, is about to test the country’s biggest economic driver",
-     "pubDate": "2026-12-30T19:47:59.000Z",
-     "link": "https://abcnews.com/US/wireStory/democrats-promises-tough-data-centers-face-big-test-139266831"
+     "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
+     "summary": "An attorney for the Honduran man shot by a U.S. Immigration and Customs Enforcement officer in San Antonio says the man suffered a stroke last week",
+     "pubDate": "2026-12-30T06:58:35.000Z",
+     "link": "https://abcnews.com/US/wireStory/man-shot-ice-officer-san-antonio-recently-suffered-139248125"
     },
     {
      "title": "Suspicious Polymarket bets hit big just before the US strike on Cuba",
@@ -90,16 +84,22 @@
      "link": "https://abcnews.com/US/wireStory/suspicious-polymarket-bets-hit-big-us-strike-cuba-139264719"
     },
     {
-     "title": "From post roads to mail ballots: USPS' quiet presence and power in American life",
-     "summary": "The U.S. Postal Service has been a crucial pillar in America's development, connecting people for over 250 years",
-     "pubDate": "2026-12-30T17:00:45.000Z",
-     "link": "https://abcnews.com/US/wireStory/post-roads-mail-ballots-postal-services-quiet-presence-139263509"
+     "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
+     "summary": "Massachusetts lawmakers have advanced legislation to scale back voter-approved government transparency reforms",
+     "pubDate": "2026-12-30T19:47:55.000Z",
+     "link": "https://abcnews.com/US/wireStory/massachusetts-voters-government-transparency-lawmakers-139267270"
     },
     {
-     "title": "Trump signs bill designating 1921 Tulsa Race Massacre site as a national monument",
-     "summary": "President Donald Trump has designated the site of the 1921 Tulsa Race Massacre in Oklahoma as a national monument",
-     "pubDate": "2026-12-30T17:54:27.000Z",
-     "link": "https://abcnews.com/US/wireStory/trump-signs-bill-designating-1921-tulsa-race-massacre-139262956"
+     "title": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail",
+     "summary": "Route 66, which has inspired songs and road trips, now has notched another milepost: It has been designated a national historic trail",
+     "pubDate": "2026-12-30T23:24:51.000Z",
+     "link": "https://abcnews.com/US/wireStory/fabled-route-66-inspired-songs-road-trips-now-139269021"
+    },
+    {
+     "title": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no",
+     "summary": "An underwater AI data center proposal in Maine could yield the first such facility of its kind in the country",
+     "pubDate": "2026-12-30T14:53:17.000Z",
+     "link": "https://abcnews.com/US/wireStory/proposal-undersea-data-center-tiny-maine-city-residents-139260084"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Nvidia staff \"paid off\" in smuggling scheme, investor lawsuit says",
-     "summary": "Super Micro Computer, a California server maker and major Nvidia customer, has been accused in the lawsuit of misleading investors and violating securities laws.",
-     "pubDate": "2026-12-30T21:50:35.000Z",
-     "link": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/"
+     "title": "Judge lets Trump admin. move forward with vote on golf course",
+     "summary": "A judge on Wednesday denied a last-ditch request from D.C. officials to stop the government from holding a New Year's Eve vote to approve a slate of projects boosted by President Trump, including a plan to raze a golf course.",
+     "pubDate": "2026-12-31T02:36:40.000Z",
+     "link": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
+    },
+    {
+     "title": "Historic rain, treacherous snow hammers the West",
+     "summary": "Historic rain and snow hammered the West on Wednesday, along with hurricane-force wind gusts hitting the mountains. The Bay Area was swamped by almost an inch and a half of rain in under an hour, a new record. Carter Evans reports and Rob Marciano has the forecast.",
+     "pubDate": "2026-12-31T01:46:58.000Z",
+     "link": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/"
+    },
+    {
+     "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
+     "summary": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
+     "pubDate": "2026-12-31T00:56:20.000Z",
+     "link": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
     },
     {
      "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
      "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-     "pubDate": "2026-12-30T21:44:17.000Z",
+     "pubDate": "2026-12-31T00:55:08.000Z",
      "link": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
     },
     {
-     "title": "Bill barring advanced AI chip sales to China set to become law",
-     "summary": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals.",
-     "pubDate": "2026-12-30T21:40:00.000Z",
-     "link": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+     "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
+     "summary": "For politicians eyeing 2028 presidential runs, the strikes on Cuba presented an early test of where they stand on foreign policy.",
+     "pubDate": "2026-12-31T00:46:59.000Z",
+     "link": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/"
     },
     {
-     "title": "Trump touts \"extremely good talks\" with Cuba, says Rubio in touch with regime",
-     "summary": "President Trump touted \"extremely good talks\" with Cuba after conducting targeted strikes on the island. Mr. Trump also said Secretary of State Marco Rubio has been in touch with the Cubans on an \"hourly basis.\" CBS News' Ed O'Keefe and Cristian Benavides have more.",
-     "pubDate": "2026-12-30T21:36:22.000Z",
-     "link": "https://www.cbsnews.com/video/trump-touts-extremely-good-talks-with-cuba-says-rubio-in-touch-with-government/"
-    },
-    {
-     "title": "What happens if you can't afford your pet insurance deductible?",
-     "summary": "Can't afford your pet insurance deductible when a big vet bill hits? Here's what could happen and what you can do.",
-     "pubDate": "2026-12-30T20:26:53.000Z",
-     "link": "https://www.cbsnews.com/news/what-happens-if-you-cant-afford-pet-insurance-deductible/"
-    },
-    {
-     "title": "2026 in review: WCCO's most memorable, most clickable stories of the year",
-     "summary": "WCCO looks back at the stories we're proudest of from 2026, including a doctor back in her white coat, a WWII \"Code Girl,\" Jimmy Jam and Terry Lewis inside Electric Fetus and a baby who finally went home.",
-     "pubDate": "2026-12-30T20:14:18.000Z",
-     "link": "https://www.cbsnews.com/live-updates/best-of-wcco-2026-favorite-minnesota-stories-of-the-year/"
+     "title": "New Mexico report finds state authorities failed to investigate Epstein",
+     "summary": "Workers at Jeffrey Epstein's sprawling ranch in New Mexico saw young women coming and going, but in depositions, they said they did not see anyone who appeared underage or in trouble.",
+     "pubDate": "2026-12-31T00:44:46.000Z",
+     "link": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Oregon State receiver Jesse Legree plans to enter transfer portal, agency says",
+     "title": "Rose Parade postponed, but game remains on as scheduled",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T19:34:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX3VpTFZUdFk2NlRsZGZPanZOanl1Z3cxVmF4Rzl6bGlIYXJWdUVtWXIwSjB1VDJDS0cwR2dBU1Z0amdTbERsVG5aSlZFWVM1Q1lkeUh5WjdPQnFSVTZ2Sm1IeFNhb1FWVHhiYVUwZXRvcm5zN0hRMmx0TGtnWko2SU1YTXRKRHM1TWZhdHJWSUdRQUM2WWlBbHhYZzVUVDRLcmtEVThUOVRuX2RETUs4b3J1ajg?oc=5"
+     "pubDate": "2026-12-31T00:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM1pMcU5QMmp4MWFjTU5NMGVFU2pEWm0yR1A1QTU0SjV5dE13d19FWWYxTXY5eUo2b2syZkJtTzc0X1RTZWRvZnZraU43N1ZSWnQ1SmJ1UVU2cDFxQlBfMmdCc2ZSSEFlZmhQTFpnY18wZUpUd1NFUmhua3c2LXkwS0lPZHc4TVVzeFVRZmJibUNzTDF2T3hyUzM4YWlIYTg2RmxEaw?oc=5"
     },
     {
-     "title": "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+     "title": "VCU vs. St. Bonaventure (Dec 30, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T20:21:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDRGMDEyU1NuREh4WmdJYm1oS1RfVTdKd3JFeDQ1UTZwR1FoYzlacmthYWdSRzdwb2xYOURZVWhGdmFDb2x1NVM1dG1WN0w5aWlpcVRUbjV5YzU5UVVFRF81aUlkVF9KdnF3eERaRjVjcTlrbW1KVklaQVlyc05VQ0hSbE1NMENaekNzS1RqRnIyUnZBaHZDNHRRdjBrTWhjWWRDS1EtOEs3X2Qw?oc=5"
+     "pubDate": "2026-12-31T01:29:16.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94dFhoTWZOdEYxczZmTWE4a2djcVFHZVM5T19KRGNaWHJOSEtqZElEM0U1TW5vMm5sY1V5dmg5eGhsYzV4VVdHN1gzTlBkTmFRZ2wwclBjQ0JjSW5XcnFuc1dRdF9DTHVrN1JRa0ljbnp0N3NC?oc=5"
     },
     {
-     "title": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17",
+     "title": "George Washington vs. Loyola Chicago (Dec 30, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T18:21:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdkU3N2Y3NFpZZWJBYk1UWkxPWGY1OWxuMmo5ZDRYWll5Z0V4Y0cxNmgxYWw0TzIwUVJfUjlWQ0RUZmw4UzQyQUpaSmwtY0g2bmpNZ0ZWZE5fNXRNcUNuOGhYWkd0VUhxVFRaOUE0a3RCdVlnU0hIempiOWR4bk1nUE5SRHo1ODR4aV9ya2lMRGtSZDluaWZJVmo3VQ?oc=5"
+     "pubDate": "2026-12-31T01:24:30.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MN3ZvNGRwRlFaU3ZSaUx2Yno2ME92ZWU4ZnNNRjBBQWQxSUxXTjMtZkdEM29tYVNqdXFONmppbVVGSHNwMExVQXZXZGxPSXJhakUtWFNWUlFxbWJyYklBQ2Z0dTZBbzhFVTdaSmJEeWFjLXlM?oc=5"
+    },
+    {
+     "title": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-31T00:35:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFhfZ29tOXVVb3N4NTdUTXhfNnFFYUxkWG9qQVVjVkw1R2JJLV9QSlYtTGJqbEVCbEJieWROdGtPVnFmbmt2Wm1DWHBRQmVYLVVQTVVNT1hVVDl0TVBTRzV6Q09yY2o4X0xwVUdieVNZNkRNd3BneEhDRkVqOENkWGVIY2NJOTFOMGlkZktWSXVRRllmdHFYb29idmN0Zw?oc=5"
+    },
+    {
+     "title": "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-31T01:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXdWYVM5SG1peWFOeE4xWkFGTDQ0dk41VW5CbFVOdUNWNWpBanU3VlRnWWV5RUx3U1VFR05xc1dKRkg0Q2ZTNC1tZHFXc21zblM3eERfMDg1SnZhbXAya2Zna2tRSEdET3hCV3N6MjJjVWRjM3pCMzhZOVcxZFBOM1FKREVSa1AtV1hEMThFbm9UZ0RMSVE4RjBB?oc=5"
     },
     {
      "title": "Cowboys WR Pickens fined $100K for violating NFL's media policy",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-30T21:27:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUjRJTkxxYzhFS2xQbERCRktrb3RfU1R1QTQ5YVdGUEpaLVg4RFZRNFpUS1BZVnlEem5YSzhiTHI1WjJjcFMyaEctLXY1UXdWVzdGdER3MnBscnJSazdaaUxSNkJTdEZtSHQxUGZjUmNaXzlIc1JkT2RKc3N5dUhWWFlmY1JCS0xBVFVNblc5d01lcE1fc3NyNW1MdnlxYTFTc1dR?oc=5"
-    },
-    {
-     "title": "LA Galaxy axe GM Will Kuntz after external review of struggling MLS club",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T19:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUI0emdZUWxGMlZLdWlrOS1TRTNydjg3Z1lXLWxPNV9qYlVMeUdkYU5fVFdQdDJSTG9Jd3E3dmpEZkc5b0doSDNRSERETElKbVBEUzJfdDV4RnA1UTdsbk5RRUpnWVZ2U2plZVdWVDdsaEpnUzdrS1FIcDd3c2RfeEs5eG1DM1lWT1c0MHY3MlJGeGZF?oc=5"
-    },
-    {
-     "title": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T21:04:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWlZ5S002eDNlU0RiQi1MRWFvWWwxRVdGWGJTUGgzaTc2OVVNRXo2WFQtVWhxU3VrNTQ5dmwwdzJnZG9JVFNLTTB4b3FEQmhrdjhmRDdSclZDcDN4OTEtYXhOc0RtSEhzaFJkc09IdDI1VXZvYlBadjYxd3RLT3dRcmtkM0ZQU2FYb1hDcHF0TkEyd0FQQnd3?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Two NFL brothers having respective breakout seasons both tear their ACL in the same week",
-     "summary": "Josiah Trotter and Jeremiah Trotter Jr. both tore their ACLs in Week 16, ending standout seasons for the sons of Philadelphia Eagles legend Jeremiah Trotter.",
-     "pubDate": "2026-12-30T21:45:08.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/two-nfl-brothers-breakout-seasons-tear-acl-same-week"
+     "title": "Cowboys star George Pickens fined $100,000 for violating the league's media policy: reports",
+     "summary": "Dallas Cowboys star wide receiver George Pickens becomes the first player since 2014 to be fined for violating the league's media policy, according to multiple reports.",
+     "pubDate": "2026-12-31T02:12:55.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/cowboys-star-george-pickens-fined-100000-violating-leagues-media-policy-reports"
     },
     {
-     "title": "Oregon State’s Jesse Legree re-signing ceremony backfires as star receiver heads for chaotic transfer portal",
-     "summary": "Jesse Legree re-signed with Oregon State in October, but the All-American receiver now plans to enter the transfer portal after Braden Atkinson's exit.",
-     "pubDate": "2026-12-30T21:44:56.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/oregon-state-jesse-legree-re-signing-ceremony-backfires-star-receiver-heads-chaotic-transfer-portal"
+     "title": "Santos goalkeeper Diogenes Vinicius da Silva among four lost in Brazil boating accident",
+     "summary": "Santos FC goalkeeper Diogenes Vinicius da Silva died at 25 in a boating accident off Buzios, Rio de Janeiro, as police arrested the boat's driver.",
+     "pubDate": "2026-12-31T02:12:32.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/santos-goalkeeper-diogenes-vinicius-silva-among-four-lost-brazil-boating-accident"
     },
     {
-     "title": "Pope faces backlash over Cuba remarks as critics spotlight slaughtered Christians",
-     "summary": "Pope Leo XIV urged peace after President Trump's Cuba strikes, but critics say he ignored the beheading of 34 Christians in Mozambique before Christmas.",
-     "pubDate": "2026-12-30T21:33:28.000Z",
-     "link": "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians"
+     "title": "Stephen A Smith calls out Michelle Obama for lecturing Black men about who they should vote for",
+     "summary": "Stephen A. Smith said he would vote for Michelle Obama but pushed back on her 2024 election remark that a vote for President Donald Trump was \"a vote against us.\"",
+     "pubDate": "2026-12-31T01:58:18.000Z",
+     "link": "https://www.foxnews.com/media/stephen-smith-calls-out-michelle-obama-lecturing-black-men-who-they-should-vote"
     },
     {
-     "title": "Betr promo code FOXNEWS: 50% deposit match up to $100 + a Mystery Free Entry for Miami vs Utah, Fiesta Bowl",
-     "summary": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for Miami vs Utah in the Vrbo Fiesta Bowl.",
-     "pubDate": "2026-12-30T21:29:03.000Z",
-     "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-50-deposit-match-up-100-mystery-free-entry-miami-vs-utah-fiesta-bowl"
+     "title": "Three teams in the AP Top 25 went 25-0 at home, so naturally they're ditching their Adidas basketballs",
+     "summary": "Texas Tech, Texas A&M and Tennessee won all 25 home games they played with Adidas basketballs this season and apparently decided that was enough of that.",
+     "pubDate": "2026-12-31T01:40:01.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/three-teams-ap-top-25-went-25-0-home-ditching-adidas-basketballs"
     },
     {
-     "title": "Colorado volleyball player pulled from school after trans athlete saga as judge blocks girls sports measure",
-     "summary": "Naomi Donalson's mother says the Dakota Ridge volleyball player will be homeschooled after losing her spot, as a judge blocks Colorado's Proposition 134.",
-     "pubDate": "2026-12-30T21:20:22.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/colorado-volleyball-player-pulled-school-losing-season-judge-blocks-girls-sports-measure"
+     "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+     "summary": "Marco Rubio warned Raúl Castro's grandson the U.S. will strike Cuba again unless the regime cooperates, Bloomberg reported, hours after bombs hit Havana.",
+     "pubDate": "2026-12-31T01:26:12.000Z",
+     "link": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard"
     },
     {
-     "title": "Wildlife biologist Wes Larson debunks the most common bear safety myths before your next hike",
-     "summary": "Wildlife biologist Wes Larson debunks bear safety myths, from why bear bells fail to why running triggers a predator's chase instinct in bear country.",
-     "pubDate": "2026-12-30T21:20:11.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/wildlife-biologist-wes-larson-debunks-common-bear-safety-myths-next-hike"
+     "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+     "summary": "Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.",
+     "pubDate": "2026-12-31T01:25:04.000Z",
+     "link": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport"
     }
    ]
   },
@@ -275,6 +275,24 @@
    ],
    "items": [
     {
+     "title": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
+     "summary": "Taiwan's Air Force confirmed two of its F-16s collided and caught fire while taxiing at Tucson International Airport, and all personnel were reported to be safe.",
+     "pubDate": "2026-12-31T00:17:20.000Z",
+     "link": "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force"
+    },
+    {
+     "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
+     "summary": "The Brazos County Sheriff's Office ordered residents within a half-mile to flee a fire with hazardous materials after an explosion at the GulfMex plant.",
+     "pubDate": "2026-12-30T23:37:45.000Z",
+     "link": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky"
+    },
+    {
+     "title": "Ex-lawyer at elite firm WilmerHale targeted US officials for Chinese intelligence, whereabouts unknown",
+     "summary": "Tingting Liu, the WilmerHale lawyer suspected of being a Chinese spy, is on the run as a Justice Department probe unfolds, possibly hiding in China.",
+     "pubDate": "2026-12-30T22:12:40.000Z",
+     "link": "https://www.foxnews.com/us/ex-lawyer-elite-firm-wilmerhale-targeted-us-officials-chinese-intelligence-whereabouts-unknown"
+    },
+    {
      "title": "Wanted: Feds offer up to $20K reward in FBI manhunt for at-large Brooklyn J train stabbing suspect",
      "summary": "Federal authorities are offering a $20,000 reward for Milton Simon, who was charged in the Eastern District of New York after an alleged J train stabbing.",
      "pubDate": "2026-12-30T20:55:59.000Z",
@@ -291,24 +309,6 @@
      "summary": "Councilman Phil Wong pressed the NYPD to explore serial killer fears after Keith Nakanishi became the fourth man found dead in Newtown Creek in three years.",
      "pubDate": "2026-12-30T16:57:14.000Z",
      "link": "https://www.foxnews.com/us/michael-ruiz-nypd-slams-serial-killer-fears-conspiracy-theory-ahead-new-years-eve-ball-drop"
-    },
-    {
-     "title": "Lawyer for Oregon cop who killed woman traveling for holidays says key facts haven’t been released yet",
-     "summary": "Burns Police officer Dustin Beers' lawyer says key facts in the Katie Timmerman shooting remain undisclosed as the Oregon State Police probe continues.",
-     "pubDate": "2026-12-30T16:27:54.000Z",
-     "link": "https://www.foxnews.com/us/lawyer-oregon-cop-killed-woman-traveling-holidays-says-key-facts-havent-released"
-    },
-    {
-     "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and more top headlines",
-     "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-     "pubDate": "2026-12-30T12:24:39.000Z",
-     "link": "https://www.foxnews.com/us/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-more-top-headlines"
-    },
-    {
-     "title": "Young woman vanished, then her home was torched – 12 years later an arrest reignites family’s hope for justice",
-     "summary": "Kevin Crozier was arraigned in Worcester Superior Court on a murder charge in the disappearance of Sabrina Hatheway, last seen in Massachusetts in 2014.",
-     "pubDate": "2026-12-30T12:00:05.000Z",
-     "link": "https://www.foxnews.com/us/young-woman-vanished-then-her-home-was-torched-12-years-later-arrest-reignites-familys-hope-justice"
     }
    ]
   },
@@ -326,16 +326,16 @@
    ],
    "items": [
     {
-     "title": "Millions Across U.S. Brace for Historic Winter Storms",
-     "summary": "Severe weather is impacting millions across the country with the West Coast bracing for a major washout as punishing rain, heavy snow and dangerous flooding threaten communities. While areas in the East Coast are facing a winter storm of their own. NBC’s Steve Patterson reports and TODAY’s Dylan Dreyer tracks the latest forecast.",
-     "pubDate": "2026-12-30T17:34:50.000Z",
-     "link": "https://www.today.com/video/millions-across-u-s-brace-for-historic-winter-storms-276096069547"
+     "title": "Massive storm brings heavy rain and snow to California",
+     "summary": "Southern California’s famous Rose Parade is one of several holiday events being postponed or cancelled as a severe storm brings heavy rain and snow to much of the state. NBC News’ Steve Patterson reports.",
+     "pubDate": "2026-12-31T01:15:55.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/massive-storm-brings-heavy-rain-and-snow-to-california-276122693834"
     },
     {
-     "title": "Meta's AI chief apologizes for using slur to describe humans",
-     "summary": "Meta's AI chief Alexandr Wang has apologized after a New York Times report revealed that he used a slur to describe humans when speaking about the future of artificial intelligence and the human race at a private event last summer.",
-     "pubDate": "2026-12-30T18:39:47.000Z",
-     "link": "https://www.nbcnews.com/now/video/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans-276097605788"
+     "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
+     "summary": "Some Americans in Cuba are still unsure when they’ll be able to get home as a State Department official says several commercial flights have resumed to and from that country. And we’re learning more tonight about why President Trump decided to go through with the strikes in Havana. NBC News’ Monica Alba reports.",
+     "pubDate": "2026-12-30T23:57:36.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/tensions-high-in-cuba-with-some-americans-unsure-when-they-ll-get-home-276118085559"
     },
     {
      "title": "Air Force veteran wages new battle for healthcare coverage",
@@ -350,10 +350,10 @@
      "link": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971"
     },
     {
-     "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
-     "summary": "A judge heard motions from prosecutors and defense attorneys for Lindsay Clancy ahead of her retrial. NBC News' Steven Romo and legal analyst Misty Marris have details on the judge's decisions about jurors and spectators and what comes next in the judicial process.",
-     "pubDate": "2026-12-30T16:36:23.000Z",
-     "link": "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650"
+     "title": "Heated hearing ahead of Lindsay Clancy retrial",
+     "summary": "Lindsay Clancy was back in court today as a judge ruled the jury in her retrial would not be sequestered. NBC News’ Steven Romo reports.",
+     "pubDate": "2026-12-31T00:00:57.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/heated-hearing-ahead-of-lindsay-clancy-retrial-276119109577"
     },
     {
      "title": "The College Football Playoff is back. Who will advance to the final four?",
@@ -377,10 +377,28 @@
    ],
    "items": [
     {
-     "title": "California storm could bring floods, tornadoes and up to 11 feet of snow",
-     "summary": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
-     "pubDate": "2026-12-30T04:58:03.000Z",
-     "link": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992"
+     "title": "Rose Parade is postponed as giant storm drenches California",
+     "summary": "Southern California’s storied Rose Parade was postponed as a monster storm swamped the state, organizers said Wednesday.",
+     "pubDate": "2026-12-30T23:47:21.000Z",
+     "link": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
+    },
+    {
+     "title": "How advanced DNA testing is helping police solve decades-old cold cases",
+     "summary": "From Colorado to Illinois, advanced DNA testing is helping investigators identify suspects and bring answers to families. But the technology is costly, and there are growing questions about who will pay to keep solving cold cases. NBC News' Andres Gutierrez reports.",
+     "pubDate": "2026-12-31T02:14:54.000Z",
+     "link": "https://www.nbcnews.com/video/how-advanced-dna-testing-is-helping-police-solve-decades-old-cold-cases-276126277713"
+    },
+    {
+     "title": "Texas fire prompts emergency evacuation orders",
+     "summary": "A fire and potential explosion involving hazardous material has prompted emergency evacuation orders in Brazos County, Texas. There is currently no indication of a cause. NBC News' Priscilla Thompson has the details.",
+     "pubDate": "2026-12-31T00:46:35.000Z",
+     "link": "https://www.nbcnews.com/video/texas-fire-prompts-emergency-evacuation-orders-276123205662"
+    },
+    {
+     "title": "Experts say 'mystery' virus going around may be adenovirus",
+     "summary": "Experts say the \"mystery\" illness mimicking flu, RSV and Covid symptoms this winter may be the adenovirus. NBC News medical contributor Dr. John Torres breaks down the differences between the viruses and what people can do if they get sick this season.",
+     "pubDate": "2026-12-30T23:19:13.000Z",
+     "link": "https://www.nbcnews.com/video/experts-say-mystery-virus-going-around-may-be-adenovirus-276113989680"
     },
     {
      "title": "Meta's AI chief apologizes for using slur to describe humans",
@@ -389,28 +407,10 @@
      "link": "https://www.nbcnews.com/now/video/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans-276097605788"
     },
     {
-     "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
-     "summary": "A judge heard motions from prosecutors and defense attorneys for Lindsay Clancy ahead of her retrial. NBC News' Steven Romo and legal analyst Misty Marris have details on the judge's decisions about jurors and spectators and what comes next in the judicial process.",
-     "pubDate": "2026-12-30T16:36:23.000Z",
-     "link": "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650"
-    },
-    {
-     "title": "Trump says administration wants a ‘free Cuba’",
-     "summary": "NBC News’ Monica Alba reports on President Donald Trump’s responses to questions from the press during a meeting with leaders of the Shield of Americas, including the president’s comments on Cuba and the response to the military actions in the country.",
-     "pubDate": "2026-12-30T02:29:17.000Z",
-     "link": "https://www.nbcnews.com/now/video/trump-says-administration-wants-a-free-cuba-276067397524"
-    },
-    {
-     "title": "Special Report: Trump says Cuba could have gotten weapons from Iran",
-     "summary": "President Trump took questions from reporters while hosting a meeting with leaders from the Shield of the Americas. He said that Cuba may have obtained weapons from Iran and that the administration wants a “free Cuba.\"",
-     "pubDate": "2026-12-30T02:10:23.000Z",
-     "link": "https://www.nbcnews.com/video/special-report-trump-says-cuba-could-have-gotten-weapons-from-iran-276067909652"
-    },
-    {
-     "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-     "summary": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
-     "pubDate": "2026-12-26T01:09:23.000Z",
-     "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626"
+     "title": "Your ‘mystery virus’ probably isn’t a mystery after all",
+     "summary": "Adenoviruses can cause a wide range of symptoms, from colds and gastrointestinal problems to pink eye. Nearly 50 different types infect humans.",
+     "pubDate": "2026-12-30T16:03:55.000Z",
+     "link": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Oregon State receiver Jesse Legree plans to enter transfer portal, agency says",
+     "title": "Rose Parade postponed, but game remains on as scheduled",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T19:34:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX3VpTFZUdFk2NlRsZGZPanZOanl1Z3cxVmF4Rzl6bGlIYXJWdUVtWXIwSjB1VDJDS0cwR2dBU1Z0amdTbERsVG5aSlZFWVM1Q1lkeUh5WjdPQnFSVTZ2Sm1IeFNhb1FWVHhiYVUwZXRvcm5zN0hRMmx0TGtnWko2SU1YTXRKRHM1TWZhdHJWSUdRQUM2WWlBbHhYZzVUVDRLcmtEVThUOVRuX2RETUs4b3J1ajg?oc=5"
+     "pubDate": "2026-12-31T00:38:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM1pMcU5QMmp4MWFjTU5NMGVFU2pEWm0yR1A1QTU0SjV5dE13d19FWWYxTXY5eUo2b2syZkJtTzc0X1RTZWRvZnZraU43N1ZSWnQ1SmJ1UVU2cDFxQlBfMmdCc2ZSSEFlZmhQTFpnY18wZUpUd1NFUmhua3c2LXkwS0lPZHc4TVVzeFVRZmJibUNzTDF2T3hyUzM4YWlIYTg2RmxEaw?oc=5"
     },
     {
-     "title": "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+     "title": "VCU vs. St. Bonaventure (Dec 30, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T20:21:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDRGMDEyU1NuREh4WmdJYm1oS1RfVTdKd3JFeDQ1UTZwR1FoYzlacmthYWdSRzdwb2xYOURZVWhGdmFDb2x1NVM1dG1WN0w5aWlpcVRUbjV5YzU5UVVFRF81aUlkVF9KdnF3eERaRjVjcTlrbW1KVklaQVlyc05VQ0hSbE1NMENaekNzS1RqRnIyUnZBaHZDNHRRdjBrTWhjWWRDS1EtOEs3X2Qw?oc=5"
+     "pubDate": "2026-12-31T01:29:16.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94dFhoTWZOdEYxczZmTWE4a2djcVFHZVM5T19KRGNaWHJOSEtqZElEM0U1TW5vMm5sY1V5dmg5eGhsYzV4VVdHN1gzTlBkTmFRZ2wwclBjQ0JjSW5XcnFuc1dRdF9DTHVrN1JRa0ljbnp0N3NC?oc=5"
     },
     {
-     "title": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17",
+     "title": "George Washington vs. Loyola Chicago (Dec 30, 2026) Live Score",
      "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T18:21:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdkU3N2Y3NFpZZWJBYk1UWkxPWGY1OWxuMmo5ZDRYWll5Z0V4Y0cxNmgxYWw0TzIwUVJfUjlWQ0RUZmw4UzQyQUpaSmwtY0g2bmpNZ0ZWZE5fNXRNcUNuOGhYWkd0VUhxVFRaOUE0a3RCdVlnU0hIempiOWR4bk1nUE5SRHo1ODR4aV9ya2lMRGtSZDluaWZJVmo3VQ?oc=5"
+     "pubDate": "2026-12-31T01:24:30.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MN3ZvNGRwRlFaU3ZSaUx2Yno2ME92ZWU4ZnNNRjBBQWQxSUxXTjMtZkdEM29tYVNqdXFONmppbVVGSHNwMExVQXZXZGxPSXJhakUtWFNWUlFxbWJyYklBQ2Z0dTZBbzhFVTdaSmJEeWFjLXlM?oc=5"
+    },
+    {
+     "title": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-31T00:35:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFhfZ29tOXVVb3N4NTdUTXhfNnFFYUxkWG9qQVVjVkw1R2JJLV9QSlYtTGJqbEVCbEJieWROdGtPVnFmbmt2Wm1DWHBRQmVYLVVQTVVNT1hVVDl0TVBTRzV6Q09yY2o4X0xwVUdieVNZNkRNd3BneEhDRkVqOENkWGVIY2NJOTFOMGlkZktWSXVRRllmdHFYb29idmN0Zw?oc=5"
+    },
+    {
+     "title": "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
+     "summary": "Latest from ESPN",
+     "pubDate": "2026-12-31T01:05:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXdWYVM5SG1peWFOeE4xWkFGTDQ0dk41VW5CbFVOdUNWNWpBanU3VlRnWWV5RUx3U1VFR05xc1dKRkg0Q2ZTNC1tZHFXc21zblM3eERfMDg1SnZhbXAya2Zna2tRSEdET3hCV3N6MjJjVWRjM3pCMzhZOVcxZFBOM1FKREVSa1AtV1hEMThFbm9UZ0RMSVE4RjBB?oc=5"
     },
     {
      "title": "Cowboys WR Pickens fined $100K for violating NFL's media policy",
      "summary": "Latest from ESPN",
      "pubDate": "2026-12-30T21:27:00.000Z",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUjRJTkxxYzhFS2xQbERCRktrb3RfU1R1QTQ5YVdGUEpaLVg4RFZRNFpUS1BZVnlEem5YSzhiTHI1WjJjcFMyaEctLXY1UXdWVzdGdER3MnBscnJSazdaaUxSNkJTdEZtSHQxUGZjUmNaXzlIc1JkT2RKc3N5dUhWWFlmY1JCS0xBVFVNblc5d01lcE1fc3NyNW1MdnlxYTFTc1dR?oc=5"
-    },
-    {
-     "title": "LA Galaxy axe GM Will Kuntz after external review of struggling MLS club",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T19:40:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUI0emdZUWxGMlZLdWlrOS1TRTNydjg3Z1lXLWxPNV9qYlVMeUdkYU5fVFdQdDJSTG9Jd3E3dmpEZkc5b0doSDNRSERETElKbVBEUzJfdDV4RnA1UTdsbk5RRUpnWVZ2U2plZVdWVDdsaEpnUzdrS1FIcDd3c2RfeEs5eG1DM1lWT1c0MHY3MlJGeGZF?oc=5"
-    },
-    {
-     "title": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
-     "summary": "Latest from ESPN",
-     "pubDate": "2026-12-30T21:04:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWlZ5S002eDNlU0RiQi1MRWFvWWwxRVdGWGJTUGgzaTc2OVVNRXo2WFQtVWhxU3VrNTQ5dmwwdzJnZG9JVFNLTTB4b3FEQmhrdjhmRDdSclZDcDN4OTEtYXhOc0RtSEhzaFJkc09IdDI1VXZvYlBadjYxd3RLT3dRcmtkM0ZQU2FYb1hDcHF0TkEyd0FQQnd3?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Saints place Tyler Shough on IR, officially ending his 2026 season",
-     "summary": "Tyler Shough has officially taken his last snap of the 2026 season.",
-     "pubDate": "2026-12-30T21:57:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-place-tyler-shough-on-ir-officially-ending-his-2026-season"
+     "title": "Packers-Bears averaged 30.3 million in early Christmas window",
+     "summary": "The first game on Christmas Day didn't do as well as the second one.",
+     "pubDate": "2026-12-31T02:22:57.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-bears-averaged-30-3-million-in-early-christmas-window"
     },
     {
-     "title": "Xavier Worthy remains out of Chiefs practice on Wednesday",
-     "summary": "The Chiefs practiced without wide receiver Xavier Worthy again on Wednesday.",
-     "pubDate": "2026-12-30T21:50:09.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/xavier-worthy-remains-out-of-chiefs-practice-on-wednesday"
+     "title": "George Pickens fine gets the attention of Micah Parsons",
+     "summary": "Parsons relents in his reasoning for not talking to reporters.",
+     "pubDate": "2026-12-31T02:07:31.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-fine-gets-the-attention-of-micah-parsons"
     },
     {
-     "title": "49ers put Romello Height on IR, sign Ogbo Okoronkwo to 53-man roster",
-     "summary": "49ers rookie defensive end Romello Height's first NFL season may be over.",
-     "pubDate": "2026-12-30T21:33:29.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-put-romello-height-on-ir-sign-ogbo-okoronkwo-to-53-man-roster"
+     "title": "WR CeeDee Lamb did not practice Wednesday; DT Quinnen Williams limited",
+     "summary": "Wide receiver CeeDee Lamb had a chance to give the Cowboys a 31-30 lead with 3:03 left, but the ball popped out of his arms when he hit his head on the turf.",
+     "pubDate": "2026-12-31T01:57:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-ceedee-lamb-did-not-practice-wednesday-dt-quinnen-williams-limited"
     },
     {
-     "title": "Davante Adams will not practice this week",
-     "summary": "It sounds less and less likely that Rams receiver Davante Adams will be able to play again in 2026.",
-     "pubDate": "2026-12-30T21:32:40.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-will-not-practice-this-week"
+     "title": "Bill-Broncos Christmas game sets streaming record with 36 million viewers",
+     "summary": "A strong slate of Christmas games resulted in very strong Christmas audiences.",
+     "pubDate": "2026-12-31T01:51:24.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-broncos-christmas-game-sets-streaming-record-with-36-million-viewers"
     }
    ]
   },
@@ -525,28 +525,28 @@
    ],
    "items": [
     {
-     "title": "Saints place Tyler Shough on IR, officially ending his 2026 season",
-     "summary": "Tyler Shough has officially taken his last snap of the 2026 season.",
-     "pubDate": "2026-12-30T21:57:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-place-tyler-shough-on-ir-officially-ending-his-2026-season"
+     "title": "Packers-Bears averaged 30.3 million in early Christmas window",
+     "summary": "The first game on Christmas Day didn't do as well as the second one.",
+     "pubDate": "2026-12-31T02:22:57.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-bears-averaged-30-3-million-in-early-christmas-window"
     },
     {
-     "title": "Xavier Worthy remains out of Chiefs practice on Wednesday",
-     "summary": "The Chiefs practiced without wide receiver Xavier Worthy again on Wednesday.",
-     "pubDate": "2026-12-30T21:50:09.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/xavier-worthy-remains-out-of-chiefs-practice-on-wednesday"
+     "title": "George Pickens fine gets the attention of Micah Parsons",
+     "summary": "Parsons relents in his reasoning for not talking to reporters.",
+     "pubDate": "2026-12-31T02:07:31.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-fine-gets-the-attention-of-micah-parsons"
     },
     {
-     "title": "49ers put Romello Height on IR, sign Ogbo Okoronkwo to 53-man roster",
-     "summary": "49ers rookie defensive end Romello Height's first NFL season may be over.",
-     "pubDate": "2026-12-30T21:33:29.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-put-romello-height-on-ir-sign-ogbo-okoronkwo-to-53-man-roster"
+     "title": "WR CeeDee Lamb did not practice Wednesday; DT Quinnen Williams limited",
+     "summary": "Wide receiver CeeDee Lamb had a chance to give the Cowboys a 31-30 lead with 3:03 left, but the ball popped out of his arms when he hit his head on the turf.",
+     "pubDate": "2026-12-31T01:57:59.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-ceedee-lamb-did-not-practice-wednesday-dt-quinnen-williams-limited"
     },
     {
-     "title": "Davante Adams will not practice this week",
-     "summary": "It sounds less and less likely that Rams receiver Davante Adams will be able to play again in 2026.",
-     "pubDate": "2026-12-30T21:32:40.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-will-not-practice-this-week"
+     "title": "Bill-Broncos Christmas game sets streaming record with 36 million viewers",
+     "summary": "A strong slate of Christmas games resulted in very strong Christmas audiences.",
+     "pubDate": "2026-12-31T01:51:24.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-broncos-christmas-game-sets-streaming-record-with-36-million-viewers"
     }
    ]
   },
@@ -564,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Open thread: Maryland lacrosse",
-     "summary": "Your open space to chat Terps men’s and women’s lacrosse.",
-     "pubDate": "2026-12-30T21:57:10.000Z",
-     "link": "https://sports.yahoo.com/college-sports/articles/open-thread-maryland-lacrosse-215710408.html"
+     "title": "Pro Bowl rosters for AFC and NFC teams this season",
+     "summary": "Find the 2027 Pro Bowl rosters for the AFC and NFC here.",
+     "pubDate": "2026-12-31T02:30:34.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/pro-bowl-rosters-afc-nfc-023034798.html"
     },
     {
-     "title": "Finebaum Calls Wake Forest AD’s Move Boneheaded And Idiotic",
-     "summary": "Paul Finebaum tears into Wake Forest AD John Currie for benching Jake Dickert in the Rose Bowl, calling the decision boneheaded and idiotic.",
-     "pubDate": "2026-12-30T21:55:08.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/finebaum-calls-wake-forest-ad-215508117.html"
+     "title": "Davante Adams unable to practice Wednesday",
+     "summary": "Los Angeles Rams WR Davante Adams remains sidelined by hamstring injury",
+     "pubDate": "2026-12-31T02:28:33.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/davante-adams-unable-practice-wednesday-022833781.html"
     },
     {
-     "title": "Devils put seven past Flames to finish 2026 on top",
-     "summary": "Cardiff Devils will finish 2026 top of the Elite League after an emphatic 7-3 win away at Guildford Flames on Wednesday evening.",
-     "pubDate": "2026-12-30T21:54:59.000Z",
-     "link": "https://sports.yahoo.com/nhl/articles/devils-put-seven-past-flames-215459764.html"
+     "title": "Gia Cooke's 22 points help No. 23 West Virginia women hold off Kansas for 77-68 victory",
+     "summary": "(AP) — Gia Cooke totaled 22 points, Zahirah Walton scored 19 and No. 23 West Virginia defeated Kansas 77-68 on Wednesday night for a seventh straight victory.",
+     "pubDate": "2026-12-31T02:27:39.000Z",
+     "link": "https://sports.yahoo.com/womens-college-basketball/articles/gia-cookes-22-points-help-022739039.html"
     },
     {
-     "title": "Jesse Legree drops statement after surprise NCAA transfer portal decision",
-     "summary": "Jesse Legree released a statement, confirming that he will enter the transfer portal.",
-     "pubDate": "2026-12-30T21:54:56.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/jesse-legree-drops-statement-surprise-215456319.html"
+     "title": "Milwaukee wins 86-80 against Detroit Mercy",
+     "summary": "DETROIT (AP) — Chandler Jackson had 17 points in Milwaukee's 86-80 victory over Detroit Mercy on Wednesday.Jackson added six rebounds for the Panthers (3-12, 1-2 Horizon League).",
+     "pubDate": "2026-12-31T02:27:37.000Z",
+     "link": "https://sports.yahoo.com/mens-college-basketball/articles/milwaukee-wins-86-80-against-022737924.html"
     },
     {
-     "title": "Man United finally have breathing space thanks to Mauricio Pochettino’s simple change",
-     "summary": "Manchester United 2-0 Sunderland: Mauricio Pochettino has restored a defensive resolve and turned his side into a counter-attacking force that can bring the best out of a rejuvenated Marcus Rashford and Bruno Fernandes",
-     "pubDate": "2026-12-30T21:54:50.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/man-united-finally-breathing-space-214656272.html"
+     "title": "Full practice for Matthew Stafford Wednesday",
+     "summary": "Los Angeles Rams QB Matthew Stafford fully practices Wednesday",
+     "pubDate": "2026-12-31T02:26:43.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/full-practice-matthew-stafford-wednesday-022643311.html"
     },
     {
-     "title": "15 line-breaking passes, 12 defensive contributions: Kobbie Mainoo oozes class in Sunderland win",
-     "summary": "Manchester United midfielder Kobbie Mainoo produced a sensational performance as his side beat Sunderland 2-0 to climb to 15th place in the Premier League table.Back-to-back winsUnited headed into the...",
-     "pubDate": "2026-12-30T21:53:00.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/15-line-breaking-passes-12-215300479.html"
+     "title": "LSU football WR Jackson Harris declares for 2027 NFL Draft",
+     "summary": "LSU football standout wide receiver Jackson Harris has announced that he will enter his name into the 2027 NFL Draft.",
+     "pubDate": "2026-12-31T02:24:36.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/lsu-football-wr-jackson-harris-022436113.html"
     }
    ]
   }
