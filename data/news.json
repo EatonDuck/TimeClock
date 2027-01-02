@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T19:02:51.253Z",
+ "generatedAt": "2027-01-02T00:41:25.374Z",
  "feeds": [
   {
    "source": "ABC",
@@ -15,10 +15,10 @@
    ],
    "items": [
     {
-     "title": "NWS places Los Angeles in highest risk category amid severe storm, mayor says",
-     "summary": "Los Angeles Mayor Nithya Raman said on Friday that the NWS has placed the city in its highest risk category as a major storm hits the West Coast.",
-     "pubDate": "2027-01-01T17:41:01.000Z",
-     "link": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
+     "title": "Iran live updates: US hits Iran with missile, aerial and drone strikes, Trump says",
+     "summary": "\"Iran is misbehaving,\" Trump said on New Year's Eve.",
+     "pubDate": "2027-01-02T00:31:40.000Z",
+     "link": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
     },
     {
      "title": "LIVE: ABC News Live",
@@ -27,16 +27,16 @@
      "link": "https://abcnews.com/video/41463246/"
     },
     {
-     "title": "7 injured in shooting outside Pittsburgh hookah lounge on New Year's Day: Police",
-     "summary": "The incident occurred at the Cloud 9 Hookah Lounge, where officers responded shortly before 2 a.m. Friday for \"several issues stemming from an event,\" police said.",
-     "pubDate": "2027-01-01T17:35:55.000Z",
-     "link": "https://abcnews.com/US/7-people-injured-shooting-pittsburgh-hookah-lounge-new/story?id=139298945"
+     "title": "Fort Lauderdale airport closes after JetBlue flight lands with collapsed nose gear",
+     "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport.",
+     "pubDate": "2027-01-01T23:25:32.000Z",
+     "link": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080"
     },
     {
-     "title": "California Supreme Court votes against Newsom request to commute all death sentences",
-     "summary": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom’s request to commute hundreds of death sentences to life in prison without the possibility of parole.",
-     "pubDate": "2027-01-01T17:48:25.000Z",
-     "link": "https://abcnews.com/US/california-supreme-court-rejects-newsoms-request-commute-death/story?id=139298472"
+     "title": "'Making a Murderer' subject gets life prison sentence commuted",
+     "summary": "He was convicted of rape and murder as a teenager.",
+     "pubDate": "2027-01-01T20:50:30.000Z",
+     "link": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507"
     },
     {
      "title": "WATCH: New York rings in the New Year with ball drop and fireworks",
@@ -66,16 +66,10 @@
    ],
    "items": [
     {
-     "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
-     "summary": "United States intelligence agencies have told Congress that Cuba has been developing drones with more urgency over the past year to protect against potential U.S. military action",
-     "pubDate": "2027-01-01T17:15:07.000Z",
-     "link": "https://abcnews.com/US/wireStory/us-intel-agencies-brief-congress-provide-evidence-cuba-139298570"
-    },
-    {
-     "title": "Multiple people killed, injured by gunfire during New Year's celebrations",
-     "summary": "New Year’s gunfire led to deaths and injuries across the nation Friday, as multiple people, including an 8-year-old, were struck in random incidents or at gatherings to ring in 2027",
-     "pubDate": "2027-01-01T17:15:42.000Z",
-     "link": "https://abcnews.com/US/wireStory/multiple-people-killed-injured-gunfire-new-years-celebrations-139298221"
+     "title": "'Making a Murderer' subject gets life prison sentence commuted",
+     "summary": "He was convicted of rape and murder as a teenager.",
+     "pubDate": "2027-01-01T20:50:30.000Z",
+     "link": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507"
     },
     {
      "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
@@ -90,16 +84,22 @@
      "link": "https://abcnews.com/US/wireStory/california-high-court-rejects-governors-request-commute-hundreds-139294286"
     },
     {
-     "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off 'Whitey' Bulger, dies",
-     "summary": "The former FBI agent who was convicted of tipping off notorious Boston gangster James “Whitey” Bulger about an impending indictment has died",
-     "pubDate": "2027-01-01T06:10:14.000Z",
-     "link": "https://abcnews.com/US/wireStory/john-connolly-jr-fbi-agent-convicted-tipping-off-139288474"
+     "title": "JetBlue plane slides off runway, passengers use slides, after a nose gear failure",
+     "summary": "A JetBlue plane has slid partially off a Florida airport runway after a nose gear failure",
+     "pubDate": "2027-01-02T00:08:02.000Z",
+     "link": "https://abcnews.com/US/wireStory/jetblue-plane-slides-off-runway-passengers-slides-after-139302630"
     },
     {
-     "title": "Cuban military increases Havana presence days after Trump ordered strikes",
-     "summary": "The Cuban military has increased its presence in Havana following U.S. airstrikes on a naval shipyard Monday",
-     "pubDate": "2026-12-31T21:41:32.000Z",
-     "link": "https://abcnews.com/US/wireStory/cuban-military-increases-havana-presence-days-after-trump-139288274"
+     "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+     "summary": "United States intelligence agencies have told Congress that Cuba has been developing drones with more urgency over the past year to protect against potential U.S. military action",
+     "pubDate": "2027-01-01T19:54:20.000Z",
+     "link": "https://abcnews.com/US/wireStory/us-intel-agencies-brief-congress-provide-evidence-cuba-139298570"
+    },
+    {
+     "title": "Multiple people killed, injured by gunfire during New Year's celebrations",
+     "summary": "New Year’s gunfire led to deaths and injuries across the nation Friday, as multiple people, including an 8-year-old, were struck in random incidents or at gatherings to ring in 2027",
+     "pubDate": "2027-01-01T17:15:42.000Z",
+     "link": "https://abcnews.com/US/wireStory/multiple-people-killed-injured-gunfire-new-years-celebrations-139298221"
     }
    ]
   },
@@ -117,40 +117,40 @@
    ],
    "items": [
     {
-     "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
-     "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
-     "pubDate": "2027-01-01T19:00:16.000Z",
-     "link": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/"
+     "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+     "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+     "pubDate": "2027-01-02T00:33:36.000Z",
+     "link": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     },
     {
-     "title": "8 injured in NYC truck explosion; sources say blast appears accidental",
+     "title": "8 injured in NYC truck explosion; mayor says blast appears accidental",
      "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
-     "pubDate": "2027-01-01T18:50:04.000Z",
+     "pubDate": "2027-01-02T00:33:01.000Z",
      "link": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/"
     },
     {
      "title": "Massive storm ramps up in Southern California",
      "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
-     "pubDate": "2027-01-01T18:45:03.000Z",
+     "pubDate": "2027-01-02T00:24:40.000Z",
      "link": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/"
     },
     {
-     "title": "Cuba says drones at military site bombed by U.S. were defensive",
-     "summary": "A military official who showed journalists around shrapnel-shredded buildings rejected President Trump's claim they housed weapons posing a threat to the U.S.",
-     "pubDate": "2027-01-01T18:11:32.000Z",
-     "link": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
+     "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+     "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
+     "pubDate": "2027-01-02T00:13:00.000Z",
+     "link": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/"
     },
     {
-     "title": "U.S. intel officials reveal details about Cuba drone program",
-     "summary": "Top U.S. intelligence officials said Cuba has been \"moving forward rapidly\" to develop its drone capabilities.",
-     "pubDate": "2027-01-01T17:47:27.000Z",
-     "link": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/"
+     "title": "U.S. conducting new strikes on Iran, President Trump confirms",
+     "summary": "The U.S. launched renewed airstrikes on Iran, President Trump confirmed Friday. CBS News' Courtney Kealy and Aaron MacLean share what we know.",
+     "pubDate": "2027-01-02T00:09:47.000Z",
+     "link": "https://www.cbsnews.com/video/us-conducting-new-strikes-on-iran/"
     },
     {
-     "title": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
-     "summary": "Cybersecurity experts say AI has \"democratized\" hacking by driving down the cost and expertise required to carry out attacks. We're already paying the price.",
-     "pubDate": "2027-01-01T17:24:37.000Z",
-     "link": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/"
+     "title": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
+     "summary": "Oxford picked \"slopaganda\" and Dictionary.com picked \"maxxing\" as 2026's words of the year. Lake Superior State University's 51st Banished Words List takes both out, along with \"low-key,\" \"hits different\" and \"of course.\"",
+     "pubDate": "2027-01-02T00:08:22.000Z",
+     "link": "https://www.cbsnews.com/news/lake-superior-state-university-banished-words-2027/"
     }
    ]
   },
@@ -173,40 +173,40 @@
    ],
    "items": [
     {
-     "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training",
+     "title": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T16:18:07.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOWYzR1k1aWFka2lyb3N4VVBJNGlwQW84QmtUNmxkME84SjhMQWJHaEYxMEZ2SXBkckdsaGZyWlFPU2tyT184SXhveXlSb3h5RlZlb2paN0VHR05wY3d1ZUN3Q2J4WEhOeFhFdG9nOWhac3NZbHA2a1BvbXM2dlQxbDR1V3NwRmNqWi1r?oc=5"
+     "pubDate": "2027-01-01T22:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzF5UU04V2F0MEd4a2FhSzJfY25IRlBfOW1DTzBnTFJDOHA2NVBDSTQtRVBwTzhNVXoyS0Eyc1ZKN1hnMmJWSUd3TkdZVFRDTkVxZ0lockdFZlN3dHNLSHJGMTNqelU4cXJwTFVOUzNzSDcxeG5Jb3hXWWFySmRVSWg4eFpKSXNqSlVwQ3JKVUJwS1VSOEMzaQ?oc=5"
     },
     {
-     "title": "Clemson wide receiver T.J. Moore to enter transfer portal",
+     "title": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T17:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOblNGZlAwckhzZUdfWEQ5TjFMZThLUDhFek9JSDhoZkh4Z0dFMEUxcWxEdkM5OEFtb3N2LWhjRzVIV0w4aWkyNXd0ZTVsUkJmM2owUVFhS1luM2NfZVlnSXl5VDJXUUR4TzcwVzhrYmhJbEVuQkZZOHR2dFhGWVhWdDNLLW85VzFpUmtPTzRXMTlZOENRWENpdTZrU3BFTy10?oc=5"
+     "pubDate": "2027-01-01T20:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm9jS3BrY0g3Y0U5WFh2QkU2OU1uTUlXTU90OGFvempvcjhnTWhFX2cwZzdyQjJ6dThOU3dMZ0RVVUgyUEJDandkbnhQTjFualpneUlfVFNhN1ZOSmlRVml5akp0QTlTOEUyelA2d0dnS2FTRjVuUUN6Y1VkemZxd3VqNU84R2lWNDNNN19EYm9BbmFJSERyakFBcHJya0U?oc=5"
     },
     {
-     "title": "Source - WR Jennings to make Commanders' debut vs. Jaguars",
+     "title": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T18:15:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlpBV0xSMXFkcXR4WEdqWGNzSmdJTEExMTdyRE1pLVBmNFFvTnN1VkUwdVZOejJ5RjBla3JZNXF2QkswRHMtUUNFM19zX2lSWFpKS0FMMFJMbkpMTkhFUmx5TklmNUprb0dCUVJhTmd3QTZ1V3loTFdJSVVKSFpRb2E3TlROcURicVI5aFF1b29sN1Njd0ZEV1FPTkc?oc=5"
+     "pubDate": "2027-01-01T21:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2hxVFpyNjRyQTQyZ2hTRGZjdndOb21rcVl0am5LSnBtbkxpMktvQlJTcjdZZ0k0UWFHeUVrTkY5RTZhOVhqN0lOblY3dnRCVWtLX0dCY1ZVM0VhS19jVzlneUxiRVc3bTZvTDQ5U1BOb0VxNmd4LXZmY3VsWUoydG5UNEN5SjluRUNPLVNMMTQxMWFpazhLdFhsN1lza2NjQjBr?oc=5"
     },
     {
-     "title": "Sights and sounds from the College Football Playoff quarterfinals",
+     "title": "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T16:31:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVBwQ1FmREJGQVJnUm5OTlI2TTI4UVYwd05QLWlGVHdCZ2xKenplVG1tSVJRX1lmei1CUjgyblBRVWllMGlTQTZrVHE1NzkwTlhJR0QtNnRQQUx2ekJ4emtxR1BxM090THg4Nmd2QWctclp1ZUlyTEF3RUVQVmVLTTZ0SUNLZ3lObnYzZWtORHQzTTN4Q0I3bWRDVXFpWjdvSm0wTnA0NFcxbXBBU2c?oc=5"
+     "pubDate": "2027-01-01T21:22:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTA4Smc2dUVqLUtRb1I2NmdiRi1lTkRMQmEzcnhiZVg2c0hWZ3VCY29ySTRySzlMTWFBaVdhSDhSQXJ3a3I0RXQwRnVfTXJGdGV6cm9vZFpGRG95R3p6R3B2RU96T25Ic25nMmI1a3laaTVQUm4wREZPelhUX013cVVDMzlFLWRDUU1lUEViSHdKdnVRd3FldQ?oc=5"
     },
     {
-     "title": "Texas State QB Brad Jackson to enter transfer portal after 2 seasons as starter",
+     "title": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T14:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTWg2TEptRldLb0lXdUhta3VkWHlCcXhNd01wRTZXc0IwQ2VGMDA4V20teHVIZmpvUmRScVpPeFRybHhrYlRNSGRSVFQ4ZENrb1JKak91OFpDODlYcV9ZdFZGWE1NVzl1eUpnb25PZlJoUk5PVm1uYzRaTkZXRURhNVFDZjdULW9XTjZZLWZOOElrUDhsYXJpay1kOG9EUEVPOGx6NThJaFI0Wmc?oc=5"
+     "pubDate": "2027-01-01T23:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTVjSlNqcGZtU2prTjBnX210NlhUQlppUEsxNTdmOEVGdE9DVUw5cmViUW1EdTkyUXkwdWZvYUNaUWVnUFcwaWlBTG1KTmlzWUstb28yM1FjQ1lXX2JlZjJMQXFVZlBLRjdJTEo4am5LeGJTbnY1aVdsLTRxbU9QVWZoMVRYY0VyVVNLZm5B?oc=5"
     },
     {
-     "title": "Alabama offensive lineman Michael Carroll entering transfer portal",
+     "title": "Wizards coach hasn't spoken with Draymond Green since trade",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T15:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1hYbEIzWHR0VzhLZThna3pFR0pXQ0ZlVm5iLUV6N21uWEhRRG5WRmtnOTVIYW1YaHZ2LU9PeFhJbkx0VG9kSnhWMDZ3RHBjNVNEbTBLdmlIaHFydHhvcm9Md0Z2amJNalBjT3U3Q2lURmtGdXc4N19zNElURnBBSGUwQXJERDBFNFJpdFRDT1hXa2dCYXI0ODA5Wmg1c0YwT3BpRWw3VjBkT2tKb2RyR2QyRk04MlgtdC03NVpOMjVkUQ?oc=5"
+     "pubDate": "2027-01-01T22:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTJScnJaaUJDZlk2WThERHdxcld6NGFFelBuZWdBS1Nfcm5XNml6RnJVOWREYVM3RVBSTlRzVkJQTHk2WEJ6RElYb3pyc05mRlBGLU9RY2RoYVBPdXRFV0VPZnJOaGdabk5DQjBHd2gzZ0JqUEo1Sl9XOV9PaHdtdXczdVJOdXVpdlZLNVF3MA?oc=5"
     }
    ]
   },
@@ -224,40 +224,40 @@
    ],
    "items": [
     {
-     "title": "Clint Eastwood's ex-wife post first and last photos with the actor in moving Instagram tribute after his death",
-     "summary": "Dina Ruiz shared the first photo she ever took with Clint Eastwood and the last at their daughter Morgan's wedding in a moving Instagram tribute.",
-     "pubDate": "2027-01-01T18:54:18.000Z",
-     "link": "https://www.foxnews.com/entertainment/clint-eastwood-ex-wife-post-first-last-photos-actor-moving-instagram-tribute-after-death"
+     "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+     "summary": "Donald Trump's new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.",
+     "pubDate": "2027-01-02T00:23:08.000Z",
+     "link": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes"
     },
     {
-     "title": "CeeDee Lamb not expected to clear concussion protocol as Cowboys aim to spoil Giants' NFC East title hopes",
-     "summary": "CeeDee Lamb is not expected to clear concussion protocol, Brian Schottenheimer said, leaving Dak Prescott and George Pickens to face the New York Giants.",
-     "pubDate": "2027-01-01T18:47:01.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/ceedee-lamb-not-expected-clear-concussion-protocol-cowboys-aim-spoil-giants-nfc-east-title-hopes"
+     "title": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
+     "summary": "Warriors GM Mike Dunleavy Jr. ripped Kristaps Porzingis for never playing, calling it a low-brow move as Porzingis cites health and retirement.",
+     "pubDate": "2027-01-01T23:29:24.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/kristaps-porzingis-fires-back-mike-dunleavy-jr-criticizes-absence-warriors-season"
     },
     {
-     "title": "Canada is the real trade bully — and K Street is helping it fight Trump",
-     "summary": "President Donald Trump hit Canada with 35% auto tariffs, but Canada's K Street lobbying army outspends Mexico, Japan and all 27 EU nations combined.",
-     "pubDate": "2027-01-01T18:38:06.000Z",
-     "link": "https://www.foxnews.com/opinion/canada-real-trade-bully-k-street-helping-fight-trump"
+     "title": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
+     "summary": "Prompting an HM Coastguard call to explosive ordnance disposal specialists, a suspected historic shell washed up on an unusual spot, Southend Beach in Essex.",
+     "pubDate": "2027-01-01T23:20:28.000Z",
+     "link": "https://www.foxnews.com/travel/decayed-relic-washes-up-beach-sparking-bomb-squad-rush-fresh-warnings"
     },
     {
-     "title": "Idaho man who peed on trap to free mountain lion makes chilling discovery on his trail cameras",
-     "summary": "Jeff Hershey freed a mountain lion from a frozen trap near Coeur d'Alene, Idaho, then trail camera footage revealed a second cougar followed them out.",
-     "pubDate": "2027-01-01T18:15:37.000Z",
-     "link": "https://www.foxnews.com/outkick-sports/idaho-man-peed-trap-free-mountain-lion-makes-chilling-discovery-trail-cameras"
+     "title": "Frankie Valli's brother says he knew legend was 'failing' in one of their final conversations together",
+     "summary": "Bobby Valli reveals his heartbreaking final conversation with brother Frankie Valli, telling the Four Seasons legend he loved him before his death at 92.",
+     "pubDate": "2027-01-01T23:17:51.000Z",
+     "link": "https://www.foxnews.com/entertainment/frankie-vallis-brother-says-he-knew-legend-failing-one-final-conversations-together"
     },
     {
-     "title": "Andy Cohen declares 'MAGA is dead,' squashes 5-year de Blasio grudge",
-     "summary": "Andy Cohen proclaimed \"the beef is squashed\" with Bill de Blasio in Times Square on New Year's Eve, then quickly pivoted to politics on CNN's broadcast.",
-     "pubDate": "2027-01-01T18:13:58.000Z",
-     "link": "https://www.foxnews.com/media/andy-cohen-declares-maga-dead-squashes-5-year-de-blasio-grudge"
+     "title": "Lions linebacker Jack Campbell delivers positive update on neck injury that left teammates in tears",
+     "summary": "Detroit Lions linebacker Jack Campbell says he has full movement and mobility in all extremities two months after a neck injury left him on a stretcher.",
+     "pubDate": "2027-01-01T23:16:00.000Z",
+     "link": "https://www.foxnews.com/outkick-sports/lions-linebacker-jack-campbell-delivers-positive-update-neck-injury-left-teammates-tears"
     },
     {
-     "title": "'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show",
-     "summary": "YouTuber Jessie Gender admitted to posting a negative review of HBO's \"Harry Potter\" on Rotten Tomatoes without watching it, later pulling it after backlash.",
-     "pubDate": "2027-01-01T18:09:39.000Z",
-     "link": "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show"
+     "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
+     "summary": "Michelle Randolph rang in the New Year with an Instagram bikini photo, showing toned abs ahead of \"Landman\" season three premiere on Paramount +.",
+     "pubDate": "2027-01-01T23:03:00.000Z",
+     "link": "https://www.foxnews.com/entertainment/landman-star-michelle-randolph-welcomes-new-year-new-bikini-photo"
     }
    ]
   },
@@ -275,8 +275,14 @@
    ],
    "items": [
     {
+     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
+     "summary": "A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed during its landing.",
+     "pubDate": "2027-01-01T22:42:23.000Z",
+     "link": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing"
+    },
+    {
      "title": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
-     "summary": "At least eight people were injured after a box truck exploded in Manhattan on Friday, firefighters announced in a statement.",
+     "summary": "Members of the Fire Department of New York City responded to the scene of a box truck explosion in Manhattan on Friday. At least eight people were injured in blast police say was caused by propane tank.",
      "pubDate": "2027-01-01T17:33:33.000Z",
      "link": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says"
     },
@@ -303,12 +309,6 @@
      "summary": "Washington, D.C., homicides fell 28% to 92 murders in 2026, according to police figures, and the Trump crime crackdown drew pushback from Mayor Muriel Bowser.",
      "pubDate": "2026-12-31T23:00:51.000Z",
      "link": "https://www.foxnews.com/us/washington-dc-murder-rates-fall-28-public-safety-deputy-mayor-credits-federal-surge"
-    },
-    {
-     "title": "Uber driver admits targeting elderly passenger in shocking $26K credit card scam, police say",
-     "summary": "Daniel Cantu allegedly turned a Florida woman's $18 Uber ride into a $26,522.50 credit card charge, telling Bradenton police he targeted seniors.",
-     "pubDate": "2026-12-31T22:22:25.000Z",
-     "link": "https://www.foxnews.com/us/uber-driver-admits-targeting-elderly-passenger-shocking-26k-credit-card-scam-police-say"
     }
    ]
   },
@@ -332,34 +332,34 @@
      "link": "https://www.nbcnews.com/now/video/trump-officials-say-china-and-possibly-russia-are-helping-cuba-with-drones-276172357886"
     },
     {
-     "title": "Rose Parade Set for Saturday After Storms Force Postponement",
-     "summary": "A massive winter storm on the West Coast unleashed torrential rain, white-out blizzard conditions and life-threatening floods, forcing the organizers of the Tournament of Roses Parade to postpone the iconic event for the first time in its 137-year history. NBC’s Steve Patterson reports for TODAY from Pasadena.",
-     "pubDate": "2027-01-01T14:18:54.000Z",
-     "link": "https://www.today.com/video/rose-parade-set-for-saturday-after-storms-force-postponement-276170821659"
+     "title": "Rose Bowl game, parade postponed due to severe weather in Southern California",
+     "summary": "The Rose Bowl Game was postponed until Saturday after a dangerous winter storm pummeled parts of California, flooding streets and causing tornadoes. NBC News' Andres Gutierrez has the latest details.",
+     "pubDate": "2027-01-01T21:22:49.000Z",
+     "link": "https://www.nbcnews.com/now/video/rose-bowl-game-parade-postponed-due-to-severe-weather-in-southern-california-276177989542"
     },
     {
-     "title": "Eight injured after truck explodes in New York City",
-     "summary": "Three people were rushed to a New York City hospital after a box truck exploded in downtown Manhattan on Friday, fire department sources told NBC New York.",
+     "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+     "summary": "Minutes after the end of a U.S.-brokered New Year ceasefire, which both sides accused the other of violating, missile alerts were reported across Ukraine.",
+     "pubDate": "2027-01-01T21:27:18.000Z",
+     "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335"
+    },
+    {
+     "title": "Eight injured after truck explodes in New York City, fire official says",
+     "summary": "Eight people were injured after a box truck exploded in downtown Manhattan around 11:30 a.m. on Friday, officials said, shattering the windows of nearby apartment buildings and scattering debris.",
      "pubDate": "2027-01-01T17:32:57.000Z",
      "link": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370"
     },
     {
-     "title": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
-     "summary": "From Dubai to London to Times Square, crowds cheered as fireworks burst across the night sky, lighting up the world in a shared celebration to welcome 2027.",
-     "pubDate": "2027-01-01T00:42:49.000Z",
-     "link": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656"
+     "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+     "summary": "Britain has banned the sale of cigarettes to anyone born after 2008, effectively raising the legal smoking age every year in a bid to phase out smoking.",
+     "pubDate": "2027-01-01T12:52:29.000Z",
+     "link": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336"
     },
     {
-     "title": "Midterm surprises, AI backlash and games heard ‘round the world: The 2026-in-review news quiz",
-     "summary": "2026 was a year of upheaval everywhere — from global politics to the AI race to even the Hollywood box office.",
-     "pubDate": "2026-12-31T10:15:00.000Z",
-     "link": "https://www.nbcnews.com/news/news-quiz/midterm-surprises-ai-backlash-games-heard-world-2026-review-news-quiz-rcna616826"
-    },
-    {
-     "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
-     "summary": "NBC News sports editor Greg Rosenstein and reporters Rohan Nadkarni and Andrew Greif choose their biggest sports moments of the year and offer a glimpse at what to expect in 2027.",
-     "pubDate": "2026-12-29T11:01:00.000Z",
-     "link": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263"
+     "title": "Nordstrom’s post-holiday sale is here: Save up to 40% on Le Creuset, Samsonite and more",
+     "summary": "Save on luggage, cookware, skin care and more from brands like Samsonite, Le Creuset and Kiehl’s during Nordstrom’s major end-of-year sale.",
+     "pubDate": "2026-12-29T12:00:42.000Z",
+     "link": "https://www.nbcnews.com/select/shopping/nordstrom-half-yearly-sale-sale-of-the-week-2026-rcna616801"
     }
    ]
   },
@@ -389,28 +389,28 @@
      "link": "https://www.nbcnews.com/news/us-news/louie-perez-los-lobos-co-founder-dies-age-73-rcna617329"
     },
     {
+     "title": "Tough outlook for 2027 housing market",
+     "summary": "Zillow's forecasting mortgage rates will remain stubbornly high for most of the new year, and home values are also expected to edge higher. It's not good news for the prospective buyers we spoke with, who've already toured hundreds of homes and put in 10 offers, only to get outbid. NBC News’ Allie Canal reports on what you should expert if you’re trying to buy or sell.",
+     "pubDate": "2027-01-02T00:12:46.000Z",
+     "link": "https://www.nbcnews.com/nightly-news/video/tough-outlook-for-2027-housing-market-276181573992"
+    },
+    {
+     "title": "NYPD: One person in custody after box truck explodes in New York, injuring at least eight",
+     "summary": "Eight people were injured after a box truck exploded in downtown Manhattan, officials said, shattering the windows of nearby apartment buildings and scattering debris. The NYPD has one person in custody. NBC News' Valerie Castro reports on how a person using a makeshift stove may have triggered the explosion.",
+     "pubDate": "2027-01-01T22:33:12.000Z",
+     "link": "https://www.nbcnews.com/video/nypd-one-person-in-custody-after-box-truck-explodes-in-new-york-injuring-at-least-eight-276178501796"
+    },
+    {
+     "title": "Rose Bowl game, parade postponed due to severe weather in Southern California",
+     "summary": "The Rose Bowl Game was postponed until Saturday after a dangerous winter storm pummeled parts of California, flooding streets and causing tornadoes. NBC News' Andres Gutierrez has the latest details.",
+     "pubDate": "2027-01-01T21:22:49.000Z",
+     "link": "https://www.nbcnews.com/now/video/rose-bowl-game-parade-postponed-due-to-severe-weather-in-southern-california-276177989542"
+    },
+    {
      "title": "Trump announces 35% tariff on Canadian cars and auto parts",
      "summary": "President Trump announced that Canadian cars and auto parts would be hit with a 35% tariff. The duty was lower than his initial threat of a 50% tariff and did not immediately appear to include large trucks, which he had originally done.",
      "pubDate": "2026-12-31T22:21:36.000Z",
      "link": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768"
-    },
-    {
-     "title": "Actors from 'The Wire' have the police called on them during a photoshoot in Harlem",
-     "summary": "Black actors from the hit show \"The Wire\" had the police called on them by a woman during a photoshoot on a stoop in Harlem. The interaction was posted on YouTube, with a Black resident telling the crew that they were on private property before the woman, who appears to be white, is seen telling the group that law enforcement was notified of their presence. NBC New York’s Kay Angrum reports.",
-     "pubDate": "2026-12-31T19:47:19.000Z",
-     "link": "https://www.nbcnews.com/video/actors-from-the-wire-have-the-police-called-on-them-during-a-photoshoot-in-harlem-276152389697"
-    },
-    {
-     "title": "American couple stuck in Cuba says Cubans have hope for 'better tomorrow'",
-     "summary": "Elisabe Tjnebeker and Trey O'Neal were in Cuba visiting for the holidays when the U.S. sent strikes to the country, delaying their flight back home. NBC News' Gadi Schwartz speaks to the couple about what it's been like in Cuba after the strikes and when they can return to the U.S.",
-     "pubDate": "2026-12-31T02:45:53.000Z",
-     "link": "https://www.nbcnews.com/video/american-couple-stuck-in-cuba-after-u-s-strikes-276125765721"
-    },
-    {
-     "title": "How advanced DNA testing is helping police solve decades-old cold cases",
-     "summary": "From Colorado to Illinois, advanced DNA testing is helping investigators identify suspects and bring answers to families. But the technology is costly, and there are growing questions about who will pay to keep solving cold cases. NBC News' Andres Gutierrez reports.",
-     "pubDate": "2026-12-31T02:14:54.000Z",
-     "link": "https://www.nbcnews.com/video/how-advanced-dna-testing-is-helping-police-solve-decades-old-cold-cases-276126277713"
     }
    ]
   }
@@ -435,40 +435,40 @@
    ],
    "items": [
     {
-     "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training",
+     "title": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T16:18:07.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOWYzR1k1aWFka2lyb3N4VVBJNGlwQW84QmtUNmxkME84SjhMQWJHaEYxMEZ2SXBkckdsaGZyWlFPU2tyT184SXhveXlSb3h5RlZlb2paN0VHR05wY3d1ZUN3Q2J4WEhOeFhFdG9nOWhac3NZbHA2a1BvbXM2dlQxbDR1V3NwRmNqWi1r?oc=5"
+     "pubDate": "2027-01-01T22:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzF5UU04V2F0MEd4a2FhSzJfY25IRlBfOW1DTzBnTFJDOHA2NVBDSTQtRVBwTzhNVXoyS0Eyc1ZKN1hnMmJWSUd3TkdZVFRDTkVxZ0lockdFZlN3dHNLSHJGMTNqelU4cXJwTFVOUzNzSDcxeG5Jb3hXWWFySmRVSWg4eFpKSXNqSlVwQ3JKVUJwS1VSOEMzaQ?oc=5"
     },
     {
-     "title": "Clemson wide receiver T.J. Moore to enter transfer portal",
+     "title": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T17:00:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOblNGZlAwckhzZUdfWEQ5TjFMZThLUDhFek9JSDhoZkh4Z0dFMEUxcWxEdkM5OEFtb3N2LWhjRzVIV0w4aWkyNXd0ZTVsUkJmM2owUVFhS1luM2NfZVlnSXl5VDJXUUR4TzcwVzhrYmhJbEVuQkZZOHR2dFhGWVhWdDNLLW85VzFpUmtPTzRXMTlZOENRWENpdTZrU3BFTy10?oc=5"
+     "pubDate": "2027-01-01T20:44:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm9jS3BrY0g3Y0U5WFh2QkU2OU1uTUlXTU90OGFvempvcjhnTWhFX2cwZzdyQjJ6dThOU3dMZ0RVVUgyUEJDandkbnhQTjFualpneUlfVFNhN1ZOSmlRVml5akp0QTlTOEUyelA2d0dnS2FTRjVuUUN6Y1VkemZxd3VqNU84R2lWNDNNN19EYm9BbmFJSERyakFBcHJya0U?oc=5"
     },
     {
-     "title": "Source - WR Jennings to make Commanders' debut vs. Jaguars",
+     "title": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T18:15:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlpBV0xSMXFkcXR4WEdqWGNzSmdJTEExMTdyRE1pLVBmNFFvTnN1VkUwdVZOejJ5RjBla3JZNXF2QkswRHMtUUNFM19zX2lSWFpKS0FMMFJMbkpMTkhFUmx5TklmNUprb0dCUVJhTmd3QTZ1V3loTFdJSVVKSFpRb2E3TlROcURicVI5aFF1b29sN1Njd0ZEV1FPTkc?oc=5"
+     "pubDate": "2027-01-01T21:46:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2hxVFpyNjRyQTQyZ2hTRGZjdndOb21rcVl0am5LSnBtbkxpMktvQlJTcjdZZ0k0UWFHeUVrTkY5RTZhOVhqN0lOblY3dnRCVWtLX0dCY1ZVM0VhS19jVzlneUxiRVc3bTZvTDQ5U1BOb0VxNmd4LXZmY3VsWUoydG5UNEN5SjluRUNPLVNMMTQxMWFpazhLdFhsN1lza2NjQjBr?oc=5"
     },
     {
-     "title": "Sights and sounds from the College Football Playoff quarterfinals",
+     "title": "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T16:31:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVBwQ1FmREJGQVJnUm5OTlI2TTI4UVYwd05QLWlGVHdCZ2xKenplVG1tSVJRX1lmei1CUjgyblBRVWllMGlTQTZrVHE1NzkwTlhJR0QtNnRQQUx2ekJ4emtxR1BxM090THg4Nmd2QWctclp1ZUlyTEF3RUVQVmVLTTZ0SUNLZ3lObnYzZWtORHQzTTN4Q0I3bWRDVXFpWjdvSm0wTnA0NFcxbXBBU2c?oc=5"
+     "pubDate": "2027-01-01T21:22:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTA4Smc2dUVqLUtRb1I2NmdiRi1lTkRMQmEzcnhiZVg2c0hWZ3VCY29ySTRySzlMTWFBaVdhSDhSQXJ3a3I0RXQwRnVfTXJGdGV6cm9vZFpGRG95R3p6R3B2RU96T25Ic25nMmI1a3laaTVQUm4wREZPelhUX013cVVDMzlFLWRDUU1lUEViSHdKdnVRd3FldQ?oc=5"
     },
     {
-     "title": "Texas State QB Brad Jackson to enter transfer portal after 2 seasons as starter",
+     "title": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T14:38:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTWg2TEptRldLb0lXdUhta3VkWHlCcXhNd01wRTZXc0IwQ2VGMDA4V20teHVIZmpvUmRScVpPeFRybHhrYlRNSGRSVFQ4ZENrb1JKak91OFpDODlYcV9ZdFZGWE1NVzl1eUpnb25PZlJoUk5PVm1uYzRaTkZXRURhNVFDZjdULW9XTjZZLWZOOElrUDhsYXJpay1kOG9EUEVPOGx6NThJaFI0Wmc?oc=5"
+     "pubDate": "2027-01-01T23:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTVjSlNqcGZtU2prTjBnX210NlhUQlppUEsxNTdmOEVGdE9DVUw5cmViUW1EdTkyUXkwdWZvYUNaUWVnUFcwaWlBTG1KTmlzWUstb28yM1FjQ1lXX2JlZjJMQXFVZlBLRjdJTEo4am5LeGJTbnY1aVdsLTRxbU9QVWZoMVRYY0VyVVNLZm5B?oc=5"
     },
     {
-     "title": "Alabama offensive lineman Michael Carroll entering transfer portal",
+     "title": "Wizards coach hasn't spoken with Draymond Green since trade",
      "summary": "Latest from ESPN",
-     "pubDate": "2027-01-01T15:02:00.000Z",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1hYbEIzWHR0VzhLZThna3pFR0pXQ0ZlVm5iLUV6N21uWEhRRG5WRmtnOTVIYW1YaHZ2LU9PeFhJbkx0VG9kSnhWMDZ3RHBjNVNEbTBLdmlIaHFydHhvcm9Md0Z2amJNalBjT3U3Q2lURmtGdXc4N19zNElURnBBSGUwQXJERDBFNFJpdFRDT1hXa2dCYXI0ODA5Wmg1c0YwT3BpRWw3VjBkT2tKb2RyR2QyRk04MlgtdC03NVpOMjVkUQ?oc=5"
+     "pubDate": "2027-01-01T22:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTJScnJaaUJDZlk2WThERHdxcld6NGFFelBuZWdBS1Nfcm5XNml6RnJVOWREYVM3RVBSTlRzVkJQTHk2WEJ6RElYb3pyc05mRlBGLU9RY2RoYVBPdXRFV0VPZnJOaGdabk5DQjBHd2gzZ0JqUEo1Sl9XOV9PaHdtdXczdVJOdXVpdlZLNVF3MA?oc=5"
     }
    ]
   },
@@ -486,28 +486,28 @@
    ],
    "items": [
     {
-     "title": "Rose Bowl will be moved to Saturday, due to weather",
-     "summary": "El Niño strikes again.",
-     "pubDate": "2027-01-01T19:01:34.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rose-bowl-is-moved-to-saturday-due-to-weather"
+     "title": "Jack Campbell says he has full movement and mobility in all extremities",
+     "summary": "Campbell was hospitalized after being injured in November.",
+     "pubDate": "2027-01-01T22:56:19.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jack-campbell-says-he-has-full-movement-and-mobility-in-all-extremities"
     },
     {
-     "title": "Ja'Marr Chase pushes career average vs. Ravens to 118.3 yards per game",
-     "summary": "In the entire NFL, there's one player of whom the Ravens have seen more than enough.",
-     "pubDate": "2027-01-01T19:00:08.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jamarr-chase-pushes-career-average-vs-ravens-to-118-3-yards-per-game"
+     "title": "Cowboys WR CeeDee Lamb officially doubtful",
+     "summary": "Cowboys coach Brian Schottenheimer said earlier Friday that they don't expect wide receiver CeeDee Lamb to play in Sunday's game against the Giants.",
+     "pubDate": "2027-01-01T22:26:55.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-wr-ceedee-lamb-officially-doubtful"
     },
     {
-     "title": "Commanders will elevate WR Jauan Jennings for Saturday's game",
-     "summary": "The Commanders will not have Brandon Aiyuk in the lineup for Saturday's game against the Jaguars, but they will be calling another former 49ers wideout up from the practice squad.",
-     "pubDate": "2027-01-01T18:27:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-elevate-wr-jauan-jennings-for-saturdays-game"
+     "title": "49ers rule out five, list five as questionable",
+     "summary": "The 49ers ruled out five players for Sunday's game against the Eagles.",
+     "pubDate": "2027-01-01T22:18:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-rule-out-five-list-five-as-questionable"
     },
     {
-     "title": "PFT Week 17 Preview 2027: Detroit Lions vs. Chicago Bears",
-     "summary": "Mike Florio talks Lions vs. Bears in a colossal Week 17 tilt with playoff positioning on the line as both teams are 12-3 in the elite NFC North.",
-     "pubDate": "2027-01-01T19:00:04.000Z",
-     "link": "https://www.nbcsports.com/watch/nfl/profootballtalk/pft-pm/pft-week-17-preview-2027-detroit-lions-vs-chicago-bears"
+     "title": "Giants get an extra benefit from adding Carson Wentz, if they face Vikings in postseason",
+     "summary": "After adding quarterback Kirk Cousins following Week 9, the Vikings carried four quarterbacks on the 53-man roster for seven weeks.",
+     "pubDate": "2027-01-01T22:15:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-get-an-extra-benefit-from-adding-carson-wentz-if-they-face-vikings-in-postseason"
     }
    ]
   },
@@ -516,7 +516,7 @@
    "label": "NBC Sports NFL",
    "ok": true,
    "via": "direct",
-   "count": 3,
+   "count": 4,
    "tried": [
     {
      "url": "https://www.nbcsports.com/nfl.atom",
@@ -525,22 +525,28 @@
    ],
    "items": [
     {
-     "title": "Rose Bowl will be moved to Saturday, due to weather",
-     "summary": "El Niño strikes again.",
-     "pubDate": "2027-01-01T19:00:23.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rose-bowl-is-moved-to-saturday-due-to-weather"
+     "title": "Jack Campbell says he has full movement and mobility in all extremities",
+     "summary": "Campbell was hospitalized after being injured in November.",
+     "pubDate": "2027-01-01T22:56:19.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jack-campbell-says-he-has-full-movement-and-mobility-in-all-extremities"
     },
     {
-     "title": "Ja'Marr Chase pushes career average vs. Ravens to 118.3 yards per game",
-     "summary": "In the entire NFL, there's one player of whom the Ravens have seen more than enough.",
-     "pubDate": "2027-01-01T19:00:08.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jamarr-chase-pushes-career-average-vs-ravens-to-118-3-yards-per-game"
+     "title": "Cowboys WR CeeDee Lamb officially doubtful",
+     "summary": "Cowboys coach Brian Schottenheimer said earlier Friday that they don't expect wide receiver CeeDee Lamb to play in Sunday's game against the Giants.",
+     "pubDate": "2027-01-01T22:26:55.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-wr-ceedee-lamb-officially-doubtful"
     },
     {
-     "title": "Commanders will elevate WR Jauan Jennings for Saturday's game",
-     "summary": "The Commanders will not have Brandon Aiyuk in the lineup for Saturday's game against the Jaguars, but they will be calling another former 49ers wideout up from the practice squad.",
-     "pubDate": "2027-01-01T18:27:04.000Z",
-     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-elevate-wr-jauan-jennings-for-saturdays-game"
+     "title": "49ers rule out five, list five as questionable",
+     "summary": "The 49ers ruled out five players for Sunday's game against the Eagles.",
+     "pubDate": "2027-01-01T22:18:02.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-rule-out-five-list-five-as-questionable"
+    },
+    {
+     "title": "Giants get an extra benefit from adding Carson Wentz, if they face Vikings in postseason",
+     "summary": "After adding quarterback Kirk Cousins following Week 9, the Vikings carried four quarterbacks on the 53-man roster for seven weeks.",
+     "pubDate": "2027-01-01T22:15:14.000Z",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-get-an-extra-benefit-from-adding-carson-wentz-if-they-face-vikings-in-postseason"
     }
    ]
   },
@@ -558,40 +564,40 @@
    ],
    "items": [
     {
-     "title": "Texas vs. Wake Forest rescheduled as weather impacts Rose Bowl",
-     "summary": "Severe weather has forced the postponement of the Rose Bowl between Texas and Wake Forest",
-     "pubDate": "2027-01-01T18:58:14.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-rescheduled-185814224.html"
+     "title": "University of Houston linebacker Jaden Yates to enter transfer portal",
+     "summary": "Jaden Yates joins receiver Amare Thomas in the transfer portal. Yates has one season remaining.",
+     "pubDate": "2027-01-02T00:34:41.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/university-houston-linebacker-jaden-yates-003441135.html"
     },
     {
-     "title": "Premier League: In-form Leeds host Everton",
-     "summary": "Follow live text coverage and analysis as in-form Leeds host Everton looking to go fourth in the Premier League.",
-     "pubDate": "2027-01-01T18:57:52.000Z",
-     "link": "https://sports.yahoo.com/soccer/articles/premier-league-build-leeds-host-145827928.html"
+     "title": "Rose Bowl: Texas and Wake Forest bands announce they're skipping Rose Parade due to scheduling conflicts with game",
+     "summary": "The Rose Parade will be held Saturday morning, with some notable absences amid rain-fueled chaos.",
+     "pubDate": "2027-01-02T00:33:41.000Z",
+     "link": "https://sports.yahoo.com/nba/breaking-news/article/rose-bowl-texas-and-wake-forest-bands-announce-theyre-skipping-rose-parade-due-to-scheduling-conflicts-with-game-003341502.html"
     },
     {
-     "title": "Celtics' Impressive Start Raises Big Question About Jayson Tatum",
-     "summary": "Can Tatum lead Boston to another championship without Jaylen Brown?",
-     "pubDate": "2027-01-01T18:56:23.000Z",
-     "link": "https://sports.yahoo.com/nba/articles/celtics-impressive-start-raises-big-185623570.html"
+     "title": "Steelers Keys to Victory vs. Titans in Week 17 NFL Game",
+     "summary": "The Steelers need a bounce-back performance to strengthen their playoff chances against the Titans.",
+     "pubDate": "2027-01-02T00:30:40.000Z",
+     "link": "https://sports.yahoo.com/nfl/articles/steelers-keys-victory-vs-titans-003040719.html"
     },
     {
-     "title": "Why OU football, Brent Venables are betting on roster continuity in 2027 season",
-     "summary": "OU football has continued finding success retaining its players. Brent Venables, who built his career around loyalty, couldn't be happier.",
-     "pubDate": "2027-01-01T18:55:54.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/why-ou-football-brent-venables-185554160.html"
+     "title": "Star Georgia DL Elijah Griffin carted off in Peach Bowl win",
+     "summary": "Georgia Bulldogs starting defensive lineman Elijah Griffin, a preseason All-SEC pick, left the Peach Bowl in pain",
+     "pubDate": "2027-01-02T00:27:07.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/star-georgia-dl-elijah-griffin-002707942.html"
     },
     {
-     "title": "Braden, Vasquez voted Happy State Bank High School Athletes of the Week",
-     "summary": "Braden and Vasquez were selected among athletes from Canyon, Palo Duro, Randall and Gruver.",
-     "pubDate": "2027-01-01T18:55:27.000Z",
-     "link": "https://sports.yahoo.com/high-school-sports/articles/braden-vasquez-voted-happy-state-185527211.html"
+     "title": "Buy tickets for Georgia football in CFP semifinals",
+     "summary": "Here's how much tickets cost and where to buy them to watch Georgia in the College Football Playoff semifinals.",
+     "pubDate": "2027-01-02T00:26:49.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/buy-tickets-georgia-football-cfp-002649165.html"
     },
     {
-     "title": "Rose Bowl postponed: Texas-Wake Forest CFP game new date & time",
-     "summary": "The 2027 Rose Bowl has been postponed because of severe weather in California. The rain was just too much for the Rose Bowl to be held on Friday. The area surrounding the stadium was flooded and there was too much…",
-     "pubDate": "2027-01-01T18:55:27.000Z",
-     "link": "https://sports.yahoo.com/college-football/articles/rose-bowl-postponed-texas-wake-185527609.html"
+     "title": "Fake punts and Iowa's dream season ends in Cotton Bowl loss | PODCAST",
+     "summary": "Chad Leistikow and Tyler Tachman recap another eventful Iowa playoff game, this time in a 34-21 loss to Notre Dame in the Cotton Bowl.",
+     "pubDate": "2027-01-02T00:25:31.000Z",
+     "link": "https://sports.yahoo.com/college-football/articles/fake-punts-iowas-dream-season-002531789.html"
     }
    ]
   }

@@ -1,9 +1,16 @@
 {
- "generatedAt": "2027-01-01T19:02:44.966Z",
+ "generatedAt": "2027-01-02T00:41:18.313Z",
  "timezone": "America/Los_Angeles",
  "coveredThrough": null,
  "events": [],
  "news": [
+  {
+   "title": "Lady Rebels Continue Mountain West Play At Home Saturday",
+   "slug": "womens-basketball-lady-rebels-continue-mountain-west-play-at-home-saturday",
+   "url": "https://unlvrebels.com/news/2027/1/1/womens-basketball-lady-rebels-continue-mountain-west-play-at-home-saturday",
+   "publishedAt": "2027-01-01T20:00:00.000Z",
+   "precise": false
+  },
   {
    "title": "Runnin' Rebels Host North Dakota Saturday In Non-Conference Finale",
    "slug": "mens-basketball-runnin-rebels-host-north-dakota-saturday-in-non-conference-finale",
@@ -26,7 +33,7 @@
    "precise": false
   },
   {
-   "title": "Lady Rebels Host UC Davis In Mountain West Opener Wednesday",
+   "title": "Lady Rebels Host UC Davis In Mountain West Opener Wednesday, published December 29, 2026",
    "slug": "womens-basketball-lady-rebels-host-uc-davis-in-mountain-west-opener-wednesday",
    "url": "https://unlvrebels.com/news/2026/12/29/womens-basketball-lady-rebels-host-uc-davis-in-mountain-west-opener-wednesday",
    "publishedAt": "2026-12-29T20:00:00.000Z",
